@@ -63,3 +63,33 @@ export function refreshCandidates({ done, config, now = Date.now(), scoreOf = ()
 export function idsWithNewYear(probe) {
   return Object.entries(probe).filter(([, v]) => v).map(([id]) => id);
 }
+
+/** Budżet nocnego „Fetch data” (zapytań do BDL): osobny od biblioteki, żeby razem z jej 2 × 3000 zmieścić się w limicie 7 dni. */
+export const NIGHTLY_REQUEST_BUDGET = 600;
+/** Przybliżony koszt pełnego pobrania jednego wskaźnika (województwa, powiaty, gminy); tyle samo zakłada biblioteka. */
+export const REQUESTS_PER_INDICATOR = 45;
+
+/**
+ * Plan nocnego pobierania z wyników sondy { id: 'new' | 'missing' | 'current' }.
+ * Najpierw nowe lata (zawsze, bez limitu porcji), potem zaległe (bez pliku) w kolejności z config/indicators.json,
+ * aż do wyczerpania budżetu zapytań; reszta zaległych czeka na następną noc.
+ */
+export function planNightly({ order, probe, budget = NIGHTLY_REQUEST_BUDGET, perIndicator = REQUESTS_PER_INDICATOR }) {
+  const fresh = order.filter((id) => probe[id] === 'new');
+  const missing = order.filter((id) => probe[id] === 'missing');
+  const room = Math.max(0, Math.floor(budget / perIndicator) - fresh.length);
+  const backlog = missing.slice(0, room);
+  return { fresh, backlog, left: missing.slice(room), ids: [...fresh, ...backlog] };
+}
+
+/** Prawdziwy komunikat do podsumowania w Actions: ile nowych, ile zaległych pobrano, ile zostało. */
+export function describeNightly(plan, total) {
+  const list = (ids) => (ids.length ? ` (${ids.join(', ')})` : '');
+  const lines = [
+    `Nowe lata w już pobranych wskaźnikach: ${plan.fresh.length}${list(plan.fresh)}.`,
+    `Zaległe (wskaźnik bez pliku): pobieram ${plan.backlog.length}${list(plan.backlog)}, zostaje ${plan.left.length}${list(plan.left)} na kolejne noce.`,
+    `Razem do pobrania tej nocy: ${plan.ids.length} z ${total} wskaźników.`,
+  ];
+  if (plan.ids.length === 0) lines.push('Nic nowego i nic zaległego: wszystkie wskaźniki mają plik i aktualny rok. Biblioteka GUS ma własne przebiegi (fetch-library).');
+  return lines.join('\n');
+}
