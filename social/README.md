@@ -1,22 +1,24 @@
 # Social media – Faktografia
 
-Cały plan w 4 plikach. Czytaj w tej kolejności:
+Wszystkie wytyczne dla sociali są w tym folderze (`social/`):
 
 1. **ZASADY.md** – ton, głos lektora (ElevenLabs), muzyka, hashtagi, formaty. Raz przeczytać, potem tylko sprawdzać.
-2. **TYDZIEN.md** – stały harmonogram tygodnia (co, gdzie, o której) i zasady reagowania na wydarzenia.
-3. **2026-11-30.md** – pierwszy tydzień publikacji (30.11–6.12). Każdy kolejny tydzień = kopia tego pliku z nową datą.
+2. **TYDZIEN.md** – ile publikować na każdej platformie, stały harmonogram tygodnia i zasady reagowania na wydarzenia.
+3. **GMINY.md** – główna seria na TikToku, „Gmina na życzenie”: co wyróżniamy, szablon filmu i jak odpowiadamy na komentarze.
+4. **KOLEJKA.md** – lista gmin, o które proszą widzowie.
+5. **2026-11-30.md** – pierwszy tydzień publikacji. Każdy kolejny tydzień to kopia tego pliku z nową datą.
 
 ## Jak to działa w 3 zdaniach
-- Mamy **5 serii**, każda ma swój dzień. Jeden materiał (mapa/grafika) przerabiamy na wszystkie platformy, a nie robimy trzech różnych.
-- **Rolka powstaje raz** (9:16, lektor + napisy) i idzie na TikTok i Instagram; karuzela idzie na Instagram, jej pierwszy slajd na X.
-- **Piątek i luźne wpisy na X to miejsce na bieżączkę.** Gdy wypada premiera GUS albo wydarzenie, podmieniamy je, a zaplanowany materiał trafia do zapasu.
+- **TikTok rośnie na serii „Gmina na życzenie”:** codziennie jedna gmina i jej wyróżnik, widzowie piszą kolejne gminy w komentarzach, a my odpowiadamy filmem.
+- **Każdy film powstaje raz** (9:16, lektor + napisy) i trafia też na Instagram jako rolka oraz na X jako karta z liczbą. Mapa i karuzela trafiają na Instagram i X.
+- **Piątek i luźne wpisy na X to miejsce na bieżące tematy.** Gdy jest premiera GUS albo ważne wydarzenie, podmieniamy je, a zaplanowany materiał trafia do zapasu.
 
 ## Serie
 | Seria | Dzień | O czym | Gdzie |
 |---|---|---|---|
-| **Mapa tygodnia** | pon | jeden wskaźnik na mapie powiatów | X, IG karuzela, TikTok |
-| **Liczba dnia** | wt, sob | jedna liczba plus jedno zdanie kontekstu | X, IG story |
-| **Gmina z bliska** | śr | profil jednej gminy w 3–4 liczbach | X, IG rolka, TikTok |
+| **Gmina na życzenie** ⭐ | wt, śr, czw, sob, nd | jedna gmina: rekord, paradoks lub anomalia; temat z komentarzy | TikTok codziennie · IG 2 najlepsze w tygodniu · X karta następnego dnia |
+| **Mapa tygodnia** | pon | jeden wskaźnik na mapie powiatów | X, IG karuzela + rolka, TikTok |
+| **Liczba dnia** | wt, sob | jedna liczba i jedno zdanie kontekstu | X, IG story |
 | **A kontra B** | czw | porównanie dwóch jednostek | X, IG karuzela |
-| **Kalendarium / Zgadnij** | pt | temat z kalendarza (premiera GUS, święto); jak nic nie wypada, to quiz | X, IG rolka + story, TikTok |
+| **Kalendarium / Zgadnij** | pt | temat z kalendarza (premiera GUS, święto); gdy nic nie wypada, quiz | X, IG rolka + story, TikTok |
 | Podsumowanie | nd | 3 najważniejsze liczby tygodnia | X wątek, IG story |

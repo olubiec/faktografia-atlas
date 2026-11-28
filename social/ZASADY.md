@@ -7,7 +7,7 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 - **Liczba w pierwszym zdaniu.** Potem kontekst (z czym porównać), potem „co z tego wynika”.
 - **Źródło i rok** na grafice i w opisie: „GUS, BDL, 2024”.
 - Porównania, które da się sobie wyobrazić: „co trzeci mieszkaniec”, „tyle, ile ludzi mieszka w Opolu”.
-- Na końcu pytanie albo zaproszenie do mapy: „Sprawdź swoją gminę – link w bio”.
+- Na końcu pytanie albo zaproszenie: „Sprawdź swoją gminę – link w bio”, a na TikToku „Napisz swoją gminę – odpowiem filmem”.
 - Liczby tylko z naszego atlasu (`public/data`) lub bezpośrednio z GUS. Żadnych liczb „z pamięci”.
 
 **Nigdy**
@@ -34,14 +34,14 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 - **Własne podkłady z ElevenLabs Music** (spójne, bez ryzyka praw autorskich). Przed użyciem sprawdź, czy plan ElevenLabs obejmuje użytek komercyjny.
 - 3 podkłady na stałe plus sygnał:
   - **Sygnał Faktografii** (2 s, na start i koniec każdej rolki): „short soft marimba and piano logo, 2 seconds, calm, curious, no drums”.
-  - **Mapa** (Mapa tygodnia, Gmina z bliska): „minimal ambient piano, 85 BPM, warm pads, calm, documentary, no vocals”.
+  - **Mapa** (Mapa tygodnia, Gmina na życzenie): „minimal ambient piano, 85 BPM, warm pads, calm, documentary, no vocals”.
   - **Porównanie** (A kontra B, Kalendarium): „light pulsing electronic, 95 BPM, soft plucks, focused, no vocals”.
   - **Quiz** (Zgadnij): „playful pizzicato strings and light percussion, 100 BPM, no vocals”.
 - Muzyka zawsze **cicho pod lektorem** (ok. −20 dB, w aplikacji 10–15% głośności). Bez wokali i bez modnych utworów z biblioteki.
 - **Bez muzyki:** X (wideo może mieć sam lektor), tematy trudne (zgony, bezrobocie po zwolnieniach, tragedie).
 
 ## 4. Hashtagi
-**Stałe:** `#Faktografia` `#PolskaWLiczbach`
+**Stałe:** `#Faktografia` `#PolskaWLiczbach` · seria gmin na TikToku: dodatkowo `#GminaNaŻyczenie`
 
 **Tematyczne (dobierz 1–3):**
 - ludność: `#demografia` `#ludność`
@@ -56,7 +56,7 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 | X | 0–2 | na końcu wpisu, najczęściej tylko `#PolskaWLiczbach` |
 | IG karuzela / rolka | 3–5 | na końcu opisu (2 stałe + 1–3 tematyczne) |
 | IG story | 0 | zamiast hashtagów naklejka z linkiem, ankieta lub quiz |
-| TikTok | 3–5 | na końcu opisu (2 stałe + 1–3 tematyczne) |
+| TikTok | 3–5 | na końcu opisu (2 stałe + 1–3 tematyczne; przy gminach + `#GminaNaŻyczenie` i województwo) |
 
 ## 5. Formaty – co gdzie
 | Format | Wymiar | Opis | Muzyka | Uwagi |
