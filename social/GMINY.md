@@ -30,7 +30,7 @@ Zasada: **każda gmina ma jakiś rekord.** Jeśli nie ma go w Polsce, szukamy w 
 
 „Absurd” znaczy **zaskoczenie w danych**, a nie wyśmiewanie miejsca. Nie piszemy „dziura” ani „nikt tu nie chce mieszkać”. Piszemy: „gmina traci mieszkańców najszybciej w województwie”.
 
-## Szablon filmu (20–30 s, zawsze ten sam)
+## Szablon filmu (20–30 s, zawsze ten sam; wygląd i dokładne klatki: ROLKI.md)
 | Czas | Obraz | Lektor |
 |---|---|---|
 | 0–2 s | napis: **„Gmina [nazwa], woj. [X]”** + sygnał | (cisza, sygnał) |

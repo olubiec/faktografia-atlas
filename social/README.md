@@ -6,7 +6,8 @@ Wszystkie wytyczne dla sociali są w tym folderze (`social/`):
 2. **TYDZIEN.md** – ile publikować na każdej platformie, stały harmonogram tygodnia i zasady reagowania na wydarzenia.
 3. **GMINY.md** – główna seria na TikToku, „Gmina na życzenie”: co wyróżniamy, szablon filmu i jak odpowiadamy na komentarze.
 4. **KOLEJKA.md** – lista gmin, o które proszą widzowie.
-5. **2026-11-30.md** – pierwszy tydzień publikacji. Każdy kolejny tydzień to kopia tego pliku z nową datą.
+5. **ROLKI.md** – jak wygląda rolka z generatora: wymiar, strefy, kolory, kroje, elementy, ruch, dźwięk, szablony czasowe.
+6. **2026-11-30.md** – pierwszy tydzień publikacji. Każdy kolejny tydzień to kopia tego pliku z nową datą.
 
 ## Jak to działa w 3 zdaniach
 - **TikTok rośnie na serii „Gmina na życzenie”:** codziennie jedna gmina i jej wyróżnik, widzowie piszą kolejne gminy w komentarzach, a my odpowiadamy filmem.

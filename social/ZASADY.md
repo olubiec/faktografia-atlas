@@ -69,4 +69,4 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 | **IG story** | 9:16 | krótki tekst na ekranie | opcjonalnie | naklejka z linkiem, ankieta albo quiz |
 | **TikTok** | ten sam plik co rolka IG | 1 zdanie + hashtagi | podkład + lektor | wrzucaj plik bez znaku wodnego; okładka z liczbą |
 
-**Wygląd:** kolory, kroje i logo tylko z identyfikacji Faktografii (`public/brand/`, `docs/STYL.md`). Na każdej grafice umieszczamy logo, źródło i rok danych.
+**Wygląd:** kolory, kroje i logo tylko z identyfikacji Faktografii (`public/brand/`, `docs/STYL.md`). Na każdej grafice umieszczamy logo, źródło i rok danych. Szczegóły rolek: ROLKI.md.
