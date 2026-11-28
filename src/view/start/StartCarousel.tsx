@@ -6,7 +6,6 @@ import { loadAnyValues } from '@/core/indicators/load-any-values';
 import { peekAvailable } from '@/core/indicators/load-available';
 import { sharedRegistry } from '@/core/indicators/shared-registry';
 import { libraryIndicatorId } from '@/core/indicators/registry';
-import { wrapIndex } from '@/core/start/ring';
 import { clampLevel } from '@/core/map/main-view';
 import type { Indicator } from '@/core/profile/profile';
 import { listView, mapHref, type ListView } from '@/core/start/discoveries';
