@@ -53,7 +53,7 @@ export function App() {
           <Route path="/zestawienia" element={<DiscoverIndex />} />
           <Route path="/rankingi" element={<RankingsRedirect />} />
           <Route path="/porownaj" element={<ComparePage />} />
-          <Route path="/design" element={<DesignPage />} />
+          <Route path="/design"element={<DesignPage />} />
           <Route path="/__test/ui" element={<UiTestPage />} />
           <Route path="/__test/annotation" element={<AnnotationTestPage />} />
           <Route path="/__test/interactive" element={<InteractiveTestPage />} />
