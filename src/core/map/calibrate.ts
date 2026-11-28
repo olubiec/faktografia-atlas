@@ -1,8 +1,7 @@
 // Kalibracja progów legendy: czytelne zaokrąglenie, które nie psuje podziału,
 // oraz osobne klasy po obu stronach zera dla wskaźników, które bywają ujemne.
 // Czysta logika, bez zależności od reszty map/classes (unikamy cyklu importów).
-import { jenksBreaks, TAIL_MIN_SHARE, TAIL_SPAN } from './tail';
-
+// Progi schematu rozbieżnego liczy diverging.ts.
 /** Maks. odsetek jednostek, które mogą zmienić klasę przez zaokrąglenie progów. */
 export const MAX_SHIFT_SHARE = 0.2;
 
@@ -126,44 +125,6 @@ function safeCalibrate(raw: number[], valid: number[]): number[] {
     if (!best || shifted < best.shifted) best = { breaks: rounded, shifted };
   }
   return best?.breaks ?? base;
-}
-
-/** Mediana posortowanej rosnąco tablicy (interpolowana jak kwantyl). */
-function median(sorted: number[]): number {
-  const pos = (sorted.length - 1) / 2;
-  const lo = Math.floor(pos);
-  return lo + 1 < sorted.length ? sorted[lo] + (pos - lo) * (sorted[lo + 1] - sorted[lo]) : sorted[lo];
-}
-
-/** Jeden próg dzielący stronę na „mocniej” i „słabiej”, albo nic, gdy się nie da. */
-function sideBreak(side: number[]): number[] {
-  const sorted = [...side].sort((a, b) => a - b);
-  if (sorted[0] === sorted[sorted.length - 1]) return [];
-  // Jak w kwantylach: wartości równe minimum (np. zera) nie powinny same tworzyć klasy.
-  const m = median(sorted);
-  let raw = m > sorted[0] ? m : sorted.find((v) => v > sorted[0])!;
-  // Ogon po tej stronie zera (kilka skrajnych wartości): próg w naturalnej przerwie zamiast mediany.
-  const range = sorted[sorted.length - 1] - sorted[0];
-  const stretched = (sorted[sorted.length - 1] - raw) / range > TAIL_SPAN || (raw - sorted[0]) / range > TAIL_SPAN;
-  if (stretched) {
-    const natural = jenksBreaks(sorted, 2, Math.max(1, Math.floor(sorted.length * TAIL_MIN_SHARE)));
-    if (natural.length === 1 && natural[0] > sorted[0]) raw = natural[0];
-  }
-  return calibrateBreaks([raw], sorted);
-}
-
-/**
- * Progi dla wskaźnika z wartościami ujemnymi i dodatnimi (np. saldo migracji):
- * zero jest zawsze granicą klas, po każdej stronie 1–2 klasy (podział medianą).
- * Wynik: [próg ujemny?, 0, próg dodatni?]. Zero trafia do klasy „od 0”, a gdy dokładnych
- * zer jest dużo (np. saldo migracji zagranicznych w małych gminach) – do własnej klasy „0”.
- */
-export function divergingBreaks(valid: number[]): number[] {
-  const negative = valid.filter((v) => v < 0);
-  const positive = valid.filter((v) => v > 0);
-  const zeros = valid.length - negative.length - positive.length;
-  const zeroClass = zeros >= valid.length * ZERO_CLASS_SHARE ? [ZERO_EDGE] : [];
-  return [...sideBreak(negative), 0, ...zeroClass, ...sideBreak(positive)];
 }
 
 /** Czy klasa o indeksie `index` to klasa „dokładnie 0”. */
