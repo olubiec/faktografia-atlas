@@ -52,7 +52,8 @@ describe('kalibracja progów – wartości ujemne i dodatnie', () => {
   test('zero jest granicą klas; ujemne i dodatnie nigdy w jednej klasie', () => {
     const b = legendBreaks(migration);
     expect(b).toContain(0);
-    expect(b).toHaveLength(3);
+    // 5 klas dzielonych proporcjonalnie do liczności: 300 ujemnych / 80 dodatnich → 4 ujemne + 1 dodatnia.
+    expect(b).toHaveLength(4);
     for (const v of migration) {
       const cls = classify(v, b) as number;
       const zeroClass = b.indexOf(0) + 1;
@@ -60,10 +61,10 @@ describe('kalibracja progów – wartości ujemne i dodatnie', () => {
     }
   });
 
-  test('kolory: ujemne ciepłe (div-1, div-2), dodatnie chłodne (div-4, div-5), bez neutralnego', () => {
+  test('kolory: ujemne ciepłe (div-1, a przy zerze div-2), dodatnia chłodna (div-5), bez neutralnego', () => {
     const b = legendBreaks(migration);
-    const tokens = [0, 1, 2, 3].map((i) => classColorToken(i, 4, 'diverging', b));
-    expect(tokens).toEqual(['--div-1', '--div-2', '--div-4', '--div-5']);
+    const tokens = [0, 1, 2, 3, 4].map((i) => classColorToken(i, 5, 'diverging', b));
+    expect(tokens).toEqual(['--div-1', '--div-1', '--div-1', '--div-2', '--div-5']);
   });
 
   test('przewaga ujemnych (przyrost naturalny): kilka dodatnich nadal ma własny kolor', () => {
@@ -84,8 +85,10 @@ describe('kalibracja progów – wartości ujemne i dodatnie', () => {
   test('legenda: „poniżej …”, „od … do 0”, „od 0 do …”, „powyżej …”', () => {
     const b = legendBreaks(migration);
     const labels = buildLegend({ breaks: b, scheme: 'diverging' }).map((i) => i.label);
-    expect(labels[1]).toMatch(/do 0$/);
-    expect(labels[2]).toMatch(/^od 0 do/);
+    // 4 klasy ujemne (ostatnia kończy się na 0) i jedna dodatnia „powyżej 0” (brak górnej granicy).
+    expect(labels[0]).toMatch(/^poniżej /);
+    expect(labels[3]).toMatch(/do 0$/);
+    expect(labels[4]).toBe('powyżej 0');
   });
 
   test('walidator robota nie zgłasza „za mało klas” dla legendy z zerem', () => {

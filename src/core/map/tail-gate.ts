@@ -73,6 +73,10 @@ export function adjustTail(valid: number[], breaks: number[]): number[] {
   const top = fit.topSpan >= TAIL_SPAN;
   const bottom = fit.bottomSpan >= TAIL_SPAN;
   if (!top && !bottom) return breaks;
+  // Ostatni próg nie jest oderwany od przedostatniego (guardTail nic nie zmienia) – czyste kwantyle
+  // zostają, nie przeliczamy ich na reszcie (np. jedna Warszawa nie przesuwa progów całego kraju).
+  const guarded = guardTail(breaks);
+  if (guarded.length === k && guarded.every((x, i) => x === breaks[i]) && !bottom) return breaks;
   const sorted = [...valid].sort((a, b) => a - b);
   const hi = top ? edgeCut(sorted, breaks[k - 2], true) : null;
   const lo = bottom ? edgeCut(sorted, breaks[1], false) : null;
