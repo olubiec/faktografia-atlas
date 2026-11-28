@@ -21,4 +21,12 @@ describe('S19: klikany miesiąc w Markdown (GitHub)', () => {
   it('bez dni z danymi nadal daje czytelny plik', () => {
     expect(renderMonthMarkdown({ updated: '2026-12-01', days: {} })).toContain('Brak dni z danymi');
   });
+  it('pokazuje nasze działania tygodniowe w przyszłych poniedziałkach i codzienne na górze', () => {
+    const out = renderMonthMarkdown({ updated: '2026-12-01', days: {} });
+    expect(out).toContain('[**7**](#2026-12-07)<br>🤖'); // poniedziałek
+    expect(out).toContain('\n### 2026-12-07\n');
+    expect(out).toContain('Raport tygodniowy SEO');
+    expect(out).toContain('## Codziennie robot robi');
+    expect(out).not.toContain('(#2026-12-08)'); // wtorek bez działań tygodniowych
+  });
 });

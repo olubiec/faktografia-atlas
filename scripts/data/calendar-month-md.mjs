@@ -6,6 +6,19 @@ const MONTHS = ['styczeń', 'luty', 'marzec', 'kwiecień', 'maj', 'czerwiec', 'l
 const STATE_ICON = { downloaded: '✅', waiting: '⏳', planned: '📅' };
 const STATE_TEXT = { downloaded: 'pobrane', waiting: 'czeka na BDL', planned: 'zaplanowane' };
 
+/** Nasze działania niezależne od kalendarza GUS (zgodne z harmonogramami robotów w .github/workflows). Godziny: czas polski, orientacyjnie. */
+export const OWN_PLAN = [
+  { every: 'day', at: '03:10', title: 'Pobranie danych GUS do mapy' },
+  { every: 'day', at: '05:40 i 17:40', title: 'Biblioteka zmiennych BDL: kolejne pobrania' },
+  { every: 'day', at: '05:17', title: 'Kontrola strony i zgłoszenie adresów do wyszukiwarek (IndexNow)' },
+  { every: 'day', at: '06:43', title: 'Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (zgłoszenie #696)' },
+  { every: 'day', at: '07:20', title: 'Odświeżenie tego kalendarza' },
+  { every: 'day', at: '11:40 i 12:10', title: 'Premiery GUS z dnia: sprawdzenie i pobranie' },
+  { every: 'mon', at: '06:17', title: 'Raport tygodniowy SEO (Search Console)' },
+  { every: 'mon', at: '06:47', title: 'Mnożniki tematów z Search Console' },
+];
+const ownOn = (date) => (new Date(`${date}T00:00:00Z`).getUTCDay() === 1 ? OWN_PLAN.filter((a) => a.every === 'mon') : []);
+
 const pad = (n) => String(n).padStart(2, '0');
 const esc = (s) => String(s).replace(/[|[\]<>]/g, (c) => `\\${c}`);
 
@@ -14,6 +27,7 @@ function marks(day) {
   const set = new Set();
   for (const p of day?.publications ?? []) for (const [k, n] of Object.entries(p.counts)) if (n > 0) set.add(STATE_ICON[k]);
   if (day?.media?.length) set.add('📣');
+  if (day?.own?.length) set.add('🤖');
   return [...set].join('');
 }
 
@@ -38,7 +52,7 @@ function monthGrid(year, month, days) {
 function dayBlock(date, day) {
   const wd = WEEKDAY_FULL[new Date(`${date}T00:00:00Z`).getUTCDay()];
   const out = [`### ${date}`, '', `_${wd}_`, ''];
-  for (const p of day.publications) {
+  for (const p of day.publications ?? []) {
     const c = p.counts;
     const sum = Object.entries(STATE_TEXT).filter(([k]) => c[k] > 0).map(([k, t]) => `${STATE_ICON[k]} ${c[k]} ${t}`).join(' · ');
     out.push(`**GUS publikuje:** [${esc(p.title)}](${p.gusUrl})`, '', `<details><summary>${sum || 'brak zmiennych'} (kliknij, żeby rozwinąć)</summary>`, '');
@@ -46,7 +60,12 @@ function dayBlock(date, day) {
     if (p.more) out.push(`- … i ${p.more} kolejnych`);
     out.push('', '</details>', '');
   }
-  if (day.media.length) {
+  if (day.own?.length) {
+    out.push('**🤖 Nasze zaplanowane działania (tygodniowe):**', '');
+    for (const a of day.own) out.push(`- ${a.at} · ${a.title}`);
+    out.push('');
+  }
+  if (day.media?.length) {
     out.push('**📣 Pomysły na media w dniu premiery:**', '');
     for (const m of day.media) out.push(`- ${esc(m.sentence)} — **${esc(m.value)}** ([mapa](${m.mapUrl})) · ${esc(m.source)}`);
     out.push('');
@@ -56,9 +75,17 @@ function dayBlock(date, day) {
 
 /** Cały plik. Miesiące: bieżący i 3 następne oraz każdy z danymi. */
 export function renderMonthMarkdown(dni) {
-  const days = dni.days ?? {};
-  const keys = Object.keys(days);
   const [ty, tm] = dni.updated.split('-').map(Number);
+  const days = { ...(dni.days ?? {}) };
+  const months4 = Array.from({ length: 4 }, (_, i) => new Date(Date.UTC(ty, tm - 1 + i, 1)));
+  const from = months4[0];
+  const to = new Date(Date.UTC(ty, tm + 3, 0));
+  for (let d = new Date(from); d <= to; d = new Date(d.getTime() + 86400_000)) {
+    const key = d.toISOString().slice(0, 10);
+    const own = ownOn(key);
+    if (own.length) days[key] = { publications: [], media: [], ...days[key], own };
+  }
+  const keys = Object.keys(days).sort();
   // Bieżący miesiąc + 3 następne (puste siatki, żeby było widać kolejne tygodnie) + każdy miesiąc z danymi.
   const ahead = Array.from({ length: 4 }, (_, i) => {
     const d = new Date(Date.UTC(ty, tm - 1 + i, 1));
@@ -71,11 +98,18 @@ export function renderMonthMarkdown(dni) {
     '',
     `_Odświeża robot (${dni.updated}). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._`,
     '',
-    '✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media',
+    '✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media · 🤖 nasze działania tygodniowe',
     '',
     ...grids.flatMap((g) => [g, '']),
+    '## Codziennie robot robi (niezależnie od GUS)',
+    '',
+    ...OWN_PLAN.filter((a) => a.every === 'day').map((a) => `- ${a.at} · ${a.title}`),
+    '',
+    '_Co poniedziałek dodatkowo: raport SEO i mnożniki tematów (dni z 🤖 w siatce)._',
+    '',
     '## Dni',
     '',
-    ...(keys.length ? [...keys].reverse().map((k) => dayBlock(k, days[k])) : ['_Brak dni z danymi._', '']),
+    ...(Object.keys(dni.days ?? {}).length ? [] : ['_Brak dni z danymi._', '']),
+    ...[...keys].reverse().map((k) => dayBlock(k, days[k])),
   ].join('\n');
 }
