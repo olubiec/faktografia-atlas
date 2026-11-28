@@ -14,6 +14,12 @@ export const BALANCE_MAX_SHARE = 0.35;
 /** Skrajna klasa „ogona” (garstka jednostek) jest z dolnej granicy zwolniona: ma być mała z założenia. */
 export const TAIL_CLASS_MAX_SHARE = 0.05;
 
+/** Udział jednostek w skrajnej klasie przy wariancie „tylko skrajny próg” (dolna granica wyważenia). */
+export const EDGE_SHARE = 0.1;
+
+/** Pojedyncze odstające jednostki (poniżej tego udziału, np. sama Warszawa) nie przeliczają kwantyli reszty. */
+export const OUTLIER_SHARE = 0.01;
+
 /** Udział jednostek w skrajnej klasie, gdy naturalna przerwa nie wydziela garstki (środek zakresu 10–15%). */
 export const TAIL_CLASS_FALLBACK_SHARE = 0.125;
 
@@ -46,7 +52,7 @@ function edgeCut(sorted: number[], from: number, top: boolean): number | null {
   const natural = split.length === 1 ? split[0] : null;
   const share = natural === null ? 1 : (top ? sorted.filter((v) => v >= natural).length : sorted.filter((v) => v < natural).length) / n;
   if (natural !== null && share <= TAIL_CLASS_MAX_SHARE) return natural;
-  const rank = Math.round(n * (top ? 1 - TAIL_CLASS_FALLBACK_SHARE : TAIL_CLASS_FALLBACK_SHARE));
+  const rank = Math.round(n * (top ? 1 - EDGE_SHARE : EDGE_SHARE));
   return sorted[Math.min(n - 1, Math.max(0, rank))] ?? null;
 }
 
@@ -73,19 +79,23 @@ export function adjustTail(valid: number[], breaks: number[]): number[] {
   const top = fit.topSpan >= TAIL_SPAN;
   const bottom = fit.bottomSpan >= TAIL_SPAN;
   if (!top && !bottom) return breaks;
-  // Ostatni próg nie jest oderwany od przedostatniego (guardTail nic nie zmienia) – czyste kwantyle
-  // zostają, nie przeliczamy ich na reszcie (np. jedna Warszawa nie przesuwa progów całego kraju).
-  const guarded = guardTail(breaks);
-  if (guarded.length === k && guarded.every((x, i) => x === breaks[i]) && !bottom) return breaks;
   const sorted = [...valid].sort((a, b) => a - b);
+  const n = sorted.length;
   const hi = top ? edgeCut(sorted, breaks[k - 2], true) : null;
   const lo = bottom ? edgeCut(sorted, breaks[1], false) : null;
   const edgeOnly = [...(lo !== null ? [lo] : breaks.slice(0, 1)), ...breaks.slice(1, k - 1), ...(hi !== null ? [hi] : breaks.slice(k - 1))];
+  // Wariant „tylko skrajny próg” z progiem na stałym udziale jednostek (bez przeliczania kwantyli reszty).
+  const share = (top: boolean) => sorted[Math.min(n - 1, Math.max(0, Math.round(n * (top ? 1 - EDGE_SHARE : EDGE_SHARE))))];
+  const edgeShare = [...(bottom ? [share(false)] : breaks.slice(0, 1)), ...breaks.slice(1, k - 1), ...(top ? [share(true)] : breaks.slice(k - 1))];
   const cuts = (hi !== null ? 1 : 0) + (lo !== null ? 1 : 0);
   const body = sorted.filter((v) => (lo === null || v >= lo) && (hi === null || v < hi));
   const requantiled = [...(lo !== null ? [lo] : []), ...quantiles(body, k + 1 - cuts), ...(hi !== null ? [hi] : [])];
   const increasing = (b: number[]) => b.length === k && b.every((x, i) => i === 0 || x > b[i - 1]);
-  const candidates = [requantiled, edgeOnly].flatMap((c) => [c, capTail(valid, c)]).filter(increasing);
+  // Najpierw samo przesunięcie skrajnego progu (pozostałe kwantyle bez zmian), dopiero potem przeliczenie reszty.
+  // Garstka liderów (≥ OUTLIER_SHARE) to prawdziwy ogon: wtedy najpierw przeliczamy kwantyle reszty.
+  const hiShare = hi === null ? 0 : sorted.filter((v) => v >= hi).length / n;
+  const ordered = hiShare >= OUTLIER_SHARE ? [edgeOnly, requantiled, edgeShare] : [edgeOnly, edgeShare, requantiled];
+  const candidates = ordered.flatMap((c) => [c, capTail(valid, c)]).filter(increasing);
   return candidates.find((c) => isBalanced(valid, c)) ?? breaks;
 }
 
