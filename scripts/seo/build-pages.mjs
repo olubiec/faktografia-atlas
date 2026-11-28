@@ -99,6 +99,13 @@ try {
   const indexHtml = await readFile(path.join(dist, 'index.html'), 'utf8');
   const css = [...indexHtml.matchAll(/<link rel="stylesheet"[^>]*href="([^"]+\.css)"/g)].map((m) => m[1]);
   if (css.length === 0) throw new Error('Brak arkusza CSS w dist/index.html – najpierw `vite build`.');
+  // Wydajność `/`: statyczna powłoka z h1 w dist/index.html (LCP przed JS); idempotentne przy ponownym uruchomieniu.
+  const { injectStartShell, bannerFontPreloads, START_SHELL_ID } = await vite.ssrLoadModule('/src/core/seo/start-shell.ts');
+  if (!indexHtml.includes(`id="${START_SHELL_ID}"`)) {
+    const cssText = (await Promise.all(css.map((href) => readFile(path.join(dist, href), 'utf8')))).join('\n');
+    await writeFile(path.join(dist, 'index.html'), injectStartShell(indexHtml, bannerFontPreloads(cssText)));
+    console.log('Strona startowa: wstawiono statyczną powłokę z h1 do dist/index.html.');
+  }
   const entry = indexHtml.match(/<script type="module"[^>]*src="([^"]+\.js)"/)?.[1];
 
   // Strony stałe: adresy z public/sitemap.xml (S01) – jedno źródło listy.

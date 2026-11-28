@@ -1,8 +1,9 @@
-import { lazy, Suspense, useEffect } from 'react';
+import { lazy, Suspense, useEffect, useLayoutEffect } from 'react';
 import { BrowserRouter, Navigate, Routes, Route, useLocation } from 'react-router';
 import { ConsentBar } from './view/consent/ConsentBar';
 import { legacyRedirect } from './core/url/legacy-links';
 import { cleanupLegacyStorage } from './core/profile/legacy-cleanup';
+import { removeStartShell } from './core/seo/start-shell';
 
 // Ciężkie trasy (mapa, strony, test) ładują się leniwie: wejście na `/` nie pobiera kodu mapy.
 const StartPage = lazy(() => import('./view/start/StartPage').then((m) => ({ default: m.StartPage })));
@@ -23,6 +24,10 @@ const InteractiveTestPage = lazy(() => import('./view/test/InteractiveTestPage')
 function StartRoute() {
   const { pathname, search } = useLocation();
   const target = legacyRedirect(pathname, search);
+  // Przekierowanie ze starego linku omija StartPage, więc statyczną powłokę startu zdejmujemy tutaj.
+  useLayoutEffect(() => {
+    if (target) removeStartShell();
+  }, [target]);
   return target ? <Navigate to={target} replace /> : <StartPage />;
 }
 

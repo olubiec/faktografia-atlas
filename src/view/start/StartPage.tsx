@@ -1,4 +1,4 @@
-import { useEffect, type MouseEvent } from 'react';
+import { useEffect, useLayoutEffect, type MouseEvent } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import { coverForMap } from './mapCover';
 import { isFrugalNetwork, preloadMap, preloadMapData } from './preloadMap';
@@ -10,6 +10,8 @@ import { organizationLd, websiteLd } from '@/core/seo/json-ld';
 import { Button } from '@/components/ui/button';
 import { homeSearch } from '@/core/url/home';
 import { Discoveries } from './Discoveries';
+import { START_SITE_NAME, START_TAGLINE } from '@/core/start/copy';
+import { removeStartShell } from '@/core/seo/start-shell';
 
 /** Dane mapy rozgrzewamy dopiero po tym czasie (po „networkidle” strony), żeby `/` ładowała się lekko. */
 // Kod mapy (ok. 1,3 MB) nie jest „na zapas” zaraz po starcie: najpierw strona ma być lekka (Lighthouse: TBT, nieużywany JS).
@@ -22,9 +24,6 @@ const STEPS = [
   '2. Dotknij miejsca na mapie.',
   '3. Zobacz profil i porównaj z innym miejscem.',
 ];
-
-/** Hasło na banerze: o miejscowości i okolicy użytkownika. */
-const TAGLINE = 'Sprawdź swoją miejscowość i okolicę.';
 
 /** Dopisuje do linku parametry techniczne (`e2e`, `logo`, `tune`) z bieżącego adresu. */
 function withTech(href: string, search: string): string {
@@ -43,6 +42,9 @@ export function StartPage() {
   const navigate = useNavigate();
   const reduced = useReducedMotion();
   const to = (href: string) => withTech(href, search);
+
+  // Statyczna powłoka z builda (h1 widoczny przed JS) znika w tym samym malowaniu, w którym pojawia się ta strona.
+  useLayoutEffect(() => removeStartShell(), []);
 
   // Po wczytaniu strony (w wolnej chwili) pobieramy kod mapy, a chwilę później jej dane (nie przy oszczędzaniu danych).
   useEffect(() => {
@@ -102,8 +104,8 @@ export function StartPage() {
             <StartBackground onPick={pickRegion} />
             <div className="pointer-events-none absolute inset-x-0 bottom-0 flex h-1/3 items-center bg-kalka/70 px-4 md:px-8">
               <h1 className="m-0 font-extrabold tracking-[-0.02em] text-tusz">
-                <span className="sr-only">Faktografia</span>{' '}
-                <span className="text-lg md:text-2xl">{TAGLINE}</span>
+                <span className="sr-only">{START_SITE_NAME}</span>{' '}
+                <span className="text-lg md:text-2xl">{START_TAGLINE}</span>
               </h1>
             </div>
           </div>
