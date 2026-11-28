@@ -22,11 +22,25 @@ export function readComparePair(search: string, index?: UnitIndex): ComparePair 
   return { a, b };
 }
 
-/** Zapis pary do query stringa; `''`, gdy oba miejsca puste. */
-export function writeCompareSearch(pair: ComparePair): string {
-  if (pair.a === null && pair.b === null) return '';
-  if (pair.b === null) return `?c=${pair.a}`;
-  return `?c=${pair.a ?? ''},${pair.b}`;
+const INDICATOR_ID = /^[\w-]{1,80}$/;
+const MAX_INDICATORS = 30;
+
+/** Zapis pary (i opcjonalnie listy wskaźników `w=id1,id2`) do query stringa; `''`, gdy wszystko puste. */
+export function writeCompareSearch(pair: ComparePair, indicatorIds?: readonly string[] | null): string {
+  const w = indicatorIds?.length ? `w=${indicatorIds.join(',')}` : '';
+  let c = '';
+  if (pair.b === null && pair.a !== null) c = `c=${pair.a}`;
+  else if (pair.b !== null) c = `c=${pair.a ?? ''},${pair.b}`;
+  const parts = [c, w].filter(Boolean);
+  return parts.length ? `?${parts.join('&')}` : '';
+}
+
+/** Lista wskaźników z adresu (`?w=id1,id2`) – np. z panelu odkryć; null, gdy jej nie ma (wtedy „Moje wskaźniki”). */
+export function readCompareIndicators(search: string): string[] | null {
+  const raw = new URLSearchParams(search).get('w');
+  if (!raw) return null;
+  const ids = [...new Set(raw.split(',').map((s) => s.trim()).filter((s) => INDICATOR_ID.test(s)))].slice(0, MAX_INDICATORS);
+  return ids.length ? ids : null;
 }
 
 /** Ustawia A; jeśli to miejsce jest już jako B, zamienia strony. */

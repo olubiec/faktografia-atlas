@@ -4,10 +4,11 @@ import { Link } from 'react-router';
 import { Button } from '@/components/ui/button';
 import type { RoleCard as Card, RoleId } from '@/core/facts/roles';
 import type { DistEntry } from '@/core/facts/percentile-types';
-import { levelOf, mapHref, resolveIndicator } from '@/core/start/discoveries';
+import { bigNumber, levelOf, mapHref, resolveIndicator } from '@/core/start/discoveries';
+import { rankingHref } from '@/core/start/panel-links';
 import { Icon } from '@/view/ui/Icon';
 import { ShareFact } from './ShareFact';
-import { YouAreHere } from './YouAreHere';
+import { RoleChart } from './RoleChart';
 
 const LABEL: Record<RoleId, { text: string; icon: typeof GraphUp }> = {
   unusual: { text: 'Najbardziej nietypowe', icon: WarningCircle },
@@ -34,7 +35,13 @@ export function RoleCard({ card, teryt, name, dist, to, onWarm, highlight = fals
   // Karta z pliku anomalii niesie własną jednostkę i rozkład; starsze karty biorą je z configu wskaźników.
   const unitLabel = card.unit ?? ind?.unit;
   const distribution = card.dist ?? dist;
-  const href = card.indicatorId ? mapHref({ indicatorId: card.indicatorId, year: card.year, teryt, level: levelOf(teryt) }) : '';
+  const level = levelOf(teryt);
+  const href = card.indicatorId ? mapHref({ indicatorId: card.indicatorId, year: card.year, teryt, level }) : '';
+  const ranking = card.indicatorId ? rankingHref({ indicatorId: card.indicatorId, year: card.year, level }) : '';
+  const big = !card.none && card.value !== undefined && unitLabel !== undefined ? bigNumber(card.value, unitLabel) : null;
+  // Wartość i jednostka stoją już w dużej liczbie – w źródle zostaje sama instytucja i rok.
+  const source = big ? card.source.split(' · ')[0] : card.source;
+  const warm = { onPointerEnter: onWarm, onTouchStart: onWarm, onFocus: onWarm };
   // Udostępniamy adres mapy z tym wskaźnikiem i miejscem (pełny, z domeną).
   const link = `${typeof window === 'undefined' ? '' : window.location.origin}${href}`;
   const frame = highlight ? 'border-2 border-korekta' : 'border border-linia';
@@ -45,19 +52,34 @@ export function RoleCard({ card, teryt, name, dist, to, onWarm, highlight = fals
         {label.text}
       </h4>
       <p className="m-0 text-base font-semibold leading-snug text-tusz break-words">{card.main}</p>
-      {!card.none && unitLabel !== undefined && card.value !== undefined && (
-        <YouAreHere dist={distribution} value={card.value} name={name} unitLabel={unitLabel} />
+      {!card.none && unitLabel !== undefined && card.value !== undefined && distribution && distribution.b.length > 0 && (
+        <RoleChart card={card} dist={distribution} value={card.value} name={name} unitLabel={unitLabel} caption={!big} />
       )}
-      {card.reference && <p className="m-0 text-sm text-tusz">{card.reference}</p>}
-      {card.source && <p className="m-0 text-xs text-olowek">{card.source}</p>}
+      {/* Najpierw punkt odniesienia (mniejszy), niżej wartość tej gminy (duża liczba). */}
+      {card.reference && <p className="m-0 text-sm text-olowek" data-slot="role-reference">{card.reference}</p>}
+      {big && (
+        <p className="m-0 flex min-w-0 flex-wrap items-baseline gap-x-2 text-tusz" data-slot="role-value">
+          <span className="text-sm font-semibold">{`${name}:`}</span>
+          <span className="min-w-0 break-words text-lg font-extrabold leading-none tabular-nums">{big.number}</span>
+          {big.unit && <span className="text-sm font-medium text-olowek">{big.unit}</span>}
+        </p>
+      )}
+      {source && <p className="m-0 text-xs text-olowek" data-slot="role-source">{source}</p>}
       {!card.none && card.indicatorId && (
         <div className="flex flex-wrap items-center gap-3">
           {!card.noRanking && (
-            <Button asChild variant="secondary">
-              <Link to={to(href)} onPointerEnter={onWarm} onTouchStart={onWarm} onFocus={onWarm}>
-                Ranking gmin
-              </Link>
-            </Button>
+            <>
+              <Button asChild>
+                <Link to={to(href)} data-link="map" {...warm}>
+                  Zobacz na mapie
+                </Link>
+              </Button>
+              <Button asChild variant="secondary">
+                <Link to={to(ranking)} data-link="ranking" {...warm}>
+                  Pełne zestawienie
+                </Link>
+              </Button>
+            </>
           )}
           <ShareFact place={name} card={card} link={link} />
         </div>

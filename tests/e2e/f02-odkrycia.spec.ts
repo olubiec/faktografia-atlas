@@ -107,13 +107,14 @@ test.describe('@F02 Twoje miejsce', () => {
     await option.click();
 
     const facts = section.locator('[data-slot="place-facts"]');
-    await expect(facts.getByRole('heading', { name: /Wieliczka – 3 rzeczy, których mogłeś nie wiedzieć/ })).toBeVisible();
-    await expect(facts.locator('[data-slot="fact-card"]')).toHaveCount(3);
+    // Uwaga właściciela: stary widok „3 rzeczy” zastąpił panel „na tle Polski”.
+    await expect(facts.getByRole('heading', { name: /Wieliczka na tle Polski/ })).toBeVisible();
+    await expect(facts.locator('[data-slot="role-card"]').first()).toBeVisible();
     const teryt = await facts.getAttribute('data-teryt');
     expect(teryt).toMatch(/^1219\d{3}$/);
     // Tylko jeden plik faktów: województwo wybranego miejsca.
     expect([...new Set(factFiles)]).toEqual(['/data/facts/12.json']);
-    // Każdy fakt prowadzi na mapę z tą gminą.
+    // Każda karta prowadzi na mapę z tą gminą.
     for (const href of await facts.getByRole('link', { name: 'Zobacz na mapie' }).evaluateAll((els) => els.map((e) => e.getAttribute('href')))) {
       expect(href).toContain(`u=${teryt}`);
     }
@@ -123,7 +124,7 @@ test.describe('@F02 Twoje miejsce', () => {
     await page.reload();
     const again = (await openDiscoveries(page)).locator('[data-slot="place-facts"]');
     await expect(again).toHaveAttribute('data-teryt', teryt!);
-    await expect(again.locator('[data-slot="fact-card"]')).toHaveCount(3);
+    await expect(again.locator('[data-slot="role-card"]').first()).toBeVisible();
     await expect(again.getByRole('heading', { name: /Wieliczka/ })).toBeVisible();
 
     // „Zmień miejsce” wraca do szukajki i czyści pamięć.
@@ -136,27 +137,27 @@ test.describe('@F02 Twoje miejsce', () => {
     await page.addInitScript(() => localStorage.setItem('faktografia.place', '1219053'));
     await page.goto('/?e2e');
     const facts = (await openDiscoveries(page)).locator('[data-slot="place-facts"]');
-    await expect(facts.locator('[data-slot="fact-card"]')).toHaveCount(3);
+    await expect(facts.locator('[data-slot="role-card"]').first()).toBeVisible();
     await facts.getByRole('link', { name: 'Zobacz na mapie' }).first().click();
     await expect(page).toHaveURL(/\/mapa\?i=[\w-]+&y=\d{4}&u=1219053&l=gmi/);
     await ready(page);
     expect((await page.evaluate(() => (window as any).__atlas)).selected).toBe('1219053');
   });
 
-  test('@F02 Twoja okolica i Twój bliźniak prowadzą do porównania (1 kliknięcie)', async ({ page }) => {
+  test('@F02 na tle sąsiada i najbardziej podobna gmina prowadzą do porównania (1 kliknięcie)', async ({ page }) => {
     await page.addInitScript(() => localStorage.setItem('faktografia.place', '1219053'));
     await page.goto('/?e2e');
     const facts = (await openDiscoveries(page)).locator('[data-slot="place-facts"]');
     const neighbour = facts.locator('[data-slot="place-neighbour"]');
-    await expect(neighbour.getByRole('link', { name: 'Porównaj z sąsiadem' })).toHaveAttribute('href', /^\/mapa\?c=1219053,\d{7}(&|$)/);
+    await expect(neighbour.getByRole('link', { name: 'Pełne porównanie' })).toHaveAttribute('href', /^\/porownaj\?c=1219053,\d{7}(&|$)/);
     const twin = facts.locator('[data-slot="place-twin"]');
     await expect(twin).toContainText(/Najbardziej podobna gmina w innym województwie: .+\(\p{L}[\p{L}-]*\)\. Porównaliśmy \d+ wskaźników z \d{4} r\./u);
-    const link = twin.getByRole('link', { name: 'Porównaj z bliźniakiem' });
+    const link = twin.getByRole('link', { name: 'Pełne porównanie' });
     const href = (await link.getAttribute('href'))!;
     const pair = new URL(href, 'http://x').searchParams.get('c')!;
     expect(pair).toMatch(/^1219053,\d{7}$/);
     await link.click();
-    await expect(page).toHaveURL(new RegExp(`/mapa\\?.*c=${pair}`));
+    await expect(page).toHaveURL(new RegExp(`/porownaj\\?c=${pair}`));
   });
 });
 

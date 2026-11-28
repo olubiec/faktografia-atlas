@@ -138,7 +138,7 @@ jobs:
             if [ "$DONE" = "$TOTAL" ]; then echo "Komplet."; else echo "Brakuje $((TOTAL-DONE)). Uruchom workflow jeszcze raz (**Run workflow**, nie Re-run)."; fi
             echo
             echo '```'
-            tail -n 60 "$RUNNER_TEMP/data-report.txt" 2>/dev/null
+            tail -n 60 "$RUNNER_TEMP/data-report.txt" 2>/dev/null || echo "(pobieranie pominięte: GUS nie dopisał nowych lat)"
             echo '```'
           } >> "$GITHUB_STEP_SUMMARY"
           echo "Wskaźniki z plikiem: ${DONE}/${TOTAL}"
