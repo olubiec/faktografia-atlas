@@ -72,8 +72,9 @@ jobs:
             git checkout -B "$BRANCH" origin/main
           elif git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
             git fetch origin "$BRANCH"
-            git checkout -B "$BRANCH" "origin/$BRANCH"
-            git merge --no-edit -X theirs origin/main
+            # zawsze od aktualnego main (stara gałąź danych ma rozjazdy z main), a gotowe wartości z niej dokładamy do wznowienia
+            git checkout -B "$BRANCH" origin/main
+            git checkout "origin/$BRANCH" -- public/data/values public/data/parts 2>/dev/null || true
           else
             git checkout -b "$BRANCH"
           fi
@@ -217,7 +218,7 @@ jobs:
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git commit -m "data: wartości wskaźników BDL (public/data/values)"
-            FORCE=""; [ "$MANUAL" = "true" ] || FORCE="--force"
+            FORCE="--force" # gałąź danych robota; zawsze startuje od main
             if ! git push $FORCE origin "HEAD:refs/heads/$BRANCH" 2>&1 | tee "$RUNNER_TEMP/push.log"; then
               echo "::error::git push na gałąź $BRANCH nie powiódł się: $(tail -n 4 "$RUNNER_TEMP/push.log" | tr '\n' ' ' | cut -c1-600)"
               exit 1
