@@ -54,7 +54,7 @@ jobs:
             mkdir -p lib-wt/library
           fi
 
-      - name: Przebiegi robotów z ostatnich 10 dni (co przeszło, co nie): runs.json
+      - name: 'Przebiegi robotów z ostatnich 10 dni (co przeszło, co nie), plik runs.json'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
