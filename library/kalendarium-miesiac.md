@@ -2,49 +2,200 @@
 
 _Odświeża robot (2026-11-28). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
 
-✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media
+✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media · 🤖 nasze działania (zrobione / tygodniowe) · ⚠️ coś się nie wykonało
 
 ### listopad 2026
 
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |   |   |   |   |   |   | 1 |
-| 2 | 3 | 4 | 5 | 6 | 7 | 8 |
-| 9 | 10 | 11 | 12 | 13 | 14 | 15 |
-| 16 | 17 | 18 | 19 | 20 | 21 | 22 |
-| 23 | [**24**](#2026-11-24)<br>⏳✅ | [**25**](#2026-11-25)<br>⏳✅📣 | [**26**](#2026-11-26)<br>✅⏳📣 | [**27**](#2026-11-27)<br>✅⏳📣 | 28 | 29 |
-| 30 |   |   |   |   |   |   |
+| [**2**](#2026-11-02)<br>🤖 | 3 | 4 | 5 | 6 | 7 | 8 |
+| [**9**](#2026-11-09)<br>🤖 | 10 | 11 | 12 | 13 | 14 | 15 |
+| [**16**](#2026-11-16)<br>🤖 | 17 | 18 | 19 | 20 | [**21**](#2026-11-21)<br>⚠️ | [**22**](#2026-11-22)<br>⚠️ |
+| [**23**](#2026-11-23)<br>⚠️ | [**24**](#2026-11-24)<br>⏳✅⚠️ | [**25**](#2026-11-25)<br>⏳✅📣⚠️ | [**26**](#2026-11-26)<br>✅⏳📣⚠️ | [**27**](#2026-11-27)<br>✅⏳📣⚠️ | [**28**](#2026-11-28)<br>🤖 | 29 |
+| [**30**](#2026-11-30)<br>🤖 |   |   |   |   |   |   |
 
 ### grudzień 2026
 
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |   | 1 | 2 | 3 | 4 | 5 | 6 |
-| 7 | 8 | 9 | 10 | 11 | 12 | 13 |
-| 14 | 15 | 16 | 17 | 18 | 19 | 20 |
-| 21 | 22 | 23 | 24 | 25 | 26 | 27 |
-| 28 | 29 | 30 | 31 |   |   |   |
+| [**7**](#2026-12-07)<br>🤖 | 8 | 9 | 10 | 11 | 12 | 13 |
+| [**14**](#2026-12-14)<br>🤖 | 15 | 16 | 17 | 18 | 19 | 20 |
+| [**21**](#2026-12-21)<br>🤖 | 22 | 23 | 24 | 25 | 26 | 27 |
+| [**28**](#2026-12-28)<br>🤖 | 29 | 30 | 31 |   |   |   |
 
 ### styczeń 2027
 
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |   |   |   |   | 1 | 2 | 3 |
-| 4 | 5 | 6 | 7 | 8 | 9 | 10 |
-| 11 | 12 | 13 | 14 | 15 | 16 | 17 |
-| 18 | 19 | 20 | 21 | 22 | 23 | 24 |
-| 25 | 26 | 27 | 28 | 29 | 30 | 31 |
+| [**4**](#2027-01-04)<br>🤖 | 5 | 6 | 7 | 8 | 9 | 10 |
+| [**11**](#2027-01-11)<br>🤖 | 12 | 13 | 14 | 15 | 16 | 17 |
+| [**18**](#2027-01-18)<br>🤖 | 19 | 20 | 21 | 22 | 23 | 24 |
+| [**25**](#2027-01-25)<br>🤖 | 26 | 27 | 28 | 29 | 30 | 31 |
 
 ### luty 2027
 
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-| 1 | 2 | 3 | 4 | 5 | 6 | 7 |
-| 8 | 9 | 10 | 11 | 12 | 13 | 14 |
-| 15 | 16 | 17 | 18 | 19 | 20 | 21 |
-| 22 | 23 | 24 | 25 | 26 | 27 | 28 |
+| [**1**](#2027-02-01)<br>🤖 | 2 | 3 | 4 | 5 | 6 | 7 |
+| [**8**](#2027-02-08)<br>🤖 | 9 | 10 | 11 | 12 | 13 | 14 |
+| [**15**](#2027-02-15)<br>🤖 | 16 | 17 | 18 | 19 | 20 | 21 |
+| [**22**](#2027-02-22)<br>🤖 | 23 | 24 | 25 | 26 | 27 | 28 |
+
+## Codziennie robot robi (niezależnie od GUS)
+
+- 03:10 · Pobranie danych GUS do mapy
+- 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+- 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+- 05:17 · Kontrola strony na produkcji
+- 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+- 07:20 · Odświeżenie tego kalendarza
+- 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+
+_Dni z ⚠️ w siatce: coś się nie wykonało (np. limit). Takie działanie jest dopisane też do następnego dnia._
+
+_Co poniedziałek dodatkowo: raport SEO i mnożniki tematów (dni z 🤖 w siatce)._
 
 ## Dni
+
+### 2027-02-22
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2027-02-15
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2027-02-08
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2027-02-01
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2027-01-25
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2027-01-18
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2027-01-11
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2027-01-04
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2026-12-28
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2026-12-21
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2026-12-14
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2026-12-07
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2026-11-30
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2026-11-28
+
+_sobota_
+
+**🤖 Nasze działania tego dnia:**
+
+- ✅ zrobione:
+  - 03:10 · Pobranie danych GUS do mapy
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - 05:17 · Kontrola strony na produkcji
+  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - 07:20 · Odświeżenie tego kalendarza
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ↪ przeniesione z 2026-11-27 (tam się nie wykonały):
+  - Pobranie danych GUS do mapy
+  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - Kontrola strony na produkcji
+  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
 
 ### 2026-11-27
 
@@ -113,6 +264,22 @@ _piątek_
 - ⏳ z gospodarstw domowych (2026-11-27)
 
 </details>
+
+**🤖 Nasze działania tego dnia:**
+
+- ✅ zrobione:
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+  - 07:20 · Odświeżenie tego kalendarza
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:10 · Pobranie danych GUS do mapy
+  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - 05:17 · Kontrola strony na produkcji
+  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+- ↪ przeniesione z 2026-11-26 (tam się nie wykonały):
+  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - Kontrola strony na produkcji
+  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
 
 **📣 Pomysły na media w dniu premiery:**
 
@@ -329,6 +496,25 @@ _czwartek_
 
 </details>
 
+**🤖 Nasze działania tego dnia:**
+
+- ✅ zrobione:
+  - 03:10 · Pobranie danych GUS do mapy
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+  - 07:20 · Odświeżenie tego kalendarza
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - 05:17 · Kontrola strony na produkcji
+  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+- ↪ przeniesione z 2026-11-25 (tam się nie wykonały):
+  - Pobranie danych GUS do mapy
+  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - Kontrola strony na produkcji
+  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - Odświeżenie tego kalendarza
+  - Premiery GUS z dnia: sprawdzenie i pobranie
+
 **📣 Pomysły na media w dniu premiery:**
 
 - Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **36,2 %** ([mapa](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052)) · GUS, BDL, 2025
@@ -528,6 +714,25 @@ _środa_
 
 </details>
 
+**🤖 Nasze działania tego dnia:**
+
+- ✅ zrobione:
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:10 · Pobranie danych GUS do mapy
+  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - 05:17 · Kontrola strony na produkcji
+  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - 07:20 · Odświeżenie tego kalendarza
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ↪ przeniesione z 2026-11-24 (tam się nie wykonały):
+  - Pobranie danych GUS do mapy
+  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - Kontrola strony na produkcji
+  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - Odświeżenie tego kalendarza
+  - Premiery GUS z dnia: sprawdzenie i pobranie
+
 **📣 Pomysły na media w dniu premiery:**
 
 - Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **14 874 zł** ([mapa](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211)) · GUS, BDL, 2025
@@ -679,3 +884,111 @@ _wtorek_
 - ⏳ wskaźnik przedsiębiorstw realizujących odbiór zmieszanych odpadów komunalnych (2026-11-24)
 
 </details>
+
+**🤖 Nasze działania tego dnia:**
+
+- ✅ zrobione:
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:10 · Pobranie danych GUS do mapy
+  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - 05:17 · Kontrola strony na produkcji
+  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - 07:20 · Odświeżenie tego kalendarza
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ↪ przeniesione z 2026-11-23 (tam się nie wykonały):
+  - Pobranie danych GUS do mapy
+  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - Kontrola strony na produkcji
+  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - Odświeżenie tego kalendarza
+  - Premiery GUS z dnia: sprawdzenie i pobranie
+
+### 2026-11-23
+
+_poniedziałek_
+
+**🤖 Nasze działania tego dnia:**
+
+- ✅ zrobione:
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+  - 06:17 · Raport tygodniowy SEO (Search Console)
+  - 06:47 · Mnożniki tematów z Search Console
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:10 · Pobranie danych GUS do mapy
+  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - 05:17 · Kontrola strony na produkcji
+  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - 07:20 · Odświeżenie tego kalendarza
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ↪ przeniesione z 2026-11-22 (tam się nie wykonały):
+  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - Kontrola strony na produkcji
+  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - Odświeżenie tego kalendarza
+  - Premiery GUS z dnia: sprawdzenie i pobranie
+
+### 2026-11-22
+
+_niedziela_
+
+**🤖 Nasze działania tego dnia:**
+
+- ✅ zrobione:
+  - 03:10 · Pobranie danych GUS do mapy
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - 05:17 · Kontrola strony na produkcji
+  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - 07:20 · Odświeżenie tego kalendarza
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ↪ przeniesione z 2026-11-21 (tam się nie wykonały):
+  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - Kontrola strony na produkcji
+  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - Odświeżenie tego kalendarza
+  - Premiery GUS z dnia: sprawdzenie i pobranie
+
+### 2026-11-21
+
+_sobota_
+
+**🤖 Nasze działania tego dnia:**
+
+- ✅ zrobione:
+  - 03:10 · Pobranie danych GUS do mapy
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - 05:17 · Kontrola strony na produkcji
+  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - 07:20 · Odświeżenie tego kalendarza
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+
+### 2026-11-16
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2026-11-09
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
+
+### 2026-11-02
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 06:17 · Raport tygodniowy SEO (Search Console)
+- 06:47 · Mnożniki tematów z Search Console
