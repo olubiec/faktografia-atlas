@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest';
 import { renderToString } from 'react-dom/server';
 import { StaticRouter } from 'react-router';
-import { readFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { pickRoles } from '../../src/core/facts/roles';
 import { comparePageHref, panelIndicatorIds, rankingHref } from '../../src/core/start/panel-links';
 import { readComparePair, readCompareIndicators, writeCompareSearch } from '../../src/core/compare/compare-url';
@@ -63,6 +63,25 @@ describe('panel na tle Polski – linki', () => {
     expect(btn).not.toBe('');
     expect(btn).not.toContain('underline');
     expect(btn).toContain('border');
+  });
+});
+
+describe('panel na tle Polski – bez powtórzeń i bez starego widoku', () => {
+  it('karta z dużą liczbą nie powtarza wartości w legendzie paska ani w źródle', () => {
+    const card = html.split('data-role="unusual"')[1].split('</article>')[0];
+    expect(card).not.toContain('<figcaption');
+    expect(card).not.toContain('▲');
+    const source = /data-slot="role-source">([^<]+)</.exec(card)?.[1];
+    expect(source).toBe('GUS BDL, 2025');
+    // Wartość gminy pada w widocznym tekście karty tylko raz (duża liczba).
+    const value = /data-slot="role-value".*?tabular-nums">([^<]+)</.exec(card)?.[1] as string;
+    expect(card.replace(/aria-label="[^"]*"/g, '').split(value).length - 1).toBe(1);
+  });
+  it('stary widok „3 rzeczy” z „Twoją okolicą” i bliźniakiem zniknął', () => {
+    const src = readFileSync('src/view/start/PlaceFacts.tsx', 'utf8');
+    expect(src).not.toMatch(/3 rzeczy|PlaceExtras|FactCard/);
+    expect(existsSync('src/view/start/PlaceExtras.tsx')).toBe(false);
+    expect(html).not.toMatch(/Twoja okolica|Twój bliźniak/);
   });
 });
 

@@ -39,6 +39,8 @@ export function RoleCard({ card, teryt, name, dist, to, onWarm, highlight = fals
   const href = card.indicatorId ? mapHref({ indicatorId: card.indicatorId, year: card.year, teryt, level }) : '';
   const ranking = card.indicatorId ? rankingHref({ indicatorId: card.indicatorId, year: card.year, level }) : '';
   const big = !card.none && card.value !== undefined && unitLabel !== undefined ? bigNumber(card.value, unitLabel) : null;
+  // Wartość i jednostka stoją już w dużej liczbie – w źródle zostaje sama instytucja i rok.
+  const source = big ? card.source.split(' · ')[0] : card.source;
   const warm = { onPointerEnter: onWarm, onTouchStart: onWarm, onFocus: onWarm };
   // Udostępniamy adres mapy z tym wskaźnikiem i miejscem (pełny, z domeną).
   const link = `${typeof window === 'undefined' ? '' : window.location.origin}${href}`;
@@ -51,7 +53,7 @@ export function RoleCard({ card, teryt, name, dist, to, onWarm, highlight = fals
       </h4>
       <p className="m-0 text-base font-semibold leading-snug text-tusz break-words">{card.main}</p>
       {!card.none && unitLabel !== undefined && card.value !== undefined && (
-        <YouAreHere dist={distribution} value={card.value} name={name} unitLabel={unitLabel} />
+        <YouAreHere dist={distribution} value={card.value} name={name} unitLabel={unitLabel} caption={!big} />
       )}
       {/* Najpierw punkt odniesienia (mniejszy), niżej wartość tej gminy (duża liczba). */}
       {card.reference && <p className="m-0 text-sm text-olowek" data-slot="role-reference">{card.reference}</p>}
@@ -62,7 +64,7 @@ export function RoleCard({ card, teryt, name, dist, to, onWarm, highlight = fals
           {big.unit && <span className="text-sm font-medium text-olowek">{big.unit}</span>}
         </p>
       )}
-      {card.source && <p className="m-0 text-xs text-olowek">{card.source}</p>}
+      {source && <p className="m-0 text-xs text-olowek" data-slot="role-source">{source}</p>}
       {!card.none && card.indicatorId && (
         <div className="flex flex-wrap items-center gap-3">
           {!card.noRanking && (

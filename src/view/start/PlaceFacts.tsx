@@ -4,24 +4,12 @@ import { Button } from '@/components/ui/button';
 import { profileFromShard, type NeighbourProfile } from '@/core/facts/neighbour-compare';
 import { neighbourLines, pickAnomalyCards } from '@/core/facts/anomaly-cards';
 import { pickRoles, type RoleCard as Card } from '@/core/facts/roles';
-import {
-  factView,
-  firstNeighbour,
-  mapHref,
-  placeFacts,
-  placeHeading,
-  twinView,
-  type FactsFile,
-  type FactView,
-  type TwinView,
-} from '@/core/start/discoveries';
+import { firstNeighbour, levelOf, mapHref, placeHeading, twinView, type FactsFile, type TwinView } from '@/core/start/discoveries';
 import { loadPlaceFacts } from '@/core/start/load-discoveries';
 import { panelIndicatorIds } from '@/core/start/panel-links';
 import { loadUnits } from '@/core/data/load-atlas-data';
 import { AnomalyNeighbourCard } from './AnomalyNeighbourCard';
-import { FactCard } from './FactCard';
 import { NeighbourCard } from './NeighbourCard';
-import { PlaceExtras } from './PlaceExtras';
 import { RoleCard } from './RoleCard';
 import { SimilarPlace } from './SimilarPlace';
 
@@ -35,7 +23,7 @@ export interface PlaceFactsProps {
 }
 
 type Loaded =
-  | { teryt: string; facts: FactView[]; neighbour: string | null; twin: TwinView | null; file: FactsFile }
+  | { teryt: string; twin: TwinView | null; file: FactsFile }
   | { teryt: string; error: true };
 
 export interface PlacePanelProps {
@@ -116,8 +104,8 @@ export function PlacePanel({ file, cards, teryt, name, names, twin, to, onWarm, 
 }
 
 /**
- * Stan B: panel „{Nazwa} na tle Polski” (gdy plik ma percentyle) albo, dla starego pliku i jednostek innych niż gmina,
- * dotychczasowe „3 rzeczy” z „Twoją okolicą” i bliźniakiem. Nazwy (miejsca, sąsiada, bliźniaka) z listy jednostek.
+ * Stan B: panel „{Nazwa} na tle Polski”. Gdy plik nie ma jeszcze danych do kart (np. powiat, województwo),
+ * ten sam nagłówek z krótką informacją i drogą na mapę. Nazwy (miejsca, sąsiada, bliźniaka) z listy jednostek.
  */
 export function PlaceFacts({ teryt, name, to, onWarm, onChange }: PlaceFactsProps) {
   const [loaded, setLoaded] = useState<Loaded | null>(null);
@@ -126,12 +114,7 @@ export function PlaceFacts({ teryt, name, to, onWarm, onChange }: PlaceFactsProp
   useEffect(() => {
     let cancelled = false;
     loadPlaceFacts(teryt)
-      .then((file) => {
-        const facts = placeFacts(file, teryt)
-          .map(factView)
-          .filter((v): v is FactView => v !== null);
-        if (!cancelled) setLoaded({ teryt, facts, neighbour: firstNeighbour(file, teryt), twin: twinView(file, teryt), file });
-      })
+      .then((file) => !cancelled && setLoaded({ teryt, twin: twinView(file, teryt), file }))
       .catch(() => !cancelled && setLoaded({ teryt, error: true }));
     return () => {
       cancelled = true;
@@ -151,37 +134,35 @@ export function PlaceFacts({ teryt, name, to, onWarm, onChange }: PlaceFactsProp
 
   const known = name ?? names?.get(teryt) ?? null;
   const current = loaded?.teryt === teryt ? loaded : null;
-  const ok = current && 'facts' in current ? current : null;
+  const ok = current && 'file' in current ? current : null;
   const cards = useMemo(() => (ok ? (ok.file.an ? pickAnomalyCards(ok.file.an, teryt) : pickRoles(ok.file, teryt)) : []), [ok, teryt]);
 
   if (ok && known && cards.length > 0) {
     return <PlacePanel file={ok.file} cards={cards} teryt={teryt} name={known} names={names} twin={ok.twin} to={to} onWarm={onWarm} onChange={onChange} />;
   }
 
-  const heading = `${known ? placeHeading(teryt, known) : 'Twoje miejsce'} – 3 rzeczy, których mogłeś nie wiedzieć`;
   return (
     <div className="flex flex-col gap-4" data-slot="place-facts" data-teryt={teryt}>
-      <div className="flex flex-col gap-2">
-        <h3 className="m-0 text-lg font-bold leading-tight text-tusz break-words">{heading}</h3>
+      <div className="flex flex-col gap-1">
+        <h3 className="m-0 text-lg font-bold leading-tight text-tusz break-words">{`${known ? placeHeading(teryt, known) : 'Twoje miejsce'} na tle Polski`}</h3>
         <Button variant="secondary" className="self-start" onClick={onChange}>
           Zmień miejsce
         </Button>
       </div>
-      {!current && <p className="m-0 text-sm text-olowek" role="status">Wczytujemy ciekawostki…</p>}
+      {!current && <p className="m-0 text-sm text-olowek" role="status">Wczytujemy dane…</p>}
       {current && 'error' in current && (
-        <p className="m-0 text-sm text-olowek" role="status">Nie udało się wczytać ciekawostek. Sprawdź połączenie i odśwież stronę.</p>
+        <p className="m-0 text-sm text-olowek" role="status">Nie udało się wczytać danych. Sprawdź połączenie i odśwież stronę.</p>
       )}
-      {ok && ok.facts.length === 0 && (
-        <p className="m-0 text-sm text-olowek" role="status">Dla tego miejsca nie mamy jeszcze ciekawostek. Otwórz je na mapie albo wybierz inne.</p>
+      {ok && (
+        <>
+          <p className="m-0 text-sm text-olowek" role="status">Porównanie z całą Polską mamy na razie dla gmin. To miejsce zobaczysz na mapie.</p>
+          <Button asChild variant="secondary" className="self-start">
+            <Link to={to(mapHref({ indicatorId: 'population', teryt, level: levelOf(teryt) }))} data-link="map" onPointerEnter={onWarm} onTouchStart={onWarm} onFocus={onWarm}>
+              Na mapie
+            </Link>
+          </Button>
+        </>
       )}
-      {ok && ok.facts.length > 0 && (
-        <div className="grid grid-cols-1 gap-3 md:grid-cols-3">
-          {ok.facts.map((f) => (
-            <FactCard key={f.key} fact={f} to={to} onWarm={onWarm} />
-          ))}
-        </div>
-      )}
-      {ok && <PlaceExtras teryt={teryt} neighbour={ok.neighbour} twin={ok.twin} names={names} to={to} onWarm={onWarm} />}
     </div>
   );
 }
