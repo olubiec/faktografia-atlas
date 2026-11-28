@@ -206,10 +206,10 @@ _sobota_
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 3 przebiegi · ręcznie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46140252813)
 - ✅ npm_and_yarn in / for @deck.gl/core, @deck.gl/extensions, @deck.gl/layers, @deck.gl/mapbox, iconoir-react, maplibre-gl, posthog-js, react-modal-sheet, react-router, tailwind-merge, @playwright/test, @tailwindcss/vite, @types/node, @vitejs/plugin-react, mapshaper, oxlint, playwright, tailwindcss, vite, vitest - Update #1736101854 · 1 przebieg · dynamic · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46155167150)
 - ✅ npm_and_yarn in /. - Update #1736101789 · 1 przebieg · dynamic · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46155164757)
-- ✅ Odświeżenie tego kalendarza · 12 przebiegów · po innym robocie, ręcznie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46098765598)
+- ✅ Odświeżenie tego kalendarza · 13 przebiegów · ręcznie, po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46098765598)
 - ⚠️ Pobranie danych GUS do mapy · 5 przebiegów (✅ 1, ❌ 4) · ręcznie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46116958056)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46176042751)
-- ❌ Testy (CI) · 82 przebiegi · push, pull request, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46084006131)
+- ❌ Testy (CI) · 83 przebiegi · push, pull request, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46084006131)
 - ✅ Wysyłka mapy strony do Google · 1 przebieg · ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46119892713)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · ręcznie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46119890524)
 
