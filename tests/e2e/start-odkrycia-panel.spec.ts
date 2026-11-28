@@ -169,13 +169,22 @@ test('@F02b Karuzela bez końca: za ostatnim wskaźnikiem jest pierwszy, a w pie
   const total = Number(/(\d+)/.exec(label.replace(/\s/g, ''))?.[1]);
   const sizeNow = async () => Number(await selected.getAttribute('aria-setsize'));
   await expect.poll(sizeNow).toBeGreaterThanOrEqual(total);
-  // W lewo od pierwszego: ostatni.
-  await lists.locator('[data-slot="strip-scroll-left"]').click();
+  // Klawiatura zawija: w lewo od pierwszego ostatni, w prawo od ostatniego znów pierwszy.
+  await page.keyboard.press('ArrowLeft');
   const size = await sizeNow();
   await expect(selected).toHaveAttribute('aria-posinset', String(size));
-  // W prawo od ostatniego: znów pierwszy.
-  await lists.locator('[data-slot="strip-scroll-right"]').click();
+  await page.keyboard.press('ArrowRight');
   await expect(selected).toHaveAttribute('aria-posinset', '1');
-  // Pierścień zawiera zestawienia redakcyjne i bibliotekę; w DOM jest tylko okno wokół zaznaczonej.
-  expect(await lists.getByRole('tab').count()).toBeLessThanOrEqual(13);
+  // Uwaga właściciela: pasek nie ma strzałek, przewija się kółkiem i palcem, a samo przewijanie nie zmienia wyboru.
+  await expect(lists.locator('[data-slot="strip-scroll-left"], [data-slot="strip-scroll-right"]')).toHaveCount(0);
+  const strip = lists.locator('[data-slot="indicator-strip"]');
+  await strip.hover();
+  await page.mouse.wheel(0, 600);
+  await expect.poll(() => strip.evaluate((e) => e.scrollLeft)).toBeGreaterThan(100);
+  await expect(selected).toHaveAttribute('aria-posinset', '1');
+  // Dopiero kliknięcie po przewinięciu wybiera.
+  const target = lists.getByRole('tab').nth(Math.floor((await strip.evaluate((e) => e.scrollLeft)) / 160) + 2);
+  const pos = await target.getAttribute('aria-posinset');
+  await target.click();
+  await expect(selected).toHaveAttribute('aria-posinset', pos!);
 });

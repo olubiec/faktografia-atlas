@@ -35,8 +35,8 @@ test.describe('@W33-O07 panel na tle Polski', () => {
     const card = panel.locator('[data-role="unusual"]');
     await expect(card).toContainText('1 na 31 mieszkańców');
     // Uwaga właściciela: „Ranking gmin” prowadzi do zestawienia, mapa jest pod „Na mapie”.
-    await expect(card.getByRole('link', { name: 'Ranking gmin' })).toHaveAttribute('href', /^\/zestawienia\?i=library-readers-per-1000&l=gmi&y=2025/);
-    const link = card.getByRole('link', { name: 'Na mapie' });
+    await expect(card.getByRole('link', { name: 'Pełne zestawienie' })).toHaveAttribute('href', /^\/zestawienia\?i=library-readers-per-1000&l=gmi&y=2025/);
+    const link = card.getByRole('link', { name: 'Zobacz na mapie' });
     await link.click();
     await expect(page).toHaveURL(/\/mapa\?i=library-readers-per-1000&y=2025&u=3204033&l=gmi/);
     await ready(page);
@@ -52,7 +52,7 @@ test.describe('@W33-O07 panel na tle Polski', () => {
     const overflow = await page.evaluate(() => document.documentElement.scrollWidth - document.documentElement.clientWidth);
     expect(overflow).toBeLessThanOrEqual(0);
     for (const b of [
-      ...(await panel.getByRole('link', { name: /^(Ranking gmin|Na mapie|Pełne porównanie)$/ }).all()),
+      ...(await panel.getByRole('link', { name: /^(Pełne zestawienie|Zobacz na mapie|Pełne porównanie)$/ }).all()),
       panel.getByRole('button', { name: 'Zmień miejsce' }),
     ]) {
       const box = (await b.boundingBox())!;
@@ -79,7 +79,7 @@ test.describe('@W33-O07 panel na tle Polski', () => {
     const panel = section.locator('[data-slot="place-facts"]');
     const compare = panel.locator('[data-slot="place-neighbour"]').getByRole('link', { name: 'Pełne porównanie' });
     await expect(compare).toHaveAttribute('href', /^\/porownaj\?c=3204033,\d{7}&w=[\w,-]+(&e2e)?$/);
-    await panel.locator('[data-role="unusual"]').getByRole('link', { name: 'Ranking gmin' }).click();
+    await panel.locator('[data-role="unusual"]').getByRole('link', { name: 'Pełne zestawienie' }).click();
     await expect(page).toHaveURL(/\/zestawienia\?i=library-readers-per-1000&l=gmi&y=2025/);
     await expect(page.locator('[data-slot="discover-ranking-view"]')).toBeVisible();
   });

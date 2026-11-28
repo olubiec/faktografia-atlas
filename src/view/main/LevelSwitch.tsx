@@ -32,7 +32,7 @@ export function LevelSwitch({ value, minLevel, levels, withData, onChange }: Lev
             title={enabled ? undefined : 'GUS nie podaje tych danych na tym poziomie'}
             onClick={() => onChange(level)}
             className={cn(
-              'flex-1 min-h-[44px] px-2 text-sm rounded-none border-0 cursor-pointer',
+              'flex-1 h-11 px-2 text-sm rounded-none border-0 cursor-pointer',
               'focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-tusz focus-visible:ring-inset',
               active ? 'bg-tusz text-arkusz font-semibold' : 'bg-arkusz text-tusz hover:bg-linia/20',
               !enabled && 'text-olowek/60 cursor-not-allowed hover:bg-arkusz'
