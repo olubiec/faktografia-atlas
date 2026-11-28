@@ -21,7 +21,6 @@ import { isFrugalNetwork } from './preloadMap';
 import { useLevelList, type LevelWish } from './useLevelList';
 import { useLibraryRing } from './useLibraryRing';
 import { useLevelsWithData } from './useLevelsWithData';
-import { useSwipe } from './useSwipe';
 
 export interface StartCarouselProps {
   /** Zestawienia redakcyjne (facts-start.json albo zastępcze przed pobraniem danych). */
@@ -128,11 +127,6 @@ export function StartCarousel({ lists, ready, to, onWarm }: StartCarouselProps) 
     return () => window.clearTimeout(t);
   }, [selId, ready]);
 
-  const swipe = useSwipe(
-    () => select(wrapIndex(index - 1, stripIds.length)),
-    () => select(wrapIndex(index + 1, stripIds.length)),
-  );
-
   if (lists.length === 0 || !selId) return null;
   const name = ind ? shortIndicatorName(ind.name, ind.unit) : (pre?.title ?? '');
   // Opis pozycji liczymy tylko dla tych, które pasek rysuje (biblioteka to tysiące wskaźników).
@@ -158,7 +152,7 @@ export function StartCarousel({ lists, ready, to, onWarm }: StartCarouselProps) 
   return (
     <div className="flex w-full min-w-0 max-w-full flex-col" data-slot="start-carousel" onPointerDown={touch} onFocus={() => setArmed(true)}>
       <IndicatorStrip size={stripIds.length} itemAt={itemAt} active={index} onSelect={select} panelId={panelId} idBase={base} />
-      <div id={panelId} role="tabpanel" aria-labelledby={`${base}-tab-${index}`} className="flex min-w-0 flex-col gap-3 border border-t-0 border-linia bg-arkusz p-4 md:p-6" data-slot="start-carousel-panel" {...swipe}>
+      <div id={panelId} role="tabpanel" aria-labelledby={`${base}-tab-${index}`} className="flex min-w-0 flex-col gap-3 border border-t-0 border-linia bg-arkusz p-4 md:p-6" data-slot="start-carousel-panel">
         {ready && <LibraryPick selectedId={selId} selectedName={name} onPick={onPick} />}
         {state ? (
           <>

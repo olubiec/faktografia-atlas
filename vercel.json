@@ -47,7 +47,6 @@
     { "source": "/zestawienia", "destination": "/index.html" },
     { "source": "/rankingi", "destination": "/index.html" },
     { "source": "/porownaj", "destination": "/index.html" },
-    { "source": "/kalendarium", "destination": "/index.html" },
     { "source": "/design", "destination": "/index.html" },
     { "source": "/__test/ui", "destination": "/index.html" },
     { "source": "/__test/annotation", "destination": "/index.html" },

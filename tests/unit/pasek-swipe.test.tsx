@@ -18,9 +18,9 @@ function handlers(onPrev: () => void, onNext: () => void): Handlers {
 const touch = (x: number, y: number) => ({ touches: [{ clientX: x, clientY: y }], changedTouches: [{ clientX: x, clientY: y }] }) as never;
 
 describe('pasek wskaźników: przesuwanie palcem', () => {
-  it('pasek ma uchwyty dotyku i pozwala na pionowe przewijanie strony', () => {
+  it('pasek przewija się palcem w poziomie (bez strzałek)', () => {
     const html = renderToString(<IndicatorStrip size={5} itemAt={(i) => ({ key: String(i), title: `W${i}` })} active={2} onSelect={() => {}} panelId="p" idBase="b" />);
-    expect(html).toContain('touch-pan-y');
+    expect(html).toContain('touch-pan-x');
   });
   it('ruch w lewo = następny, w prawo = poprzedni, w pionie nic', () => {
     const prev = vi.fn<() => void>();

@@ -4,7 +4,7 @@ import { Link } from 'react-router';
 import { Button } from '@/components/ui/button';
 import type { AnomalyShard } from '@/core/facts/anomaly-types';
 import { neighbourLines } from '@/core/facts/anomaly-cards';
-import { compareHref } from '@/core/start/discoveries';
+import { comparePageHref } from '@/core/start/panel-links';
 
 export interface AnomalyNeighbourCardProps {
   an: AnomalyShard;
@@ -12,11 +12,13 @@ export interface AnomalyNeighbourCardProps {
   name: string;
   /** Nazwy jednostek po TERYT (z listy jednostek); bez nazwy sąsiada karta się nie pokazuje. */
   names: Map<string, string> | null;
+  /** Wskaźniki pokazane w panelu – z nimi otwiera się pełne porównanie. */
+  indicators?: readonly string[];
   to: (href: string) => string;
   onWarm?: () => void;
 }
 
-export function AnomalyNeighbourCard({ an, teryt, name, names, to, onWarm }: AnomalyNeighbourCardProps) {
+export function AnomalyNeighbourCard({ an, teryt, name, names, indicators, to, onWarm }: AnomalyNeighbourCardProps) {
   const view = neighbourLines(an, teryt);
   const neighbour = view ? names?.get(view.neighbour) : undefined;
   if (!view || !neighbour) return null;
@@ -34,7 +36,7 @@ export function AnomalyNeighbourCard({ an, teryt, name, names, to, onWarm }: Ano
         ))}
       </ul>
       <Button asChild variant="secondary" className="self-start">
-        <Link to={to(compareHref(teryt, view.neighbour))} onPointerEnter={onWarm} onTouchStart={onWarm} onFocus={onWarm}>
+        <Link to={to(comparePageHref(teryt, view.neighbour, indicators ?? view.lines.map((l) => l.indicatorId)))} onPointerEnter={onWarm} onTouchStart={onWarm} onFocus={onWarm}>
           Pełne porównanie
         </Link>
       </Button>
