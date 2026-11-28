@@ -2,7 +2,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router';
 import { Button } from '@/components/ui/button';
 import { profileFromShard, type NeighbourProfile } from '@/core/facts/neighbour-compare';
-import { pickAnomalyCards } from '@/core/facts/anomaly-cards';
+import { neighbourLines, pickAnomalyCards } from '@/core/facts/anomaly-cards';
 import { pickRoles, type RoleCard as Card } from '@/core/facts/roles';
 import {
   factView,
@@ -16,6 +16,7 @@ import {
   type TwinView,
 } from '@/core/start/discoveries';
 import { loadPlaceFacts } from '@/core/start/load-discoveries';
+import { panelIndicatorIds } from '@/core/start/panel-links';
 import { loadUnits } from '@/core/data/load-atlas-data';
 import { AnomalyNeighbourCard } from './AnomalyNeighbourCard';
 import { FactCard } from './FactCard';
@@ -72,13 +73,18 @@ export function PlacePanel({ file, cards, teryt, name, names, twin, to, onWarm, 
   }, [file, teryt, seed]);
   const anyIndicator = cards.find((c) => c.indicatorId && !c.noRanking)?.indicatorId ?? 'population';
   const near = firstNeighbour(file, teryt);
+  // Wskaźniki widoczne w panelu (karty ról i „na tle sąsiada”) – z nimi otwiera się „Pełne porównanie”.
+  const shown = useMemo(
+    () => panelIndicatorIds(cards.filter((c) => !c.none).map((c) => c.indicatorId), (neighbourLines(file.an, teryt)?.lines ?? []).map((l) => l.indicatorId)),
+    [cards, file, teryt],
+  );
   return (
     <div className="flex flex-col gap-4" data-slot="place-facts" data-teryt={teryt}>
       <div className="flex flex-col gap-1">
         <p className="m-0 text-sm font-bold uppercase tracking-wide text-olowek">Gmina w liczbach</p>
         <h3 className="m-0 text-lg font-bold leading-tight text-tusz break-words">{`${name} na tle Polski`}</h3>
         {year && <p className="m-0 text-sm text-olowek">{`Co wyróżnia gminę w danych GUS za ${year} rok.`}</p>}
-        <Button variant="ghost" size="sm" className="self-start px-0 underline" onClick={onChange}>
+        <Button variant="secondary" className="self-start" onClick={onChange}>
           Zmień miejsce
         </Button>
       </div>
@@ -87,12 +93,12 @@ export function PlacePanel({ file, cards, teryt, name, names, twin, to, onWarm, 
           <RoleCard key={c.role} card={c} teryt={teryt} name={name} dist={c.indicatorId ? file.dist?.[c.indicatorId] : null} to={to} onWarm={onWarm} highlight={i === 0 && c.role === 'unusual'} />
         ))}
         {file.an ? (
-          <AnomalyNeighbourCard an={file.an} teryt={teryt} name={name} names={names} to={to} onWarm={onWarm} />
+          <AnomalyNeighbourCard an={file.an} teryt={teryt} name={name} names={names} indicators={shown} to={to} onWarm={onWarm} />
         ) : (
-          me && neighbours.length > 0 && <NeighbourCard me={me} neighbours={neighbours} to={to} onWarm={onWarm} />
+          me && neighbours.length > 0 && <NeighbourCard me={me} neighbours={neighbours} indicators={shown} to={to} onWarm={onWarm} />
         )}
       </div>
-      {twin && twinName && <SimilarPlace twin={twin} twinName={twinName} to={to} onWarm={onWarm} />}
+      {twin && twinName && <SimilarPlace teryt={teryt} twin={twin} twinName={twinName} indicators={shown} to={to} onWarm={onWarm} />}
       <p className="m-0 flex flex-wrap gap-x-4 gap-y-2">
         {random && names?.get(random) && (
           <Link className={LINK} to={to(mapHref({ indicatorId: anyIndicator, year, teryt: random, level: 'gmi' }))} onPointerEnter={onWarm}>
@@ -157,7 +163,7 @@ export function PlaceFacts({ teryt, name, to, onWarm, onChange }: PlaceFactsProp
     <div className="flex flex-col gap-4" data-slot="place-facts" data-teryt={teryt}>
       <div className="flex flex-col gap-2">
         <h3 className="m-0 text-lg font-bold leading-tight text-tusz break-words">{heading}</h3>
-        <Button variant="ghost" size="sm" className="self-start px-0 underline" onClick={onChange}>
+        <Button variant="secondary" className="self-start" onClick={onChange}>
           Zmień miejsce
         </Button>
       </div>

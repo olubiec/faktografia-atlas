@@ -3,16 +3,18 @@ import { useState } from 'react';
 import { Link } from 'react-router';
 import { Button } from '@/components/ui/button';
 import { chooseNeighbour, compareWithNeighbour, type NeighbourProfile } from '@/core/facts/neighbour-compare';
-import { compareHref } from '@/core/start/discoveries';
+import { comparePageHref } from '@/core/start/panel-links';
 
 export interface NeighbourCardProps {
   me: NeighbourProfile;
   neighbours: NeighbourProfile[];
+  /** Wskaźniki pokazane w panelu – z nimi otwiera się pełne porównanie. */
+  indicators?: readonly string[];
   to: (href: string) => string;
   onWarm?: () => void;
 }
 
-export function NeighbourCard({ me, neighbours, to, onWarm }: NeighbourCardProps) {
+export function NeighbourCard({ me, neighbours, indicators = [], to, onWarm }: NeighbourCardProps) {
   const { main, others } = chooseNeighbour(me, neighbours);
   const [pick, setPick] = useState<string | null>(null);
   if (!main) return null;
@@ -40,7 +42,7 @@ export function NeighbourCard({ me, neighbours, to, onWarm }: NeighbourCardProps
         </label>
       )}
       <Button asChild variant="secondary" className="self-start">
-        <Link to={to(compareHref(me.teryt, current.teryt))} onPointerEnter={onWarm} onTouchStart={onWarm} onFocus={onWarm}>
+        <Link to={to(comparePageHref(me.teryt, current.teryt, indicators))} onPointerEnter={onWarm} onTouchStart={onWarm} onFocus={onWarm}>
           Pełne porównanie
         </Link>
       </Button>
