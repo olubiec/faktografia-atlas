@@ -88,13 +88,13 @@ export interface LineBox {
   y1: number;
 }
 
-/** Punkty linii w układzie wykresu; pierwsza wartość jest poziomem odniesienia. Wartość stała – linia pośrodku. */
-export function linePlan(series: SeriesPoint[], box: LineBox): { xy: { x: number; y: number }[]; refY: number } {
+/** Punkty linii w układzie wykresu; pierwsza wartość jest poziomem odniesienia. Wartość stała – linia pośrodku. `range` rozszerza oś Y (np. o sąsiednie progi legendy). */
+export function linePlan(series: SeriesPoint[], box: LineBox, range?: [number, number]): { xy: { x: number; y: number }[]; refY: number; yOf: (v: number) => number } {
   const vals = series.map((p) => p.value);
-  const lo = Math.min(...vals);
-  const hi = Math.max(...vals);
+  const lo = range ? range[0] : Math.min(...vals);
+  const hi = range ? range[1] : Math.max(...vals);
   const yOf = (v: number) => (hi === lo ? (box.y0 + box.y1) / 2 : box.y1 - ((v - lo) / (hi - lo)) * (box.y1 - box.y0));
   const [first, last] = [series[0].year, series[series.length - 1].year];
   const xOf = (year: number) => (last === first ? box.x0 : box.x0 + ((year - first) / (last - first)) * (box.x1 - box.x0));
-  return { xy: series.map((p) => ({ x: xOf(p.year), y: yOf(p.value) })), refY: yOf(series[0].value) };
+  return { xy: series.map((p) => ({ x: xOf(p.year), y: yOf(p.value) })), refY: yOf(series[0].value), yOf };
 }
