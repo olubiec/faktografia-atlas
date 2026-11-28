@@ -12,6 +12,15 @@
   --color-ochra: var(--ochra);
   --color-ochra-tekst: var(--ochra-tekst);
   --color-seq-1: var(--seq-1);
+  --color-seq-2: var(--seq-2);
+  --color-seq-3: var(--seq-3);
+  --color-seq-4: var(--seq-4);
+  --color-seq-5: var(--seq-5);
+  --color-div-1: var(--div-1);
+  --color-div-2: var(--div-2);
+  --color-div-3: var(--div-3);
+  --color-div-4: var(--div-4);
+  --color-div-5: var(--div-5);
 
   --font-sans: var(--font-sans);
   --font-mono: var(--font-mono);
