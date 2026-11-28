@@ -54,12 +54,17 @@ function dayBlock(date, day) {
   return out.join('\n');
 }
 
-/** Cały plik. Miesiące: od najwcześniejszego do najpóźniejszego dnia z danymi (co najmniej bieżący). */
+/** Cały plik. Miesiące: bieżący i 3 następne oraz każdy z danymi. */
 export function renderMonthMarkdown(dni) {
   const days = dni.days ?? {};
   const keys = Object.keys(days);
   const [ty, tm] = dni.updated.split('-').map(Number);
-  const months = new Set([`${ty}-${pad(tm)}`, ...keys.map((k) => k.slice(0, 7))]);
+  // Bieżący miesiąc + 3 następne (puste siatki, żeby było widać kolejne tygodnie) + każdy miesiąc z danymi.
+  const ahead = Array.from({ length: 4 }, (_, i) => {
+    const d = new Date(Date.UTC(ty, tm - 1 + i, 1));
+    return `${d.getUTCFullYear()}-${pad(d.getUTCMonth() + 1)}`;
+  });
+  const months = new Set([...ahead, ...keys.map((k) => k.slice(0, 7))]);
   const grids = [...months].sort().map((ym) => monthGrid(Number(ym.slice(0, 4)), Number(ym.slice(5)), days));
   return [
     '# Kalendarium: miesiąc po miesiącu',
