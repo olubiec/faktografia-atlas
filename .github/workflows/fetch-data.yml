@@ -63,6 +63,7 @@ jobs:
           fetch-depth: 0
 
       - name: Przełącz na gałąź docelową (utwórz od main, jeśli nie istnieje)
+        id: branch
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
@@ -72,7 +73,7 @@ jobs:
           elif git ls-remote --exit-code --heads origin "$BRANCH" >/dev/null 2>&1; then
             git fetch origin "$BRANCH"
             git checkout -B "$BRANCH" "origin/$BRANCH"
-            git merge --no-edit origin/main
+            git merge --no-edit -X theirs origin/main
           else
             git checkout -b "$BRANCH"
           fi
@@ -203,7 +204,7 @@ jobs:
 
       - name: Zatwierdź i wypchnij dane (values, profiles, parts)
         id: push
-        if: always() && (env.MANUAL == 'true' || steps.checks.outcome == 'success')
+        if: always() && steps.branch.outcome == 'success' && (env.MANUAL == 'true' || steps.checks.outcome == 'success')
         shell: bash
         run: |
           git add public/data/values/ public/data/profiles/
