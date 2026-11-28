@@ -16,6 +16,7 @@ on:
 permissions:
   contents: write
   issues: write
+  actions: read
 
 concurrency:
   group: calendar-board
@@ -53,12 +54,20 @@ jobs:
             mkdir -p lib-wt/library
           fi
 
+      - name: Przebiegi robotów z ostatnich 10 dni (co przeszło, co nie): runs.json
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          since=$(date -u -d '10 days ago' +%F)
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs?per_page=100&created=>=$since" --paginate --jq '.workflow_runs[] | {wf: .name, date: .created_at[0:10], ok: (.conclusion == "success")}' | jq -s '.' > runs.json || echo '[]' > runs.json
+          echo "Przebiegów: $(jq length runs.json)"
+
       - name: Złóż tablicę i podmień treść zgłoszenia „Kalendarium danych”
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           mkdir -p lib-wt/library
-          node scripts/data/calendar-board.mjs --lib lib-wt/library --badge lib-wt/library/badge.json --materials lib-wt/library/materials --out lib-wt/library/kalendarium.md --days lib-wt/library/kalendarium-dni.json --month lib-wt/library/kalendarium-miesiac.md | tee -a "$GITHUB_STEP_SUMMARY"
+          node scripts/data/calendar-board.mjs --lib lib-wt/library --badge lib-wt/library/badge.json --materials lib-wt/library/materials --out lib-wt/library/kalendarium.md --days lib-wt/library/kalendarium-dni.json --month lib-wt/library/kalendarium-miesiac.md --runs runs.json | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Zapisz znaczek i pakiet „Do materiałów” (library/badge.json, library/materials/) na gałęzi data/library
         run: |

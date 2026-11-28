@@ -1,23 +1,12 @@
 // Klikany miesiąc na GitHubie (library/kalendarium-miesiac.md): siatka miesiąca z linkami do dni + opis każdego dnia.
 // Czysta funkcja na danych z buildKalendariumDni (bez zegara, bez sieci). Zastępuje publiczną stronę /kalendarium.
+import { OWN_PLAN, ownOn, pastStatus } from './calendar-plan.mjs';
+
 const WEEKDAYS = ['Pn', 'Wt', 'Śr', 'Cz', 'Pt', 'So', 'Nd'];
 const WEEKDAY_FULL = ['niedziela', 'poniedziałek', 'wtorek', 'środa', 'czwartek', 'piątek', 'sobota'];
 const MONTHS = ['styczeń', 'luty', 'marzec', 'kwiecień', 'maj', 'czerwiec', 'lipiec', 'sierpień', 'wrzesień', 'październik', 'listopad', 'grudzień'];
 const STATE_ICON = { downloaded: '✅', waiting: '⏳', planned: '📅' };
 const STATE_TEXT = { downloaded: 'pobrane', waiting: 'czeka na BDL', planned: 'zaplanowane' };
-
-/** Nasze działania niezależne od kalendarza GUS (zgodne z harmonogramami robotów w .github/workflows). Godziny: czas polski, orientacyjnie. */
-export const OWN_PLAN = [
-  { every: 'day', at: '03:10', title: 'Pobranie danych GUS do mapy' },
-  { every: 'day', at: '05:40 i 17:40', title: 'Biblioteka zmiennych BDL: kolejne pobrania' },
-  { every: 'day', at: '05:17', title: 'Kontrola strony i zgłoszenie adresów do wyszukiwarek (IndexNow)' },
-  { every: 'day', at: '06:43', title: 'Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (zgłoszenie #696)' },
-  { every: 'day', at: '07:20', title: 'Odświeżenie tego kalendarza' },
-  { every: 'day', at: '11:40 i 12:10', title: 'Premiery GUS z dnia: sprawdzenie i pobranie' },
-  { every: 'mon', at: '06:17', title: 'Raport tygodniowy SEO (Search Console)' },
-  { every: 'mon', at: '06:47', title: 'Mnożniki tematów z Search Console' },
-];
-const ownOn = (date) => (new Date(`${date}T00:00:00Z`).getUTCDay() === 1 ? OWN_PLAN.filter((a) => a.every === 'mon') : []);
 
 const pad = (n) => String(n).padStart(2, '0');
 const esc = (s) => String(s).replace(/[|[\]<>]/g, (c) => `\\${c}`);
@@ -27,7 +16,8 @@ function marks(day) {
   const set = new Set();
   for (const p of day?.publications ?? []) for (const [k, n] of Object.entries(p.counts)) if (n > 0) set.add(STATE_ICON[k]);
   if (day?.media?.length) set.add('📣');
-  if (day?.own?.length) set.add('🤖');
+  if (day?.status?.missed.length) set.add('⚠️');
+  else if (day?.own?.length || day?.status) set.add('🤖');
   return [...set].join('');
 }
 
@@ -60,7 +50,15 @@ function dayBlock(date, day) {
     if (p.more) out.push(`- … i ${p.more} kolejnych`);
     out.push('', '</details>', '');
   }
-  if (day.own?.length) {
+  if (day.status) {
+    const st = day.status;
+    out.push('**🤖 Nasze działania tego dnia:**', '');
+    for (const [icon, list] of [['✅ zrobione', st.done], ['❌ nie wykonano (limit, błąd albo brak uruchomienia)', st.missed], ['🕐 jeszcze nie było przebiegu', st.waiting]]) {
+      if (list.length) out.push(`- ${icon}:`, ...list.map((a) => `  - ${a.at} · ${a.title}`));
+    }
+    if (st.carried.length) out.push(`- ↪ przeniesione z ${st.carried[0].from} (tam się nie wykonały):`, ...st.carried.map((a) => `  - ${a.title}`));
+    out.push('');
+  } else if (day.own?.length) {
     out.push('**🤖 Nasze zaplanowane działania (tygodniowe):**', '');
     for (const a of day.own) out.push(`- ${a.at} · ${a.title}`);
     out.push('');
@@ -74,7 +72,7 @@ function dayBlock(date, day) {
 }
 
 /** Cały plik. Miesiące: bieżący i 3 następne oraz każdy z danymi. */
-export function renderMonthMarkdown(dni) {
+export function renderMonthMarkdown(dni, runs = null) {
   const [ty, tm] = dni.updated.split('-').map(Number);
   const days = { ...(dni.days ?? {}) };
   const months4 = Array.from({ length: 4 }, (_, i) => new Date(Date.UTC(ty, tm - 1 + i, 1)));
@@ -85,6 +83,8 @@ export function renderMonthMarkdown(dni) {
     const own = ownOn(key);
     if (own.length) days[key] = { publications: [], media: [], ...days[key], own };
   }
+  const status = runs ? pastStatus(dni.updated, runs) : {};
+  for (const [key, st] of Object.entries(status)) days[key] = { publications: [], media: [], ...days[key], own: [], status: st };
   const keys = Object.keys(days).sort();
   // Bieżący miesiąc + 3 następne (puste siatki, żeby było widać kolejne tygodnie) + każdy miesiąc z danymi.
   const ahead = Array.from({ length: 4 }, (_, i) => {
@@ -98,12 +98,14 @@ export function renderMonthMarkdown(dni) {
     '',
     `_Odświeża robot (${dni.updated}). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._`,
     '',
-    '✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media · 🤖 nasze działania tygodniowe',
+    '✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media · 🤖 nasze działania (zrobione / tygodniowe) · ⚠️ coś się nie wykonało',
     '',
     ...grids.flatMap((g) => [g, '']),
     '## Codziennie robot robi (niezależnie od GUS)',
     '',
     ...OWN_PLAN.filter((a) => a.every === 'day').map((a) => `- ${a.at} · ${a.title}`),
+    '',
+    '_Dni z ⚠️ w siatce: coś się nie wykonało (np. limit). Takie działanie jest dopisane też do następnego dnia._',
     '',
     '_Co poniedziałek dodatkowo: raport SEO i mnożniki tematów (dni z 🤖 w siatce)._',
     '',
