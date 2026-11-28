@@ -16,7 +16,7 @@
 - `STAN.md` – gdzie jesteśmy teraz: co działa, co do sprawdzenia, decyzje (do ok. 100 linii).
 - `STAN-ARCHIWUM.md` – starsze wpisy przeniesione ze STAN.md.
 - `STYL.md` – wygląd: kolory, kroje, odstępy, zasady rysowania.
-- `ARCHITEKTURA.md` – z czego zbudowana jest strona, warstwy, dane i kontrakty plików (dalsza część to historia planów).
+- `ARCHITEKTURA.md` – z czego zbudowana jest strona, warstwy, dane i kontrakty plików.
 - `FALE.md` – jak Claude prowadzi zadania i fale, zasady stałe.
 - `ELEMENTY.md` – rejestr wszystkiego z zewnątrz (pakiety, dane, usługi) z licencjami.
 - `INSPIRACJE.md` – cudze projekty, z których wolno brać pomysły (z licencją).
