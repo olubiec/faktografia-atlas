@@ -5,15 +5,15 @@
 **Czego NIE robimy:** kont użytkowników, liczb wpisywanych ręcznie lub przez AI, śledzenia osób, Google Maps, generatora serii slajdów pod konta Faktografii w tym repo (pełna lista: `docs/ARCHITEKTURA.md` §7). „Pobierz i udostępnij” jest wstrzymane (§4b).
 **Zarabia:** nie. **Dane osób:** nie – tylko anonimowe statystyki po zgodzie.
 **Technologia:** Vite + React + TypeScript, MapLibre + deck.gl, dane statyczne z robota GUS (`docs/ARCHITEKTURA.md`, elementy: `docs/ELEMENTY.md`). **Hosting:** Vercel (podgląd każdego PR).
-**Gdzie jesteśmy:** `docs/STAN.md` · plan przebudowy: `docs/PLAN-DOCELOWY.md`, fale: `docs/PLAN-FALE-B.md` · wygląd: `docs/STYL.md` + makiety `docs/design/`.
+**Gdzie jesteśmy:** `docs/STAN.md` · wygląd: `docs/STYL.md` · mapa dokumentów: `docs/README.md` (stare plany i makiety są w historii git).
 
-Wersja 4 · 21.11.2026 (v3: 24.10.2026). Zmiany v4: plan uproszczenia (`docs/PLAN-UPROSZCZENIE.md`): strona startowa, `/mapa`, jedno menu wyboru danych, cztery widoki, dwie mapy, profil bez „Moich wskaźników”; znikają strony Rankingi, Biblioteka, Porównaj, „Moje wskaźniki”, „Zamów wskaźnik” i CSV. Numery sekcji §6–§9 bez zmian (powołują się na nie inne dokumenty).
-Opisy ekranów niżej są wymaganiami – mają pierwszeństwo przed starymi promptami i kodem. Stan budowy: zadania `tasks/W23-B*.md`.
+Wersja 4 · 21.11.2026 (v3: 24.10.2026). Zmiany v4: plan uproszczenia (PLAN-UPROSZCZENIE.md (historia git)): strona startowa, `/mapa`, jedno menu wyboru danych, cztery widoki, dwie mapy, profil bez „Moich wskaźników”; znikają strony Rankingi, Biblioteka, Porównaj, „Moje wskaźniki”, „Zamów wskaźnik” i CSV. Numery sekcji §6–§9 bez zmian (powołują się na nie inne dokumenty).
+Opisy ekranów niżej są wymaganiami – mają pierwszeństwo przed starymi promptami i kodem. Stan budowy: `docs/STAN.md`; pomysły na później: `tasks/POMYSLY.md`.
 
 ---
 
 ## 1. Zasady
-1. **Prostota** (`docs/PLAN-UPROSZCZENIE.md` §7): jeden ekran pracy; element ma jedno zadanie; w menu najwyżej 2 pozycje; 4 widoki danych; nowa funkcja tylko z testem ścieżki użytkownika; usunięcie funkcji = usunięcie jej kodu i testów w tym samym PR.
+1. **Prostota** (PLAN-UPROSZCZENIE.md (historia git) §7): jeden ekran pracy; element ma jedno zadanie; w menu najwyżej 2 pozycje; 4 widoki danych; nowa funkcja tylko z testem ścieżki użytkownika; usunięcie funkcji = usunięcie jej kodu i testów w tym samym PR.
 2. Budujemy **ekran jako całość** i oglądamy go na podglądzie (komputer i telefon) przed scaleniem.
 3. Szybkość i wygląd mają **mierzalne progi** (§7) i testy na prawdziwych danych.
 4. **Dane archiwalne i niepobrane wskaźniki nie są pokazywane**; brak wyniku to „Nie mamy jeszcze tych danych”.
@@ -80,7 +80,7 @@ Osoba chce w minutę: (1) zobaczyć, jak jej gmina lub powiat wypada na tle inny
 Zakładka „Porównaj”: tabela dwóch miejsc (wiersze stałego zestawu + wskaźnik wybrany menu danych; wartości, miejsca w rankingu, słowna różnica, kolory neutralne) i dwie małe mapki SVG z obrysem miejsc. Link `?u=A&c=A,B`. Dowolne dwa miejsca, także różnych poziomów (dopisek „różne poziomy – porównuj ostrożnie”). **Osobna strona `/porownaj` znika**; dwa wskaźniki dla jednego obszaru = druga mapa (§3.5).
 
 ### 4b. Pobierz i udostępnij – WSTRZYMANE (decyzja D9, 20.11.2026)
-Przycisk, okno z kartami PNG i CSV są niewidoczne; kod żyje za przełącznikiem `?share=1` (`src/core/share/share-flag.ts`) i zostaje bez zmian. Zadania w `tasks/wstrzymane/`. Wrócą po osobnej decyzji; wtedy eksport otwiera się tylko z mapy i profilu. Zasady (licencja CC BY 4.0, źródło GUS na każdej karcie, logo z `public/brand/`) są w historii tej sekcji (v3) i w `tasks/wstrzymane/`.
+Przycisk, okno z kartami PNG i CSV są niewidoczne; kod żyje za przełącznikiem `?share=1` (`src/core/share/share-flag.ts`) i zostaje bez zmian. Zadania w `tasks/POMYSLY.md`. Wrócą po osobnej decyzji; wtedy eksport otwiera się tylko z mapy i profilu. Zasady (licencja CC BY 4.0, źródło GUS na każdej karcie, logo z `public/brand/`) są w historii tej sekcji (v3) i w `tasks/POMYSLY.md`.
 
 ### 4c. Miasto i obszar wiejski w gminach miejsko-wiejskich (bez zmian względem v3)
 Dotyczy tylko gmin miejsko-wiejskich (TERYT 7 cyfr kończy się na 3). W profilu zwijany blok „Miasto i obszar wiejski”; rozwinięcie pobiera **jeden** plik `public/data/parts/<teryt województwa>.json`; 14 wskaźników z `config/parts.json`; kolumny Gmina · Miasto · Obszar wiejski; brak wartości → „brak danych”; telefon: karta na wskaźnik. Nie pokazujemy dochodów i wydatków na mieszkańca dla części ani osobnych obrysów miasta i wsi.
@@ -122,8 +122,8 @@ Dla wskaźnika (opcjonalnie) wpis w `public/data/explanations.json`: `short` (�
 1. Zgodne z opisem ekranu w tym dokumencie na 1440×900 i 390×844; różnice wypisane w PR.
 2. Działa **na prawdziwych danych** z `public/data` (nie tylko na danych syntetycznych w teście).
 3. Nowa funkcja ma **test ścieżki użytkownika** (`tests/e2e/path-*.spec.ts`, znacznik `@PATH-n`), nie tylko „czy się renderuje”.
-4. Właściciel przed scaleniem ogląda podgląd Vercel na komputerze i telefonie według sekcji „Po ludzku” w PR (lista kontroli: `docs/PLAN-FALE-B.md`).
+4. Właściciel przed scaleniem ogląda podgląd Vercel na komputerze i telefonie według sekcji „Po ludzku” w PR (lista kontroli: PLAN-FALE-B.md (historia git)).
 5. Progi z §7 przechodzą.
 
 ## 9. Kolejność
-**Od 21.11.2026 plan odchudzony:** w kolejce tylko B13 i B14 (zmniejszone); widoki Wykres/Tabela/Ranking w mapie, druga mapa i koniec stron Rankingi/Porównaj są odłożone (`tasks/odlozone/README.md`) – opisy tych ekranów wyżej to cel na później, nie wymaganie na start. Plan budowy etapu B (15 zadań, 8 fal budowy) i kto co sprawdza: `docs/PLAN-FALE-B.md`; pliki zadań: `tasks/W23-B01…B15` (+ `W23-U03b`, `W23-U11b`). Zadania wstrzymane: `tasks/wstrzymane/`; zadania warunkowe po odbiorze: `tasks/poczekalnia/`. Odbiór (B15): liczba kliknięć sześciu typowych zadań w limitach z badania U02 (a ≤ 3, b ≤ 3, c ≤ 4, d ≤ 3, e ≤ 3, f = 1 kliknięcie) i test nr 0 na telefonie właściciela.
+**Od 21.11.2026 plan odchudzony:** w kolejce tylko B13 i B14 (zmniejszone); widoki Wykres/Tabela/Ranking w mapie, druga mapa i koniec stron Rankingi/Porównaj są odłożone (`tasks/POMYSLY.md`) – opisy tych ekranów wyżej to cel na później, nie wymaganie na start. Plan budowy etapu B (15 zadań, 8 fal budowy) i kto co sprawdza: PLAN-FALE-B.md (historia git); pliki zadań: W23-B01…B15 (+ `W23-U03b`, `W23-U11b`). Zadania wstrzymane: `tasks/POMYSLY.md`; zadania warunkowe po odbiorze: `tasks/POMYSLY.md`. Odbiór (B15): liczba kliknięć sześciu typowych zadań w limitach z badania U02 (a ≤ 3, b ≤ 3, c ≤ 4, d ≤ 3, e ≤ 3, f = 1 kliknięcie) i test nr 0 na telefonie właściciela.

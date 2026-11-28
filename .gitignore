@@ -36,3 +36,6 @@ __pycache__/
 # Katalogi robocze subagentów Claude
 .claude/worktrees/
 validate-report.json
+
+# Zrzuty z `pnpm shots` (tylko lokalnie, nie trafiają do repo)
+docs/shots/

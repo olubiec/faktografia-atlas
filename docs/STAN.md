@@ -45,14 +45,14 @@ Scalone autonomicznie na polecenie właściciela (22.11, „bądź decyzyjny”)
 
 
 ## Stan na 21.11.2026 (fala 1 etapu C i „Jedna mapa” scalone; sekcje niżej są starsze – tam, gdzie się różnią, obowiązuje ta)
-`main` = commit ccc3ab1 ([M7] #613). Fala 1 etapu C (`docs/PLAN-FALE-C.md`) jest scalona; fale 2–4 czekają na polecenie właściciela. Wygląd i zachowanie na telefonie: „do sprawdzenia” przez właściciela na faktografia.eu.
+`main` = commit ccc3ab1 ([M7] #613). Fala 1 etapu C (PLAN-FALE-C.md (historia git)) jest scalona; fale 2–4 czekają na polecenie właściciela. Wygląd i zachowanie na telefonie: „do sprawdzenia” przez właściciela na faktografia.eu.
 
 | Status | Praca | PR / commit | Co dało |
 |---|---|---|---|
 | ✅ scalone | W24-C01 „Wybierz dane”: okno na cały ekran, bez „Moich wskaźników” na mapie, dolny pasek wyżej; potem bez grupy „Najważniejsze” | 1ba51f7, 2c5fd20 | wskaźniki w grupach z biblioteki |
 | ✅ scalone | W24-C02 wejście do mapy: lekkie przybliżenie, kod mapy ładowany przed przejściem | 12c9bd2, a760015 | koniec „zamknij i otwórz” |
-| ✅ scalone | W24-C03 audyt układu | 1c805f5 | raport `docs/research/c/C03-audyt-ukladu.md` (zasłonięcia, powtórzenia, moduły wspólne) |
-| ✅ scalone | „Jedna mapa” M1–M7 (`docs/PLAN-JEDNA-MAPA.md`) | #605–#613 | wspólny kadr plakatu i mapy, sygnał gotowości mapy, dojazd kamery, dotyk w tle startu, okładka z płynnym przejściem kolorów, mapa otwiera się ze wskaźnikiem z tła |
+| ✅ scalone | W24-C03 audyt układu | 1c805f5 | raport C03-audyt-ukladu.md (historia git) (zasłonięcia, powtórzenia, moduły wspólne) |
+| ✅ scalone | „Jedna mapa” M1–M7 (PLAN-JEDNA-MAPA.md (historia git)) | #605–#613 | wspólny kadr plakatu i mapy, sygnał gotowości mapy, dojazd kamery, dotyk w tle startu, okładka z płynnym przejściem kolorów, mapa otwiera się ze wskaźnikiem z tła |
 
 **Do sprawdzenia przez właściciela:** `/` → „Otwórz mapę” kilka razy w różnych momentach animacji (bez skoku i zmiany kolorów); stuknięcie w województwo w tle; „Wybierz dane” na telefonie i komputerze; dolny pasek na telefonie.
 
@@ -67,10 +67,10 @@ Scalone autonomicznie na polecenie właściciela (22.11, „bądź decyzyjny”)
 - Starsze sekcje (Co działa, Sesja teraz, Plan, Przypomnienia, Znane problemy / dług – stan z 28.10) przeniesione do `docs/STAN-ARCHIWUM.md` 20.11.2026 (U00).
 
 ## Decyzje (najnowsze na górze, 1 linia, kto)
-- 22.11.2026 · **SEO:** strategia `docs/SEO.md` (diagnoza, decyzje D1–D9, rutyna, narzędzia); zadania `tasks/poczekalnia/W25-S01…S12` czekają na start; `W18-P04` skreślone (zastąpione przez S03) (Claude, na polecenie właściciela)
+- 22.11.2026 · **SEO:** strategia `docs/SEO.md` (diagnoza, decyzje D1–D9, rutyna, narzędzia); zadania W25-S01…S12 (dziś zrobione); `W18-P04` skreślone (zastąpione przez S03) (Claude, na polecenie właściciela)
 - 22.11.2026 · **SEO, D1:** domena główna faktografia.eu potwierdzona (faktografia.pl zajęta przez kogoś innego – karty udostępniania ją drukują, naprawa W25-S13); właściciel podpiął Search Console, Bing, przekierowanie www i sekret `GSC_SERVICE_ACCOUNT` (Claude, na polecenie właściciela)
-- 21.11.2026 · **Plan odchudzony:** po B01–B07 w kolejce tylko B13 i B14 (zmniejszone); B08–B12, B15, U03b, U11b odłożone do `tasks/odlozone/`; zadania historyczne w `tasks/zrobione/` (Claude, na polecenie właściciela „usuńmy zbędne, odłóżmy na przyszłość”)
-- 21.11.2026 · **Etap C rozplanowany** (`docs/PLAN-FALE-C.md`): 4 fale, zadania `tasks/W24-C01…C09` + B13/B14 dostosowane: okno „Wybierz dane” na cały ekran, „Moje wskaźniki” tylko w Porównaj, płynne wejście do mapy, audyt i wspólne moduły okien/menu/stopki, strona `/` według STYL, testy-strażnicy (Claude, na polecenie właściciela)
+- 21.11.2026 · **Plan odchudzony:** po B01–B07 w kolejce tylko B13 i B14 (zmniejszone); B08–B12, B15, U03b, U11b odłożone do `tasks/POMYSLY.md`; zadania historyczne w historii git (Claude, na polecenie właściciela „usuńmy zbędne, odłóżmy na przyszłość”)
+- 21.11.2026 · **Etap C rozplanowany** (PLAN-FALE-C.md (historia git)): 4 fale, zadania W24-C01…C09 + B13/B14 dostosowane: okno „Wybierz dane” na cały ekran, „Moje wskaźniki” tylko w Porównaj, płynne wejście do mapy, audyt i wspólne moduły okien/menu/stopki, strona `/` według STYL, testy-strażnicy (Claude, na polecenie właściciela)
 - 20.11.2026 · **W4 scalona do `main` (#556–#570) mimo nieukończonego CI** (na polecenie właściciela „scalaj”); pasek +/− zoomu usunięty (#571, na polecenie właściciela); `.gitignore` dla `.claude/worktrees/` nadal czeka na decyzję (Claude, z polecenia właściciela)
-- 18.11.2026 · **D1–D10 z `docs/PLAN-POPRAWEK.md` zatwierdzone** (decyzja oddana Claude przez właściciela); zgoda na zmianę **tylko miejsca kliknięcia** w testach mobilnych dla FIX7 (`s15-mobile`, `mobile-tooltip`, `profile-mobile`), bez zmiany asercji; scalanie dokumentacji bez sprawdzania kodu (Ty)
+- 18.11.2026 · **D1–D10 z PLAN-POPRAWEK.md (historia git) zatwierdzone** (decyzja oddana Claude przez właściciela); zgoda na zmianę **tylko miejsca kliknięcia** w testach mobilnych dla FIX7 (`s15-mobile`, `mobile-tooltip`, `profile-mobile`), bez zmiany asercji; scalanie dokumentacji bez sprawdzania kodu (Ty)
 - Starsze wpisy (21–25.10.2026), „Pomiar fal” (F1–F13) i szczegóły F8–F14: `docs/STAN-ARCHIWUM.md`; fale Q/P: `docs/FALE.md`.

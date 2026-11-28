@@ -37,6 +37,6 @@ test('dokumenty (docs/**, AGENTS.md, README.md) nie zawierają znaczników konfl
 test('docs/STAN.md ma sekcję „Decyzje” i nie jest dłuższy niż ok. 100 linii', () => {
   const text = fs.readFileSync(path.join(root, 'docs/STAN.md'), 'utf8');
   expect(text).toMatch(/^## Decyzje/m);
-  // Limit z WORKFLOW §4 (do ~100 linii); zapas na jedną dopisaną linię decyzji.
+  // Limit z docs/FALE.md (STAN do ~100 linii, starsze wpisy do STAN-ARCHIWUM.md); zapas na jedną dopisaną linię decyzji.
   expect(text.split('\n').length).toBeLessThanOrEqual(110);
 });

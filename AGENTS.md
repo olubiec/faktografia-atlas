@@ -20,7 +20,7 @@ Stos: Vite + React + TypeScript (strict), pnpm, Tailwind v4 (tokeny w @theme), V
 - Nowy pakiet: napisz w PR nazwę, link do npm i do repozytorium, datę wydania, pobrania tygodniowo i po co. Nie wymyślaj nazw – sprawdź w rejestrze. Każdy element z zewnątrz (pakiet, zasób, usługa) = wpis w `docs/ELEMENTY.md` (źródło, wersja, licencja) w tym samym PR; element spoza ELEMENTY.md bez decyzji w prompcie → opisz w PR i zatrzymaj się. Bez sprawdzonej licencji nic nie wchodzi.
 - Wzorce zrzutów (`*-snapshots/`) powstają wyłącznie w CI przez workflow „Update snapshots” (uruchamia go właściciel). Nie generuj ich u siebie; w PR napisz, że trzeba je odświeżyć.
 - Uwagi CodeRabbit o błędach poprawiasz; z uwagą o stylu możesz się nie zgodzić – napisz dlaczego.
-- Nie edytuj `docs/STAN.md`, `package.json` ani `pnpm-lock.yaml`, chyba że prompt wprost na to pozwala (STAN.md poprawia Claude po fali; dziennika `docs/PROJECT_STATE.md` nie edytujesz).
+- Nie edytuj `docs/STAN.md`, `package.json` ani `pnpm-lock.yaml`, chyba że prompt wprost na to pozwala (STAN.md poprawia Claude po fali).
 - Zadania to pliki `tasks/W<fala>-<id>-*.md` (opis: `docs/FALE.md`). Wykonujesz dokładnie jeden plik, w osobnej sesji, na gałęzi `claude/<id>` od `origin/main`. Tytuł PR zaczyna się od `[W<fala>-<id>]` (np. `[W1-QC101]`), opis ma „Po ludzku”, bez `Closes #`. Nic nie scala się samo: scala właściciel po obejrzeniu podglądu Vercel. Zakres pilnujesz sam: przed pushem `git diff --name-only origin/main...HEAD` musi zawierać tylko pliki z „Zmieniaj” i „Wymagane”, a każdy plik „Wymagane” musi istnieć i zawierać testy bez usuniętych asercji.
 - Opis PR zawsze z sekcją „Po ludzku” (dla osoby, która nie programuje): co zrobiłeś · co sprawdzić na podglądzie · czego nie zrobiłeś i dlaczego.
 
