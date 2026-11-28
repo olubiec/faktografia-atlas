@@ -82,6 +82,7 @@ export function changeCard(an: AnomalyShard, teryt: string, used: Set<string>): 
       source: `GUS BDL, ${since}–${meta[3]} · ${unit || 'wartość'}`,
       percentile: flat[k + 4],
       value: to,
+      past: { year: since, value: from },
       year: meta[3],
       unit,
       dist: meta[6],

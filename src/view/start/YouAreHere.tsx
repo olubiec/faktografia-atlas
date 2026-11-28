@@ -2,6 +2,7 @@
 // SVG z tokenów (klasy fill-/stroke-), bez animacji, bez czerwonego zakreślenia (należy do karty 1).
 import type { DistEntry } from '../../core/facts/percentile-types';
 import { formatValue } from '../../core/format/number';
+import { ChartAxis } from './ChartAxis';
 
 const W = 320;
 const H = 64;
@@ -52,6 +53,7 @@ export function YouAreHere({ dist, value, name, unitLabel, caption = true }: You
         <path data-marker={bin} d={`M ${x} ${BASE + 3} l -4 7 h 8 z`} className="fill-tusz" />
         <text x={x} y={H - 2} textAnchor={anchor} className="fill-tusz text-xs">{name}</text>
       </svg>
+      <ChartAxis dist={dist} />
       {caption && <figcaption className="text-xs text-olowek">{`▲ ${name}: ${v} / mediana: ${m}`}</figcaption>}
     </figure>
   );
