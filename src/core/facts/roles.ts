@@ -24,6 +24,8 @@ export interface RoleCard {
   unit?: string;
   dist?: DistEntry;
   noRanking?: boolean;
+  /** Wartość z początku okna (karta „zmiana”): daje drugi punkt wykresu liniowego. */
+  past?: { year: number; value: number };
 }
 
 /** Podzbiór pliku województwa potrzebny do kart. */
@@ -99,6 +101,7 @@ function changeCard(pct: PercentileShard, teryt: string, used: Set<string>): Rol
       percentile: flat[k + 3],
       value: now,
       year: to,
+      past: { year: to - 10, value: from },
     };
   }
   return null;

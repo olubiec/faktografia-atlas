@@ -42,7 +42,7 @@ describe('panel na tle Polski – linki', () => {
     expect(ref).toBeGreaterThan(-1);
     expect(val).toBeGreaterThan(ref);
     expect(card).toMatch(/class="[^"]*text-sm[^"]*" data-slot="role-reference"/);
-    expect(card.slice(val)).toContain('text-2xl');
+    expect(card.slice(val)).toContain('text-lg');
     expect(card.slice(val)).toContain('Maszewo:');
   });
 
