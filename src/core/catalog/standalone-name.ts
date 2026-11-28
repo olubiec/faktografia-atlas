@@ -2,9 +2,26 @@ import { titleCase } from './tree';
 import { pkdSection } from './name-pkd';
 import { qualifyByTopic, withBudgetOwner } from './name-topic';
 
-const norm = (s: string) => s.toLocaleLowerCase('pl').replace(/ł/g, 'l').normalize('NFKD').replace(/[̀-ͯ]/g, '');
-const stems = (s: string) =>
-  norm(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 4).map((w) => w.slice(0, 5));
+const normRaw = (s: string) => s.toLocaleLowerCase('pl').replace(/ł/g, 'l').normalize('NFKD').replace(/[̀-ͯ]/g, '');
+// Tych samych tematów i nazw jest w spisie tysiące powtórzeń; pamięć podręczna oszczędza setki ms na telefonie (start).
+const normCache = new Map<string, string>();
+const norm = (s: string) => {
+  let v = normCache.get(s);
+  if (v === undefined) {
+    v = normRaw(s);
+    normCache.set(s, v);
+  }
+  return v;
+};
+const stemsCache = new Map<string, string[]>();
+const stems = (s: string) => {
+  let v = stemsCache.get(s);
+  if (!v) {
+    v = norm(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 4).map((w) => w.slice(0, 5));
+    stemsCache.set(s, v);
+  }
+  return v;
+};
 
 const GENERIC = new Set([
   'ogolem', 'razem', 'mezczyzni', 'kobiety', 'miasta', 'wies', 'miasto', 'ogolem w', 'chlopcy', 'dziewczeta',

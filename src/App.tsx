@@ -1,8 +1,33 @@
-import { lazy, Suspense, useEffect } from 'react';
+import { lazy, Suspense, useEffect, useLayoutEffect, useState } from 'react';
 import { BrowserRouter, Navigate, Routes, Route, useLocation } from 'react-router';
-import { ConsentBar } from './view/consent/ConsentBar';
 import { legacyRedirect } from './core/url/legacy-links';
 import { cleanupLegacyStorage } from './core/profile/legacy-cleanup';
+import { removeStartShell } from './core/seo/start-shell';
+
+// Pasek zgody: osobny chunk, montowany dopiero po ustabilizowaniu pierwszego ekranu (poza ścieżką LCP i TBT).
+const ConsentBar = lazy(() => import('./view/consent/ConsentBar').then((m) => ({ default: m.ConsentBar })));
+
+/** Montuje pasek zgody w czasie bezczynności (z limitem 2 s); starsze przeglądarki dostają setTimeout. */
+function DeferredConsentBar() {
+  const [ready, setReady] = useState(false);
+  useEffect(() => {
+    const w = window as Window & {
+      requestIdleCallback?: (cb: () => void, opts?: { timeout: number }) => number;
+      cancelIdleCallback?: (id: number) => void;
+    };
+    if (w.requestIdleCallback) {
+      const id = w.requestIdleCallback(() => setReady(true), { timeout: 2000 });
+      return () => w.cancelIdleCallback?.(id);
+    }
+    const id = window.setTimeout(() => setReady(true), 1200);
+    return () => window.clearTimeout(id);
+  }, []);
+  return ready ? (
+    <Suspense fallback={null}>
+      <ConsentBar />
+    </Suspense>
+  ) : null;
+}
 
 // Ciężkie trasy (mapa, strony, test) ładują się leniwie: wejście na `/` nie pobiera kodu mapy.
 const StartPage = lazy(() => import('./view/start/StartPage').then((m) => ({ default: m.StartPage })));
@@ -22,6 +47,10 @@ const InteractiveTestPage = lazy(() => import('./view/test/InteractiveTestPage')
 function StartRoute() {
   const { pathname, search } = useLocation();
   const target = legacyRedirect(pathname, search);
+  // Przekierowanie ze starego linku omija StartPage, więc statyczną powłokę startu zdejmujemy tutaj.
+  useLayoutEffect(() => {
+    if (target) removeStartShell();
+  }, [target]);
   return target ? <Navigate to={target} replace /> : <StartPage />;
 }
 
@@ -35,7 +64,7 @@ export function App() {
   useEffect(cleanupLegacyStorage, []);
   return (
     <BrowserRouter>
-      <ConsentBar />
+      <DeferredConsentBar />
       {/* Powłoka na czas ładowania ma landmark i nagłówek (testy axe skanują stronę zaraz po wejściu). */}
       <Suspense
         fallback={

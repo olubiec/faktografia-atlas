@@ -43,6 +43,9 @@ export function libraryVarId(id: string): string | null {
   return isLibraryIndicatorId(id) ? id.slice(LIBRARY_ID_PREFIX.length) : null;
 }
 
+// Jeden collator na cały moduł: `localeCompare(..., 'pl')` tworzy go przy każdym porównaniu (tysiące pozycji = setki ms na telefonie).
+const PL_COLLATOR = new Intl.Collator('pl');
+
 const LEVELS: UnitLevel[] = ['woj', 'pow', 'gmi'];
 
 function isValid(v: AvailableVariable | null | undefined): v is AvailableVariable {
@@ -97,7 +100,7 @@ export function buildRegistry(main: Indicator[], available: AvailableFile | null
     meta.set(ind.id, v);
     library.push(ind);
   }
-  library.sort((a, b) => a.name.localeCompare(b.name, 'pl'));
+  library.sort((a, b) => PL_COLLATOR.compare(a.name, b.name));
   for (const ind of library) {
     const v = meta.get(ind.id)!;
     all.push(ind);
