@@ -79,7 +79,7 @@ export function Discoveries({ to, onWarm }: DiscoveriesProps) {
           ) : (
             !place && (
               <>
-                <p className="m-0 text-sm text-olowek">Wpisz swoją miejscowość, a pokażemy 3 rzeczy o Twojej gminie.</p>
+                <p className="m-0 text-sm text-olowek">Wpisz swoją miejscowość, a pokażemy, jak Twoja gmina wypada na tle Polski.</p>
                 <PlaceSearch onPick={pick} />
                 <LocateButton onLocated={(teryt, name) => pick(teryt, name, true)} />
               </>

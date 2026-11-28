@@ -24,9 +24,11 @@ export interface YouAreHereProps {
   name: string;
   /** Jednostka do podpisu (np. „na 1000”, „%”). */
   unitLabel?: string;
+  /** Legenda tekstowa pod paskiem; karta z dużą liczbą jej nie potrzebuje (wartość jest wyżej, mediana w zdaniu). */
+  caption?: boolean;
 }
 
-export function YouAreHere({ dist, value, name, unitLabel }: YouAreHereProps) {
+export function YouAreHere({ dist, value, name, unitLabel, caption = true }: YouAreHereProps) {
   if (!dist || !dist.b.length) return null;
   const n = dist.b.length;
   const max = Math.max(...dist.b, 1);
@@ -50,7 +52,7 @@ export function YouAreHere({ dist, value, name, unitLabel }: YouAreHereProps) {
         <path data-marker={bin} d={`M ${x} ${BASE + 3} l -4 7 h 8 z`} className="fill-tusz" />
         <text x={x} y={H - 2} textAnchor={anchor} className="fill-tusz text-xs">{name}</text>
       </svg>
-      <figcaption className="text-xs text-olowek">{`▲ ${name}: ${v} / mediana: ${m}`}</figcaption>
+      {caption && <figcaption className="text-xs text-olowek">{`▲ ${name}: ${v} / mediana: ${m}`}</figcaption>}
     </figure>
   );
 }

@@ -4,20 +4,19 @@ import { compareExtraRows } from '../../core/compare/compare-extra';
 import { loadAnyValues } from '../../core/indicators/load-any-values';
 import { loadAvailable } from '../../core/indicators/load-available';
 import { buildRegistry, isLibraryIndicatorId } from '../../core/indicators/registry';
-import { useLocation, useNavigate } from 'react-router';
 import { SiteLayout } from '../layout/SiteLayout';
 import { loadUnits } from '../../core/data/load-atlas-data';
 import { loadProfileShard, profileFromShard } from '../../core/data/load-profile';
 import type { Indicator, IndicatorValues, UnitProfile } from '../../core/profile/profile';
 import type { Unit } from '../../core/units/types';
-import { readComparePair, writeCompareSearch, setA, setB, swapPair, clearSlot, type ComparePair } from '../../core/compare/compare-url';
+import { setA, setB, swapPair, clearSlot } from '../../core/compare/compare-url';
 import indicatorsData from '../../../config/indicators.json';
 import { CompareMaps } from '../profile/CompareMaps';
 import { ProfileCompareTable } from '../profile/ProfileCompareTable';
 import { PlacePicker } from '../compare/PlacePicker';
 import { CompareIndicatorPicker } from '../compare/CompareIndicatorPicker';
 import { CompareShare } from './CompareShare';
-import { useMyIndicators } from '../hooks/useMyIndicators';
+import { useCompareList } from '../compare/useCompareList';
 
 const indicators = indicatorsData as Indicator[];
 
@@ -88,9 +87,7 @@ function useLibraryRows(list: readonly string[], units: Unit[], a: UnitProfile |
 }
 
 export function ComparePage() {
-  const location = useLocation();
-  const navigate = useNavigate();
-  const pair = useMemo(() => readComparePair(location.search), [location.search]);
+  const { pair, update, list, add, remove, reset, fromPanel } = useCompareList();
   const [units, setUnits] = useState<Unit[]>([]);
 
   useEffect(() => {
@@ -101,15 +98,9 @@ export function ComparePage() {
     return () => { active = false; };
   }, []);
 
-  const { list, add, remove, reset } = useMyIndicators();
   const profileA = useComparedProfile(pair.a, units);
   const profileB = useComparedProfile(pair.b, units);
   const library = useLibraryRows(list, units, profileA, profileB);
-
-  // Każda zmiana trafia do adresu (domyślnie replace: historia nie puchnie; gotowa para to osobny krok w historii)
-  const update = (next: ComparePair, replace = true) => {
-    navigate({ pathname: location.pathname, search: writeCompareSearch(next) }, { replace });
-  };
 
   return (
     <SiteLayout>
@@ -165,6 +156,11 @@ export function ComparePage() {
             <h2 className="text-xl font-bold mb-4">Wynik porównania</h2>
             <CompareMaps profileA={profileA} profileB={profileB} units={units} />
             <div className="mt-4">
+              {fromPanel && (
+                <p className="mb-2 text-sm text-olowek" data-slot="compare-from-panel">
+                  Pokazujemy wskaźniki z panelu „na tle Polski”. „Przywróć podstawowe” wraca do Twojej listy.
+                </p>
+              )}
               <CompareIndicatorPicker items={profileA.indicators} list={list} onAdd={add} onRemove={remove} onReset={reset} libraryShown={library.shown} />
               <ProfileCompareTable
                 profileA={CompareIndicatorPicker.restrictProfile(profileA, list)}
