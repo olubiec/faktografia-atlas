@@ -1,12 +1,24 @@
 // Klikany miesiąc na GitHubie (library/kalendarium-miesiac.md): siatka miesiąca z linkami do dni + opis każdego dnia.
 // Czysta funkcja na danych z buildKalendariumDni (bez zegara, bez sieci). Zastępuje publiczną stronę /kalendarium.
-import { OWN_PLAN, ownOn, pastStatus } from './calendar-plan.mjs';
+import { loadPlan, ownOn, pastStatus, planOn } from './calendar-plan.mjs';
 
 const WEEKDAYS = ['Pn', 'Wt', 'Śr', 'Cz', 'Pt', 'So', 'Nd'];
 const WEEKDAY_FULL = ['niedziela', 'poniedziałek', 'wtorek', 'środa', 'czwartek', 'piątek', 'sobota'];
 const MONTHS = ['styczeń', 'luty', 'marzec', 'kwiecień', 'maj', 'czerwiec', 'lipiec', 'sierpień', 'wrzesień', 'październik', 'listopad', 'grudzień'];
 const STATE_ICON = { downloaded: '✅', waiting: '⏳', planned: '📅' };
 const STATE_TEXT = { downloaded: 'pobrane', waiting: 'czeka na BDL', planned: 'zaplanowane' };
+
+const EVENT_TEXT = { schedule: 'harmonogram', workflow_dispatch: 'ręcznie', workflow_run: 'po innym robocie', push: 'push', deployment_status: 'po wdrożeniu', pull_request: 'pull request' };
+const plural = (n) => (n === 1 ? 'przebieg' : n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 12 || n % 100 > 14) ? 'przebiegi' : 'przebiegów');
+
+/** Jedna linia „Wykonano”: wynik, tytuł, liczba przebiegów, rodzaj uruchomienia i link do przebiegu (gdy jest). */
+function ranLine(g) {
+  const icon = g.failed === 0 ? '✅' : g.ok === 0 ? '❌' : '⚠️';
+  const split = g.ok && g.failed ? ` (✅ ${g.ok}, ❌ ${g.failed})` : '';
+  const how = g.events.map((e) => EVENT_TEXT[e] ?? e).join(', ');
+  const link = g.url ? ` · [przebieg](${g.url})` : '';
+  return `- ${icon} ${esc(g.title)} · ${g.total} ${plural(g.total)}${split}${how ? ` · ${how}` : ''}${g.offPlan ? ' · poza planem' : ''}${link}`;
+}
 
 const pad = (n) => String(n).padStart(2, '0');
 const esc = (s) => String(s).replace(/[|[\]<>]/g, (c) => `\\${c}`);
@@ -58,6 +70,7 @@ function dayBlock(date, day) {
     }
     if (st.carried.length) out.push(`- ↪ przeniesione z ${st.carried[0].from} (tam się nie wykonały):`, ...st.carried.map((a) => `  - ${a.title}`));
     out.push('');
+    if (st.ran?.length) out.push('**🧾 Wykonano (wszystkie przebiegi z tego dnia):**', '', ...st.ran.map(ranLine), '');
   } else if (day.own?.length) {
     out.push('**🤖 Nasze zaplanowane działania (tygodniowe):**', '');
     for (const a of day.own) out.push(`- ${a.at} · ${a.title}`);
@@ -72,7 +85,7 @@ function dayBlock(date, day) {
 }
 
 /** Cały plik. Miesiące: bieżący i 3 następne oraz każdy z danymi. */
-export function renderMonthMarkdown(dni, runs = null) {
+export function renderMonthMarkdown(dni, runs = null, plan = loadPlan()) {
   const [ty, tm] = dni.updated.split('-').map(Number);
   const days = { ...(dni.days ?? {}) };
   const months4 = Array.from({ length: 4 }, (_, i) => new Date(Date.UTC(ty, tm - 1 + i, 1)));
@@ -80,10 +93,10 @@ export function renderMonthMarkdown(dni, runs = null) {
   const to = new Date(Date.UTC(ty, tm + 3, 0));
   for (let d = new Date(from); d <= to; d = new Date(d.getTime() + 86400_000)) {
     const key = d.toISOString().slice(0, 10);
-    const own = ownOn(key);
+    const own = ownOn(key, plan);
     if (own.length) days[key] = { publications: [], media: [], ...days[key], own };
   }
-  const status = runs ? pastStatus(dni.updated, runs) : {};
+  const status = runs ? pastStatus(dni.updated, runs, 14, plan) : {};
   for (const [key, st] of Object.entries(status)) days[key] = { publications: [], media: [], ...days[key], own: [], status: st };
   const keys = Object.keys(days).sort();
   // Bieżący miesiąc + 3 następne (puste siatki, żeby było widać kolejne tygodnie) + każdy miesiąc z danymi.
@@ -103,11 +116,11 @@ export function renderMonthMarkdown(dni, runs = null) {
     ...grids.flatMap((g) => [g, '']),
     '## Codziennie robot robi (niezależnie od GUS)',
     '',
-    ...OWN_PLAN.filter((a) => a.every === 'day').map((a) => `- ${a.at} · ${a.title}`),
+    ...planOn(dni.updated, plan).filter((a) => a.daily).map((a) => `- ${a.at} · ${a.title}`),
     '',
     '_Dni z ⚠️ w siatce: coś się nie wykonało (np. limit). Takie działanie jest dopisane też do następnego dnia._',
     '',
-    '_Co poniedziałek dodatkowo: raport SEO i mnożniki tematów (dni z 🤖 w siatce)._',
+    '_Działania nie-codzienne (np. tygodniowe raporty SEO) są dopisane do swoich dni (🤖 w siatce). Plan powstaje sam z plików robotów w .github/workflows._',
     '',
     '## Dni',
     '',

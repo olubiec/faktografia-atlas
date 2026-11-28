@@ -7,11 +7,12 @@ name: Calendar board
 # Stany biorą się z księgi library/calendar.json (fetch-library), a „Wdrożone” i „Odkrycia” z plików na main.
 on:
   workflow_run:
-    workflows: ['Fetch library', 'Fetch data']
+    # Wszystkie roboty poza CI, zrzutami i nami samymi (bez pętli). Test pilnuje, żeby lista zgadzała się z nazwami w plikach.
+    workflows: ['BDL record', 'Fetch data', 'Fetch library', 'Fetch localities (PRNG)', 'Fetch premieres', 'SEO – IndexNow', 'SEO – kontrola produkcji', 'SEO – lista dnia', 'SEO – mnożniki tematów (Search Console)', 'SEO – raport tygodniowy', 'SEO – wysyłka mapy do Google']
     types: [completed]
   workflow_dispatch:
   schedule:
-    - cron: '20 6 * * *'
+    - cron: '20 */6 * * *'
 
 permissions:
   contents: write
@@ -54,12 +55,12 @@ jobs:
             mkdir -p lib-wt/library
           fi
 
-      - name: 'Przebiegi robotów z ostatnich 10 dni (co przeszło, co nie), plik runs.json'
+      - name: 'Przebiegi wszystkich robotów z ostatnich 14 dni (zaplanowane, ręczne, po innym robocie, push), plik runs.json'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          since=$(date -u -d '10 days ago' +%F)
-          gh api "repos/$GITHUB_REPOSITORY/actions/runs?per_page=100&created=>=$since" --paginate --jq '.workflow_runs[] | {wf: .name, date: .created_at[0:10], ok: (.conclusion == "success")}' | jq -s '.' > runs.json || echo '[]' > runs.json
+          since=$(date -u -d '14 days ago' +%F)
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs?per_page=100&created=>=$since" --paginate --jq '.workflow_runs[] | {wf: .name, date: .created_at[0:10], at: (.run_started_at // .created_at), ok: (.conclusion == "success"), conclusion: .conclusion, status: .status, event: .event, url: .html_url}' | jq -s '.' > runs.json || echo '[]' > runs.json
           echo "Przebiegów: $(jq length runs.json)"
 
       - name: Złóż tablicę i podmień treść zgłoszenia „Kalendarium danych”

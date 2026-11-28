@@ -5,12 +5,13 @@
 //   node scripts/data/calendar-board.mjs --lib lib-wt/library --out board.md --badge lib-wt/library/badge.json [--issue]
 //     [--materials lib-wt/library/materials [--materials-force]]   (W29-D08: pakiet „Do materiałów”)
 //     [--days lib-wt/library/kalendarium-dni.json]   (S19: dane dni)
-//     [--runs runs.json] (przebiegi robotów z GitHuba: co przeszło, co nie)
+//     [--runs runs.json] (przebiegi robotów z GitHuba: co przeszło, co nie) [--workflows .github/workflows] (plan z cron)
 //     [--month lib-wt/library/kalendarium-miesiac.md]   (klikany miesiąc na GitHubie; wymaga --days)
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { renderMonthMarkdown } from './calendar-month-md.mjs';
+import { loadPlan } from './calendar-plan.mjs';
 
 export const ISSUE_LABEL = 'kalendarium';
 export const ISSUE_TITLE = 'Kalendarium danych';
@@ -399,7 +400,7 @@ async function main() {
       const dni = buildKalendariumDni({ today, ledger, available: await readJson(path.join(lib, 'available.json'), null), indicators, fresh, materials: pack.items });
       await writeFile(daysOut, `${JSON.stringify(dni)}\n`);
       const monthOut = arg('month');
-      if (monthOut) await writeFile(monthOut, renderMonthMarkdown(dni, await readJson(arg('runs') ?? '', null)));
+      if (monthOut) await writeFile(monthOut, renderMonthMarkdown(dni, await readJson(arg('runs') ?? '', null), loadPlan(arg('workflows') ?? '.github/workflows')));
       console.log(`Kalendarium dni: ${Object.keys(dni.days).length} dni → ${daysOut}`);
     }
     const badge = arg('badge');
