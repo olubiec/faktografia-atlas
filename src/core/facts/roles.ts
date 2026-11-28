@@ -26,6 +26,8 @@ export interface RoleCard {
   noRanking?: boolean;
   /** Wartość z początku okna (karta „zmiana”): daje drugi punkt wykresu liniowego. */
   past?: { year: number; value: number };
+  /** Wartości rok po roku od `past.year` do `year` (null = brak odczytu); gdy brak, wykres ma dwa punkty. */
+  series?: (number | null)[];
 }
 
 /** Podzbiór pliku województwa potrzebny do kart. */

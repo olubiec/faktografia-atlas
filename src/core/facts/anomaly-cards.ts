@@ -86,6 +86,8 @@ export function changeCard(an: AnomalyShard, teryt: string, used: Set<string>): 
       unit,
       dist: meta[6],
       noRanking: meta[5] === 1,
+      past: { year: since, value: from },
+      ...(an.s?.[teryt]?.[k / 5] ? { series: an.s[teryt][k / 5] } : {}),
     };
   }
   return null;

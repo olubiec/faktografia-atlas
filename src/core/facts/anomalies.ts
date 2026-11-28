@@ -21,6 +21,9 @@ export interface AnomalyInput {
 interface Prepared {
   src: AnomalySource;
   year: number;
+  /** Indeksy lat początku i końca okna zmiany (fi = -1, gdy brak). */
+  fi: number;
+  yi: number;
   at: Map<string, number>;
   sorted: number[];
   median: number;
@@ -64,7 +67,7 @@ function prepare(src: AnomalySource, gminas: readonly string[]): Prepared | null
   }
   const changeSorted = [...change.values()].map(([a, c]) => c - a).sort((x, y) => x - y);
   const v = valenceFromName(src.id, src.name);
-  return { src, year: src.years[yi], at, sorted, median, dist: { m: round(median), lo: round(lo), hi: round(hi), b }, valence: v === 'up' ? 'u' : v === 'down' ? 'd' : '', change, changeSorted };
+  return { src, year: src.years[yi], fi, yi, at, sorted, median, dist: { m: round(median), lo: round(lo), hi: round(hi), b }, valence: v === 'up' ? 'u' : v === 'down' ? 'd' : '', change, changeSorted };
 }
 
 interface Entry {
@@ -119,7 +122,7 @@ export function buildAnomalies(inp: AnomalyInput): Record<string, AnomalyShard> 
   const shards: Record<string, AnomalyShard> = {};
   const index = new Map<string, Map<string, number>>();
   const metaOf = (woj: string, p: Prepared): number => {
-    const sh = (shards[woj] ??= { m: [], u: {}, c: {}, n: {} });
+    const sh = (shards[woj] ??= { m: [], u: {}, c: {}, n: {}, s: {} });
     const idx = (index.get(woj) ?? index.set(woj, new Map()).get(woj)) as Map<string, number>;
     let i = idx.get(p.src.id);
     if (i === undefined) {
@@ -137,7 +140,7 @@ export function buildAnomalies(inp: AnomalyInput): Record<string, AnomalyShard> 
     const all = entriesOf(t, list);
     const picked = selectEntries(all);
     if (!picked.length) continue;
-    const sh = (shards[woj] ??= { m: [], u: {}, c: {}, n: {} });
+    const sh = (shards[woj] ??= { m: [], u: {}, c: {}, n: {}, s: {} });
     sh.u[t] = picked.flatMap((x) => [metaOf(woj, x.p), round(x.value), x.pct, x.ratio ? sig2(x.ratio) : 0]);
     // Zmiany: percentyl różnicy wartości wśród gmin; największe odchylenia, różne tematy.
     const ch = list
@@ -148,6 +151,8 @@ export function buildAnomalies(inp: AnomalyInput): Record<string, AnomalyShard> 
       .sort((a, b) => Math.abs(b.pct - 50) - Math.abs(a.pct - 50) || a.p.src.id.localeCompare(b.p.src.id));
     const seen = new Set<string>();
     const changes = ch.filter((x) => !seen.has(x.p.src.topic) && seen.add(x.p.src.topic)).slice(0, config.pick.change);
+    // Wartości rok po roku w oknie zmiany (null = brak odczytu): dane do wykresu liniowego, równolegle do wpisów `c`.
+    if (changes.length) (sh.s ??= {})[t] = changes.map((x) => (x.p.src.values[t] ?? []).slice(x.p.fi, x.p.yi + 1).map((v) => (typeof v === 'number' && Number.isFinite(v) ? round(v) : null)));
     if (changes.length) sh.c[t] = changes.flatMap((x) => [metaOf(woj, x.p), round(x.c[0]), round(x.c[1]), x.c[2], x.pct]);
     // Sąsiad o najbliższej liczbie ludności i jego wartości w tych samych wskaźnikach.
     const mine = popOf(t);
