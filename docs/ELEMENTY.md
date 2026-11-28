@@ -1,5 +1,5 @@
 # Elementy z zewnątrz
-Rejestr wg WORKFLOW v5.3 §10.3a. Wersje i licencje odczytane z zainstalowanych pakietów 22.10.2026, wersje zsynchronizowane z `package.json`/lockfile 26.10.2026 (licencje sprawdzone w rejestrze npm); data wyboru pakietów z dawnego katalogu: 2026-10-16.
+Rejestr elementów z zewnątrz. Wersje i licencje odczytane z zainstalowanych pakietów 22.10.2026, wersje zsynchronizowane z `package.json`/lockfile 26.10.2026 (licencje sprawdzone w rejestrze npm); data wyboru pakietów z dawnego katalogu: 2026-10-16.
 Zasady: wpis powstaje razem z elementem (prompt „Element z zewnątrz”); element bez licencji nie wchodzi; usunięty element – wpis skreślony z datą. Nowy element → najpierw `TRYB: WYBÓR` / `TRYB: BAZA`, decyzja właściciela, wpis tutaj i 1 linia w „Decyzjach” w STAN.md.
 Kodu z cudzych repozytoriów nie kopiujemy (poziom E tylko z licencją i atrybucją – obecnie brak takich fragmentów).
 

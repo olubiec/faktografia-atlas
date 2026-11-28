@@ -1,6 +1,6 @@
 # SEO – strategia, wdrożenie, utrzymanie (v1 · 22.11.2026)
 
-Dokument dla właściciela i dla sesji Claude. Zadania wdrożeniowe: `tasks/poczekalnia/W25-S*.md` (start fali = decyzja właściciela, docs/FALE.md).
+Dokument dla właściciela i dla sesji Claude. Zadania wdrożeniowe (W25-S…, W35-S…) są zrobione; nowe pomysły: `tasks/POMYSLY.md` (start fali = decyzja właściciela, `docs/FALE.md`).
 
 ## 1. Diagnoza (stan na 22.11.2026, z kodu)
 

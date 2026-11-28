@@ -1,12 +1,12 @@
 # Architektura – warstwy, zadania, fale
-Wg WORKFLOW UNIWERSALNY v5.3 §3c (`TRYB: WARSTWY`) i §3a (`TRYB: FALA`). Jedno źródło prawdy o tym, **z czego** zbudowana jest strona, **jakie zadania zostały** i **w jakich falach** je robimy.
+Jedno źródło prawdy o tym, **z czego** zbudowana jest strona, **jakie zadania zostały** i **w jakich falach** je robimy. Jak prowadzimy fale: `docs/FALE.md`. Część niżej (plany F1–F13, pętla Jules Loop) to historia – obowiązuje `docs/STAN.md` i `docs/FALE.md`.
 Co ma widzieć użytkownik: `docs/PRODUKT.md` · gdzie jesteśmy: `docs/STAN.md` · elementy z zewnątrz i licencje: `docs/ELEMENTY.md` · wygląd: `docs/STYL.md`.
-Plan przebudowany 22.10.2026, **v3 24.10.2026**: pomysły właściciela (porównanie z dwiema mapkami, pobieranie i udostępnianie – S19), fale przeliczone od stanu `main`, **v4 24.10.2026: 7 fal F1–F7 zamiast 13** (F1–F7), prowadzenie przez automat (`docs/AUTOMAT.md`). **v5 25.10.2026:** F1–F7 zrobione (33 zadania scalone, Twoja akceptacja K1–K5 z 25.10); dodane **S20** (miasto i wieś) i **S21** (biblioteka GUS): 24 małe zadania w falach F8–F12; fale puszcza Claude, Ty scalasz. **Plan fal (§4) jest orientacyjny:** prompty do fali N pisze się dopiero po bramce fali N−1. Jeśli coś wyjdzie inaczej → `TRYB: ODŚWIEŻ`, a Planista poprawia kolejne fale tutaj.
+Plan przebudowany 22.10.2026, **v3 24.10.2026**: pomysły właściciela (porównanie z dwiema mapkami, pobieranie i udostępnianie – S19), fale przeliczone od stanu `main`, **v4 24.10.2026: 7 fal F1–F7 zamiast 13** (F1–F7), prowadzenie przez automat (AUTOMAT.md (historia git)). **v5 25.10.2026:** F1–F7 zrobione (33 zadania scalone, Twoja akceptacja K1–K5 z 25.10); dodane **S20** (miasto i wieś) i **S21** (biblioteka GUS): 24 małe zadania w falach F8–F12; fale puszcza Claude, Ty scalasz. **Plan fal (§4) jest orientacyjny:** prompty do fali N pisze się dopiero po bramce fali N−1. Jeśli coś wyjdzie inaczej → `TRYB: ODŚWIEŻ`, a Planista poprawia kolejne fale tutaj.
 
 **Jak z tego korzystać:**
-- Zadanie dla Julesa = **jedno zadanie z §3 jako plik `tasks/W<fala>-<id>-<nazwa>.md`** (format WORKFLOW §9.1, pętla Jules Loop: `docs/AUTOMAT.md`). Plik generuje `node scripts/ops/wave-files.mjs F<n>` z kolejki i sekcji zadania („Pliki” → „Zmieniaj”, nowe testy → „Wymagane”); „Przeczytaj najpierw” zawsze zawiera `docs/PRODUKT.md` (sekcja ekranu) i tę sekcję zadania. Nowe zadanie = najpierw sekcja w §3 i wpis w kolejce, potem plik.
+- Zadanie = **jedno zadanie z §3 jako plik `tasks/W<fala>-<id>-<nazwa>.md`** (wzór: `tasks/SZABLON.md`, przebieg: `docs/FALE.md`). Plik generuje `node scripts/ops/wave-files.mjs F<n>` z kolejki i sekcji zadania („Pliki” → „Zmieniaj”, nowe testy → „Wymagane”); „Przeczytaj najpierw” zawsze zawiera `docs/PRODUKT.md` (sekcja ekranu) i tę sekcję zadania. Nowe zadanie = najpierw sekcja w §3 i wpis w kolejce, potem plik.
 - Fala = zestaw zadań z §4, które idą do Julesa **naraz** (rozłączne pliki, zamknięte zależności; zależność w tej samej fali = błąd). Start fali = push jej plików na `main`.
-- **Dziennik zmian** pisze pętla (`docs/PROJECT_STATE.md`); **`docs/STAN.md`** poprawia Claude po fali na jego podstawie (blok „Postęp” poniżej zostaje do ręcznej aktualizacji). Zadania „aktualizacja STAN.md” w falach nie są potrzebne.
+- **`docs/STAN.md`** poprawia Claude po fali (blok „Postęp” poniżej zostaje do ręcznej aktualizacji). Zadania „aktualizacja STAN.md” w falach nie są potrzebne.
 - **Bramka fali:** zielone CI na `main` po scaleniu wszystkich PR fali (pętla sprawdza ją sama). Od 24.10.2026 Twoja ocena „Ty sprawdzasz” **nie blokuje** fali – oglądasz zbiorczo na końcu każdej sesji (punkty kontrolne w §4); poprawki idą jako nowe zadania.
 - **Wyjątki od „istniejących testów nie zmieniasz”** są tylko tam, gdzie zadanie wymienia konkretny plik i test (W2.4, W2.5) – to decyzja właściciela, nie furtka.
 
@@ -143,7 +143,7 @@ Wspólne „Gotowe, gdy” dla zadań W2/W3 (dopisz do każdego promptu): istnie
 
 #### W1.9 – Plik objaśnień wskaźników · poza automatem (po Twojej akceptacji tekstów)
 - **Decyzja 24.10.2026:** automat tego nie zleca. Wraca jako zadanie, gdy zaakceptujesz teksty; W2.12 działa bez niego.
-- **Warunek:** przed falą akceptujesz teksty ze szkicu `docs/data/explanations-szkic.json` (Planista daje listę do przeczytania; ciekawostki tylko po `TRYB: RESEARCH` + `TRYB: WERYFIKACJA`).
+- **Warunek:** przed falą akceptujesz teksty ze szkicu explanations-szkic.json (historia git) (Planista daje listę do przeczytania; ciekawostki tylko po `TRYB: RESEARCH` + `TRYB: WERYFIKACJA`).
 - **Prawa do tekstów (R9, zweryfikowane 26.10.2026):** GUS pozwala kopiować treści „pod warunkiem podania źródła” (stat.gov.pl/copyright), ale nie podaje nazwanej licencji, a część haseł słownika to cytaty z prac osób trzecich (np. hasło „Gęstość zaludnienia” – Rosset 1975, „Wskaźnik lesistości” – SGGW 1996). Dlatego: **objaśnienia piszemy własnymi słowami** (`short`, `howToRead`), a `definitionUrl` prowadzi do hasła GUS (`https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/<nr>,pojecie.html`). Cytatów z haseł nie kopiujemy.
 - **Numery haseł (sprawdzone):** przyrost naturalny 3956 · gęstość zaludnienia 3915 · stopa bezrobocia rejestrowanego 2390 · saldo migracji na 1000 osób 2259 · lesistość 1706. **Pozostałe ~15 wskaźników:** zlecenie R9.5 (haiku-zlecenia.md).
 - **Pliki:** `public/data/explanations.json` (nowy), `tests/unit/explanations-data.test.ts` (nowy).
@@ -157,7 +157,7 @@ Wspólne „Gotowe, gdy” dla zadań W2/W3 (dopisz do każdego promptu): istnie
 - **Gotowe, gdy:** testy: plik brak / pełny / częściowy → poprawna lista; brak wpisów nie jest błędem (robot nie staje).
 - **Ty sprawdzasz:** ✅.
 
-#### W1.11 – Zwiad: dane „miasto / obszar wiejski” gmin miejsko-wiejskich · zrobione 24.10.2026 (wynik: `docs/research/W1.11-wynik.md`)
+#### W1.11 – Zwiad: dane „miasto / obszar wiejski” gmin miejsko-wiejskich · zrobione 24.10.2026 (wynik: W1.11-wynik.md (historia git))
 - **Kto:** Ty + Gemini Deep Research (`TRYB: RESEARCH`, rodzaj [C]) → `TRYB: WERYFIKACJA` w Claude.
 - **Pytanie:** czy BDL podaje dane dla części miejskiej i wiejskiej gmin miejsko-wiejskich (TERYT z końcówką 4 i 5) i dla których z 20 wskaźników.
 - **Wynik:** 1 linia w „Decyzjach” w STAN.md + ewentualne nowe zadanie w §3 (W1/W2) dodane przez Planistę.
@@ -196,7 +196,7 @@ Wspólne „Gotowe, gdy” dla zadań W2/W3 (dopisz do każdego promptu): istnie
 
 #### W2.1 – Przegląd profilu: nagłówek, duża liczba, ranking, „Kopiuj link” (S14.3) · fala F1
 - **Po ludzku:** górna część profilu wygląda jak makieta 03.
-- **Przeczytaj najpierw:** `docs/PRODUKT.md` §4, `docs/STYL.md` §7, `docs/design/03-profil-komputer.png`, `src/core/profile/sections.ts`, `src/core/ranking/ranking.ts`, `src/view/map/hooks/useMainView.ts`.
+- **Przeczytaj najpierw:** `docs/PRODUKT.md` §4, `docs/STYL.md` §7, 03-profil-komputer.png (historia git), `src/core/profile/sections.ts`, `src/core/ranking/ranking.ts`, `src/view/map/hooks/useMainView.ts`.
 - **Pliki:** `src/view/profile/ProfileOverview.tsx` (nowy), `src/view/profile/ProfileSheet.tsx` (tylko `ProfileBody` i propsy), `src/view/profile/ProfileSheetMobile.tsx` (tylko przekazanie propsów), `src/view/map/ProfilePortal.tsx`, `src/view/map/AtlasMap.tsx` (tylko linia `<ProfilePortal …>`), `tests/e2e/profile-overview.spec.ts` (nowy).
 - **Zadanie:**
   1. Nagłówek: `unitTitle(unit)` („Województwo małopolskie”, „Powiat wałecki”, „Gmina miejska Wałcz”) + mały „TERYT <kod>”; bez osobnej etykiety poziomu.
@@ -400,7 +400,7 @@ Wszystkie zadania małe (1–3 pliki kodu + test), bez nowych pakietów. Decyzje
 
 #### W1.15 – Lista wskaźników z podziałem na miasto i wieś (S20) · fala F8
 - **Po ludzku:** jeden plik mówi, dla których 14 wskaźników pokazujemy osobno miasto i wieś gminy miejsko-wiejskiej (bez dochodów i wydatków, bo tam GUS daje fałszywe zera).
-- **Przeczytaj najpierw:** `docs/research/W1.11-wynik.md`, `config/indicators.json`.
+- **Przeczytaj najpierw:** W1.11-wynik.md (historia git), `config/indicators.json`.
 - **Pliki:** `config/parts.json` (nowy), `src/core/parts/allowed.ts` (nowy), `tests/unit/parts-allowed.test.ts` (nowy).
 - **Zadanie:** `config/parts.json` = tablica identyfikatorów (bez wcięć): `population`, `density`, `median-age`, `share-65plus`, `natural-increase`, `migration-balance`, `regon-per-10k`, `dwellings-per-1000`, `dwelling-area-per-person`, `sewerage-share`, `forest-cover`, `library-readers-per-1000`, `preschool-3-6`, `unemployed-share-working-age`. `partsIndicatorIds()` i `isPartsIndicator(id)` w `allowed.ts` (import JSON jak w innych plikach `src/core`).
 - **Gotowe, gdy:** testy: dokładnie 14 id, bez duplikatów; każdy istnieje w `config/indicators.json` i ma `minLevel` `gmi`; `income-per-capita` i `spending-per-capita` nie ma na liście; `isPartsIndicator('population')` prawda, `isPartsIndicator('avg-wage')` fałsz; plik bez wcięć.
@@ -409,7 +409,7 @@ Wszystkie zadania małe (1–3 pliki kodu + test), bez nowych pakietów. Decyzje
 
 #### W1.16 – Części miasto i wieś z odpowiedzi BDL: logika (S20) · fala F8
 - **Po ludzku:** funkcja, która z odpowiedzi GUS wyciąga osobne liczby dla miasta i obszaru wiejskiego (dziś robot je wyrzuca).
-- **Przeczytaj najpierw:** `docs/research/W1.11-wynik.md`, `scripts/data/map-units.mjs` (funkcja `getTerytFromBdlId` – kody 4 i 5 są dziś pomijane), `scripts/data/values.mjs`.
+- **Przeczytaj najpierw:** W1.11-wynik.md (historia git), `scripts/data/map-units.mjs` (funkcja `getTerytFromBdlId` – kody 4 i 5 są dziś pomijane), `scripts/data/values.mjs`.
 - **Pliki:** `scripts/data/parts.mjs` (nowy), `tests/unit/parts-build.test.ts` (nowy).
 - **Zadanie:** `toPartsValues(indicator, pages, units, allowedIds)` → `PartsValues` z §5.5 albo `null` (wskaźnik spoza `allowedIds`). Rekord poziomu 6 (`level` 6) o 12-cyfrowym id z końcówką `4` (miasto) lub `5` (obszar wiejski) → klucz 7-cyfrowy `id.slice(2,4) + id.slice(7,12)`; zachowuj tylko części, których gmina-matka (ten sam kod z końcówką `3`) jest w `units.json`; wartości jak w BDL (zero zostaje zerem, brak = `null`); `years` posortowane rosnąco; bez znaczników czasu w wyniku.
 - **Gotowe, gdy:** testy na nagraniach z `tests/fixtures/bdl/recorded/` (np. 72305, 1617169) i `public/data/units.json`: liczba gmin m-w = liczbie z `units.json`; każda ma dokładnie dwie części; ludność: miasto + wieś = gmina; `null` zostaje `null`; zero zostaje zerem; wskaźnik spoza listy → `null`; wynik bez wcięć po serializacji; brak sieci.
@@ -511,7 +511,7 @@ Wszystkie zadania małe (1–3 pliki kodu + test), bez nowych pakietów. Decyzje
 #### W1.25 – Robot biblioteki: pełne nazwy zmiennych (n1–n5) i tytuły w spisie (S21) · fala F8b
 - **Po ludzku:** dziś robot zapamiętuje tylko trzy z pięciu członów nazwy zmiennej BDL, więc co czwarta zmienna (ok. 15,7 tys. z 64 tys.) wygląda w spisie identycznie jak inna (np. „mężczyźni” i „kobiety” znikają). Naprawa: zapisać wszystkie człony.
 - **Dowód (26.10.2026, prawdziwy katalog):** 172 740 zmiennych, 63 960 na poziomie powiatu lub gminy; w 2 595 grupach (15 753 zmiennych) dział i tytuł są identyczne. BDL zwraca `n1`–`n5` (np. zmienna 60614 ma `n4` = „mężczyźni”); `library.mjs` odczytuje tylko `n1`–`n3`.
-- **Przeczytaj najpierw:** `scripts/data/library.mjs`, `scripts/data/library-index.mjs`, `src/core/library/index-contract.ts` (po scaleniu naprawy kontraktu), `docs/research/haiku/R7.1-R7.4.md`.
+- **Przeczytaj najpierw:** `scripts/data/library.mjs`, `scripts/data/library-index.mjs`, `src/core/library/index-contract.ts` (po scaleniu naprawy kontraktu), R7.1-R7.4.md (historia git).
 - **Pliki:** `scripts/data/library.mjs`, `scripts/data/library-index.mjs`, `tests/unit/library.test.ts` (dopisanie przypadków), `tests/unit/library-index.test.ts` (dopisanie przypadków), `tests/fixtures/library/variable-60614.json` (nagrana odpowiedź BDL z `n4`; zmienna 60614: n4 = „mężczyźni”).
 - **Zadanie:** (1) robot zapisuje `n1`–`n5` (puste pomijane); (2) `buildIndex` składa tytuł z wszystkich niepustych członów (w tej samej kolejności, rozdzielone „ – ” jak dotąd), pole `n` zawiera pełny tytuł; (3) stary katalog bez `n4`/`n5` nadal się wczytuje (brak = pusty).
 - **Gotowe, gdy:** testy: zmienna z `n4` ma w spisie tytuł z czterema członami; dwie zmienne różniące się tylko `n4` mają różne tytuły; stary katalog działa; rozmiar spisu dla fixture nie rośnie więcej niż o 15%.
@@ -672,12 +672,12 @@ Wszystkie zadania małe (1–3 pliki kodu + test), bez nowych pakietów. Decyzje
 
 ### Później (bez fal; Planista dopisze zadania, gdy przyjdzie kolej)
 - **Próba R2** (R11, 26.10.2026): gdy zdecydujesz o koncie Cloudflare – robot-test wgrywa 1 plik, sprawdza CORS i kompresję JSON z własnej domeny i mierzy czas. `r2.dev` to adres „nieprodukcyjny” z limitem żądań – na produkcję własna domena (D6). Plan darmowy (Standard): 10 GB, 1 mln zapisów klasy A, 10 mln odczytów klasy B miesięcznie, ruch wychodzący bez opłat.
-Scena wejścia „kreślenie” (W3.5 – po Twojej ocenie S16) · dwie pełne, ruchome mapy obok siebie (np. dwa wskaźniki lub dwa lata) i porównanie więcej niż dwóch miejsc · podstrony gmin pod wyszukiwarki (SEO; decyzja 25.10.2026: odłożone, `docs/research/R3-seo-wynik.md`) · mapa dla wskaźnika z biblioteki (wymaga zmiany ekranu głównego) i karty PNG z biblioteki · automatyczna kolejka zamówień wskaźników (dziś zamówienia czytamy ręcznie) · przejście biblioteki na Cloudflare R2 (decyzja i kroki: `docs/research/R6-magazyn-wynik.md`) · blady podkład OpenFreeMap przy dużym zbliżeniu (nowy element → `TRYB: WYBÓR`, wpis w ELEMENTY) · kreskowanie „brak danych” · tryb ciemny mapy (makieta 05) · statystyki wyszukiwań po zgodzie (klucz PostHog) · tryb 3D „Arkusze” · wersja angielska.
+Scena wejścia „kreślenie” (W3.5 – po Twojej ocenie S16) · dwie pełne, ruchome mapy obok siebie (np. dwa wskaźniki lub dwa lata) i porównanie więcej niż dwóch miejsc · podstrony gmin pod wyszukiwarki (SEO; decyzja 25.10.2026: odłożone, R3-seo-wynik.md (historia git)) · mapa dla wskaźnika z biblioteki (wymaga zmiany ekranu głównego) i karty PNG z biblioteki · automatyczna kolejka zamówień wskaźników (dziś zamówienia czytamy ręcznie) · przejście biblioteki na Cloudflare R2 (decyzja i kroki: `docs/research/R6-magazyn-wynik.md`) · blady podkład OpenFreeMap przy dużym zbliżeniu (nowy element → `TRYB: WYBÓR`, wpis w ELEMENTY) · kreskowanie „brak danych” · tryb ciemny mapy (makieta 05) · statystyki wyszukiwań po zgodzie (klucz PostHog) · tryb 3D „Arkusze” · wersja angielska.
 
 ---
 
 ## 4. Plan fal (v5, 25.10.2026 – od stanu `main`)
-Kolumna „Dotykają” = tabela kolizji: w jednej fali żaden plik się nie powtarza (węzły z §2 **pogrubione**). Fale prowadzi automat (`docs/AUTOMAT.md`, kolejka: `scripts/ops/automat-kolejka.json` – musi się zgadzać z tą tabelą; test to pilnuje). **Punkt kontrolny** = koniec sesji: automat aktualizuje `STAN.md`, wysyła Ci listę „Ty sprawdzasz” i jedzie dalej.
+Kolumna „Dotykają” = tabela kolizji: w jednej fali żaden plik się nie powtarza (węzły z §2 **pogrubione**). Fale prowadzi automat (AUTOMAT.md (historia git), kolejka: `scripts/ops/automat-kolejka.json` – musi się zgadzać z tą tabelą; test to pilnuje). **Punkt kontrolny** = koniec sesji: automat aktualizuje `STAN.md`, wysyła Ci listę „Ty sprawdzasz” i jedzie dalej.
 **F1–F7 zrobione** (wszystkie 33 zadania scalone, K1–K5 zaakceptowane przez właściciela 25.10.2026; uwagi do poprawek właściciel poda osobno). Zrobione wcześniej (poza kolejnością): W1.1, W1.3–W1.8, W2.10. **F8 zamknięta (26.10.2026, 6/6)**, po niej **F8b** (poprawki po researchu R7/R8: W1.25–W1.27). **Od F8: nowe fale S20 i S21** (limit Julesa: 15 zadań naraz; plan trzyma ≤ 7 w fali).
 
 | Fala | Sesja | Zadania naraz | Dotykają | Po fali |
@@ -702,7 +702,7 @@ Kolumna „Dotykają” = tabela kolizji: w jednej fali żaden plik się nie pow
 ### Poza falami – kiedy do czego wracamy (nie zapomnieć)
 | Co | Kto | Kiedy | Co z tego wychodzi |
 |---|---|---|---|
-| ~~W1.11 zwiad „miasto / obszar wiejski”~~ | zrobione 24.10 | wynik: `docs/research/W1.11-wynik.md` | **S20** rozpisane na F8–F12 (W1.15–W1.20, W2.24–W2.26): 14 wskaźników, bez dochodów i wydatków |
+| ~~W1.11 zwiad „miasto / obszar wiejski”~~ | zrobione 24.10 | wynik: W1.11-wynik.md (historia git) | **S20** rozpisane na F8–F12 (W1.15–W1.20, W2.24–W2.26): 14 wskaźników, bez dochodów i wydatków |
 | **W1.9 teksty objaśnień wskaźników** | Claude przygotowuje listę do przeczytania, Ty akceptujesz, potem zadanie dla Julesa | po scaleniu planu F8–F12 (W2.12 działa i bez tekstów) | plik objaśnień + bloki „Na tle kraju” z treścią |
 | **Podgląd paska zgód z #213 na telefonie** | Ty | przy pierwszym wolnym podglądzie | scalony lub poprawka |
 | **Ocena na telefonie** | Ty | na każdym punkcie kontrolnym (K1–K5) | poprawki idą jako nowe zadania |
@@ -723,10 +723,10 @@ Kolumna „Dotykają” = tabela kolizji: w jednej fali żaden plik się nie pow
 | **Zrzuty ekranu BDL (opcjonalnie)** | Ty | gdy będziesz chciał porównać listę z naszą | R7.1: jak bdl.stat.gov.pl pokazuje zmienną |
 | **Konto Cloudflare + zasobnik R2 + klucz + domena** (R11) | Ty zakładasz, Claude dopisuje „próbę R2” | gdy gałąź `data/library` > ~1 GB (D6) | `r2.dev` nie na produkcję: potrzebna własna domena |
 | **W0.2 – `trustPolicy`** (R10) | Claude | po decyzji D1 | `pnpm-workspace.yaml` |
-| **Zlecenia drugiej rundy research** | Ty wklejasz Haiku | R9.5 przed W1.9, reszta po K7 | `docs/research/haiku-zlecenia-runda2.md` |
+| **Zlecenia drugiej rundy research** | Ty wklejasz Haiku | R9.5 przed W1.9, reszta po K7 | haiku-zlecenia-runda2.md (historia git) |
 | **Ruleset na `main`** | Ty (GitHub → Settings → Rules, 2 min: wymagane `testy` i `bezpieczenstwo`) | jak najszybciej | druga blokada niezależna od skryptów |
 | **Uwagi z oglądu K1–K5** | Ty podajesz listę, Claude rozbija na małe zadania | kiedy będziesz gotowy | nowa fala poprawek (F13+) |
-| **Naprawiacz** (mocniejszy model raz dziennie) | Ty tworzysz | po F2, jeśli pojawią się zadania `wymaga-naprawy` | prompt w `docs/AUTOMAT.md` §6 |
+| **Naprawiacz** (mocniejszy model raz dziennie) | Ty tworzysz | po F2, jeśli pojawią się zadania `wymaga-naprawy` | prompt w AUTOMAT.md (historia git) §6 |
 
 ---
 
@@ -811,7 +811,7 @@ Pliki danych bez wcięć. Progi pobierania (ile plików w jakiej sytuacji): `doc
 - **Stan w adresie:** `?u=<teryt>&i=<wskaźnik>&y=<rok>&l=<poziom>` (później `&c=<teryt,teryt>`), czytany i zapisywany przez `src/core/url/state.ts`. Na ekranie jedno źródło stanu: `useMainView` (wskaźnik, rok, poziom, wartości) i `useMapSelection` (wybrana jednostka) w `AtlasMap` – inne komponenty dostają je propsami.
 - **Mapa:** MapLibre (`react-map-gl/maplibre`) + deck.gl (`MapboxOverlay`), bez podkładu ulic – sama kalka z granicami. Testy mapy przez stan `window.__atlas` (tylko w trybie testowym, `src/core/map/test-seam.ts`), nie przez piksele.
 - **Style:** Tailwind v4 (`@theme`), tokeny `config/tokens.json` → `scripts/tokens.mjs` → `src/styles/tokens.css`. Zero wartości wpisanych na sztywno (test `no-hardcoded-colors`).
-- **Zrzuty:** `pnpm shots` zapisuje `docs/shots/*.jpg` (1440×900 i 390×844, widoki z `scripts/shots.config.json`); wzorce testów wizualnych tylko przez workflow „Update snapshots”.
+- **Zrzuty:** `pnpm shots` zapisuje lokalnie `docs/shots/*.jpg` (folder w `.gitignore`, nie trafia do repo) (1440×900 i 390×844, widoki z `scripts/shots.config.json`); wzorce testów wizualnych tylko przez workflow „Update snapshots”.
 - **Analityka:** PostHog (region EU) ładowany dopiero po zgodzie; klucz projektu publiczny z założenia.
 
 ---
@@ -823,11 +823,11 @@ Konta użytkowników · wołanie API GUS z przeglądarki · liczby wpisane ręcz
 ### 4a. Kto czym szuka i sprawdza (narzędzia – żeby planować research i podzespoły)
 | Do czego | Narzędzie | Ograniczenia |
 |---|---|---|
-| Szeroki research (bazy, pakiety, zasoby, wzorce, licencje) | Gemini Deep Research (`TRYB: RESEARCH`, workflow §8.18) albo Claude z narzędziami WWW | raport to wsparcie; **zawsze** weryfikacja (§8.19); raport z sesji bez dostępu do sieci (błędy rozwiązywania nazw) **odrzucamy w całości** (`docs/research/weryfikacja-runda3.md`) |
-| Wąskie fakty: wersje, licencje, ustawienia, wzorce z innych serwisów | Claude Haiku – zlecenia `docs/research/haiku-zlecenia.md` (jedno pytanie, fakty z linkami) | zbiera, nie decyduje; zawsze weryfikacja (§8.19) przez mocniejszy model |
+| Szeroki research (bazy, pakiety, zasoby, wzorce, licencje) | Gemini Deep Research (`TRYB: RESEARCH`, `docs/FALE.md` – research) albo Claude z narzędziami WWW | raport to wsparcie; **zawsze** weryfikacja (`docs/FALE.md` – research); raport z sesji bez dostępu do sieci (błędy rozwiązywania nazw) **odrzucamy w całości** (`docs/research/weryfikacja-runda3.md`) |
+| Wąskie fakty: wersje, licencje, ustawienia, wzorce z innych serwisów | Claude Haiku – zlecenia haiku-zlecenia.md (historia git) (jedno pytanie, fakty z linkami) | zbiera, nie decyduje; zawsze weryfikacja (`docs/FALE.md` – research) przez mocniejszy model |
 | Weryfikacja raportu | Claude (czat/sesja repo): liczby sprawdza na nagraniach w `tests/fixtures`, linki przez WebSearch | strony GUS (bdl.stat.gov.pl) i część stron spoza listy nie otwierają się z sesji; oficjalne PDF z api.stat.gov.pl – tak |
 | Pytania do prawdziwego API GUS | robot w GitHub Actions (`bdl-record.yml`, `fetch-data.yml`; klucz w Secrets) | z sesji Claude API GUS nie jest dostępne; wynik wraca jako PR z nagraniami |
-| Pakiet/usługa (poziomy B–D workflow §3b) | `TRYB: WYBÓR` (Gem Research); sprawdzenie nazwy w rejestrze npm | wpis w `docs/ELEMENTY.md` w tym samym PR |
+| Pakiet/usługa (poziomy B–D AGENTS.md: najpierw pakiet) | `TRYB: WYBÓR` (Gem Research); sprawdzenie nazwy w rejestrze npm | wpis w `docs/ELEMENTY.md` w tym samym PR |
 | Kod, testy, PR | Jules (etykieta `jules`), kontrola `scripts/ops/check-pr.mjs` | tylko pliki z listy zadania |
 | Ocena wyglądu | Ty na podglądzie Vercel (telefon); Gemini Argon na zrzutach | WebGL nie jest sprawdzane pikselami |
 
@@ -836,7 +836,7 @@ Konta użytkowników · wołanie API GUS z przeglądarki · liczby wpisane ręcz
 |---|---|---|---|
 | R1 | Miasto/wieś gmin m-w | zrobione (wynik wyżej) | – |
 | R2 | Blady podkład mapy przy dużym zbliżeniu (OpenFreeMap) | **zweryfikowane 26.10**: Positron ma 0 warstw rastrowych (blado = krycie wypełnień i linii); `name:pl` zadeklarowane w kafelkach → W3.7; **R2.4 (27.10):** dokumentacja nie rozstrzyga, kiedy `name:pl` jest wypełniane – sprawdzić wprost na kafelkach w spike | po K7 |
-| R3 | Podstrony gmin pod wyszukiwarki (SEO) | zrobione 25.10: raport zweryfikowany, decyzja **odłożone** (`docs/research/R3-seo-wynik.md`) | wrócić po K7, jeśli chcesz ruchu z wyszukiwarki |
+| R3 | Podstrony gmin pod wyszukiwarki (SEO) | zrobione 25.10: raport zweryfikowany, decyzja **odłożone** (R3-seo-wynik.md (historia git)) | wrócić po K7, jeśli chcesz ruchu z wyszukiwarki |
 | R4 | Dwie pełne mapy obok siebie (dwa wskaźniki/lata) | `TRYB: DECYZJA` (koszt wydajności na telefonie) | po K5 |
 | R5 | Tryb ciemny mapy, kreskowanie „brak danych” | **zweryfikowane 26.10** (typy `@deck.gl/extensions` 9.4.0): kreskowanie możliwe → W3.8 (D5); tryb ciemny: **R5.4 (27.10)**: OpenFreeMap wymienia styl „Dark”, ta sama baza kafelków co Positron – NIEZWERYFIKOWANE (sprawdzić JSON stylu w spike W3.7); `setPaintProperty` – oficjalny przykład MapLibre | po K7 |
 | R6 | Cała biblioteka GUS: magazyn danych, katalog, robot z budżetem limitów (`docs/research/biblioteka-gus.md`) | zrobione 25.10: magazyn **Cloudflare R2** docelowo, do tego czasu gałąź `data/library` (`docs/research/R6-magazyn-wynik.md`); zbiorczy eksport: pismo do GUS (`docs/research/biblioteka-bulk-wynik.md`) | strona biblioteki: S21 (F8–F12); robot uruchomiony 25.10 |
@@ -850,4 +850,4 @@ Konta użytkowników · wołanie API GUS z przeglądarki · liczby wpisane ręcz
 | R14 | Gotowe animacje i zasady ruchu | **zweryfikowane 27.10** (częściowo, źródła wtórne oznaczone): brak gotowego zasobu z potwierdzoną licencją; deck.gl `transitions` i MapLibre `essential` opisane, opóźnienia między jednostkami brak; wersje i licencje bibliotek sprawdzone w npm; bez zmian w kodzie | opcjonalnie R14.4 przed W3.5 |
 | R15 | Audyt brakujących elementów, dostępność map, funkcje telefonu | **zweryfikowane 27.10** (częściowo): lista kandydatów do decyzji w `weryfikacja-runda3.md`, nic nie dodano do planu; alternatywa dla przeciągania → W2.38 | po K7 – przegląd „Później” |
 
-**Zlecenia dla Haiku:** `docs/research/haiku-zlecenia.md` – jedno wąskie pytanie na zlecenie, wspólny nagłówek (fakty z linkami, bez rekomendacji). Decyzję podejmuje Opus/Sonnet i Ty po `TRYB: WERYFIKACJA` (WORKFLOW §8.19).
+**Zlecenia dla Haiku:** haiku-zlecenia.md (historia git) – jedno wąskie pytanie na zlecenie, wspólny nagłówek (fakty z linkami, bez rekomendacji). Decyzję podejmuje Opus/Sonnet i Ty po `TRYB: WERYFIKACJA` (`docs/FALE.md` – research).

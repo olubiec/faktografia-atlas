@@ -1,6 +1,6 @@
 # SEO – plan automatu i rutyna (v1 · 28.11.2026)
 
-Dla właściciela (czytane z telefonu) i dla sesji Claude. Uzupełnia `docs/SEO.md` (strategia, decyzje D1–D9); tam, gdzie się różnią, obowiązuje ten plik. Zadania: `tasks/W35-S14…S17`.
+Dla właściciela (czytane z telefonu) i dla sesji Claude. Uzupełnia `docs/SEO.md` (strategia, decyzje D1–D9); tam, gdzie się różnią, obowiązuje ten plik. Zadania: W35-S14…S17.
 
 ## 1. Prawda w pięciu zdaniach
 
