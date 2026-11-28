@@ -115,7 +115,7 @@ test.describe('@F02 Twoje miejsce', () => {
     // Tylko jeden plik faktów: województwo wybranego miejsca.
     expect([...new Set(factFiles)]).toEqual(['/data/facts/12.json']);
     // Każda karta prowadzi na mapę z tą gminą.
-    for (const href of await facts.getByRole('link', { name: 'Na mapie' }).evaluateAll((els) => els.map((e) => e.getAttribute('href')))) {
+    for (const href of await facts.getByRole('link', { name: 'Zobacz na mapie' }).evaluateAll((els) => els.map((e) => e.getAttribute('href')))) {
       expect(href).toContain(`u=${teryt}`);
     }
     // W pamięci przeglądarki tylko sam TERYT.
@@ -138,7 +138,7 @@ test.describe('@F02 Twoje miejsce', () => {
     await page.goto('/?e2e');
     const facts = (await openDiscoveries(page)).locator('[data-slot="place-facts"]');
     await expect(facts.locator('[data-slot="role-card"]').first()).toBeVisible();
-    await facts.getByRole('link', { name: 'Na mapie' }).first().click();
+    await facts.getByRole('link', { name: 'Zobacz na mapie' }).first().click();
     await expect(page).toHaveURL(/\/mapa\?i=[\w-]+&y=\d{4}&u=1219053&l=gmi/);
     await ready(page);
     expect((await page.evaluate(() => (window as any).__atlas)).selected).toBe('1219053');
