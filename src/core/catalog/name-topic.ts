@@ -3,7 +3,17 @@ import topicRules from '../../../config/name-topics.json';
 // Dopisywanie tematu (ostatniego członu ścieżki GUS) do nazw, które same nie mówią, czego dotyczą:
 // „krztusiec”, „dobra”, „uczniowie”, „gaz”. Czysta logika, bez sieci.
 
-export const norm = (s: string) => s.toLocaleLowerCase('pl').replace(/ł/g, 'l').normalize('NFKD').replace(/[̀-ͯ]/g, '');
+const normRaw = (s: string) => s.toLocaleLowerCase('pl').replace(/ł/g, 'l').normalize('NFKD').replace(/[̀-ͯ]/g, '');
+// Spis ma tysiące pozycji z powtarzającymi się tematami; pamięć podręczna skraca start strony (Lighthouse: TBT).
+const normCache = new Map<string, string>();
+export const norm = (s: string) => {
+  let v = normCache.get(s);
+  if (v === undefined) {
+    v = normRaw(s);
+    normCache.set(s, v);
+  }
+  return v;
+};
 const stemsOf = (s: string) => norm(s).split(/[^a-z0-9]+/).filter((w) => w.length >= 4).map((w) => w.slice(0, 5));
 const GENERIC = new Set(['ogolem', 'razem', 'mezczyzni', 'kobiety', 'miasta', 'wies', 'miasto', 'chlopcy', 'dziewczeta', 'tak', 'nie', 'pozostale', 'inne']);
 const GENERIC_STEMS = new Set([...GENERIC].flatMap(stemsOf));
@@ -13,6 +23,8 @@ type Rule = { label: string; mode: 'after' | 'before' | 'join' | 'replace' };
 /** Początek okruszka zdania („w % ludności…”, „z gospodarstwa…”, „będących pod zarządem…”) – sam nic nie znaczy. */
 const FRAGMENT = /^(w|we|z|ze|na|dla|do|od|po|pod|przy|przez|wg|według|będąc\S*|istniejąc\S*|zlikwidowan\S*)\s/i;
 const RULES = (Object.entries(topicRules) as [string, Rule][]).filter(([k]) => !k.startsWith('_'));
+// Klucze reguł normalizujemy raz, nie przy każdym wyszukiwaniu reguły dla tematu.
+const RULES_NORM = RULES.map(([k, rule]) => [norm(k), rule] as const);
 
 const lowerFirst = (s: string) => (/^\p{Lu}{2,}/u.test(s) || /\p{Lu}/u.test(s.slice(1)) ? s : s.charAt(0).toLocaleLowerCase('pl') + s.slice(1));
 const upperFirst = (s: string) => s.charAt(0).toLocaleUpperCase('pl') + s.slice(1);
@@ -38,7 +50,7 @@ export function cleanTopic(raw: string): string {
 /** Wyjątek z config/name-topics.json (klucz = początek tematu bez polskich znaków i wielkich liter). */
 export function topicRule(topicRaw: string): Rule | null {
   const n = norm(topicRaw).replace(/\s+/g, ' ').trim();
-  return RULES.find(([k]) => n.startsWith(norm(k)))?.[1] ?? null;
+  return RULES_NORM.find(([k]) => n.startsWith(k))?.[1] ?? null;
 }
 
 /** Nazwa z dopisanym tematem, gdy sama go nie niesie; inaczej bez zmian. */

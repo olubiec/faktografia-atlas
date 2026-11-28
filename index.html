@@ -2,7 +2,18 @@
 <html lang="pl">
   <head>
     <meta charset="UTF-8" />
-    <script src="/theme-init.js"></script>
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('faktografia-theme');
+          if (saved && saved !== 'system') {
+            document.documentElement.setAttribute('data-theme', saved);
+          } else {
+            document.documentElement.removeAttribute('data-theme');
+          }
+        } catch {}
+      })();
+    </script>
     <link rel="icon" type="image/svg+xml" href="/brand/faktografia-favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Faktografia</title>

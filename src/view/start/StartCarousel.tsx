@@ -5,7 +5,7 @@ import type { Level } from '@/core/facts/types';
 import { loadAnyValues } from '@/core/indicators/load-any-values';
 import { peekAvailable } from '@/core/indicators/load-available';
 import { sharedRegistry } from '@/core/indicators/shared-registry';
-import { buildRegistry } from '@/core/indicators/registry';
+import { libraryIndicatorId } from '@/core/indicators/registry';
 import { wrapIndex } from '@/core/start/ring';
 import { clampLevel } from '@/core/map/main-view';
 import type { Indicator } from '@/core/profile/profile';
@@ -79,7 +79,11 @@ export function StartCarousel({ lists, ready, to, onWarm }: StartCarouselProps) 
   const available = useLibraryRing(ready);
   const stripIds = useMemo(() => {
     const seen = new Set(ids);
-    const library = available ? buildRegistry(MAIN, available).library.map((i) => i.id).filter((id) => !seen.has(id)) : [];
+    // Rejestr z pełnego spisu (zbudowany raz i współdzielony), zawężony do popularnych: bez drugiego, kosztownego budowania.
+    const popular = available ? new Set(available.variables.map((v) => libraryIndicatorId(v.id))) : null;
+    const library = popular
+      ? sharedRegistry(MAIN, peekAvailable() ?? null).library.map((i) => i.id).filter((id) => popular.has(id) && !seen.has(id))
+      : [];
     const all = [...ids, ...library];
     return libId && !all.includes(libId) ? [...all, libId] : all;
   }, [ids, available, libId]);
