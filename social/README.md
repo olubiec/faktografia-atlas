@@ -2,24 +2,19 @@
 
 Wszystkie wytyczne dla sociali są w tym folderze (`social/`):
 
-1. **ZASADY.md** – ton, głos lektora (ElevenLabs), muzyka, hashtagi, formaty. Raz przeczytać, potem tylko sprawdzać.
-2. **TYDZIEN.md** – ile publikować na każdej platformie, stały harmonogram tygodnia i zasady reagowania na wydarzenia.
-3. **GMINY.md** – główna seria na TikToku, „Gmina na życzenie”: co wyróżniamy, szablon filmu i jak odpowiadamy na komentarze.
-4. **KOLEJKA.md** – lista gmin, o które proszą widzowie.
-5. **ROLKI.md** – jak wygląda rolka z generatora: wymiar, strefy, kolory, kroje, elementy, ruch, dźwięk, szablony czasowe.
-6. **2026-11-30.md** – pierwszy tydzień publikacji. Każdy kolejny tydzień to kopia tego pliku z nową datą.
+1. **ZASADY.md** – głos marki, wezwania, liczby i źródło, bio, lektor, oznaczanie AI, dźwięk, hashtagi, formaty. Raz przeczytać, potem tylko sprawdzać.
+2. **TEMATY.md** – o czym mówimy: filary treści z udziałami, formaty, kalendarz roku, tydzień, dziwne liczby na X.
+3. **TYDZIEN.md** – ile publikować, godziny na każdej platformie, reagowanie na wydarzenia, kontrola przed publikacją.
+4. **GMINY.md** – seria dodatkowa: analizy miejsc (najpierw największe miasta, potem z komentarzy).
+5. **KOLEJKA.md** – kolejka miejsc do analizy.
+6. **ROLKI.md** – jak wygląda rolka z generatora: strefy, kolory, kroje, klocki, animacje, dźwięk, tempo.
+7. **PAKIET.md** – wzór pakietu publikacji, który sesja generowania oddaje dla każdej rolki.
+8. **2026-11-30.md** – pierwszy tydzień publikacji. Każdy kolejny tydzień to kopia tego pliku z nową datą.
 
 ## Jak to działa w 3 zdaniach
-- **TikTok rośnie na serii „Gmina na życzenie”:** codziennie jedna gmina i jej wyróżnik, widzowie piszą kolejne gminy w komentarzach, a my odpowiadamy filmem.
-- **Każdy film powstaje raz** (9:16, lektor + napisy) i trafia też na Instagram jako rolka oraz na X jako karta z liczbą. Mapa i karuzela trafiają na Instagram i X.
-- **Piątek i luźne wpisy na X to miejsce na bieżące tematy.** Gdy jest premiera GUS albo ważne wydarzenie, podmieniamy je, a zaplanowany materiał trafia do zapasu.
+- **Główne treści to tematy z danych:** nowe dane, dane do bieżących wydarzeń, momenty roku oraz porównania, rankingi i anomalie z wyjaśnieniem – raz krótko, raz w głębszej analizie.
+- **Każda rolka powstaje raz** (9:16, lektor + napisy) i idzie na TikTok, Instagram i X, razem z pakietem tekstów (PAKIET.md). X dostaje też luźne wpisy, mapy i dziwne liczby z naszych danych.
+- **Analizy miejsc na życzenie to dodatek:** zaczynamy od największych miast, potem odpowiadamy na komentarze.
 
-## Serie
-| Seria | Dzień | O czym | Gdzie |
-|---|---|---|---|
-| **Gmina na życzenie** ⭐ | wt, śr, czw, sob, nd | jedna gmina: rekord, paradoks lub anomalia; temat z komentarzy | TikTok codziennie · IG 2 najlepsze w tygodniu · X karta następnego dnia |
-| **Mapa tygodnia** | pon | jeden wskaźnik na mapie powiatów | X, IG karuzela + rolka, TikTok |
-| **Liczba dnia** | wt, sob | jedna liczba i jedno zdanie kontekstu | X, IG story |
-| **A kontra B** | czw | porównanie dwóch jednostek | X, IG karuzela |
-| **Kalendarium / Zgadnij** | pt | temat z kalendarza (premiera GUS, święto); gdy nic nie wypada, quiz | X, IG rolka + story, TikTok |
-| Podsumowanie | nd | 3 najważniejsze liczby tygodnia | X wątek, IG story |
+## Etykiety robocze
+Nazwy filarów, typów i serii w tych plikach („Miejsca”, „Na czasie”, „Absurd dnia” itd.) są **tylko wewnętrzne**. Nigdy nie pokazujemy ich publicznie: ani w filmach, ani w opisach, ani w hashtagach.
