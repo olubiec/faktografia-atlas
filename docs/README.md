@@ -1,9 +1,28 @@
-# Dokumentacja projektu
+# Gdzie co jest – mapa repozytorium
 
-- `PRODUKT.md` – co budujemy i co widzi użytkownik (przy ekranach ma pierwszeństwo).
-- `STAN.md` – gdzie jesteśmy: co działa, bieżąca sesja, plan, problemy, decyzje. Blok „Postęp” pisze automat na punktach kontrolnych.
-- `STYL.md` – system stylu „Kalka i korekta”.
-- `ARCHITEKTURA.md` – warstwy W0–W3 i podzespoły, zależności i pliki-węzły, **wszystkie zadania** (pliki, „Gotowe, gdy”, „Ty sprawdzasz”), **plan fal F1–F7** z tabelą kolizji, dane GUS i kontrakty plików.
-- `FALE.md` – jak Claude prowadzi fale zadań (sesja startowa, sesja na zadanie, scala właściciel); pętla Jules Loop i Orkiestra usunięte 17.11.2026.
-- `ELEMENTY.md` – rejestr elementów z zewnątrz: pakiety, dane, zasoby, usługi – źródło, wersja, licencja, atrybucja.
-- `data/`, `data-sources.md`, `data-report.md` – materiały o danych GUS.
+## Foldery
+- `src/` – kod strony: `src/core` to czysta logika (liczenie, dane, adresy), `src/view` to ekrany i przyciski (React).
+- `public/` – pliki podawane wprost przeglądarce: dane GUS (`public/data`), granice map (`public/geo`), logo, ikony.
+- `tests/` – testy: `tests/unit` (szybkie, Vitest), `tests/e2e` (klikanie w prawdziwej przeglądarce, Playwright), `tests/fixtures` (nagrane odpowiedzi GUS).
+- `scripts/` – programy uruchamiane poza stroną: pobieranie danych GUS (`data`), mapy (`geo`), SEO (`seo`), zrzuty ekranu (`shots.mjs`).
+- `data/` – pomocnicze dane robota (części wskaźników), czytane przez skrypty.
+- `config/` – ustawienia treści: lista wskaźników, kolory i kroje (`tokens.json`), tematy, SEO.
+- `docs/` – dokumenty opisane niżej.
+- `tasks/` – zadania dla sesji Claude: `SZABLON.md` (wzór zadania) i `POMYSLY.md` (lista na później).
+- `.github/` – automaty GitHuba (testy, pobieranie danych, SEO) i szablon opisu PR.
+
+## Dokumenty w `docs/`
+- `PRODUKT.md` – co budujemy i co widzi użytkownik; przy ekranach ma pierwszeństwo.
+- `STAN.md` – gdzie jesteśmy teraz: co działa, co do sprawdzenia, decyzje (do ok. 100 linii).
+- `STAN-ARCHIWUM.md` – starsze wpisy przeniesione ze STAN.md.
+- `STYL.md` – wygląd: kolory, kroje, odstępy, zasady rysowania.
+- `ARCHITEKTURA.md` – z czego zbudowana jest strona, warstwy, dane i kontrakty plików (dalsza część to historia planów).
+- `FALE.md` – jak Claude prowadzi zadania i fale, zasady stałe.
+- `ELEMENTY.md` – rejestr wszystkiego z zewnątrz (pakiety, dane, usługi) z licencjami.
+- `INSPIRACJE.md` – cudze projekty, z których wolno brać pomysły (z licencją).
+- `SEO.md` – strategia widoczności w wyszukiwarkach; `SEO-AUTOMAT.md` – automaty SEO i codzienna rutyna.
+- `KONCEPT-ODKRYCIA.md`, `KONCEPT-ODKRYCIA-V2.md` – jak działają „Odkrycia” (fakty o miejscach); cytowane w kodzie.
+- `data-sources.md` – skąd są mapy i dane; `data-report.md` – raport kompletności danych (generuje skrypt); `data/bdl-mapping.md` – jak kody GUS przekładamy na TERYT.
+- `research/` – kilka raportów, na które powołują się kod, testy lub decyzje (magazyn biblioteki, pismo do GUS, przegląd faktów).
+
+Stare plany, prompty, zrzuty i zrobione zadania usunięto 28.11.2026 – są w historii git.
