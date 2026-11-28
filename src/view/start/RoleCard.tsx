@@ -1,5 +1,6 @@
 // Karta roli panelu „{Gmina} na tle Polski” (W33-O07, docs/KONCEPT-ODKRYCIA-V2.md §3).
 import { ArrowDownCircle, ArrowUpCircle, GraphUp, StatsUpSquare, WarningCircle } from 'iconoir-react';
+import { useRef } from 'react';
 import { Link } from 'react-router';
 import { Button } from '@/components/ui/button';
 import type { RoleCard as Card, RoleId } from '@/core/facts/roles';
@@ -9,6 +10,8 @@ import { rankingHref } from '@/core/start/panel-links';
 import { Icon } from '@/view/ui/Icon';
 import { ShareFact } from './ShareFact';
 import { RoleChart } from './RoleChart';
+import { useNearViewport } from './useNearViewport';
+import { useRoleSeries } from './useRoleSeries';
 
 const LABEL: Record<RoleId, { text: string; icon: typeof GraphUp }> = {
   unusual: { text: 'Najbardziej nietypowe', icon: WarningCircle },
@@ -31,6 +34,10 @@ export interface RoleCardProps {
 
 export function RoleCard({ card, teryt, name, dist, to, onWarm, highlight = false }: RoleCardProps) {
   const label = LABEL[card.role];
+  const ref = useRef<HTMLElement>(null);
+  // Serię roczną karty „zmiana” pobieramy dopiero, gdy karta zbliży się do ekranu.
+  const near = useNearViewport(ref);
+  const series = useRoleSeries(card, teryt, near);
   const ind = card.indicatorId ? resolveIndicator(card.indicatorId) : null;
   // Karta z pliku anomalii niesie własną jednostkę i rozkład; starsze karty biorą je z configu wskaźników.
   const unitLabel = card.unit ?? ind?.unit;
@@ -46,14 +53,14 @@ export function RoleCard({ card, teryt, name, dist, to, onWarm, highlight = fals
   const link = `${typeof window === 'undefined' ? '' : window.location.origin}${href}`;
   const frame = highlight ? 'border-2 border-korekta' : 'border border-linia';
   return (
-    <article data-slot="role-card" data-role={card.role} {...(highlight ? { 'data-highlight': 'korekta' } : {})} className={`flex min-w-0 flex-col gap-3 bg-arkusz p-4 ${frame}`}>
+    <article ref={ref} data-slot="role-card" data-role={card.role} {...(highlight ? { 'data-highlight': 'korekta' } : {})} className={`flex min-w-0 flex-col gap-3 bg-arkusz p-4 ${frame}`}>
       <h4 className="m-0 flex items-center gap-2 text-sm font-bold uppercase tracking-wide text-olowek">
         <Icon icon={label.icon} aria-hidden={true} size={18} />
         {label.text}
       </h4>
       <p className="m-0 text-base font-semibold leading-snug text-tusz break-words">{card.main}</p>
       {!card.none && unitLabel !== undefined && card.value !== undefined && distribution && distribution.b.length > 0 && (
-        <RoleChart card={card} dist={distribution} value={card.value} name={name} unitLabel={unitLabel} caption={!big} />
+        <RoleChart card={card} dist={distribution} value={card.value} name={name} unitLabel={unitLabel} caption={!big} series={series} />
       )}
       {/* Najpierw punkt odniesienia (mniejszy), niżej wartość tej gminy (duża liczba). */}
       {card.reference && <p className="m-0 text-sm text-olowek" data-slot="role-reference">{card.reference}</p>}
