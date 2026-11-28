@@ -3,7 +3,7 @@ import { describe, expect, test } from 'vitest';
 import { classCounts } from '../../src/core/map/calibrate';
 import { legendBreaks } from '../../src/core/map/classes';
 import { buildLegend, legendCaption } from '../../src/core/legend/legend';
-import { isTailFair, jenksBreaks, legendFit, TAIL_MAX_SHARE, TAIL_SPAN } from '../../src/core/map/tail';
+import { isTailFair, jenksBreaks, legendFit, TAIL_MAX_RATIO, TAIL_MAX_SHARE, TAIL_SPAN } from '../../src/core/map/tail';
 
 const DIR = 'public/data/values/';
 const LEVELS = [['województwa', 2], ['powiaty', 4], ['gminy', 7]] as const;
@@ -30,8 +30,12 @@ function combos(): Combo[] {
 }
 
 const ALL = combos();
-// Umiarkowana skośność (nie ogon): skrajna klasa może być szeroka, ale nie jest „zbiorcza” dla wielu jednostek.
-const MODERATE_SHARE = 0.15;
+// Klasy mają mieć zbliżone liczności (ok. 20% jednostek), więc skrajna klasa z 10–25% jednostek może być
+// szeroka (> 45% zakresu): to skutek równych liczności, nie rozciągnięcie. Wyłapujemy dwa przypadki:
+// klasę liczniejszą niż 25% (szeroka „zbiorcza”) oraz klasę < 10% jednostek, która jest rozciągnięta,
+// a nie jest ogonem (ostatni próg więcej niż TAIL_MAX_RATIO razy większy od przedostatniego).
+const EQUAL_COUNT_MAX_SHARE = 0.25;
+const SMALL_CLASS_SHARE = 0.1;
 // Zaokrąglenie progów do „okrągłych” liczb może poszerzyć skrajną klasę o kilka punktów procentowych zakresu.
 const ROUNDING_SLACK = 0.1;
 
@@ -46,8 +50,11 @@ describe('legenda a dane – wszystkie wskaźniki z public/data', () => {
     const bad = ALL.filter((c) => !c.breaks.includes(0) && new Set(c.values).size >= 20).filter((c) => {
       const f = legendFit(c.values, c.breaks);
       const stretched = (span: number, share: number) =>
-        span > TAIL_SPAN + ROUNDING_SLACK && !isTailFair(span, share) && share > MODERATE_SHARE;
-      return stretched(f.topSpan, f.topShare) || stretched(f.bottomSpan, f.bottomShare);
+        span > TAIL_SPAN + ROUNDING_SLACK && !isTailFair(span, share) && share > EQUAL_COUNT_MAX_SHARE;
+      const last = c.breaks[c.breaks.length - 1];
+      const prev = c.breaks[c.breaks.length - 2];
+      const loose = f.topShare < SMALL_CLASS_SHARE && f.topSpan > TAIL_SPAN + ROUNDING_SLACK && !isTailFair(f.topSpan, f.topShare) && prev > 0 && last / prev > TAIL_MAX_RATIO;
+      return stretched(f.topSpan, f.topShare) || stretched(f.bottomSpan, f.bottomShare) || loose;
     });
     expect(bad.map((c) => `${c.id} ${c.level} ${c.year}: ${c.breaks.join('|')}`)).toEqual([]);
   });

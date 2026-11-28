@@ -1,5 +1,6 @@
-import { capTail, guardTail, reshapeTail } from './tail';
-import { calibrateBreaks, cleanBreaks, divergingBreaks, divergingToken } from './calibrate';
+import { adjustTail, guardRatio } from './tail-gate';
+import { calibrateBreaks, cleanBreaks, divergingToken } from './calibrate';
+import { divergingBreaks } from './diverging';
 
 export { cleanBreaks } from './calibrate';
 
@@ -25,10 +26,12 @@ export function computeBreaks(
   }
   const raw = computeRawBreaks(values, method, n);
   if (!options.nice) return raw;
-  // Ogon rozkładu: rozciągniętą skrajną klasę kwantylową zastępują naturalne przerwy (tail.ts).
+  // Ogon rozkładu: wydzielamy tylko skrajną klasę i tylko gdy klasy zostają wyważone (tail-gate.ts).
   const valid = values.filter((v): v is number => typeof v === 'number' && !Number.isNaN(v));
-  const nice = niceBreaks(method === 'quantile' ? capTail(valid, reshapeTail(valid, raw)) : raw, values);
-  return method === 'quantile' ? guardTail(nice) : nice;
+  if (method !== 'quantile') return niceBreaks(raw, values);
+  const adjusted = adjustTail(valid, raw);
+  // Straż po zaokrągleniu: ostatni próg nie może być oderwany od przedostatniego.
+  return guardRatio(niceBreaks(adjusted, values));
 }
 
 /** Progi legendy dla mapy i kart: kwantyle, 5 klas, skalibrowane (jeden automat dla całej strony). */
