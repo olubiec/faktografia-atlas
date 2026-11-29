@@ -122,16 +122,18 @@ Mapa powiatu z podświetloną gminą (lub cała Polska), na dole strefy: **„Sp
 Obok adresu 1–2 podpowiedzi „co dalej”: inny wskaźnik z atlasu, który pasuje do tematu (np. po gęstości: „zobacz też: odsetek osób po 65. roku życia”), 44 px `olowek`.
 
 ### 6.8 Wykresy, rankingi, tabelki, zależności
-Rolka z liczbą i samą mapą jest za uboga. Z czterech klocków poniżej **każda Mapa tygodnia ma co najmniej trzy**, a każda Gmina na życzenie co najmniej jeden. Wszystko SVG, kolory z tokenów (`data.sequential`, `tusz`, `olowek`), bez cieni i zaokrągleń.
+Rolka z liczbą i samą mapą jest za uboga. Z klocków poniżej **każda Mapa tygodnia ma co najmniej pięć** (zestaw: ANALIZY.md §3), a każda Gmina na życzenie co najmniej jeden. Wszystko SVG, kolory z tokenów (`data.sequential`, `tusz`, `olowek`), bez cieni i zaokrągleń.
 
 | Klocek | Wygląd | Kiedy |
 |---|---|---|
 | **Ranking** | 5 słupków poziomych (największe i najmniejsze), etykieta 44 px, wartość 60 px, słupek `data.sequential`, wyróżniony `korekta` | po rekordzie: „najgęściej / najrzadziej” w województwach lub powiatach |
 | **Tabelka** | 3–5 wierszy × 2–3 kolumny, linie `linia` 2 px, liczby `tabular-nums`, 52 px | porównanie z średnią, sąsiadami, województwem |
 | **Zależność** | wykres punktowy: każdy punkt to jednostka, oś X = wskaźnik tematu, oś Y = drugi wskaźnik z atlasu (np. gęstość × odsetek osób 65+), prosta trendu `olowek`, 2–3 punkty z etykietą | gdy chcemy pokazać „co z tego wynika”; opis jednym zdaniem, bez udawania przyczynowości („tam, gdzie… jest zwykle…”) |
+| **Zmiana w czasie** | linia 2002–rok bieżący: Polska + 2 skrajne województwa, oś z rokiem i jednostką | gdy wskaźnik ma szereg; pokazuje „było / jest” |
+| **Rozkład** | 5 słupków = liczba powiatów w klasach legendy | „większość w środku, skrajności to wyjątki” |
 | **Mapa 16 województw** | pełny kartogram województw, legenda 5 klas, średnia kraju zaznaczona na legendzie | zawsze w Mapie tygodnia, przed powiatami |
 
-- Drugi wskaźnik do zależności bierzemy **wyłącznie z atlasu** (`public/data`), ten sam rok. Jeśli odpowiedniego wskaźnika nie ma, zapisujemy to w `tasks/POMYSLY.md` zamiast dorabiać liczby.
+- Drugi wskaźnik do zależności bierzemy **wyłącznie z atlasu** (`public/data/values`, 20 wskaźników), ten sam rok i poziom. Pary i zasady wyboru: **ANALIZY.md**. Zależność wchodzi tylko przy wyraźnym wyniku (|ρ| ≥ 0,4); inaczej mówimy „zależności nie widać”. Brak odpowiedniego wskaźnika: zapis w `tasks/POMYSLY.md`, bez dorabiania liczb.
 - **Porównanie do świata/UE** tylko z oficjalnego źródła (Eurostat, ONZ, Bank Światowy) z nazwą i rokiem na ekranie. Źródło spoza GUS wymaga wpisu w `docs/ELEMENTY.md` (AGENTS.md). Bez tego robimy porównanie krajowe.
 - **Gdzie leżą jednostki z rekordem:** gdy lektor mówi „w 73 powiatach…”, mapa i ranking mówią, **gdzie** (np. „najwięcej w województwach X, Y, Z: po [N]”). Generator liczy rozkład z danych, nie z pamięci.
 - Na jednym kadrze mapa + jeden klocek z tabeli. Nie wszystko naraz.
@@ -186,10 +188,11 @@ Czasy i krzywa z tokenów `motion`, żeby rolka „ruszała się” jak strona:
 |---|---|---|
 | 0–3 | plansza tytułowa z logo | 6.1, hak z liczbą w lektorze |
 | 3–10 | **mapa 16 województw** + legenda ze średnią kraju | 6.2, 6.8; rysowanie konturu 1,2 s, wypełnianie ≤ 900 ms |
-| 10–17 | **ranking**: 3 najgęstsze i 3 najrzadsze województwa | 6.8; obok mapa w pełnych kolorach |
+| 10–17 | **ranking województw**: 3 najwyższe i 3 najniższe + średnia kraju | 6.8; obok mapa w pełnych kolorach |
 | 17–24 | **powiaty**: rekord i drugi skraj; „gdzie leżą takie powiaty” (grupa obrysem, bez rozjaśniania) | 6.2, 6.8 |
-| 24–31 | **karta rekordu** z średnią kraju w wierszu porównania | 6.3, kółko (6.4) |
-| 31–38 | **zależność**: wykres punktowy z drugim wskaźnikiem z atlasu + jedno zdanie wniosku | 6.8 |
+| 24–29 | **karta rekordu** ze średnią kraju w wierszu porównania | 6.3, kółko (6.4) |
+| 29–33 | **zmiana w czasie** (linia) i **rozkład** powiatów w klasach | 6.8 |
+| 33–38 | **zależność**: wykres punktowy z drugim wskaźnikiem z biblioteki + wniosek (ANALIZY.md §2) | 6.8 |
 | 38–45 | plansza końcowa: faktografia.eu + „zobacz też” | 6.7 |
 
 **A kontra B (25 s):** plansza tytułowa „A kontra B” → mapa z dwiema jednostkami (obie obrys `tusz` 4 px; czerwień dopiero na zwycięzcy) → karta A → karta B → jedno zdanie wniosku → plansza końcowa.
@@ -234,6 +237,7 @@ Każda rolka to jeden plik JSON. Generator nie zgaduje treści – wszystko jest
 - [ ] Brak „powiat” przed miastem; „powiat” najwyżej raz; nazwy brzmią jak w mowie.
 - [ ] „GUS” widać na stałym pasku źródła i słychać w ostatniej frazie.
 - [ ] Mapa nie jest rozjaśniona przy grupie jednostek (filtr 35% tylko przy najeździe na jedną).
+- [ ] Mapa tygodnia ma min. 5 klocków z ANALIZY.md §3, w tym mapę województw i zależność z drugim wskaźnikiem (albo informację, że zależności nie widać).
 - [ ] Każdy kadr ma co najmniej dwa elementy (mapa/wykres + liczba/ranking/tabelka); nie ma pustej kartki.
 - [ ] Gdy lektor mówi „w N jednostkach…”, widać **gdzie** (regiony) i jest mapa województw.
 - [ ] Koniec: „Sprawdź swoje miejsce lub swoją gminę na faktografia.eu”.

@@ -14,6 +14,7 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 - **Zaokrąglamy.** „345,5 osoby” brzmi źle. Mówimy „prawie trzysta pięćdziesiąt osób”, „ponad trzy tysiące”, „blisko osiemnaście”. Przecinki i „i pół” zostawiamy w danych, nie w głosie.
 - **Nazwy mówimy jak ludzie:** „Warszawa”, nie „powiat Warszawa”; miasto to miasto. „Powiat” tylko przy powiatach ziemskich i najwyżej raz, potem „tutaj”, „w Bieszczadach”.
 - **Słownik gęstości:** mówimy „najrzadziej zaludniony”, „najgęściej zaludniony”, „pusto”, „tłoczno”. Nie mówimy „najluźniej” (brzmi dziwnie przy gęstości).
+- **Analiza, nie tylko liczba:** Mapa tygodnia zestawia temat z drugim wskaźnikiem z biblioteki (ANALIZY.md). Wniosek zawsze ostrożny: „tam, gdzie…, zwykle…”, bez „dlatego”.
 - **Gdzie, nie tylko ile:** gdy mówimy „w 73 powiatach…”, dodajemy, gdzie one głównie leżą (województwa z danych).
 
 **Nigdy**
