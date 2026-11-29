@@ -9,7 +9,7 @@ Kod generatora mieszka w osobnym, prywatnym repo (AGENTS.md: „Nigdy – kodu g
 - **Jedna myśl na rolkę, jedna liczba na ekran, jedno zakreślenie na ekran.**
 - Ruch tylko wtedy, gdy coś wyjaśnia (najazd na gminę, przelanie koloru). Żadnego ruchu „dla energii”.
 - Widz bez dźwięku ma zrozumieć wszystko z ekranu. Widz bez obrazu – wszystko z lektora.
-- Rytm: nowy obraz co **3–6 s**, liczba stoi na ekranie **min. 2 s**, cała rolka **20–30 s** (Mapa tygodnia 35–45 s).
+- Rytm: nowy obraz co **3–6 s**, liczba stoi na ekranie **min. 2 s**, długość rolki wynika z treści i może być bardzo różna; podane czasy służą tylko orientacji i nigdy nie ograniczają treści (nie tniemy analizy, żeby zmieścić się w czasie).
 - **Kadr nie jest pusty.** W każdym kadrze poza planszą tytułową i końcową są co najmniej **dwa elementy**: mapa lub wykres **oraz** liczba, ranking, tabelka albo porównanie (sekcja 6.8). Jedna liczba na ekran zostaje, ale obok niej jest kontekst, a nie biała kartka.
 - **Każda liczba ma punkt odniesienia:** średnia kraju, województwa albo sąsiad (sekcja 6.3).
 
@@ -20,7 +20,7 @@ Kod generatora mieszka w osobnym, prywatnym repo (AGENTS.md: „Nigdy – kodu g
 |---|---|
 | Wymiar | 1080 × 1920 (9:16), ten sam plik na TikTok, IG i X |
 | Klatki | 30 fps |
-| Długość | 20–30 s; Mapa tygodnia 35–45 s (więcej treści: mapa, ranking, wykres) |
+| Długość | wg treści, bez sztywnego limitu (orientacyjnie 20–30 s; Mapa tygodnia dłużej: mapa, rankingi, wykres) |
 | Wideo | H.264, MP4, ok. 10–15 Mb/s, bez znaku wodnego |
 | Dźwięk | AAC 48 kHz stereo; całość ok. **−14 LUFS**, szczyty ≤ −1 dBTP |
 | Okładka | osobny PNG 1080 × 1920 (sekcja 7) |
@@ -186,7 +186,7 @@ Czasy i krzywa z tokenów `motion`, żeby rolka „ruszała się” jak strona:
 | 420–600 | 14–20 | karta liczby 2 (porównanie: województwo / Polska) lub ranking powiatu w województwie | 6.3 / 6.8, bez zakreślenia albo podkreślenie |
 | 600–750 | 20–25 | plansza końcowa | 6.7 (faktografia.eu) |
 
-**Mapa tygodnia (35–45 s):**
+**Mapa tygodnia (długość wg treści; czasy orientacyjne):**
 | s | Kadr | Elementy |
 |---|---|---|
 | 0–3 | plansza tytułowa z logo | 6.1, hak z liczbą w lektorze |
