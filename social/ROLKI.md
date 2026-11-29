@@ -82,7 +82,7 @@ Krój **Atkinson Hyperlegible Next** (z `@fontsource`), liczby w kolumnach **Atk
 ## 6. Elementy (klocki, z których składa się każda rolka)
 
 ### 6.1 Plansza tytułowa (0–2 s)
-Tło `kalka`, na środku strefy: tytuł 96 px („Gmina [nazwa]”), pod nim 44 px `olowek` („woj. [X]”). Pod spodem cienka czerwona kreska jak podkreślenie w logo (szer. 240 px, grubość 6 px). **Logo 128 px wysokości** nad tytułem (sekcja 6.6). **Bez sygnału dźwiękowego**: start to lektor od razu albo podkład wchodzący miękko (narastanie 0,5 s). **To jest też pierwsza klatka**, więc musi być czytelna bez ruchu.
+Tło `kalka`, na środku strefy: tytuł 96 px („Gmina [nazwa]”; **bez etykiety serii typu „Mapa tygodnia”**, brzmi sztucznie: tytuł to sam temat), pod nim 44 px `olowek` („woj. [X]”). Pod spodem cienka czerwona kreska jak podkreślenie w logo (szer. 240 px, grubość 6 px). **Logo 128 px wysokości** nad tytułem (sekcja 6.6). **Bez sygnału dźwiękowego**: start to lektor od razu albo podkład wchodzący miękko (narastanie 0,5 s). **To jest też pierwsza klatka**, więc musi być czytelna bez ruchu.
 
 ### 6.2 Mapa
 - Granice z TopoJSON z repo (`public/geo`), rysowane jako **SVG** (prościej i ostrzej niż WebGL w renderze wideo).
@@ -90,7 +90,7 @@ Tło `kalka`, na środku strefy: tytuł 96 px („Gmina [nazwa]”), pod nim 44 
 - Wybrana gmina: obrys **6 px `korekta`** + ręczny owal (rough.js) – tak jak na stronie.
 - Reszta kraju przy najeździe na **jedną** jednostkę: krycie 35% (jak „wyblakła” reszta na stronie). **To wyjątek tylko dla najazdu.**
 - **Grupa jednostek** („73 powiaty poniżej 50 osób na km²”) **nie dostaje filtra rozjaśniającego**. Mapa zostaje w pełnych kolorach, a grupę zaznaczamy obrysem `tusz` 3 px i licznikiem przy mapie. Rozjaśnianie reszty sugeruje „przybliżone miejsce”, a tu żadne miejsce nie jest wybrane.
-- **Nazwy jednostek mówimy i piszemy po ludzku:** miasta na prawach powiatu to „Warszawa”, „Kraków” (nie „powiat Warszawa”); słowo „powiat” tylko przy powiatach ziemskich i najwyżej raz na rolkę („powiat bieszczadzki”), potem „tutaj”, „w Bieszczadach”, „tam”.
+- **Nazwy jednostek mówimy i piszemy po ludzku:** miasta to „Warszawa”, „Kraków” (nie „powiat Warszawa”). Zwykły powiat to po prostu **„powiat”**: powiat „ziemski” to najczęstszy typ (314 z 380), więc **nie używamy słowa „ziemski”** ani „na prawach powiatu” na ekranie i w głosie (widz tego nie zna). Gdy trzeba je odróżnić: „powiaty” i „miasta” (ewentualnie „powiaty bez miast”). Słowo „powiat” przy nazwie tylko gdy to konieczne („powiat bieszczadzki”), potem „tutaj”, „w Bieszczadach”, „tam”.
 - **Mapa tygodnia pokazuje też województwa:** pełna mapa 16 województw w kartogramie, zanim padnie rekord powiatu (sekcja 10).
 - Legenda: 5 prostokątów 48 × 24 px + wartości 32 px, w lewym dolnym rogu strefy treści. Zawsze z rokiem.
 
@@ -108,7 +108,7 @@ Karta nie zasłania całej mapy: mapa zostaje widoczna obok lub nad kartą (sekc
 - 52 px, waga 700, `tusz` na pasku `arkusz` (padding 16 × 24 px, ramka 2 px `linia`). Bez obrysów liter i cieni.
 - Pozycja: dolny skraj strefy treści (dół paska na y = 1480), wyrównane do lewej.
 - Gdy na ekranie jest karta liczby, napisy chowamy (liczba sama mówi), wracają po cięciu. Wyjątek: gdy lektor mówi coś, czego nie ma na karcie (np. gdzie leżą takie powiaty).
-- Nazwa źródła nie znika z napisów: ostatnia fraza lektora zawsze zawiera „GUS” (sekcja 6.9).
+- Źródło słychać w ostatnim zdaniu lektora (sekcja 6.9), ale ostatni napis na ekranie go nie powtarza: „GUS” jest na ekranie tylko na pasku.
 - Czas fraz z sygnatur czasowych ElevenLabs (odpowiedź „with timestamps”), żeby nie ustawiać ręcznie.
 
 ### 6.6 Logo i podpis
@@ -135,15 +135,29 @@ Rolka z liczbą i samą mapą jest za uboga. Z klocków poniżej **każda Mapa t
 
 - Drugi wskaźnik do zależności bierzemy **wyłącznie z atlasu i biblioteki GUS** (`public/data/values` to tylko start, pełny spis ok. 64 tys. zmiennych jest w `library/` na gałęzi `data/library` i rośnie; sprawdzamy aktualny spis), ten sam rok i poziom. Pary i zasady wyboru: **ANALIZY.md**. Zależność wchodzi tylko przy wyraźnym wyniku (|ρ| ≥ 0,4); inaczej mówimy „zależności nie widać”. Brak odpowiedniego wskaźnika: zapis w `tasks/POMYSLY.md`, bez dorabiania liczb.
 - **Porównanie do świata/UE** tylko z oficjalnego źródła (Eurostat, ONZ, Bank Światowy) z nazwą i rokiem na ekranie. Źródło spoza GUS wymaga wpisu w `docs/ELEMENTY.md` (AGENTS.md). Bez tego robimy porównanie krajowe.
-- **Dwie ligi:** ranking powiatów robimy osobno dla powiatów ziemskich i miast na prawach powiatu; miasto-rekord jako jedna linia kontekstu. Zestawienie „najgęstszy vs najrzadszy powiat ziemski” + zdanie wyjaśnienia (ANALIZY.md §3).
+- **Dwie ligi (robocze nazwy w plikach, na ekranie „powiaty” i „miasta”):** ranking powiatów robimy osobno dla powiatów i dla miast; miasto-rekord jako jedna linia kontekstu. Zestawienie „najgęstszy vs najrzadszy powiat” + zdanie wyjaśnienia (ANALIZY.md §3).
 - **Gdzie leżą jednostki z rekordem:** gdy lektor mówi „w 73 powiatach…”, mapa i ranking mówią, **gdzie** (np. „najwięcej w województwach X, Y, Z: po [N]”). Generator liczy rozkład z danych, nie z pamięci.
 - **Ciekawostka z boku** (opcjonalnie, jedno zdanie, najwyżej raz): fakt o miejscu, o którym mowa, tylko gdy ma sens i źródło (ANALIZY.md §1).
 - **Wszystkie poziomy:** te zasady stosujemy tak samo przy rolkach o kraju, województwie, powiecie, gminie i miejscowości (tabela w ANALIZY.md). Gmina z serii „Gmina na życzenie” dostaje też drugi wskaźnik i porównanie z podobnymi gminami.
 - Na jednym kadrze mapa + jeden klocek z tabeli. Nie wszystko naraz.
 
+### 6.10 Układ i zgranie z lektorem (po uwagach do pierwszych rolek)
+**Układ ma być równy, nie „krzywy”:**
+- Jedna siatka: wszystko wyrównane do lewej krawędzi strefy (x = 60) albo wyśrodkowane, nigdy mieszanie obu w jednym kadrze. Szerokość treści 900 px; mapa, legenda, ranking i napis mają wspólne krawędzie.
+- Treść wypełnia strefę y 220–1500 równomiernie: bez dużej pustej dziury w środku i bez treści „zawieszonej” na górze z samym napisem na dole. Gdy elementów jest mało, powiększamy je (mapa, wykres), a nie zostawiamy pustego miejsca.
+- Mała mapa z dopiskiem obok i ranking pod spodem to układ do sprawdzenia na zrzucie: elementy nie mogą się mijać o kilka pikseli ani wystawać poza kolumnę.
+- Każdy kadr oglądamy na zrzucie w rozmiarze telefonu przed renderem całości.
+
+**Obraz zgrany z głosem:**
+- Element pojawia się **dokładnie wtedy, gdy lektor o nim mówi** (do 0,3 s po słowie, nigdy przed). Wiersze rankingu, kolejne liczby i zakreślenie wchodzą w kolejności mówienia.
+- Jedno zdanie lektora = jedna scena i jedna myśl; scena zmienia się dopiero po zakończeniu zdania, a po pojawieniu się ostatniego elementu stoi spokojnie **min. 2 s**.
+- Nowe elementy: najwyżej dwa na zdanie. Gdy zdanie wymienia kilka rzeczy, odsłaniamy je po jednej, razem z głosem.
+- Przy gęstym kadrze (tabela, ranking z 10 wierszami, wykres) lektor mówi wolniej albo robimy dwa zdania i dwie sceny. Widz ma nadążyć bez przewijania filmu.
+- Napis na ekranie mówi to samo, co lektor w tej chwili; nie wyprzedza go i nie powtarza treści z karty.
+
 ### 6.9 Źródło widoczne zawsze
-- **Stały pasek źródła** na dole strefy treści (y 1440–1500, 32 px `olowek`): „Źródło: GUS, BDL, [rok]”. Widoczny na wszystkich kadrach poza planszą tytułową (tam źródło w podtytule) i okładką.
-- Plansza końcowa: „Dane: GUS, BDL” w tekście na ekranie i w lektorze.
+- **Stały pasek źródła** na dole strefy treści (y 1440–1500, 32 px `olowek`): „Źródło: GUS, BDL, [rok]”. Widoczny na wszystkich kadrach, także tytułowym i końcowym, poza okładką. **To jedyne miejsce, w którym „GUS” jest na ekranie:** nie dublujemy go w napisie lektora, w podtytule ani w tekście planszy końcowej.
+- Plansza końcowa: tylko zaproszenie na faktografia.eu i pasek źródła; **bez drugiego „Dane: GUS” na środku**. W głosie „Dane: GUS.” zostaje.
 - Ostatnia fraza lektora: „Dane: GUS.” (ZASADY.md §2).
 - W opisie posta: „Źródło: GUS, BDL, [rok]” z linkiem do wskaźnika w atlasie.
 
@@ -251,3 +265,4 @@ Każda rolka to jeden plik JSON. Generator nie zgaduje treści – wszystko jest
 - [ ] Napisy po frazach, zgodne z lektorem, nazwa gminy odmieniona poprawnie.
 - [ ] Podkład wyraźnie ciszej niż lektor; brak innych efektów dźwiękowych.
 - [ ] Obejrzane raz na telefonie, na wyciszonym dźwięku: wszystko zrozumiałe.
+- [ ] Układ równy (jedna siatka, bez pustej dziury, bez „krzywych” elementów) · [ ] elementy wchodzą razem z głosem, scena stoi min. 2 s po ostatnim elemencie · [ ] brak etykiety serii na tytule · [ ] „GUS” na ekranie tylko na pasku · [ ] bez słów „ziemski”, „najluźniej”.

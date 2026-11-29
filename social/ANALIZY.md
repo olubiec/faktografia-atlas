@@ -72,3 +72,6 @@ Dodatkowo, gdy pasuje: **porównanie z UE/światem** (tylko oficjalne źródło 
 - Etykieta tylko przy 2–3 punktach (rekord, nasz bohater, średnia).
 - Dane zawsze „GUS, BDL, rok” (stały pasek). Obliczenia własne (ρ, średnia ważona) opisujemy w opisie posta: „Obliczenia: Faktografia na danych GUS”.
 - Tematy trudne (zgony, bezrobocie) tylko ze spokojnym komentarzem, bez muzyki, bez ocen miejsc.
+
+## Nazwy na ekranie i w głosie
+„Powiat ziemski” i „miasto na prawach powiatu” to nazwy robocze w tych plikach. Na ekranie i w głosie mówimy po prostu **„powiaty”** (zwykły powiat to najczęstszy typ) i **„miasta”**; słowa „ziemski” nie używamy (ZASADY.md §1).
