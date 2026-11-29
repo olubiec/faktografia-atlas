@@ -1,7 +1,7 @@
 # Pakiet publikacji – wzór
 
 Każda sesja generowania oddaje **pełny pakiet dla każdej rolki**: plik `pakiet.md` obok `rolka.mp4` (ROLKI.md §11). Bez pakietu rolka nie idzie do publikacji.
-Wypełnij wszystkie pola. Liczby tylko z `public/data`, w tekstach zapisane cyframi (lektor ma je słownie). Nigdzie „GUS”, nigdzie nazw serii (ZASADY.md §1, §3; TEMATY.md).
+Wypełnij wszystkie pola. Liczby tylko z `public/data`, w tekstach zapisane cyframi (lektor ma je słownie). Źródło tylko w narożniku kadru (ROLKI.md 6.11), nigdzie nazw serii (ZASADY.md §1, §3; TEMATY.md).
 
 Skopiuj od linii poniżej:
 
@@ -23,7 +23,7 @@ Skopiuj od linii poniżej:
 - Opis (1–2 zdania, fakt na początku, wezwanie na końcu):
   > [tekst]
 - Hashtagi (3–5): #Faktografia #PolskaWLiczbach [#tematyczny] [#miasto lub województwo]
-- Dźwięk z CML, nastrój: [ciekawski | skupiony | zabawowy | bez muzyki] – [2–3 słowa opisu, np. „lekkie pizzicato, ciekawsko”], głośność 10–15%
+- Dźwięk z biblioteki TikToka, nastrój: [ciekawski | skupiony | zabawowy | bez muzyki] – [2–3 słowa opisu, np. „lekkie pizzicato, ciekawsko”], głośność 10–15%
 - Przypięty komentarz (tylko przy wezwaniu (a)): „Którą gminę sprawdzić następną? Napisz niżej.”
 
 ## 2. Instagram – rolka
@@ -54,7 +54,7 @@ Skopiuj od linii poniżej:
 
 ## 6. Kontrola
 - [ ] Wszystkie liczby sprawdzone w public/data, rok przy każdej
-- [ ] Brak „GUS” i nazw serii w tekstach publicznych
+- [ ] Źródło tylko w narożniku kadru; brak nazw serii w tekstach publicznych
 - [ ] Jedno wezwanie, to samo w lektorze i opisach
 - [ ] Hashtagi: TikTok i IG 3–5, story 0, X 0–1
 - [ ] Terminy zgodne z TYDZIEN.md (albo z podmianą opisaną w pliku tygodnia)

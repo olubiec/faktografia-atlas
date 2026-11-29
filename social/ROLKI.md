@@ -55,7 +55,7 @@ Tylko tokeny z `config/tokens.json`, **motyw jasny** dla wszystkich rolek (jasna
 | Tło kadru | `kalka` |
 | Karty, plansze, podkład napisów | `arkusz` + ramka `linia` |
 | Tekst, kontur Polski, liczby | `tusz` |
-| Linia źródła, jednostki, drugi plan | `olowek` |
+| Źródło w narożniku, jednostki, drugi plan | `olowek` |
 | Zakreślenie, wybrane miejsce | `korekta` (drobny tekst: `korektaTekst`) |
 | Kartogram | `data.sequential` (5 klas) albo `data.diverging` (ochra ↔ granat) |
 | Brak danych | `arkusz` z kropkami `linia` |
@@ -74,7 +74,7 @@ Krój **Atkinson Hyperlegible Next** (z `@fontsource`), kolumny liczb w rankingu
 | Tekst karty, jednostka, wiersz rankingu | 60 | 500 | 1,3 | „mieszkańców na km²” |
 | Napisy lektora | **52** | 700 | 1,25 | 6.8 |
 | Etykieta na mapie | 44 | 500 | 1,2 | nazwa miejsca przy obrysie |
-| Linia źródła | 32 | 400 | 1,4 | `olowek` |
+| Źródło w narożniku | 32 | 400 | 1,4 | `olowek` |
 
 - Najwyżej **3 rozmiary tekstu w jednym kadrze**.
 - Liczby po polsku z `src/core/format`: spacja tysięcy, przecinek dziesiętny.
@@ -87,7 +87,7 @@ Generator składa rolkę z tych klocków w dowolnej kolejności i liczbie. Ten s
 
 **6.2 Mapa.** Granice z TopoJSON z repo (`public/geo`), rysowane jako **SVG**. Szczelina między jednostkami 3 px `arkusz`, kontur Polski 4 px `tusz`, bez podkładu ulic. Wybrane miejsce: obrys **6 px `korekta`** + ręczny owal (rough.js). Reszta kraju przy najeździe: krycie 35%. Legenda: 5 prostokątów 48 × 24 px + wartości 32 px, lewy dolny róg strefy, zawsze z rokiem.
 
-**6.3 Karta liczby.** Arkusz na mapie: tło `arkusz` (krycie 96%, bez rozmycia), ramka 2 px `linia`, promień 0, bez cienia, szer. 900 px, padding 48 px. Od góry: nagłówek 76 px (maks. 2 linie) → **liczba 188 px** → jednostka 60 px `olowek` → linia źródła 32 px: **„Dane za [rok]. Więcej na faktografia.eu”** (ZASADY.md §3). Jedna karta = jedna liczba.
+**6.3 Karta liczby.** Arkusz na mapie: tło `arkusz` (krycie 96%, bez rozmycia), ramka 2 px `linia`, promień 0, bez cienia, szer. 900 px, padding 48 px. Od góry: nagłówek 76 px (maks. 2 linie) → **liczba 188 px** → jednostka 60 px `olowek` → rok przy liczbie (np. „[rok]”). Źródło jest w narożniku kadru (6.11), nie na karcie. Jedna karta = jedna liczba.
 
 **6.4 Para (porównanie).** Dwa miejsca na jednej mapie, oba obrys `tusz` 4 px; czerwień dopiero na tym, o którym jest puenta. Potem karta A → cięcie → karta B (nie dwie liczby obok siebie).
 
@@ -105,6 +105,8 @@ Generator składa rolkę z tych klocków w dowolnej kolejności i liczbie. Ten s
 - Tempo: **jeden znak co `motion.fast` (150 ms)** – 14 znaków ≈ 2,1 s. Wpisane litery stoją od razu w pełnym kryciu (bez wjazdu).
 - Kursor: pionowa kreska `tusz`, stoi (nie miga); po ostatnim znaku znika w `motion.fast`.
 - Dźwięk: **jeden stuk klawisza na znak**, dokładnie w klatce pojawienia się litery; próbki stuku 3–4 warianty na zmianę, żeby nie brzmiało jak automat. Lektor kończy przed pierwszą literą. Podkład wycisza się na czas pisania.
+
+**6.11 Źródło w narożniku.** Napis „Dane GUS [rok]” (32 px, 400, `olowek`), lewy górny róg strefy (x 60, y 240). Pojawia się razem z pierwszą liczbą w `motion.base` (300 ms), stoi do końca danych, znika przed planszą końcową. Przy innych źródłach zmienia się tylko nazwa. Na planszy końcowej go nie ma. Bez kropek między elementami.
 
 ## 7. Okładka
 - PNG 1080 × 1920; ważna treść **w środkowym pasie 1080 × 1440** (siatka profilu przycina do 3:4).
@@ -182,7 +184,7 @@ Każda rolka to jeden plik JSON z listą scen. Generator nie zgaduje treści, a 
 ## 12. Kontrola przed publikacją (każda rolka)
 - [ ] Pierwsza klatka czytelna bez ruchu; otwarcie inne niż w poprzednim filmie.
 - [ ] Żaden tekst nie wychodzi poza strefę 60–960 × 220–1500.
-- [ ] Każda liczba ma jednostkę, rok i poziom i stoi min. 2 s; nigdzie nie ma „GUS”.
+- [ ] Każda liczba ma jednostkę, rok i poziom i stoi min. 2 s; źródło („Dane GUS [rok]”) stoi w narożniku, gdy pokazujemy dane GUS.
 - [ ] W każdej chwili rusza się najwyżej jedna rzecz; najwyżej jedna czerwona rzecz i 3 rozmiary tekstu w kadrze.
 - [ ] Napisy po frazach, zgodne z lektorem, nazwy odmienione poprawnie.
 - [ ] Plansza końcowa: `faktografia.eu` wpisuje się w rytmie stuku, jeden stuk na znak.

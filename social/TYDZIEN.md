@@ -57,9 +57,9 @@ Po 2 tygodniach sprawdź w statystykach, kiedy obserwujący są najbardziej akty
 **Nie reagujemy:** na tragedie i katastrofy (nie doklejamy danych do żałoby), spory partyjne, plotki i niepotwierdzone liczby. Jeśli temat jest trudny, a dane ważne, publikujemy dopiero po 24 h, rzeczowo i bez muzyki.
 
 ## Kontrola przed publikacją (30 s)
-- [ ] Liczba pochodzi z `public/data`, rok jest na kadrze; nigdzie nie ma słowa „GUS”.
+- [ ] Liczba pochodzi z `public/data`, rok jest na kadrze; źródło jest w narożniku kadru.
 - [ ] Pierwsze zdanie ma fakt albo obraz; nie ma słów z listy „Nigdy” (ZASADY.md); żart dotyczy liczby, nie ludzi.
 - [ ] Jedno wezwanie, dobrane wg ZASADY.md §2; plansza końcowa z wpisywanym faktografia.eu.
-- [ ] Dźwięk z biblioteki dodany cicho (TikTok CML, IG), na X wersja z naszym podkładem.
+- [ ] Dźwięk z biblioteki dodany cicho (TikTok, IG), na X wersja z naszym podkładem.
 - [ ] X: obraz ma tekst alternatywny, link w pierwszej odpowiedzi, hashtagów 0–1. IG: link w bio albo naklejce.
 - [ ] Etykieta AI zgodnie z decyzją właściciela (ZASADY.md §5).

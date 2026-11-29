@@ -35,17 +35,20 @@ Gdy nie wiesz: (b). Wezwania (a) używaj tylko wtedy, gdy naprawdę odpowiemy (k
 
 ## 3. Liczby i źródło
 - Liczby **wyłącznie z danych projektu** (`public/data`). Żadnych liczb z pamięci, z mediów ani z innych stron – także na X.
-- **Nie piszemy „GUS”** w żadnym publicznym tekście: bio, opisy, wezwania, napisy, linia źródła. Marka to szersze dane o miejscach w Polsce (kolejne źródła, wskaźniki, dane historyczne, stare mapy).
-- Linia źródła na kadrze i grafice: **„Dane za [rok]. Więcej na faktografia.eu”** (bez kropek między elementami, STYL.md §12). W opisie wystarczy rok przy liczbie.
-- ⚠ **Do decyzji właściciela:** strona GUS o prawach autorskich zezwala na kopiowanie i własne opracowania „pod warunkiem, że będzie podane ich źródło” ([stat.gov.pl/copyright](https://stat.gov.pl/copyright)). Linia bez nazwy GUS może tego warunku nie spełniać. Dopóki właściciel nie zdecyduje, gdzie podajemy źródło (np. przy wskaźniku na faktografia.eu), stosujemy linię z tej sekcji.
+- **Źródło podajemy w narożniku kadru**, jako drobny napis „Dane GUS [rok]” (ROLKI.md 6.11), przy filmach z danymi GUS. Nie wchodzi do bio, lektora, wezwań ani opisów. Brak kropek między elementami (STYL.md §12).
+- Gdy w atlasie pojawią się inne dane (dane historyczne, stare mapy, kolejne źródła), napis w narożniku nosi nazwę tego źródła, a dla materiałów bez obowiązku wskazania źródła w ogóle go nie ma. Przed użyciem nowego źródła sprawdź jego warunki (ELEMENTY.md).
+- Marka to szersze dane o miejscach w Polsce, dlatego w tekstach publicznych piszemy „dane”, a nie nazwę jednego dostawcy.
+- Wezwanie do wejścia na stronę jest w planszy końcowej i w opisie, nie w linii źródła.
 
-**Bio (bez GUS, bez wzmianki o lektorze):**
+**Bio (bez nazwy źródła, bez wzmianki o lektorze):**
 - TikTok: „Dane o miejscach w Polsce: mapy, porównania, ciekawostki. Napisz swoją gminę.” + link faktografia.eu
 - Instagram: „Dane o miejscach w Polsce: od województwa po miejscowość. Mapy, porównania, ciekawostki.” + link faktografia.eu
 - X: „Dane o miejscach w Polsce. Mapy, porównania i dziwne liczby.” + faktografia.eu
 
 ## 4. Lektor (ElevenLabs)
-- **Jeden głos na zawsze**, polski, natywny, średnia wysokość, ciepły, żywy, w wieku 30–45 lat. Bez głosu „reklamowego” i bez szeptu ASMR.
+- **Jeden własny głos na zawsze**, zaprojektowany w ElevenLabs (Voice Design), a nie wzięty z biblioteki, żeby nie brzmiał jak głos innych kanałów. Polski, natywny, męski, ok. 35 lat, ciepły, lekko zachrypnięty, średnio niski, niegładki: nierówny rytm, drobne pauzy, oddechy, słychać półuśmiech. Spokojny, ale z energią, z suchym humorem. Nie lektor z reklamy, nie dokumentalista, nic „aiowego”. ID głosu: **[do wpisania po wyborze]**.
+- Opis do ponownego wygenerowania: „Polish native, man in his mid thirties, warm slightly husky mid-low voice with grain, not polished; calm but energetic, curious, audibly half-smiling, dry humor; uneven pacing, small pauses, real breaths; not an announcer, not an ad voice, nothing robotic.”
+- Naturalność robią też teksty: krótkie zdania, pytania w środku, pauzy zapisane jako wielokropek lub nowa linia, zdania nierówne w długości. Nie czytamy nagłówków.
 - Ustawienia na start: Stability **45–55%** (niżej = żywiej), Similarity **75%**, Style **10–20%**, Speaker boost **wł.**, tempo **1.0–1.08**.
 - **Liczby w skrypcie zapisuj słownie**, bo cyframi lektor potrafi źle odmienić. Nazwy miejscowości odsłuchaj i w razie błędu zapisz fonetycznie.
 - Długość skryptu wg formatu (ok. 2,5 słowa na sekundę): krótka ciekawostka 40–75 słów, porównanie lub ranking 75–150, analiza 150–220.
@@ -69,11 +72,11 @@ W pliku rolki jest lektor i (w jednej z wersji) nasz podkład. Dźwięk z biblio
 
 | Platforma | Co dodajemy | Głośność | Uwagi |
 |---|---|---|---|
-| **TikTok** | dźwięk z **Commercial Music Library** (CML) | dodany dźwięk 10–15%, oryginał 100% | Konto firmowe widzi tylko CML; konto osobiste widzi więcej, ale materiał promujący markę i tak podlega zasadom komercyjnym, więc zawsze CML. Wgrywamy wersję **bez naszego podkładu**. |
-| **Instagram** | dźwięk z biblioteki w edytorze rolki (dla kont firmowych zwykle Sound Collection Mety) | jak wyżej | Konta firmowe mogą nie mieć dostępu do pełnej licencjonowanej biblioteki; bierzemy tylko to, co edytor proponuje. Wersja bez podkładu. |
+| **TikTok** | dźwięk z biblioteki TikToka (konto osobiste) | dodany dźwięk 10–15%, oryginał 100% | Konto jest **osobiste**, więc w edytorze jest pełna biblioteka, w tym dźwięki, które akurat są w obiegu. Wybieramy dźwięk pasujący do nastroju filmu. Jeśli dźwięk jest wyszarzony albo po publikacji wyciszony, podmieniamy go na inny. Wgrywamy wersję **bez naszego podkładu**. |
+| **Instagram** | dźwięk z biblioteki w edytorze rolki | jak wyżej | Bierzemy to, co edytor proponuje. Wersja bez podkładu. |
 | **X** | nic – brak biblioteki | – | Wgrywamy wersję **z naszym podkładem**. |
 
-**Zasięg – co wiadomo na pewno:** TikTok nie publikuje, ile waży dźwięk w algorytmie. Liczby o „+30% zasięgu” z modnym dźwiękiem pochodzą z blogów firm muzycznych i raportów twórców, nie z badań. Pewne jest tylko, że dźwięk z biblioteki ma własną stronę z listą filmów (dodatkowe wejście dla widzów) i że licencjonowana muzyka spoza CML grozi wyciszeniem. Wniosek: dodajemy zawsze, bo to tanie i bezpieczne, ale nie liczymy na cud – sprawdzamy w statystykach.
+**Zasięg – co wiadomo na pewno:** TikTok nie publikuje, ile waży dźwięk w algorytmie. Liczby o „+30% zasięgu” z modnym dźwiękiem pochodzą z blogów firm muzycznych i raportów twórców, nie z badań. Pewne jest tylko, że dźwięk z biblioteki ma własną stronę z listą filmów (dodatkowe wejście dla widzów) i że muzyka spoza biblioteki platformy (np. wgrana z własnego pliku) grozi wyciszeniem. Wniosek: dodajemy zawsze, bo to tanie i bezpieczne, ale nie liczymy na cud – sprawdzamy w statystykach.
 
 **Nastroje (dobierz do filmu, wpisz w PAKIET.md):**
 - **ciekawski** – lekki, akustyczny, pizzicato lub marimba; krótkie ciekawostki.
@@ -106,4 +109,4 @@ W pliku rolki jest lektor i (w jednej z wersji) nasz podkład. Dźwięk z biblio
 | **X – wątek** (nd) | 3–4 wpisy | po jednej liczbie na wpis | ostatni wpis: faktografia.eu |
 | **IG karuzela** | 4:5, 5–7 slajdów | – | **później**; na razie skupiamy się na rolkach |
 
-**Wygląd:** kolory, kroje i logo tylko z identyfikacji Faktografii (`public/brand/`, `docs/STYL.md`). Na każdej grafice logo i linia źródła z sekcji 3.
+**Wygląd:** kolory, kroje i logo tylko z identyfikacji Faktografii (`public/brand/`, `docs/STYL.md`). Na każdej grafice logo, a przy danych GUS napis źródła w narożniku (sekcja 3).
