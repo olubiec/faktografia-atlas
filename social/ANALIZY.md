@@ -2,17 +2,25 @@
 
 Rolka (szczególnie Mapa tygodnia) to nie jedna liczba na mapie, tylko **mała analiza**: rozkład w kraju, ranking, zestawienie z drugim wskaźnikiem i wniosek. Ten plik mówi, z czego to składać. Wygląd klocków: ROLKI.md 6.8.
 
-## 1. Wskaźniki z biblioteki (`public/data/values`)
-| Grupa | Wskaźnik (plik) | Uwagi |
-|---|---|---|
-| Ludność | `population`, `density`, `median-age`, `share-65plus` | mediana wieku tylko od 2023 |
-| Ruch ludności | `natural-increase`, `migration-balance` | przyrost naturalny, saldo migracji |
-| Praca i pieniądze | `unemployment-rate`, `unemployed-share-working-age`, `avg-wage`, `income-per-capita`, `spending-per-capita`, `regon-per-10k` | stopa bezrobocia od 2011 |
-| Mieszkania i komunikacja | `dwellings-per-1000`, `dwelling-area-per-person`, `cars-per-1000`, `sewerage-share` | |
-| Kultura i turystyka | `library-readers-per-1000`, `tourist-nights-per-1000`, `preschool-3-6` | |
-| Środowisko | `forest-cover` | |
+## 1. Wskaźniki: cała biblioteka, nie lista startowa
+Biblioteka GUS jest **duża i cały czas rośnie** (robot `fetch-library.yml` dokłada dane co 12 h): ok. 64 tys. zmiennych w 32 działach (ludność, rynek pracy, wynagrodzenia, mieszkania, nieruchomości, transport, szkolnictwo, ochrona zdrowia, kultura, sport, turystyka, handel, rolnictwo, środowisko, finanse samorządów, fundusze unijne, rachunki regionalne i inne). Spis jest na gałęzi `data/library` (`library/index.json`, `library/available.json`, `library/catalog.json`, wartości w `library/values/`; adres i schemat: `src/core/library`). **To jest źródło wskaźników do rolek**, a nie zamknięty zestaw.
 
-Przed użyciem generator sprawdza w pliku: czy jest **ten sam rok**, ten sam poziom (województwo, powiat, gmina) i czy brakuje danych. Brak = wskaźnik odpada, nie wstawiamy zera.
+- Pliki w `public/data/values` (obecnie 20 wskaźników: `population`, `density`, `median-age`, `share-65plus`, `natural-increase`, `migration-balance`, `unemployment-rate`, `unemployed-share-working-age`, `avg-wage`, `income-per-capita`, `spending-per-capita`, `regon-per-10k`, `dwellings-per-1000`, `dwelling-area-per-person`, `cars-per-1000`, `sewerage-share`, `library-readers-per-1000`, `tourist-nights-per-1000`, `preschool-3-6`, `forest-cover`) to tylko **gotowy start**, wygodny, bo jest od ręki. Nie ograniczamy się do nich. Zawsze **najpierw sprawdzamy aktualny spis biblioteki** (`available.json`, nowe wskaźniki mogły wpaść od ostatniej rolki) i dopiero potem wybieramy parę.
+- Lista wskaźników i pary w §2 to **inspiracje**, nie zamknięty katalog. Szukamy parami według tematu: gospodarka, ludzie, mieszkania, edukacja, zdrowie, środowisko, mobilność, kultura. Im bardziej nieoczywiste, ale uzasadnione zestawienie, tym lepiej (np. gęstość × dostęp do przedszkoli, wynagrodzenia × ceny mieszkań, turystyka × liczba firm, lesistość × migracje).
+- Przed użyciem generator sprawdza: czy jest **ten sam rok**, ten sam poziom (województwo, powiat, gmina) i czy brakuje danych. Brak = wskaźnik odpada, nie wstawiamy zera. Wskaźnik, którego nie ma jeszcze w `public/data`, dociągamy z biblioteki zwykłą drogą (robot, nie przeglądarka), nie z pamięci.
+- **Ciekawostka z boku** (opcjonalnie, 1 zdanie, najwyżej raz w rolce): wolno dorzucić fakt „obok tematu” o miejscu, o którym mówimy (np. coś z historii, przyrody lub geografii powiatu). Tylko gdy ma sens dla tematu, jest prawdziwy i ma źródło (GUS, biblioteka, `public/data/facts`, oficjalna strona jednostki). Bez źródła nie wchodzi. Nie wypiera analizy: to przyprawa, nie danie.
+
+## Zasięg: każdy poziom
+Wszystkie zasady z tego pliku, ROLKI.md i ZASADY.md (analiza z wieloma klockami, drugi wskaźnik, średnia kraju, dwie ligi, źródło, dobór podobnych jednostek, ciekawostka) dotyczą **każdego poziomu: kraju, województw, powiatów, gmin i miejscowości**, a nie tylko Mapy tygodnia na powiatach. Odpowiedniki:
+| Poziom | Jednostki porównania | Klocki analizy |
+|---|---|---|
+| Kraj | Polska na tle lat (i UE, jeśli jest źródło) | zmiana w czasie, rozkład w województwach |
+| Województwo | 16 województw, średnia kraju | mapa 16 województw, ranking, wykres zależności województw |
+| Powiat | powiaty ziemskie osobno, miasta na prawach powiatu osobno; średnia kraju i województwa | mapa, ranking dwóch lig, typowy gęsty vs rzadki, zależność |
+| Gmina | gminy wiejskie, miejsko-wiejskie i miejskie osobno; sąsiedzi, powiat, województwo, średnia kraju | karty z porównaniem, ranking w powiecie i województwie, drugi wskaźnik |
+| Miejscowość | miasta podobnej wielkości | ranking w gminie, porównanie z miastami podobnej wielkości |
+
+Typ jednostki zawsze dobieramy tak, żeby porównywać podobne z podobnym (§3 dotyczy wszystkich poziomów, nie tylko powiatów).
 
 ## 2. Zestawienia (pomysły do sprawdzenia na danych)
 To **hipotezy**, nie fakty. Generator liczy współczynnik korelacji (Spearman) i rysuje wykres. Zestawienie wchodzi do rolki tylko, gdy wynik jest wyraźny (|ρ| ≥ 0,4). Gdy go nie ma, mówimy to wprost („tu zależności nie widać”) albo bierzemy inną parę.

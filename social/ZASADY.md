@@ -16,6 +16,8 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 - **Słownik gęstości:** mówimy „najrzadziej zaludniony”, „najgęściej zaludniony”, „pusto”, „tłoczno”. Nie mówimy „najluźniej” (brzmi dziwnie przy gęstości).
 - **Porównujemy podobne z podobnym:** Warszawa i inne miasta na prawach powiatu to kontekst, nie „typowy powiat”. Rekordy i rankingi pokazujemy osobno dla powiatów ziemskich i dla miast, a zestawiamy typowe gęste z typowymi rzadkimi i **zawsze wyjaśniamy, skąd różnica** (ANALIZY.md §3).
 - **Analiza, nie tylko liczba:** Mapa tygodnia zestawia temat z drugim wskaźnikiem z biblioteki (ANALIZY.md). Wniosek zawsze ostrożny: „tam, gdzie…, zwykle…”, bez „dlatego”.
+- **Cała biblioteka, nie tylko 20 wskaźników:** wskaźniki bierzemy z pełnej, rosnącej biblioteki GUS (ANALIZY.md §1) i za każdym razem sprawdzamy jej aktualny spis. Opcjonalnie jedna ciekawostka „obok” o miejscu, gdy ma sens i źródło.
+- **Wszystkie poziomy:** te same zasady (analiza, średnia kraju, podobne z podobnym, źródło) obowiązują dla kraju, województw, powiatów, gmin i miejscowości.
 - **Gdzie, nie tylko ile:** gdy mówimy „w 73 powiatach…”, dodajemy, gdzie one głównie leżą (województwa z danych).
 
 **Nigdy**

@@ -19,6 +19,7 @@ Wszystkie wytyczne dla sociali są w tym folderze (`social/`):
 - Bez sygnałów dźwiękowych na starcie i końcu (brzmiały jak dworzec). Logo duże (128 px).
 - Liczby zaokrąglone, każda ze średnią kraju. Nazwy jak w mowie („Warszawa”, nie „powiat Warszawa”).
 - Rolka to **mała analiza**: mapa województw, rankingi, wykres zależności z drugim wskaźnikiem z biblioteki (ANALIZY.md), zmiana w czasie, rozkład.
+- Wskaźniki z **pełnej biblioteki GUS** (ok. 64 tys. zmiennych, rośnie), nie tylko z 20 plików startowych; ciekawostka „obok” tylko z sensem i źródłem. Zasady na **każdym poziomie** (kraj, województwo, powiat, gmina, miejscowość).
 - Podobne z podobnym: powiaty ziemskie osobno, miasta (Warszawa) jako kontekst; zestawiamy typowe gęste i rzadkie i wyjaśniamy różnicę.
 - Źródło „GUS” widać cały czas i słychać na końcu. Kadr nigdy nie jest pusty: mapa + ranking, tabelka albo wykres zależności.
 - Grupa jednostek na mapie bez rozjaśniania reszty; mówimy też, **gdzie** leżą.
