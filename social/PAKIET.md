@@ -15,7 +15,7 @@ Skopiuj od linii poniżej:
 - Seria (SERIE.md, wewnętrznie): [portret miejsca | zestawienie | dwa światy | anomalia | zmiana w czasie | na czasie | nowe dane]
 - Wezwanie: [(a) komentarz | (b) faktografia.eu]
 - Dane: [wskaźnik] · [poziom] · [rok] · [plik w public/data] · TERYT: [TERYT]
-- Pliki: rolka.mp4 (X) · rolka-bez-podkladu.mp4 (TikTok, IG) · okladka.png · napisy.srt
+- Pliki: rolka.mp4 (TikTok i IG, ten sam plik) · okladka.png · napisy.srt
 - Etykieta AI: [wg decyzji właściciela, ZASADY.md §5]
 
 ## 1. TikTok
@@ -39,15 +39,12 @@ Skopiuj od linii poniżej:
   > [tekst]
 - Naklejka: [link faktografia.eu | ankieta: pytanie + 2 odpowiedzi | quiz | pole pytań]
 
-## 4. X – wpis z rolką
-- Kiedy: [dzień po TikToku, data], ok. 12:30 (odpowiedź na komentarz z TikToka → zamiast wideo luźny wpis)
-- Tekst (maks. 220 znaków, fakt na początku, 0–1 hashtag):
-  > [tekst]
-- Pierwsza odpowiedź: „Więcej na faktografia.eu”
-- Dźwięk: nasz podkład w pliku, nastrój: [nastrój]
+## 4. Instagram – karuzela (tylko jeśli jest)
+- Kiedy: [dzień, godzina] · slajdy: [liczba] · temat: [co pokazuje]
+- Opis: [tekst] · tekst alternatywny każdego slajdu: [opis z liczbą i rokiem]
 
 ## 5. X – wpisy samodzielne (1 lub więcej)
-- Typ: [luźny wpis | wpis z mapą | dziwna liczba] · kiedy: [dzień, godzina wg TYDZIEN.md]
+- Typ: [luźny wpis | wpis z grafiką (tylko niektóre) | dziwna liczba] · kiedy: [dzień, godzina wg TYDZIEN.md]
   > [tekst, 0–1 hashtag]
   - Tekst alternatywny mapy (jeśli jest): [opis tego, co widać, z liczbą i rokiem]
 - [kolejny wpis w tym samym układzie]

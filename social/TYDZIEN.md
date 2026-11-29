@@ -4,8 +4,8 @@
 | Platforma | Minimum | Cel | Dlaczego |
 |---|---|---|---|
 | **TikTok** | 5 rolek/tydz. | **7 (codziennie)** | Według Buffera (11 mln postów) największy skok zasięgu daje przejście z 1 do 2–5 filmów tygodniowo; każdy kolejny film to następna szansa na „Dla Ciebie”. |
-| **Instagram** | każda rolka z TikToka + story codziennie | **7 rolek, 2–4 story dziennie** | Według Buffera (2 mln postów) obserwujących przybywa szybciej, im częściej publikujesz. Karuzele dojdą później. |
-| **X** | 1 wpis dziennie | **2–3 wpisy dziennie + 10 min odpowiedzi** | Zalecenia wahają się od 1 do 5 wpisów dziennie, liczy się regularność. Natywne wideo X promuje w zakładce pionowych filmów (od 02.2026). |
+| **Instagram** | każda rolka z TikToka + story codziennie | **7 rolek, 2–4 story dziennie** | Według Buffera (2 mln postów) obserwujących przybywa szybciej, im częściej publikujesz. Do tego od czasu do czasu karuzela (ZASADY.md §8). |
+| **X** | 1 wpis dziennie | **2–3 wpisy dziennie + 10 min odpowiedzi** | Zalecenia wahają się od 1 do 5 wpisów dziennie, liczy się regularność. Rolek na X nie wrzucamy: to tekst, a grafika tylko przy niektórych wpisach. |
 
 **Start:** w tygodniach 1–2 na TikToku wystarczy 5 rolek. Od 3. tygodnia publikujemy codziennie.
 
@@ -18,16 +18,18 @@ Rolka dnia: temat i seria wg SERIE.md, układ tygodnia w pliku danego tygodnia. 
 
 | Dzień | TikTok | Instagram | X |
 |---|---|---|---|
-| **Pon** | 19:30 rolka dnia | 12:00 story-ankieta · 18:00 rolka · 20:00 story z rolką | 8:00 wpis z mapą tematu tygodnia · 12:30 rolka z wczoraj · 17:00 dziwna liczba |
-| **Wt** | 19:30 rolka dnia | 18:00 rolka · 20:00 story z rolką | 8:00 luźny wpis · 12:30 rolka z wczoraj |
-| **Śr** | 19:30 rolka dnia | 18:00 rolka · 20:00 story: „którą gminę następną?” (pole pytań) | 8:00 luźny wpis · 12:30 rolka z wczoraj · 17:00 dziwna liczba |
-| **Czw** | 19:30 rolka dnia | 18:00 rolka · 20:00 story z rolką | 8:00 wpis z mapą · 12:30 rolka z wczoraj |
-| **Pt** ⚡ | 19:30 rolka dnia | 12:00 story-quiz · 18:00 rolka · 20:00 odpowiedź | 8:00 luźny wpis do tematu · 12:30 rolka z wczoraj · 17:00 dziwna liczba |
-| **Sob** | 19:30 rolka dnia | 11:00 story: kulisy / „jak czytać mapę” · 18:00 rolka · 20:00 story z rolką | 10:00 luźny wpis · 12:30 rolka z wczoraj |
-| **Nd** | 19:30 rolka dnia | 18:00 rolka · 19:00 story: podsumowanie + zapowiedź | 12:30 rolka z wczoraj · 19:00 wątek: 3 liczby tygodnia |
+| **Pon** | 19:30 rolka dnia | 12:00 story-ankieta · 18:00 rolka · 20:00 story z rolką | 8:00 wpis z mapą tematu tygodnia · 17:00 dziwna liczba |
+| **Wt** | 19:30 rolka dnia | 18:00 rolka · 20:00 story z rolką | 8:00 luźny wpis |
+| **Śr** | 19:30 rolka dnia | 18:00 rolka · 20:00 story: „którą gminę następną?” (pole pytań) | 8:00 luźny wpis · 17:00 dziwna liczba |
+| **Czw** | 19:30 rolka dnia | 18:00 rolka · 20:00 story z rolką | 8:00 wpis z mapą |
+| **Pt** ⚡ | 19:30 rolka dnia | 12:00 story-quiz · 18:00 rolka · 20:00 odpowiedź | 8:00 luźny wpis do tematu · 17:00 dziwna liczba |
+| **Sob** | 19:30 rolka dnia | 11:00 story: kulisy / „jak czytać mapę” · 18:00 rolka · 20:00 story z rolką | 10:00 luźny wpis |
+| **Nd** | 19:30 rolka dnia | 18:00 rolka · 19:00 story: podsumowanie + zapowiedź | 19:00 wątek: 3 liczby tygodnia |
 
-**X i rolki:** wgrywamy natywnie (plik, nie link do TikToka), następnego dnia o 12:30. Wyjątek: odpowiedź na konkretny komentarz z TikToka – bez tego kontekstu jest niejasna, więc na X idzie jako luźny wpis z liczbą.
-**Tygodniowo:** TikTok 7 · IG 7 rolek + ok. 15 story · X ok. 17 wpisów (7 rolek, 3 dziwne liczby, 2 mapy, 4 luźne wpisy, wątek).
+**Rolki:** wszystkie idą na TikTok i Instagram jako ten sam plik. Na X nie wrzucamy wideo; temat rolki może wrócić jako wpis tekstowy, czasem z grafiką.
+**Karuzela IG:** od czasu do czasu (np. raz–dwa razy w miesiącu), gdy temat lepiej wygląda jako kilka slajdów niż film, np. zestawienie z mapami. Nie zastępuje rolki dnia.
+**Grafika na X:** tylko przy niektórych wpisach (mapa, zestawienie, jedna liczba). Reszta to sam tekst.
+**Tygodniowo:** TikTok 7 · IG 7 rolek + ok. 15 story · X ok. 10 wpisów (3 dziwne liczby, 2 z mapą lub grafiką, 4 luźne wpisy, wątek).
 **Rytm pracy:** w niedzielę wieczorem przygotowujesz rolki na pon–czw i pakiety (PAKIET.md); analizy miejsc z komentarzy robisz **dzień wcześniej** (`KOLEJKA.md`).
 
 Po 2 tygodniach sprawdź w statystykach, kiedy obserwujący są najbardziej aktywni, i przesuń godziny o ±1 h. Układu tygodnia nie zmieniaj częściej niż raz w miesiącu.
@@ -60,6 +62,6 @@ Po 2 tygodniach sprawdź w statystykach, kiedy obserwujący są najbardziej akty
 - [ ] Liczba pochodzi z `public/data`, rok jest na kadrze; źródło jest w narożniku kadru.
 - [ ] Pierwsze zdanie ma fakt albo obraz; nie ma słów z listy „Nigdy” (ZASADY.md); żart dotyczy liczby, nie ludzi.
 - [ ] Jedno wezwanie, dobrane wg ZASADY.md §2; plansza końcowa z wpisywanym faktografia.eu.
-- [ ] Dźwięk z biblioteki dodany cicho (TikTok, IG), na X wersja z naszym podkładem.
+- [ ] Dźwięk z biblioteki dodany cicho (TikTok, IG), na X bez wideo.
 - [ ] X: obraz ma tekst alternatywny, link w pierwszej odpowiedzi, hashtagów 0–1. IG: link w bio albo naklejce.
 - [ ] Etykieta AI zgodnie z decyzją właściciela (ZASADY.md §5).

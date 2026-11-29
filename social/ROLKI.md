@@ -1,6 +1,6 @@
 # Rolki z kodu strony: format, styl, klocki, ruch
 
-Specyfikacja dla generatora rolek (TikTok, IG Reels, X wideo). Rolka ma wyglądać jak **Faktografia w ruchu**: ta sama kalka, ten sam granat, ten sam czerwony długopis i te same animacje co na stronie.
+Specyfikacja dla generatora rolek (TikTok i IG Reels). Rolka ma wyglądać jak **Faktografia w ruchu**: ta sama kalka, ten sam granat, ten sam czerwony długopis i te same animacje co na stronie.
 Źródło stylu: `docs/STYL.md` i `config/tokens.json`. Ten plik mówi tylko, jak przełożyć je na pion 9:16. Jeśli coś się tu kłóci ze STYL.md, wygrywa STYL.md.
 
 Kod generatora mieszka w osobnym, prywatnym repo (AGENTS.md: „Nigdy – kodu generatora serii slajdów”). Z tego repo bierze tylko **tokeny, fonty, logo, granice i dane**. Tu są wyłącznie specyfikacje.
@@ -25,7 +25,7 @@ Kod generatora mieszka w osobnym, prywatnym repo (AGENTS.md: „Nigdy – kodu g
 | Długość | 15–90 s, wg formatu (sekcja 10) |
 | Wideo | H.264, MP4, ok. 10–15 Mb/s, bez znaku wodnego |
 | Dźwięk | AAC 48 kHz stereo; całość ok. **−14 LUFS**, szczyty ≤ −1 dBTP |
-| Wersje dźwięku | `rolka.mp4` (lektor + nasz podkład + efekty) na X; `rolka-bez-podkladu.mp4` (lektor + efekty) na TikTok i IG, gdzie dźwięk dodajemy w aplikacji (ZASADY.md §6) |
+| Wersje dźwięku | jeden plik `rolka.mp4` (lektor + efekty) na TikTok i IG; muzykę dodajemy w aplikacji (ZASADY.md §6) |
 | Okładka | osobny PNG 1080 × 1920 (sekcja 7) |
 
 ## 3. Siatka i strefy bezpieczne
@@ -134,8 +134,8 @@ Rolka używa tych samych ruchów co strona (STYL.md §7–8), z tymi samymi toke
 
 ## 9. Dźwięk
 - Lektor ElevenLabs (ZASADY.md §4), na nim cała głośność (ok. −14 LUFS).
-- Nasz podkład (tylko w `rolka.mp4`) ok. **20 dB ciszej** niż lektor, wyciszenie na planszy końcowej.
-- Efekty: opcjonalny sygnał 2 s na otwarcie i stukot klawiszy na planszy końcowej (6.10). Żadnych innych.
+- Własnego podkładu nie ma; muzykę dodaje się w aplikacji platformy (ZASADY.md §6).
+- Efekty: stukot klawiszy na planszy końcowej (6.10). Żadnych innych.
 - Dźwięk z biblioteki TikToka i IG dodajemy w aplikacji (ZASADY.md §6). Tematy trudne: tylko lektor.
 
 ## 10. Długość i tempo (zamiast szablonów)
