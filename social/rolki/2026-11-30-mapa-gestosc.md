@@ -1,6 +1,6 @@
 # Rolka pon 30.11.2026: gęstość zaludnienia (TikTok 19:30, IG rolka 18:00)
 
-Szablon: rolka z mapą i analizą, bez etykiety serii na tytule (ROLKI.md §6.1, §10), **65,8 s** (długość wg treści), głos w 7 blokach A–G (te same co wcześniej, bloki C i E nagrane ponownie bez słowa „ziemskich”), podkład „Mapa” bez sygnałów, motyw jasny. Wejście dla generatora: `2026-11-30-mapa-gestosc.json`. Gotowe pliki: `social/rolki-wyrenderowane/2026-11-30-mapa-gestosc/` (`rolka.mp4`, `lektor.mp3`, `napisy.srt`, `okladka.png`).
+Szablon: rolka z mapą i analizą, bez etykiety serii na tytule (ROLKI.md §6.1, §10), **65,8 s** (długość wg treści), głos w 7 blokach A–G (te same co wcześniej, bloki C i E nagrane ponownie bez zakazanego określenia powiatów), podkład „Mapa” bez sygnałów, motyw jasny. Wejście dla generatora: `2026-11-30-mapa-gestosc.json`. Gotowe pliki: `social/rolki-wyrenderowane/2026-11-30-mapa-gestosc/` (`rolka.mp4`, `lektor.mp3`, `napisy.srt`, `okladka.png`).
 Liczby: `public/data`, rok 2025, osób na km². Średnia Polski ≈ 119 (118,9). Powiaty (314) osobno od miast (66); w głosie i na ekranie tylko „powiaty” i „miasta”.
 
 ## Zasada zgrania (ROLKI.md §6.10)
