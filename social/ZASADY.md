@@ -84,7 +84,7 @@ W pliku rolki jest lektor i efekty, bez własnej muzyki. Dźwięk z biblioteki p
 - **zabawowy** – figlarny, perkusja, smyczki; absurdy i zagadki.
 - **bez muzyki** – tematy trudne: tylko lektor, bez dźwięku z biblioteki.
 
-**Bez własnego podkładu:** wideo nie idzie na X, więc nie robimy własnej muzyki. Na końcu stukot maszyny do pisania (ROLKI.md 6.10).
+**Bez własnego podkładu:** wideo ma być jednym plikiem na wszystkie platformy, więc nie robimy własnej muzyki (na X dźwięk z biblioteki odpada, film idzie z samym lektorem). Na końcu stukot maszyny do pisania (ROLKI.md 6.10).
 
 ## 7. Hashtagi
 **Stałe:** `#Faktografia` `#PolskaWLiczbach`. Nazw serii nie używamy jako hashtagów.
