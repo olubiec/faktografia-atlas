@@ -135,6 +135,7 @@ Rolka z liczbą i samą mapą jest za uboga. Z klocków poniżej **każda Mapa t
 
 - Drugi wskaźnik do zależności bierzemy **wyłącznie z atlasu** (`public/data/values`, 20 wskaźników), ten sam rok i poziom. Pary i zasady wyboru: **ANALIZY.md**. Zależność wchodzi tylko przy wyraźnym wyniku (|ρ| ≥ 0,4); inaczej mówimy „zależności nie widać”. Brak odpowiedniego wskaźnika: zapis w `tasks/POMYSLY.md`, bez dorabiania liczb.
 - **Porównanie do świata/UE** tylko z oficjalnego źródła (Eurostat, ONZ, Bank Światowy) z nazwą i rokiem na ekranie. Źródło spoza GUS wymaga wpisu w `docs/ELEMENTY.md` (AGENTS.md). Bez tego robimy porównanie krajowe.
+- **Dwie ligi:** ranking powiatów robimy osobno dla powiatów ziemskich i miast na prawach powiatu; miasto-rekord jako jedna linia kontekstu. Zestawienie „najgęstszy vs najrzadszy powiat ziemski” + zdanie wyjaśnienia (ANALIZY.md §3).
 - **Gdzie leżą jednostki z rekordem:** gdy lektor mówi „w 73 powiatach…”, mapa i ranking mówią, **gdzie** (np. „najwięcej w województwach X, Y, Z: po [N]”). Generator liczy rozkład z danych, nie z pamięci.
 - Na jednym kadrze mapa + jeden klocek z tabeli. Nie wszystko naraz.
 
@@ -237,6 +238,7 @@ Każda rolka to jeden plik JSON. Generator nie zgaduje treści – wszystko jest
 - [ ] Brak „powiat” przed miastem; „powiat” najwyżej raz; nazwy brzmią jak w mowie.
 - [ ] „GUS” widać na stałym pasku źródła i słychać w ostatniej frazie.
 - [ ] Mapa nie jest rozjaśniona przy grupie jednostek (filtr 35% tylko przy najeździe na jedną).
+- [ ] Ranking powiatów w dwóch ligach (ziemskie / miasta); zestawienie typowych gęstych i rzadkich z wyjaśnieniem różnicy.
 - [ ] Mapa tygodnia ma min. 5 klocków z ANALIZY.md §3, w tym mapę województw i zależność z drugim wskaźnikiem (albo informację, że zależności nie widać).
 - [ ] Każdy kadr ma co najmniej dwa elementy (mapa/wykres + liczba/ranking/tabelka); nie ma pustej kartki.
 - [ ] Gdy lektor mówi „w N jednostkach…”, widać **gdzie** (regiony) i jest mapa województw.
