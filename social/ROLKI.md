@@ -149,10 +149,8 @@ Rolka z liczbą i samą mapą jest za uboga. Z klocków poniżej **każda Mapa t
 - Każdy kadr oglądamy na zrzucie w rozmiarze telefonu przed renderem całości.
 
 **Obraz zgrany z głosem:**
-- Element pojawia się **dokładnie wtedy, gdy lektor o nim mówi** (do 0,3 s po słowie, nigdy przed). Wiersze rankingu, kolejne liczby i zakreślenie wchodzą w kolejności mówienia.
-- Jedno zdanie lektora = jedna scena i jedna myśl; scena zmienia się dopiero po zakończeniu zdania, a po pojawieniu się ostatniego elementu stoi spokojnie **min. 2 s**.
-- Nowe elementy: najwyżej dwa na zdanie. Gdy zdanie wymienia kilka rzeczy, odsłaniamy je po jednej, razem z głosem.
-- Przy gęstym kadrze (tabela, ranking z 10 wierszami, wykres) lektor mówi wolniej albo robimy dwa zdania i dwie sceny. Widz ma nadążyć bez przewijania filmu.
+- Element pojawia się **razem ze słowem, którym lektor o nim mówi** (do 0,3 s po słowie, nigdy przed). Wiersze rankingu, kolejne liczby i zakreślenie wchodzą w kolejności mówienia; grupa elementów (np. kolumna tabeli, reszta rankingu) wchodzi przy słowie, które ją nazywa.
+- **Scena zmienia się dopiero po zakończeniu zdania lektora**, nigdy w jego trakcie. Tempo i długość wynikają z treści i głosu (orientacyjnie jak w rolkach referencyjnych); zgranie słowo → element nie wydłuża rolki.
 - Napis na ekranie mówi to samo, co lektor w tej chwili; nie wyprzedza go i nie powtarza treści z karty.
 
 ### 6.9 Źródło widoczne zawsze
@@ -265,4 +263,4 @@ Każda rolka to jeden plik JSON. Generator nie zgaduje treści – wszystko jest
 - [ ] Napisy po frazach, zgodne z lektorem, nazwa gminy odmieniona poprawnie.
 - [ ] Podkład wyraźnie ciszej niż lektor; brak innych efektów dźwiękowych.
 - [ ] Obejrzane raz na telefonie, na wyciszonym dźwięku: wszystko zrozumiałe.
-- [ ] Układ równy (jedna siatka, bez pustej dziury, bez „krzywych” elementów) · [ ] elementy wchodzą razem z głosem, scena stoi min. 2 s po ostatnim elemencie · [ ] brak etykiety serii na tytule · [ ] „GUS” na ekranie tylko na pasku · [ ] bez słów „ziemski”, „najluźniej”.
+- [ ] Układ równy (jedna siatka, bez pustej dziury, bez „krzywych” elementów) · [ ] elementy wchodzą razem ze słowem, scena zmienia się dopiero po końcu zdania · [ ] brak etykiety serii na tytule · [ ] „GUS” na ekranie tylko na pasku · [ ] bez słów „ziemski”, „najluźniej”.
