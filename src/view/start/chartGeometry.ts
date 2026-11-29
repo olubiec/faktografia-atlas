@@ -23,16 +23,3 @@ export function smoothPath(pts: { x: number; y: number }[], base: number): strin
   }
   return d;
 }
-
-/** Klasy Tailwind muszą stać w kodzie w całości, dlatego tabele zamiast składania nazw. */
-const FILL: Record<string, string> = {
-  '--seq-1': 'fill-seq-1', '--seq-2': 'fill-seq-2', '--seq-3': 'fill-seq-3', '--seq-4': 'fill-seq-4', '--seq-5': 'fill-seq-5',
-  '--div-1': 'fill-div-1', '--div-2': 'fill-div-2', '--div-3': 'fill-div-3', '--div-4': 'fill-div-4', '--div-5': 'fill-div-5',
-};
-const BG: Record<string, string> = {
-  '--seq-1': 'bg-seq-1', '--seq-2': 'bg-seq-2', '--seq-3': 'bg-seq-3', '--seq-4': 'bg-seq-4', '--seq-5': 'bg-seq-5',
-  '--div-1': 'bg-div-1', '--div-2': 'bg-div-2', '--div-3': 'bg-div-3', '--div-4': 'bg-div-4', '--div-5': 'bg-div-5',
-};
-
-export const fillOf = (token: string) => FILL[token] ?? 'fill-linia';
-export const bgOf = (token: string) => BG[token] ?? 'bg-linia';

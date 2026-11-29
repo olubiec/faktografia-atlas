@@ -37,7 +37,7 @@ export function RoleCard({ card, teryt, name, dist, to, onWarm, highlight = fals
   const ref = useRef<HTMLElement>(null);
   // Serię roczną karty „zmiana” pobieramy dopiero, gdy karta zbliży się do ekranu.
   const near = useNearViewport(ref);
-  const series = useRoleSeries(card, teryt, near);
+  const roleSeries = useRoleSeries(card, teryt, near);
   const ind = card.indicatorId ? resolveIndicator(card.indicatorId) : null;
   // Karta z pliku anomalii niesie własną jednostkę i rozkład; starsze karty biorą je z configu wskaźników.
   const unitLabel = card.unit ?? ind?.unit;
@@ -60,7 +60,7 @@ export function RoleCard({ card, teryt, name, dist, to, onWarm, highlight = fals
       </h4>
       <p className="m-0 text-base font-semibold leading-snug text-tusz break-words">{card.main}</p>
       {!card.none && unitLabel !== undefined && card.value !== undefined && distribution && distribution.b.length > 0 && (
-        <RoleChart card={card} dist={distribution} value={card.value} name={name} unitLabel={unitLabel} caption={!big} series={series} />
+        <RoleChart card={card} dist={distribution} value={card.value} name={name} unitLabel={unitLabel} caption={!big} series={roleSeries?.series} edges={roleSeries?.edges} />
       )}
       {/* Najpierw punkt odniesienia (mniejszy), niżej wartość tej gminy (duża liczba). */}
       {card.reference && <p className="m-0 text-sm text-olowek" data-slot="role-reference">{card.reference}</p>}
