@@ -36,7 +36,7 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 - **Jeden głos na zawsze**, polski, natywny, średnia wysokość, ciepły i rzeczowy, w wieku 30–45 lat. Bez głosu „reklamowego” i bez szeptu ASMR.
 - Ustawienia na start: Stability **55%**, Similarity **75%**, Style **0–10%**, Speaker boost **wł.**, tempo **1.0** (maksymalnie 1.05).
 - **Liczby w skrypcie zapisuj słownie** („czterdzieści jeden powiatów”), bo cyframi lektor potrafi źle odmienić. Nazwy miejscowości odsłuchaj i w razie błędu zapisz fonetycznie.
-- Skrypt rolki (długość wg treści, bez sztywnego limitu; orientacyjnie 60–90 słów, Mapa tygodnia 100–180 słów): **hak z liczbą (1 zdanie)** → **kontekst ze średnią kraju (2 zdania)** → **gdzie leżą takie miejsca / zależność z drugim wskaźnikiem (1–2 zdania)** → **co z tego (1 zdanie)** → **„Dane: GUS. Sprawdź swoje miejsce lub swoją gminę na faktografia.eu.”**
+- Skrypt rolki (długość zależy od treści i bywa bardzo różna; liczba słów i sekund to tylko orientacja, nie limit): **hak z liczbą (1 zdanie)** → **kontekst ze średnią kraju (2 zdania)** → **gdzie leżą takie miejsca / zależność z drugim wskaźnikiem (1–2 zdania)** → **co z tego (1 zdanie)** → **„Dane: GUS. Sprawdź swoje miejsce lub swoją gminę na faktografia.eu.”**
 - Bez pytań retorycznych na otwarcie („Czy wiesz, że…?”). Zaczynamy od faktu.
 - W bio na IG i TikToku dopisz: „Lektor: głos syntetyczny”. To uczciwe i chroni przed zarzutem ukrywania AI.
 

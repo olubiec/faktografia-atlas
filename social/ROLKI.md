@@ -9,7 +9,7 @@ Kod generatora mieszka w osobnym, prywatnym repo (AGENTS.md: „Nigdy – kodu g
 - **Jedna myśl na rolkę, jedna liczba na ekran, jedno zakreślenie na ekran.**
 - Ruch tylko wtedy, gdy coś wyjaśnia (najazd na gminę, przelanie koloru). Żadnego ruchu „dla energii”.
 - Widz bez dźwięku ma zrozumieć wszystko z ekranu. Widz bez obrazu – wszystko z lektora.
-- Rytm: nowy obraz co **3–6 s**, liczba stoi na ekranie **min. 2 s**, długość rolki wynika z treści i nie jest sztywnym limitem (orientacyjnie 20–30 s, Mapa tygodnia ok. 45–70 s).
+- Rytm: nowy obraz co **3–6 s**, liczba stoi na ekranie **min. 2 s**, długość rolki wynika z treści i może być bardzo różna; podane czasy służą tylko orientacji i nigdy nie ograniczają treści (nie tniemy analizy, żeby zmieścić się w czasie).
 - **Kadr nie jest pusty.** W każdym kadrze poza planszą tytułową i końcową są co najmniej **dwa elementy**: mapa lub wykres **oraz** liczba, ranking, tabelka albo porównanie (sekcja 6.8). Jedna liczba na ekran zostaje, ale obok niej jest kontekst, a nie biała kartka.
 - **Każda liczba ma punkt odniesienia:** średnia kraju, województwa albo sąsiad (sekcja 6.3).
 
