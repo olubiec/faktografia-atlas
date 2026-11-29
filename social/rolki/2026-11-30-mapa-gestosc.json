@@ -1,0 +1,17 @@
+{
+  "szablon": "mapa",
+  "wskazniki": ["density"],
+  "rok": 2025,
+  "poziom": "powiat",
+  "tytul": "Gęstość zaludnienia",
+  "podtytul": "powiaty, 2025",
+  "karty": [
+    { "naglowek": "Najgęściej: powiat Warszawa", "teryt": "1465", "wskaznik": "density", "zakreslenie": "kolko" },
+    { "naglowek": "Najrzadziej: powiat bieszczadzki", "teryt": "1801", "wskaznik": "density", "zakreslenie": "kolko" },
+    { "naglowek": "Województwa: najgęściej śląskie, najrzadziej warmińsko-mazurskie", "teryt": ["24", "28"], "wskaznik": "density" }
+  ],
+  "lektor": "lektor/mapa-gestosc.mp3",
+  "napisy": "lektor/mapa-gestosc.json",
+  "podklad": "mapa",
+  "koniec": "sprawdz-gmine"
+}

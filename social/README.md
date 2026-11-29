@@ -6,13 +6,20 @@ Wszystkie wytyczne dla sociali są w tym folderze (`social/`):
 2. **TYDZIEN.md** – ile publikować na każdej platformie, stały harmonogram tygodnia i zasady reagowania na wydarzenia.
 3. **GMINY.md** – główna seria na TikToku, „Gmina na życzenie”: co wyróżniamy, szablon filmu i jak odpowiadamy na komentarze.
 4. **KOLEJKA.md** – lista gmin, o które proszą widzowie.
-5. **ROLKI.md** – jak wygląda rolka z generatora: wymiar, strefy, kolory, kroje, elementy, ruch, dźwięk, szablony czasowe.
+5. **ROLKI.md** – jak wygląda rolka z generatora: wymiar, strefy, kolory, kroje, elementy (karty, mapa, **rankingi, wykresy, zależności**), źródło, ruch, dźwięk, szablony czasowe i lista kontrolna.
 6. **2026-11-30.md** – pierwszy tydzień publikacji. Każdy kolejny tydzień to kopia tego pliku z nową datą.
 
 ## Jak to działa w 3 zdaniach
 - **TikTok rośnie na serii „Gmina na życzenie”:** codziennie jedna gmina i jej wyróżnik, widzowie piszą kolejne gminy w komentarzach, a my odpowiadamy filmem.
 - **Każdy film powstaje raz** (9:16, lektor + napisy) i trafia też na Instagram jako rolka oraz na X jako karta z liczbą. Mapa i karuzela trafiają na Instagram i X.
 - **Piątek i luźne wpisy na X to miejsce na bieżące tematy.** Gdy jest premiera GUS albo ważne wydarzenie, podmieniamy je, a zaplanowany materiał trafia do zapasu.
+
+## Zasady, które wracają w każdej rolce (po uwagach z pierwszej Mapy tygodnia)
+- Bez sygnałów dźwiękowych na starcie i końcu (brzmiały jak dworzec). Logo duże (128 px).
+- Liczby zaokrąglone, każda ze średnią kraju. Nazwy jak w mowie („Warszawa”, nie „powiat Warszawa”).
+- Źródło „GUS” widać cały czas i słychać na końcu. Kadr nigdy nie jest pusty: mapa + ranking, tabelka albo wykres zależności.
+- Grupa jednostek na mapie bez rozjaśniania reszty; mówimy też, **gdzie** leżą.
+- Koniec: „Sprawdź swoje miejsce lub swoją gminę na faktografia.eu”.
 
 ## Serie
 | Seria | Dzień | O czym | Gdzie |

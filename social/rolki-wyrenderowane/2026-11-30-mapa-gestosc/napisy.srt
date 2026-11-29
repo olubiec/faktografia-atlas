@@ -1,0 +1,28 @@
+1
+00:00:01,900 --> 00:00:04,700
+Najgęściej zaludniony powiat
+w Polsce to Warszawa
+
+2
+00:00:08,900 --> 00:00:11,100
+Najrzadziej:
+powiat bieszczadzki
+
+3
+00:00:13,700 --> 00:00:15,900
+To ponad dwieście razy mniej
+
+4
+00:00:15,900 --> 00:00:19,200
+Wśród województw najgęściej
+w śląskim
+
+5
+00:00:22,200 --> 00:00:24,500
+Najluźniej: warmińsko-mazurskie
+
+6
+00:00:27,000 --> 00:00:30,400
+W 73 powiatach mniej niż
+50 osób na km²
+

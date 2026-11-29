@@ -3,8 +3,8 @@
 To główna seria konta na TikToku. Każdy film pokazuje jedną gminę i jej najciekawszy wyróżnik z danych. Widzowie wpisują w komentarzach kolejne gminy, a my odpowiadamy filmem.
 
 ## Jak działa pętla
-1. Film kończy się zdaniem: **„Napisz swoją gminę w komentarzu – odpowiem filmem.”**
-2. W przypiętym komentarzu: „Którą gminę sprawdzić jutro? 👇”
+1. Film kończy się zdaniem: **„Sprawdź swoje miejsce lub swoją gminę na faktografia.eu.”** Zaproszenie do komentarza dajemy w opisie: „Napisz swoją gminę – odpowiem filmem.”
+2. W przypiętym komentarzu: „Którą gminę sprawdzić jutro? Napisz swoją – odpowiem filmem.”
 3. Odpowiadamy przez **„Odpowiedz filmem”** na wybrany komentarz. Komentarz pojawia się na ekranie jako naklejka, a jego autor dostaje powiadomienie.
 4. Każdą prośbę wpisujemy do `KOLEJKA.md`.
 
@@ -33,11 +33,12 @@ Zasada: **każda gmina ma jakiś rekord.** Jeśli nie ma go w Polsce, szukamy w 
 ## Szablon filmu (20–30 s, zawsze ten sam; wygląd i dokładne klatki: ROLKI.md)
 | Czas | Obraz | Lektor |
 |---|---|---|
-| 0–2 s | napis: **„Gmina [nazwa], woj. [X]”** + sygnał | (cisza, sygnał) |
+| 0–2 s | napis: **„Gmina [nazwa], woj. [X]”** + logo 128 px (bez sygnału) | lektor zaczyna od razu |
 | 2–8 s | najazd mapy na gminę | **hak:** wyróżnik z liczbą |
-| 8–20 s | 2 karty z liczbami | kontekst: z czym porównać, skąd to się bierze |
-| 20–26 s | mapa powiatu, gmina podświetlona | „Dane: GUS. Napisz swoją gminę – odpowiem filmem.” |
+| 8–20 s | 2 karty z liczbami, **każda ze średnią kraju lub województwa**; w razie potrzeby ranking lub tabelka sąsiadów (ROLKI.md 6.8) | kontekst: z czym porównać, skąd to się bierze; liczby zaokrąglone |
+| 20–26 s | mapa powiatu, gmina podświetlona, adres faktografia.eu | „Dane: GUS. Sprawdź swoje miejsce lub swoją gminę na faktografia.eu.” |
 
+- **Źródło:** stały pasek „Źródło: GUS, BDL, [rok]” na każdym kadrze (ROLKI.md 6.9).
 - **Okładka:** nazwa gminy + jedna liczba, np. „Gmina X · 1 dziecko na 3 seniorów”.
 - **Opis:** 1 zdanie + `#GminaNaŻyczenie #Faktografia #PolskaWLiczbach #[województwo]` (+ `#ciekawostki`).
 - **Podkład:** „Mapa” (ZASADY.md). Tematy trudne mają tylko lektora.

@@ -9,16 +9,18 @@ Kod generatora mieszka w osobnym, prywatnym repo (AGENTS.md: „Nigdy – kodu g
 - **Jedna myśl na rolkę, jedna liczba na ekran, jedno zakreślenie na ekran.**
 - Ruch tylko wtedy, gdy coś wyjaśnia (najazd na gminę, przelanie koloru). Żadnego ruchu „dla energii”.
 - Widz bez dźwięku ma zrozumieć wszystko z ekranu. Widz bez obrazu – wszystko z lektora.
-- Rytm: nowy obraz co **3–6 s**, liczba stoi na ekranie **min. 2 s**, cała rolka **20–30 s**.
+- Rytm: nowy obraz co **3–6 s**, liczba stoi na ekranie **min. 2 s**, cała rolka **20–30 s** (Mapa tygodnia 35–45 s).
+- **Kadr nie jest pusty.** W każdym kadrze poza planszą tytułową i końcową są co najmniej **dwa elementy**: mapa lub wykres **oraz** liczba, ranking, tabelka albo porównanie (sekcja 6.8). Jedna liczba na ekran zostaje, ale obok niej jest kontekst, a nie biała kartka.
+- **Każda liczba ma punkt odniesienia:** średnia kraju, województwa albo sąsiad (sekcja 6.3).
 
-**Nie robimy (najczęstsze rzeczy, które irytują):** napisy wyskakujące słowo po słowie, „karaoke” kolorowanie słów, emoji w napisach, zoom-uderzenia i trzęsienie kadru, dźwięki „whoosh/ding” przy każdym cięciu, pasek postępu, migające tło, gradienty, poświaty, cienie, zaokrąglone ramki, przejścia 3D, licznik „tykający” przez kilka sekund, wersaliki.
+**Nie robimy (najczęstsze rzeczy, które irytują):** sygnały, gongi, „klikanie” i dzwonki (brzmią jak zapowiedź na dworcu), napisy wyskakujące słowo po słowie, „karaoke” kolorowanie słów, emoji w napisach, zoom-uderzenia i trzęsienie kadru, dźwięki „whoosh/ding” przy każdym cięciu, pasek postępu, migające tło, gradienty, poświaty, cienie, zaokrąglone ramki, przejścia 3D, licznik „tykający” przez kilka sekund, wersaliki.
 
 ## 2. Plik
 | Parametr | Wartość |
 |---|---|
 | Wymiar | 1080 × 1920 (9:16), ten sam plik na TikTok, IG i X |
 | Klatki | 30 fps |
-| Długość | 20–30 s (Mapa tygodnia do 35 s) |
+| Długość | 20–30 s; Mapa tygodnia 35–45 s (więcej treści: mapa, ranking, wykres) |
 | Wideo | H.264, MP4, ok. 10–15 Mb/s, bez znaku wodnego |
 | Dźwięk | AAC 48 kHz stereo; całość ok. **−14 LUFS**, szczyty ≤ −1 dBTP |
 | Okładka | osobny PNG 1080 × 1920 (sekcja 7) |
@@ -74,24 +76,29 @@ Krój **Atkinson Hyperlegible Next** (z `@fontsource`), liczby w kolumnach **Atk
 
 - Najwyżej **3 rozmiary tekstu w jednym kadrze**.
 - Liczby po polsku z `src/core/format`: spacja tysięcy, przecinek dziesiętny („12 480”, „3,7%”).
+- **Zaokrąglamy do tego, co da się zapamiętać.** Na ekranie liczba całkowita (gęstość 345,5 → „346”), a gdy chodzi o „coś w okolicy”, słowo: „ok.”, „prawie”, „ponad”, „blisko”. Przecinek tylko tam, gdzie zaokrąglenie zmieniłoby sens (np. 1,2%). W lektorze zawsze zaokrąglone: „prawie trzysta pięćdziesiąt osób na kilometr”, nigdy „trzysta czterdzieści pięć i pół”. Pełna wartość zostaje w danych i w opisie.
 - Zakazy jak na stronie: bez wersalików, bez „eyebrow”, bez kropek między metadanymi, bez kursywy i kolorowania pojedynczych słów, bez szeryfu (poza logo).
 
 ## 6. Elementy (klocki, z których składa się każda rolka)
 
 ### 6.1 Plansza tytułowa (0–2 s)
-Tło `kalka`, na środku strefy: tytuł 96 px („Gmina [nazwa]”), pod nim 44 px `olowek` („woj. [X]”). Pod spodem cienka czerwona kreska jak podkreślenie w logo (szer. 240 px, grubość 6 px). Sygnał dźwiękowy. **To jest też pierwsza klatka**, więc musi być czytelna bez ruchu.
+Tło `kalka`, na środku strefy: tytuł 96 px („Gmina [nazwa]”), pod nim 44 px `olowek` („woj. [X]”). Pod spodem cienka czerwona kreska jak podkreślenie w logo (szer. 240 px, grubość 6 px). **Logo 128 px wysokości** nad tytułem (sekcja 6.6). **Bez sygnału dźwiękowego**: start to lektor od razu albo podkład wchodzący miękko (narastanie 0,5 s). **To jest też pierwsza klatka**, więc musi być czytelna bez ruchu.
 
 ### 6.2 Mapa
 - Granice z TopoJSON z repo (`public/geo`), rysowane jako **SVG** (prościej i ostrzej niż WebGL w renderze wideo).
 - Szczelina między jednostkami 3 px w kolorze `arkusz`, kontur Polski 4 px `tusz`. **Bez podkładu ulic.**
 - Wybrana gmina: obrys **6 px `korekta`** + ręczny owal (rough.js) – tak jak na stronie.
-- Reszta kraju przy najeździe: krycie 35% (jak „wyblakła” reszta na stronie).
+- Reszta kraju przy najeździe na **jedną** jednostkę: krycie 35% (jak „wyblakła” reszta na stronie). **To wyjątek tylko dla najazdu.**
+- **Grupa jednostek** („73 powiaty poniżej 50 osób na km²”) **nie dostaje filtra rozjaśniającego**. Mapa zostaje w pełnych kolorach, a grupę zaznaczamy obrysem `tusz` 3 px i licznikiem przy mapie. Rozjaśnianie reszty sugeruje „przybliżone miejsce”, a tu żadne miejsce nie jest wybrane.
+- **Nazwy jednostek mówimy i piszemy po ludzku:** miasta na prawach powiatu to „Warszawa”, „Kraków” (nie „powiat Warszawa”); słowo „powiat” tylko przy powiatach ziemskich i najwyżej raz na rolkę („powiat bieszczadzki”), potem „tutaj”, „w Bieszczadach”, „tam”.
+- **Mapa tygodnia pokazuje też województwa:** pełna mapa 16 województw w kartogramie, zanim padnie rekord powiatu (sekcja 10).
 - Legenda: 5 prostokątów 48 × 24 px + wartości 32 px, w lewym dolnym rogu strefy treści. Zawsze z rokiem.
 
 ### 6.3 Karta liczby
 Arkusz na mapie: tło `arkusz` (krycie 96%, bez rozmycia), ramka 2 px `linia`, promień 0, bez cienia, szerokość 900 px, padding 48 px.
-Układ od góry: nagłówek 76 px (1 zdanie, maks. 2 linie) → **liczba 188 px** → jednostka 60 px `olowek` → źródło 32 px („GUS, BDL, 2024, dane dla gminy”).
-Jedna karta = jedna liczba. Druga liczba = druga karta (cięcie), nie dwie liczby obok siebie.
+Układ od góry: nagłówek 76 px (1 zdanie, maks. 2 linie) → **liczba 188 px** → jednostka 60 px `olowek` → **wiersz porównania** (60 px `olowek`: „Średnia w Polsce: 123”) → źródło 32 px („GUS, BDL, 2024, dane dla gminy”).
+Jedna karta = jedna liczba główna. Druga liczba główna = druga karta (cięcie). Wiersz porównania (średnia kraju, województwa, sąsiad) jest obowiązkowy i nie liczy się jako druga liczba. Wartość porównania z `public/data`, ten sam rok i poziom.
+Karta nie zasłania całej mapy: mapa zostaje widoczna obok lub nad kartą (sekcja 6.8).
 
 ### 6.4 Zakreślenie (korekta)
 `rough-notation` z tokenów `annotation`: kolor `korekta`, grubość **6 px** (2,5 × 2,4), 2 przebiegi, rysowanie **600 ms**. Typy: kółko wokół liczby, podkreślenie kluczowego słowa w nagłówku. Pojawia się **0,5 s po** liczbie, nigdy razem z nią. Jedno na kadr.
@@ -100,15 +107,40 @@ Jedna karta = jedna liczba. Druga liczba = druga karta (cięcie), nie dwie liczb
 - Po **frazach**, nie po słowach: maks. 2 linie, maks. ok. 32 znaki w linii, każda fraza min. 1,2 s na ekranie.
 - 52 px, waga 700, `tusz` na pasku `arkusz` (padding 16 × 24 px, ramka 2 px `linia`). Bez obrysów liter i cieni.
 - Pozycja: dolny skraj strefy treści (dół paska na y = 1480), wyrównane do lewej.
-- Gdy na ekranie jest karta liczby, napisy chowamy (liczba sama mówi), wracają po cięciu.
+- Gdy na ekranie jest karta liczby, napisy chowamy (liczba sama mówi), wracają po cięciu. Wyjątek: gdy lektor mówi coś, czego nie ma na karcie (np. gdzie leżą takie powiaty).
+- Nazwa źródła nie znika z napisów: ostatnia fraza lektora zawsze zawiera „GUS” (sekcja 6.9).
 - Czas fraz z sygnatur czasowych ElevenLabs (odpowiedź „with timestamps”), żeby nie ustawiać ręcznie.
 
 ### 6.6 Logo i podpis
-- `public/brand/faktografia-logo-granat.svg`, wysokość 64 px, w prawym górnym rogu strefy treści (y 240) – tylko na planszy końcowej i na okładce. W środku rolki bez logo (mniej szumu).
-- Źródło i rok są na każdej karcie (6.3) i przy legendzie (6.2).
+- `public/brand/faktografia-logo-granat.svg`, **wysokość 128 px** (poprzednie 64 px było za małe na telefonie). Na planszy tytułowej i końcowej wyśrodkowane nad tytułem lub pod nim, na okładce w lewym górnym rogu strefy (x 60, y 240).
+- W środku rolki **mała stała sygnatura**: logo 56 px w prawym górnym rogu strefy treści (y 240), bez animacji. Wideo wrzucone dalej przez widzów nadal wskazuje autora.
+- Źródło i rok są na każdej karcie (6.3) i przy legendzie (6.2); dodatkowo stały pasek źródła (6.9).
 
 ### 6.7 Plansza końcowa (ostatnie 3–4 s)
-Mapa powiatu z podświetloną gminą (lub cała Polska), na dole strefy: „Napisz swoją gminę – odpowiem filmem” (60 px, 500) albo „Swoją gminę sprawdzisz w Faktografii” + adres strony 44 px. Logo. Sygnał na wyjście. Bez „obserwuj!”, bez strzałek.
+Mapa powiatu z podświetloną gminą (lub cała Polska), na dole strefy: **„Sprawdź swoje miejsce lub swoją gminę na faktografia.eu”** (60 px, 500, adres 76 px 700). Logo 128 px. Bez sygnału, bez „obserwuj!”, bez strzałek. Zaproszenie do komentarza („Napisz swoją gminę – odpowiem filmem”) idzie do przypiętego komentarza i opisu na TikToku (GMINY.md), a nie na planszę końcową.
+
+Obok adresu 1–2 podpowiedzi „co dalej”: inny wskaźnik z atlasu, który pasuje do tematu (np. po gęstości: „zobacz też: odsetek osób po 65. roku życia”), 44 px `olowek`.
+
+### 6.8 Wykresy, rankingi, tabelki, zależności
+Rolka z liczbą i samą mapą jest za uboga. Z czterech klocków poniżej **każda Mapa tygodnia ma co najmniej trzy**, a każda Gmina na życzenie co najmniej jeden. Wszystko SVG, kolory z tokenów (`data.sequential`, `tusz`, `olowek`), bez cieni i zaokrągleń.
+
+| Klocek | Wygląd | Kiedy |
+|---|---|---|
+| **Ranking** | 5 słupków poziomych (największe i najmniejsze), etykieta 44 px, wartość 60 px, słupek `data.sequential`, wyróżniony `korekta` | po rekordzie: „najgęściej / najrzadziej” w województwach lub powiatach |
+| **Tabelka** | 3–5 wierszy × 2–3 kolumny, linie `linia` 2 px, liczby `tabular-nums`, 52 px | porównanie z średnią, sąsiadami, województwem |
+| **Zależność** | wykres punktowy: każdy punkt to jednostka, oś X = wskaźnik tematu, oś Y = drugi wskaźnik z atlasu (np. gęstość × odsetek osób 65+), prosta trendu `olowek`, 2–3 punkty z etykietą | gdy chcemy pokazać „co z tego wynika”; opis jednym zdaniem, bez udawania przyczynowości („tam, gdzie… jest zwykle…”) |
+| **Mapa 16 województw** | pełny kartogram województw, legenda 5 klas, średnia kraju zaznaczona na legendzie | zawsze w Mapie tygodnia, przed powiatami |
+
+- Drugi wskaźnik do zależności bierzemy **wyłącznie z atlasu** (`public/data`), ten sam rok. Jeśli odpowiedniego wskaźnika nie ma, zapisujemy to w `tasks/POMYSLY.md` zamiast dorabiać liczby.
+- **Porównanie do świata/UE** tylko z oficjalnego źródła (Eurostat, ONZ, Bank Światowy) z nazwą i rokiem na ekranie. Źródło spoza GUS wymaga wpisu w `docs/ELEMENTY.md` (AGENTS.md). Bez tego robimy porównanie krajowe.
+- **Gdzie leżą jednostki z rekordem:** gdy lektor mówi „w 73 powiatach…”, mapa i ranking mówią, **gdzie** (np. „najwięcej w województwach X, Y, Z: po [N]”). Generator liczy rozkład z danych, nie z pamięci.
+- Na jednym kadrze mapa + jeden klocek z tabeli. Nie wszystko naraz.
+
+### 6.9 Źródło widoczne zawsze
+- **Stały pasek źródła** na dole strefy treści (y 1440–1500, 32 px `olowek`): „Źródło: GUS, BDL, [rok]”. Widoczny na wszystkich kadrach poza planszą tytułową (tam źródło w podtytule) i okładką.
+- Plansza końcowa: „Dane: GUS, BDL” w tekście na ekranie i w lektorze.
+- Ostatnia fraza lektora: „Dane: GUS.” (ZASADY.md §2).
+- W opisie posta: „Źródło: GUS, BDL, [rok]” z linkiem do wskaźnika w atlasie.
 
 ## 7. Okładka
 - PNG 1080 × 1920; ważna treść **w środkowym pasie 1080 × 1440** (siatka profilu IG i TikToka przycina do 3:4).
@@ -134,8 +166,8 @@ Czasy i krzywa z tokenów `motion`, żeby rolka „ruszała się” jak strona:
 
 ## 9. Dźwięk
 - Lektor ElevenLabs (ZASADY.md §2), na nim cała głośność (ok. −14 LUFS).
-- Podkład z ZASADY.md §3 ok. **20 dB ciszej** niż lektor, wyciszenie podkładu 1 s przed końcem.
-- Sygnał 2 s na planszy tytułowej i końcowej. Żadnych innych efektów.
+- Podkład z ZASADY.md §3 ok. **20 dB ciszej** niż lektor; wejście miękkie (0,5 s), wyciszenie podkładu 1 s przed końcem.
+- **Żadnych sygnałów, gongów ani „kliknięć”** na początku i na końcu. Żadnych innych efektów. Dźwięk jest tylko lektor + podkład.
 - Tematy trudne: tylko lektor.
 
 ## 10. Szablony czasowe (30 fps)
@@ -143,13 +175,22 @@ Czasy i krzywa z tokenów `motion`, żeby rolka „ruszała się” jak strona:
 **Gmina na życzenie (25 s):**
 | Klatki | s | Kadr | Elementy |
 |---|---|---|---|
-| 0–60 | 0–2 | plansza tytułowa | 6.1 + sygnał |
+| 0–60 | 0–2 | plansza tytułowa | 6.1 (lektor wchodzi od razu) |
 | 60–240 | 2–8 | mapa Polski → najazd na gminę | 6.2, obrys + owal, napisy (hak) |
 | 240–420 | 8–14 | karta liczby 1 | 6.3 + kółko (6.4) |
-| 420–600 | 14–20 | karta liczby 2 (porównanie: województwo / Polska) | 6.3, bez zakreślenia albo podkreślenie |
-| 600–750 | 20–25 | plansza końcowa | 6.7 + sygnał |
+| 420–600 | 14–20 | karta liczby 2 (porównanie: województwo / Polska) lub ranking powiatu w województwie | 6.3 / 6.8, bez zakreślenia albo podkreślenie |
+| 600–750 | 20–25 | plansza końcowa | 6.7 (faktografia.eu) |
 
-**Mapa tygodnia (30–35 s):** rysowanie konturu (1,2 s) → wypełnienie kartogramu → legenda + teza w napisach → najazd na rekordowy powiat → karta liczby → najazd na drugi skraj → karta → plansza końcowa.
+**Mapa tygodnia (35–45 s):**
+| s | Kadr | Elementy |
+|---|---|---|
+| 0–3 | plansza tytułowa z logo | 6.1, hak z liczbą w lektorze |
+| 3–10 | **mapa 16 województw** + legenda ze średnią kraju | 6.2, 6.8; rysowanie konturu 1,2 s, wypełnianie ≤ 900 ms |
+| 10–17 | **ranking**: 3 najgęstsze i 3 najrzadsze województwa | 6.8; obok mapa w pełnych kolorach |
+| 17–24 | **powiaty**: rekord i drugi skraj; „gdzie leżą takie powiaty” (grupa obrysem, bez rozjaśniania) | 6.2, 6.8 |
+| 24–31 | **karta rekordu** z średnią kraju w wierszu porównania | 6.3, kółko (6.4) |
+| 31–38 | **zależność**: wykres punktowy z drugim wskaźnikiem z atlasu + jedno zdanie wniosku | 6.8 |
+| 38–45 | plansza końcowa: faktografia.eu + „zobacz też” | 6.7 |
 
 **A kontra B (25 s):** plansza tytułowa „A kontra B” → mapa z dwiema jednostkami (obie obrys `tusz` 4 px; czerwień dopiero na zwycięzcy) → karta A → karta B → jedno zdanie wniosku → plansza końcowa.
 
@@ -179,12 +220,23 @@ Każda rolka to jeden plik JSON. Generator nie zgaduje treści – wszystko jest
 
 - TERYT jako tekst. Wartość, rok i poziom generator czyta z `public/data` – w JSON nie wpisujemy liczb ręcznie.
 - Brak danych dla gminy → generator przerywa z komunikatem, nie wstawia zera.
+- Nowe pola karty: `porownanie` (`polska` | `wojewodztwo` | `sasiad`) – obowiązkowe; `zaokraglenie` (`calkowita` | `przyblizone`); `klocki` (lista z 6.8: `ranking`, `tabelka`, `zaleznosc`, `mapaWojewodztw`) i `drugiWskaznik` dla `zaleznosc`. Grupa jednostek: `grupa` z progiem i rozkładem po województwach liczonym z danych.
 - Wynik: `rolka.mp4`, `okladka.png`, `napisy.srt` (do wgrania osobno na X i IG jako dodatkowe napisy).
 
 **Narzędzie:** najprostsze jest **Remotion** (rolki pisane w React, render do MP4) – można wprost użyć tokenów, fontów `@fontsource`, logo i granic z tego repo. Przed użyciem sprawdź jego licencję: dla firm powyżej kilku osób jest płatna. Mapę w rolce rysujemy w SVG (d3-geo + TopoJSON), nie w deck.gl.
 
 ## 12. Kontrola przed publikacją (każda rolka)
 - [ ] Pierwsza klatka czytelna bez ruchu: nazwa + kontekst.
+- [ ] Logo na planszy tytułowej i końcowej ma 128 px; na telefonie je widać.
+- [ ] Brak sygnałów dźwiękowych na starcie i na końcu.
+- [ ] Na każdej karcie jest średnia kraju (lub województwa) w wierszu porównania.
+- [ ] Liczby zaokrąglone: ekran = liczba całkowita lub „ok./prawie”; lektor = zaokrąglone, bez „i pół”.
+- [ ] Brak „powiat” przed miastem; „powiat” najwyżej raz; nazwy brzmią jak w mowie.
+- [ ] „GUS” widać na stałym pasku źródła i słychać w ostatniej frazie.
+- [ ] Mapa nie jest rozjaśniona przy grupie jednostek (filtr 35% tylko przy najeździe na jedną).
+- [ ] Każdy kadr ma co najmniej dwa elementy (mapa/wykres + liczba/ranking/tabelka); nie ma pustej kartki.
+- [ ] Gdy lektor mówi „w N jednostkach…”, widać **gdzie** (regiony) i jest mapa województw.
+- [ ] Koniec: „Sprawdź swoje miejsce lub swoją gminę na faktografia.eu”.
 - [ ] Żaden tekst nie wychodzi poza strefę 60–960 × 220–1500.
 - [ ] Każda liczba ma jednostkę, rok i poziom („dane dla gminy, 2024”) i stoi min. 2 s.
 - [ ] Najwyżej jedna czerwona rzecz w kadrze, najwyżej 3 rozmiary tekstu.
