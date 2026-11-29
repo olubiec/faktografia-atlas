@@ -1,37 +1,39 @@
 # Rolka pon 30.11.2026: gęstość zaludnienia (TikTok 19:30, IG rolka 18:00)
 
-Wersja z **mapą jako osią**: mapa powiatów i województw jest głównym kadrem przez cały film i płynnie najeżdża (Polska → województwa → powiaty → Warszawa → Bieszczady), zestawienia są panelem w dolnej części kadra. **62,1 s**, 15 zdań lektora (każde to osobny klip ElevenLabs „Faktografia lektor”, `eleven_v4`), podkład „Mapa” bez sygnałów (−20 dB), bez napisów-transkrypcji na wideo. Wejście: `2026-11-30-mapa-gestosc.json`. Pliki: `social/rolki-wyrenderowane/2026-11-30-mapa-gestosc/` (`rolka.mp4`, `lektor.mp3`, `napisy.srt` jako osobny plik, `okladka.png`).
+Wersja z **mapą jako osią**: mapa jest w centrum przez większość czasu, luźno, bez okienek i kart; wartości, obrysy i kółka są etykietami bezpośrednio na mapie, a kamera płynnie najeżdża (Polska → województwa → powiaty → Warszawa → Bieszczady). Przy tabeli i wykresach mapa zmniejsza się i przygasa, a tabela i wykresy są rysowane luźno, bez tła karty. **69,4 s**, 15 zdań lektora (każde to osobny klip ElevenLabs „Faktografia lektor”, `eleven_v4`), podkład „Mapa” bez sygnałów (−20 dB), bez napisów-transkrypcji na wideo. Na ekranie od pierwszej klatki: „Gęstość zaludnienia. Osoby na km²” i mapa bez liczby. Wejście: `2026-11-30-mapa-gestosc.json`. Pliki: `social/rolki-wyrenderowane/2026-11-30-mapa-gestosc/` (`rolka.mp4`, `lektor.mp3`, `napisy.srt` jako osobny plik, `okladka.png`).
 Liczby: `public/data`, rok 2025, osób na km². Średnia Polski ≈ 119 (118,9). Powiaty (314) osobno od miast (66).
 
 ## Zasada zgrania
-- Element wchodzi 0,12 s po początku słowa, którym lektor o nim mówi, nigdy przed; najwyżej 2 nowe elementy na zdanie. Zmiana sceny i ruch kamery dopiero po końcu zdania (kamera najeżdża w przerwie, przed następnym zdaniem). Skrypt kontrolny: 25 elementów, opóźnienie 0,12 s.
+- Element wchodzi 0,12 s po początku słowa, którym lektor o nim mówi, nigdy przed; najwyżej 2 nowe elementy na zdanie. Zmiana sceny i ruch kamery dopiero po końcu zdania. Skrypt kontrolny: 26 elementów, opóźnienie 0,12 s.
 - Czasy słów w zdaniu są szacowane z długości klipu i pauz; granice zdań są dokładne.
-- Układ: lewa krawędź x = 60, szerokość 900. Logo 128 px w stałym miejscu (x 60, y 232) na wszystkich scenach. „GUS” na ekranie tylko na dolnym pasku; plansza końcowa bez „GUS”.
+- Logo 128 px w stałym miejscu (x 60, y 232) na wszystkich scenach. „GUS” na ekranie tylko na dolnym pasku; w głosie nie ma „Dane: GUS.” (zgodnie z ostatnią decyzją); ostatnie zdanie to tylko zaproszenie.
 
-## Skrypt lektora i plan kadrów (start zdania, s)
-| Zdanie | Czas | Mapa (u góry) | Panel (dół) |
-|---|---|---|---|
-| W Polsce średnia wynosi sto dziewiętnaście osób na kilometr kwadratowy. | 0,0 | kontur Polski rysuje się, kartogram powiatów 5 klas i legenda | karta „średnia 119 osób na km²” |
-| Najgęściej jest w śląskim: trzysta czterdzieści sześć osób. | 5,2 | najazd na śląskie, obrys, karta 346 | ranking 16 województw ze średnią 119 |
-| Najrzadziej w warmińsko-mazurskim: pięćdziesiąt pięć. | 9,6 | najazd na warmińsko-mazurskie, karta 55 | 16. wiersz rankingu |
-| Połowa powiatów ma mniej niż siedemdziesiąt cztery osoby. | 13,7 | odjazd, kartogram powiatów | karta: mediana powiatu 74, średnia 119 |
-| W siedemdziesięciu trzech powiatach mieszka mniej niż pięćdziesiąt osób. | 17,8 | obrys 73 powiatów (bez przyciemniania) | licznik 73 |
-| Gdzie? Głównie Warmia i Mazury, Podlasie i Pomorze Zachodnie. | 22,3 | — | lista 14, 12, 11 |
-| Najgęściej w Warszawie: ponad trzy tysiące sześćset osób. | 27,7 | najazd na Warszawę, obrys i kółko | karta 3 609, słupek |
-| To trzydzieści razy więcej niż średnia. | 32,2 | — | słupek średniej 119, znacznik „30×” |
-| Najrzadziej w powiecie bieszczadzkim: osiemnaście osób. | 35,2 | odjazd, najazd na Bieszczady, kółko, karta 18 | ranking powiatów 5 + 5 ze średnią |
-| Ponad dwieście razy mniej niż w Warszawie. | 38,9 | — | znacznik „ponad 200× mniej niż w Warszawie” |
-| Gęsto to zwykle więcej firm i mniej bezrobocia. | 42,2 | podgląd Polski z kółkami Warszawy i bieszczadzkiego | tabela: mieszkańcy, firmy na 10 tys. (3 209 / 1 368), bezrobocie (1,5% / 16%) |
-| Od dwa tysiące drugiego roku Warszawa gęstnieje, a powiat bieszczadzki się wyludnia. | 46,2 | podgląd | wykres: gęstość 2002 = 100 (Warszawa 3 266 → 3 609, bieszczadzki 20 → 18) |
-| Im gęściej, tym zwykle więcej osób się wprowadza. | 52,4 | podgląd | wykres zależności: gęstość a saldo migracji, 314 powiatów |
-| Dane: GUS. | 56,3 | mapa województw | — |
-| Sprawdź swoje miejsce na faktografia.eu. | 58,2 | mapa województw | zaproszenie i adres |
+## Skrypt lektora i plan kadrów
+| Zdanie | Mapa | Liczba luźno na dole |
+|---|---|---|
+| Ile osób mieszka na jednym kilometrze kwadratowym w Polsce? | 0,0 | tytuł od pierwszej klatki, mapa (kontur), potem kartogram powiatów i legenda | — |
+| W Polsce średnia gęstość zaludnienia to sto dziewiętnaście osób na kilometr kwadratowy. | 4,2 | — | liczba 119 (średnia w Polsce) luźno przy mapie |
+| W województwie śląskim najgęściej: trzysta czterdzieści sześć osób na kilometr kwadratowy. | 10,6 | najazd na śląskie: wartości województw na mapie, obrys i „346” | — |
+| A w województwie warmińsko-mazurskim najrzadziej: pięćdziesiąt pięć. | 17,0 | najazd na warmińsko-mazurskie: obrys i „55” | — |
+| Połowa powiatów ma mniej niż siedemdziesiąt cztery osoby. | 22,0 | odjazd, kartogram powiatów | liczba 74 (mediana powiatu) |
+| W siedemdziesięciu trzech powiatach mieszka mniej niż pięćdziesiąt osób. | 26,0 | obrys 73 powiatów (bez przyciemniania) | liczba 73 |
+| Najwięcej ich w województwach warmińsko-mazurskim, podlaskim i zachodniopomorskim. | 30,6 | obrysy trzech województw z liczbami 14, 12, 11 | — |
+| Najgęściej w Warszawie: ponad trzy tysiące sześćset osób. | 36,9 | najazd na Warszawę: kółko, nazwa, „3 609” | — |
+| To trzydzieści razy więcej niż średnia. | 41,3 | „30× średnia” | — |
+| Najrzadziej w powiecie bieszczadzkim: osiemnaście osób. | 44,4 | najazd na powiat bieszczadzki: kółko, nazwa, „18” | — |
+| Ponad dwieście razy mniej niż w Warszawie. | 48,1 | odjazd: kółka 5 + 5 powiatów | lista najrzadszych i najgęstszych, „ponad 200× mniej niż w Warszawie” |
+| Gęsto to zwykle więcej firm i mniej bezrobocia. | 51,4 | mapa zmniejszona i przygaszona, kółka Warszawy i bieszczadzkiego | tabela: mieszkańcy, firmy na 10 tys., bezrobocie |
+| Od dwa tysiące drugiego roku Warszawa gęstnieje, a powiat bieszczadzki się wyludnia. | 55,4 | j.w. | wykres gęstości 2002–2025 (2002 = 100) |
+| Im gęściej, tym zwykle więcej osób się wprowadza. | 61,6 | j.w. | wykres zależności: gęstość a saldo migracji |
+| Sprawdź swoje miejsce na faktografia.eu. | 65,4 | mapa województw na pełnym kadrze | zaproszenie i adres |
+
+(kolumny: zdanie | co dzieje się z mapą od początku zdania | liczba lub zestawienie luźno pod mapą; starty zdań w sekundach: m01 0.0, m02 4.2, m03 10.6, m04 17.0, n04 22.0, n05 26.0, m06 30.6, n07 36.9, n08 41.3, n09 44.4, n10 48.1, n11 51.4, n12 55.4, n13 61.6, n15 65.4)
 
 ## Co sprawdzono na danych (`public/data/values`)
-- Średnia Polski 118,9 (119). Warszawa 3 609,3, czyli 30,4 razy więcej niż średnia (30×). Powiat bieszczadzki 17,7 (18), 204 razy mniej niż Warszawa (ponad 200×).
-- 73 powiaty poniżej 50 osób na km²; rozkład: warmińsko-mazurskie 14, podlaskie 12, zachodniopomorskie 11 (razem 37), dalej mazowieckie 8, lubelskie 6, lubuskie 5 … Bieszczady (podkarpackie) to tylko 3 z 73, dlatego w zdaniu „gdzie” ich nie ma.
+- Średnia Polski 118,9 (119). Warszawa 3 609,3, czyli 30,4 razy średnia (30×). Powiat bieszczadzki 17,7 (18), 204 razy mniej niż Warszawa (ponad 200×).
+- 73 powiaty poniżej 50 osób na km²; rozkład: warmińsko-mazurskie 14, podlaskie 12, zachodniopomorskie 11 (razem 37).
 - Mediana 314 powiatów (bez miast): 73,85 (74). Śląskie 345,5 (346), warmińsko-mazurskie 55,4 (55).
-- Gęstość a bezrobocie: ρ Spearmana −0,53 (380 jednostek), gęstość a liczba firm na 10 tys.: +0,49; gęstość a saldo migracji: +0,55 (314 powiatów). Warszawa 2002–2025: 3 266 → 3 609 (+10,5%), powiat bieszczadzki 19,6 → 17,7 (−10%).
+- Gęstość a bezrobocie: ρ Spearmana −0,53 (380 jednostek), gęstość a liczba firm na 10 tys.: +0,49; gęstość a saldo migracji: +0,55 (314 powiatów). Warszawa 2002–2025: 3 266 → 3 609, powiat bieszczadzki 19,6 → 17,7.
 
 ## Opis
 - **TikTok:** Średnio 119 osób na km², ale od 18 w powiecie bieszczadzkim do ponad 3,6 tys. w Warszawie. Gdzie gęściej, zwykle więcej osób się wprowadza. Źródło: GUS, BDL, 2025. Sprawdź swoje miejsce na faktografia.eu. `#Faktografia #PolskaWLiczbach #mapa #demografia #ciekawostki`
@@ -42,5 +44,5 @@ Liczby: `public/data`, rok 2025, osób na km². Średnia Polski ≈ 119 (118,9).
 Logo 128 px, tytuł „Gęstość zaludnienia”, „3 609” z czerwonym kółkiem („osób na km² w Warszawie”, „średnia w Polsce: 119”), mapa gęstości powiatów.
 
 ## Kontrola
-- [x] Mapa głównym kadrem, najazdy kamery po końcu zdań · [x] panel zestawień w dolnej części · [x] logo 128 px stałe · [x] brak transkrypcji na wideo · [x] brak sygnałów · [x] średnia 119 przy liczbach · [x] „GUS” na ekranie tylko na pasku, plansza końcowa bez „GUS” · [x] zakazane słowa sprawdzone wyszukiwaniem
-- [ ] Odsłuchać wymowę (warmińsko-mazurskim, bieszczadzkim, Pomorze Zachodnie) · [ ] obejrzeć na telefonie bez dźwięku
+- [x] Mapa w centrum, najazdy kamery po końcu zdań · [x] wartości jako etykiety na mapie, tabela i wykresy luźno · [x] logo 128 px stałe · [x] brak transkrypcji na wideo · [x] brak sygnałów · [x] średnia 119 przy liczbach · [x] „GUS” na ekranie tylko na pasku · [x] zakazane słowa sprawdzone wyszukiwaniem
+- [ ] Odsłuchać wymowę (województwie warmińsko-mazurskim, bieszczadzkim) · [ ] obejrzeć na telefonie bez dźwięku

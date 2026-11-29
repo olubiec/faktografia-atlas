@@ -10,8 +10,8 @@
   "rok": 2025,
   "poziom": "powiat",
   "tytul": "Gęstość zaludnienia",
-  "podtytul": "osób na km², 2025",
-  "dlugosc_s": 62.1,
+  "podtytul": "Osoby na km²",
+  "dlugosc_s": 69.4,
   "kamera": [
     "Polska",
     "śląskie",
@@ -19,66 +19,59 @@
     "Polska",
     "Warszawa (1465)",
     "powiat bieszczadzki (1801)",
+    "Polska",
+    "Polska (zmniejszona, przygaszona)",
     "Polska"
   ],
   "sceny": [
     {
-      "id": "p1",
+      "id": "s1",
       "start_s": 0.0,
-      "mapa": "kartogram powiatów, kontur Polski",
-      "panel": "karta średnia 119"
+      "opis": "zapowiedź, kontur i kartogram powiatów, liczba 119 luźno przy mapie"
     },
     {
-      "id": "p2",
-      "start_s": 4.8,
-      "mapa": "województwa: najazd na śląskie 346 i warmińsko-mazurskie 55",
-      "panel": "ranking 16 województw ze średnią 119"
+      "id": "s2",
+      "start_s": 10.2,
+      "opis": "najazd na śląskie (346) i warmińsko-mazurskie (55), wartości województw na mapie"
     },
     {
-      "id": "p3",
-      "start_s": 13.3,
-      "mapa": "powiaty, obrys 73 powiatów <50 os./km²",
-      "panel": "mediana 74, licznik 73, gdzie leżą (14, 12, 11)"
+      "id": "s3",
+      "start_s": 21.6,
+      "opis": "mediana 74, obrys 73 powiatów, obrysy 14 / 12 / 11"
     },
     {
-      "id": "p4",
-      "start_s": 27.3,
-      "mapa": "najazd na Warszawę",
-      "panel": "karta 3 609, słupek, 30× średnia",
+      "id": "s4",
+      "start_s": 36.5,
+      "opis": "najazd na Warszawę: 3 609, 30× średnia",
       "teryt": "1465"
     },
     {
-      "id": "p5",
-      "start_s": 34.8,
-      "mapa": "najazd na powiat bieszczadzki, karta 18",
-      "panel": "ranking powiatów 5 + 5, ponad 200× mniej niż Warszawa",
+      "id": "s5",
+      "start_s": 44.0,
+      "opis": "najazd na powiat bieszczadzki (18), kółka 5 + 5 powiatów",
       "teryt": "1801"
     },
     {
-      "id": "p6",
-      "start_s": 41.8,
-      "mapa": "podgląd Polski z dwoma kółkami",
-      "panel": "tabela: mieszkańcy, firmy na 10 tys., bezrobocie"
+      "id": "s6",
+      "start_s": 51.0,
+      "opis": "mapa zmniejszona i przygaszona, tabela luźno"
     },
     {
-      "id": "p7",
-      "start_s": 45.8,
-      "mapa": "podgląd",
-      "panel": "wykres gęstości 2002–2025 (2002 = 100): Warszawa i powiat bieszczadzki"
+      "id": "s7",
+      "start_s": 55.0,
+      "opis": "wykres gęstości 2002–2025"
     },
     {
-      "id": "p8",
-      "start_s": 52.0,
-      "mapa": "podgląd",
-      "panel": "wykres zależności",
+      "id": "s8",
+      "start_s": 61.2,
+      "opis": "wykres zależności",
       "x": "density",
       "y": "migration-balance"
     },
     {
-      "id": "p9",
-      "start_s": 55.9,
-      "mapa": "mapa województw",
-      "panel": "plansza końcowa bez napisu GUS",
+      "id": "s9",
+      "start_s": 65.0,
+      "opis": "mapa województw, zaproszenie i adres",
       "tekst": "Sprawdź swoje miejsce na faktografia.eu"
     }
   ],
@@ -88,5 +81,7 @@
   "napisy_na_wideo": false,
   "logo_px": 128,
   "podklad": "mapa",
-  "koniec": "sprawdz-miejsce"
+  "koniec": "sprawdz-miejsce",
+  "panele": false,
+  "lektor_dane_gus": false
 }

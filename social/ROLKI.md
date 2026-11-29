@@ -150,7 +150,7 @@ Rolka z liczbą i samą mapą jest za uboga. Z klocków poniżej **każda Mapa t
 
 **Mapa jest bohaterem (wersja z mapą jako osią):**
 - Mapa (powiaty, województwa) jest głównym kadrem przez całą rolkę i płynnie najeżdża na to, o czym mowa (Polska → województwa → powiaty → Warszawa → Bieszczady). Kamera rusza się dopiero po końcu zdania, przed następnym.
-- Zestawienia (ranking, tabela, wykres) to dodatek w dolnej części kadra (ok. 40%); mapa zostaje u góry albo jako podgląd.
+- Mapa jest w centrum luźno, bez okienek i kart: wartości, obrysy i kółka to etykiety bezpośrednio na mapie. Tabela i wykresy to dodatek: mapa lekko się zmniejsza i przygasa (nie znika), a zestawienie rysujemy luźno, bez tła karty.
 - Logo ma stały rozmiar (128 px) i stałą pozycję na wszystkich scenach, to ten sam element poza scenami.
 - Bez napisów-transkrypcji: na ekranie tylko tytuł, legenda, etykiety, karty z liczbą i adres końcowy.
 
