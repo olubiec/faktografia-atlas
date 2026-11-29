@@ -7,8 +7,14 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 - **Liczba w pierwszym zdaniu.** Potem kontekst (z czym porównać), potem „co z tego wynika”.
 - **Źródło i rok** na grafice i w opisie: „GUS, BDL, 2024”.
 - Porównania, które da się sobie wyobrazić: „co trzeci mieszkaniec”, „tyle, ile ludzi mieszka w Opolu”.
-- Na końcu pytanie albo zaproszenie: „Sprawdź swoją gminę – link w bio”, a na TikToku „Napisz swoją gminę – odpowiem filmem”.
+- Na końcu zaproszenie na stronę: **„Sprawdź swoje miejsce lub swoją gminę na faktografia.eu”**. Zaproszenie do komentarza („Napisz swoją gminę – odpowiem filmem”) idzie do przypiętego komentarza i opisu na TikToku.
+- **Zawsze z punktem odniesienia:** każda liczba ma obok średnią kraju (albo województwa, albo sąsiada). Sama liczba nic nie mówi.
+- **Źródło widać i słychać:** „GUS” na ekranie (stały pasek) i w ostatnim zdaniu lektora.
 - Liczby tylko z naszego atlasu (`public/data`) lub bezpośrednio z GUS. Żadnych liczb „z pamięci”.
+- **Zaokrąglamy.** „345,5 osoby” brzmi źle. Mówimy „prawie trzysta pięćdziesiąt osób”, „ponad trzy tysiące”, „blisko osiemnaście”. Przecinki i „i pół” zostawiamy w danych, nie w głosie.
+- **Nazwy mówimy jak ludzie:** „Warszawa”, nie „powiat Warszawa”; miasto to miasto. „Powiat” tylko przy powiatach ziemskich i najwyżej raz, potem „tutaj”, „w Bieszczadach”.
+- **Słownik gęstości:** mówimy „najrzadziej zaludniony”, „najgęściej zaludniony”, „pusto”, „tłoczno”. Nie mówimy „najluźniej” (brzmi dziwnie przy gęstości).
+- **Gdzie, nie tylko ile:** gdy mówimy „w 73 powiatach…”, dodajemy, gdzie one głównie leżą (województwa z danych).
 
 **Nigdy**
 - „SZOK”, „nie uwierzysz”, „musisz to zobaczyć”, „to cię zaskoczy”, „🔥😱”, CAPS LOCK.
@@ -26,14 +32,13 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 - **Jeden głos na zawsze**, polski, natywny, średnia wysokość, ciepły i rzeczowy, w wieku 30–45 lat. Bez głosu „reklamowego” i bez szeptu ASMR.
 - Ustawienia na start: Stability **55%**, Similarity **75%**, Style **0–10%**, Speaker boost **wł.**, tempo **1.0** (maksymalnie 1.05).
 - **Liczby w skrypcie zapisuj słownie** („czterdzieści jeden powiatów”), bo cyframi lektor potrafi źle odmienić. Nazwy miejscowości odsłuchaj i w razie błędu zapisz fonetycznie.
-- Skrypt rolki (20–35 s, 60–90 słów): **hak z liczbą (1 zdanie)** → **kontekst (2 zdania)** → **co z tego (1 zdanie)** → **„Dane: GUS. Swoją gminę sprawdzisz w Faktografii.”**
+- Skrypt rolki (20–35 s, 60–90 słów; Mapa tygodnia 35–45 s, 100–130 słów): **hak z liczbą (1 zdanie)** → **kontekst ze średnią kraju (2 zdania)** → **gdzie leżą takie miejsca / zależność z drugim wskaźnikiem (1–2 zdania)** → **co z tego (1 zdanie)** → **„Dane: GUS. Sprawdź swoje miejsce lub swoją gminę na faktografia.eu.”**
 - Bez pytań retorycznych na otwarcie („Czy wiesz, że…?”). Zaczynamy od faktu.
 - W bio na IG i TikToku dopisz: „Lektor: głos syntetyczny”. To uczciwe i chroni przed zarzutem ukrywania AI.
 
 ## 3. Muzyka
 - **Własne podkłady z ElevenLabs Music** (spójne, bez ryzyka praw autorskich). Przed użyciem sprawdź, czy plan ElevenLabs obejmuje użytek komercyjny.
-- 3 podkłady na stałe plus sygnał:
-  - **Sygnał Faktografii** (2 s, na start i koniec każdej rolki): „short soft marimba and piano logo, 2 seconds, calm, curious, no drums”.
+- 3 podkłady na stałe. **Bez sygnału na starcie i na końcu**: krótkie „kliknięcia” i dzwonki brzmią jak zapowiedź na dworcu. Podkład wchodzi miękko (narastanie 0,5 s), na końcu wygasa 1 s.
   - **Mapa** (Mapa tygodnia, Gmina na życzenie): „minimal ambient piano, 85 BPM, warm pads, calm, documentary, no vocals”.
   - **Porównanie** (A kontra B, Kalendarium): „light pulsing electronic, 95 BPM, soft plucks, focused, no vocals”.
   - **Quiz** (Zgadnij): „playful pizzicato strings and light percussion, 100 BPM, no vocals”.
@@ -65,8 +70,8 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 | **X – luźny wpis** | sam tekst | 1 liczba, 1 kontekst, czasem pytanie | – | bez grafiki, bez linku |
 | **X – wątek** (nd) | 3–4 wpisy | po jednej liczbie na wpis | – | ostatni wpis: link do atlasu |
 | **IG karuzela** | 4:5, 5–7 slajdów | 3–5 zdań, źródło, pytanie na końcu | – (opcjonalnie podkład „Mapa”) | slajd 1 = teza z liczbą; ostatni = źródło + „link w bio” |
-| **IG rolka** | 9:16, 20–35 s | 1–2 zdania | podkład + lektor | napisy wtopione w wideo; najważniejszy tekst w pierwszej sekundzie |
+| **IG rolka** | 9:16, 20–35 s (Mapa tygodnia do 45 s) | 1–2 zdania | podkład + lektor | napisy wtopione w wideo; najważniejszy tekst w pierwszej sekundzie |
 | **IG story** | 9:16 | krótki tekst na ekranie | opcjonalnie | naklejka z linkiem, ankieta albo quiz |
 | **TikTok** | ten sam plik co rolka IG | 1 zdanie + hashtagi | podkład + lektor | wrzucaj plik bez znaku wodnego; okładka z liczbą |
 
-**Wygląd:** kolory, kroje i logo tylko z identyfikacji Faktografii (`public/brand/`, `docs/STYL.md`). Na każdej grafice umieszczamy logo, źródło i rok danych. Szczegóły rolek: ROLKI.md.
+**Wygląd:** kolory, kroje i logo tylko z identyfikacji Faktografii (`public/brand/`, `docs/STYL.md`). Na każdej grafice umieszczamy **wyraźne logo** (w rolce 128 px), źródło (GUS, BDL) i rok danych. Szczegóły rolek: ROLKI.md.
