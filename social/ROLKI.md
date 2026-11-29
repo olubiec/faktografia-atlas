@@ -148,6 +148,12 @@ Rolka z liczbą i samą mapą jest za uboga. Z klocków poniżej **każda Mapa t
 - Mała mapa z dopiskiem obok i ranking pod spodem to układ do sprawdzenia na zrzucie: elementy nie mogą się mijać o kilka pikseli ani wystawać poza kolumnę.
 - Każdy kadr oglądamy na zrzucie w rozmiarze telefonu przed renderem całości.
 
+**Mapa jest bohaterem (wersja z mapą jako osią):**
+- Mapa (powiaty, województwa) jest głównym kadrem przez całą rolkę i płynnie najeżdża na to, o czym mowa (Polska → województwa → powiaty → Warszawa → Bieszczady). Kamera rusza się dopiero po końcu zdania, przed następnym.
+- Zestawienia (ranking, tabela, wykres) to dodatek w dolnej części kadra (ok. 40%); mapa zostaje u góry albo jako podgląd.
+- Logo ma stały rozmiar (128 px) i stałą pozycję na wszystkich scenach, to ten sam element poza scenami.
+- Bez napisów-transkrypcji: na ekranie tylko tytuł, legenda, etykiety, karty z liczbą i adres końcowy.
+
 **Obraz zgrany z głosem:**
 - Element pojawia się **razem ze słowem, którym lektor o nim mówi** (do 0,3 s po słowie, nigdy przed). Wiersze rankingu, kolejne liczby i zakreślenie wchodzą w kolejności mówienia; grupa elementów (np. kolumna tabeli, reszta rankingu) wchodzi przy słowie, które ją nazywa.
 - **Scena zmienia się dopiero po zakończeniu zdania lektora**, nigdy w jego trakcie. Tempo i długość wynikają z treści i głosu (orientacyjnie jak w rolkach referencyjnych); zgranie słowo → element nie wydłuża rolki.

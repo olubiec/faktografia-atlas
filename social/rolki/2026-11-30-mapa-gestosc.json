@@ -1,80 +1,92 @@
 {
-  "szablon": "mapa",
+  "szablon": "mapa-os",
   "wskazniki": [
     "density",
-    "migration-balance"
+    "migration-balance",
+    "unemployment-rate",
+    "regon-per-10k",
+    "population"
   ],
   "rok": 2025,
   "poziom": "powiat",
   "tytul": "Gęstość zaludnienia",
-  "podtytul": "powiaty i województwa, 2025",
-  "dlugosc_s": 65.8,
+  "podtytul": "osób na km², 2025",
+  "dlugosc_s": 62.1,
+  "kamera": [
+    "Polska",
+    "śląskie",
+    "warmińsko-mazurskie",
+    "Polska",
+    "Warszawa (1465)",
+    "powiat bieszczadzki (1801)",
+    "Polska"
+  ],
   "sceny": [
     {
-      "id": "A1",
-      "blok": "A",
+      "id": "p1",
       "start_s": 0.0,
-      "opis": "tytuł z logiem 128 px, karta średniej 119"
+      "mapa": "kartogram powiatów, kontur Polski",
+      "panel": "karta średnia 119"
     },
     {
-      "id": "A2",
-      "blok": "A",
-      "start_s": 4.9,
-      "opis": "mapa 16 województw + legenda ze średnią 119",
-      "wskaznik": "density"
+      "id": "p2",
+      "start_s": 4.8,
+      "mapa": "województwa: najazd na śląskie 346 i warmińsko-mazurskie 55",
+      "panel": "ranking 16 województw ze średnią 119"
     },
     {
-      "id": "B",
-      "blok": "B",
-      "start_s": 7.5,
-      "opis": "ranking 16 województw ze średnią 119",
-      "wskaznik": "density"
+      "id": "p3",
+      "start_s": 13.3,
+      "mapa": "powiaty, obrys 73 powiatów <50 os./km²",
+      "panel": "mediana 74, licznik 73, gdzie leżą (14, 12, 11)"
     },
     {
-      "id": "C",
-      "blok": "C",
-      "start_s": 17.3,
-      "opis": "mapa powiatów, obrys 73 powiatów <50 os./km² (bez przyciemniania), gdzie leżą (14, 12, 11 …)"
-    },
-    {
-      "id": "D1",
-      "blok": "D",
-      "start_s": 28.1,
-      "opis": "ranking powiatów 5 + 5 i karta rekordu: powiat bieszczadzki",
-      "teryt": "1801"
-    },
-    {
-      "id": "D2",
-      "blok": "D",
-      "start_s": 34.0,
-      "opis": "miasta: Warszawa 3 609, 30× średnia",
+      "id": "p4",
+      "start_s": 27.3,
+      "mapa": "najazd na Warszawę",
+      "panel": "karta 3 609, słupek, 30× średnia",
       "teryt": "1465"
     },
     {
-      "id": "E",
-      "blok": "E",
-      "start_s": 41.2,
-      "opis": "tabela gęstszych i rzadszych powiatów (zmiana ludności, bezrobocie, saldo) + wykres gęstości 2002–2025"
+      "id": "p5",
+      "start_s": 34.8,
+      "mapa": "najazd na powiat bieszczadzki, karta 18",
+      "panel": "ranking powiatów 5 + 5, ponad 200× mniej niż Warszawa",
+      "teryt": "1801"
     },
     {
-      "id": "F",
-      "blok": "F",
-      "start_s": 54.2,
-      "opis": "wykres zależności",
+      "id": "p6",
+      "start_s": 41.8,
+      "mapa": "podgląd Polski z dwoma kółkami",
+      "panel": "tabela: mieszkańcy, firmy na 10 tys., bezrobocie"
+    },
+    {
+      "id": "p7",
+      "start_s": 45.8,
+      "mapa": "podgląd",
+      "panel": "wykres gęstości 2002–2025 (2002 = 100): Warszawa i powiat bieszczadzki"
+    },
+    {
+      "id": "p8",
+      "start_s": 52.0,
+      "mapa": "podgląd",
+      "panel": "wykres zależności",
       "x": "density",
       "y": "migration-balance"
     },
     {
-      "id": "G",
-      "blok": "G",
-      "start_s": 59.1,
-      "opis": "plansza końcowa bez napisu GUS",
-      "tekst": "Sprawdź swoje miejsce lub swoją gminę na faktografia.eu"
+      "id": "p9",
+      "start_s": 55.9,
+      "mapa": "mapa województw",
+      "panel": "plansza końcowa bez napisu GUS",
+      "tekst": "Sprawdź swoje miejsce na faktografia.eu"
     }
   ],
   "zrodlo": "Źródło: GUS, BDL, 2025",
   "lektor": "lektor.mp3",
   "napisy": "napisy.srt",
+  "napisy_na_wideo": false,
+  "logo_px": 128,
   "podklad": "mapa",
   "koniec": "sprawdz-miejsce"
 }
