@@ -133,10 +133,12 @@ Rolka z liczbą i samą mapą jest za uboga. Z klocków poniżej **każda Mapa t
 | **Rozkład** | 5 słupków = liczba powiatów w klasach legendy | „większość w środku, skrajności to wyjątki” |
 | **Mapa 16 województw** | pełny kartogram województw, legenda 5 klas, średnia kraju zaznaczona na legendzie | zawsze w Mapie tygodnia, przed powiatami |
 
-- Drugi wskaźnik do zależności bierzemy **wyłącznie z atlasu** (`public/data/values`, 20 wskaźników), ten sam rok i poziom. Pary i zasady wyboru: **ANALIZY.md**. Zależność wchodzi tylko przy wyraźnym wyniku (|ρ| ≥ 0,4); inaczej mówimy „zależności nie widać”. Brak odpowiedniego wskaźnika: zapis w `tasks/POMYSLY.md`, bez dorabiania liczb.
+- Drugi wskaźnik do zależności bierzemy **wyłącznie z atlasu i biblioteki GUS** (`public/data/values` to tylko start, pełny spis ok. 64 tys. zmiennych jest w `library/` na gałęzi `data/library` i rośnie; sprawdzamy aktualny spis), ten sam rok i poziom. Pary i zasady wyboru: **ANALIZY.md**. Zależność wchodzi tylko przy wyraźnym wyniku (|ρ| ≥ 0,4); inaczej mówimy „zależności nie widać”. Brak odpowiedniego wskaźnika: zapis w `tasks/POMYSLY.md`, bez dorabiania liczb.
 - **Porównanie do świata/UE** tylko z oficjalnego źródła (Eurostat, ONZ, Bank Światowy) z nazwą i rokiem na ekranie. Źródło spoza GUS wymaga wpisu w `docs/ELEMENTY.md` (AGENTS.md). Bez tego robimy porównanie krajowe.
 - **Dwie ligi:** ranking powiatów robimy osobno dla powiatów ziemskich i miast na prawach powiatu; miasto-rekord jako jedna linia kontekstu. Zestawienie „najgęstszy vs najrzadszy powiat ziemski” + zdanie wyjaśnienia (ANALIZY.md §3).
 - **Gdzie leżą jednostki z rekordem:** gdy lektor mówi „w 73 powiatach…”, mapa i ranking mówią, **gdzie** (np. „najwięcej w województwach X, Y, Z: po [N]”). Generator liczy rozkład z danych, nie z pamięci.
+- **Ciekawostka z boku** (opcjonalnie, jedno zdanie, najwyżej raz): fakt o miejscu, o którym mowa, tylko gdy ma sens i źródło (ANALIZY.md §1).
+- **Wszystkie poziomy:** te zasady stosujemy tak samo przy rolkach o kraju, województwie, powiecie, gminie i miejscowości (tabela w ANALIZY.md). Gmina z serii „Gmina na życzenie” dostaje też drugi wskaźnik i porównanie z podobnymi gminami.
 - Na jednym kadrze mapa + jeden klocek z tabeli. Nie wszystko naraz.
 
 ### 6.9 Źródło widoczne zawsze
