@@ -1,18 +1,145 @@
 {
   "szablon": "mapa",
-  "wskazniki": ["density", "migration-balance"],
+  "wskazniki": [
+    "density",
+    "migration-balance"
+  ],
   "rok": 2025,
   "poziom": "powiat",
   "tytul": "Gęstość zaludnienia",
-  "podtytul": "średnio 119 osób na km², 2025",
+  "podtytul": "powiaty i województwa, 2025",
+  "dlugosc_s": 166.1,
   "sceny": [
-    { "id": "A", "blok": "mapa województw", "wskaznik": "density", "srednia": 119 },
-    { "id": "B", "blok": "ranking województw", "wskaznik": "density" },
-    { "id": "C", "blok": "mapa powiatów + grupa 73 (<50 os./km², ziemskie, bez przyciemniania) + gdzie leżą" },
-    { "id": "D", "blok": "ranking powiatów ziemskich + kontekst miast (Warszawa) + karta rekordu", "teryt": "1801" },
-    { "id": "E", "blok": "tabela: typowy gęstszy vs rzadszy powiat ziemski + zmiana w czasie 2002–2025" },
-    { "id": "F", "blok": "wykres zależności", "x": "density", "y": "migration-balance" },
-    { "id": "G", "blok": "koniec", "tekst": "Sprawdź swoje miejsce lub swoją gminę na faktografia.eu" }
+    {
+      "id": "tytul",
+      "zdania": [
+        "c01"
+      ],
+      "start_s": 0.0,
+      "blok": "tytuł z logiem 128 px, karta średniej 119"
+    },
+    {
+      "id": "mapa_woj",
+      "zdania": [
+        "c02"
+      ],
+      "start_s": 5.3,
+      "blok": "mapa 16 województw + legenda",
+      "wskaznik": "density"
+    },
+    {
+      "id": "rank_woj",
+      "zdania": [
+        "c03",
+        "c04",
+        "c05",
+        "c06",
+        "c07"
+      ],
+      "start_s": 10.4,
+      "blok": "ranking województw (3 najgęstsze, 2 najrzadsze) + linia średniej 119"
+    },
+    {
+      "id": "powiaty73",
+      "zdania": [
+        "c08",
+        "c09",
+        "c11",
+        "c12"
+      ],
+      "start_s": 35.4,
+      "blok": "mapa powiatów i miast + obrys 73 powiatów <50 os./km² (bez przyciemniania) + gdzie leżą (14, 12, 11)"
+    },
+    {
+      "id": "rank_pow",
+      "zdania": [
+        "c13",
+        "c14",
+        "c16",
+        "c17",
+        "c18",
+        "c19"
+      ],
+      "start_s": 52.4,
+      "blok": "ranking powiatów: 3 najrzadsze i 3 najgęstsze, linia średniej, znaczniki 7× i 6×",
+      "teryt": [
+        "1801",
+        "2009",
+        "2005",
+        "1421",
+        "2415",
+        "2408"
+      ]
+    },
+    {
+      "id": "miasta",
+      "zdania": [
+        "c20",
+        "c21"
+      ],
+      "start_s": 75.1,
+      "blok": "karta Warszawa 3 609 + porównanie ze średnią (30×)",
+      "teryt": "1465"
+    },
+    {
+      "id": "tabela",
+      "zdania": [
+        "c22",
+        "c23",
+        "c24",
+        "c25"
+      ],
+      "start_s": 86.4,
+      "blok": "tabela: powiaty gęstsze (górna ćwiartka) i rzadsze (dolna): zmiana ludności 2015–2025, Polska, saldo migracji"
+    },
+    {
+      "id": "mapa_gestsze",
+      "zdania": [
+        "c27"
+      ],
+      "start_s": 106.8,
+      "blok": "mapa: obrys 79 gęstszych powiatów (od 112 os./km²)"
+    },
+    {
+      "id": "czas",
+      "zdania": [
+        "c28",
+        "c29"
+      ],
+      "start_s": 113.4,
+      "blok": "wykres 2002–2025: Polska i śląskie"
+    },
+    {
+      "id": "rozklad",
+      "zdania": [
+        "c31",
+        "c32",
+        "c33"
+      ],
+      "start_s": 127.9,
+      "blok": "rozkład 314 powiatów w klasach: 73, 139, 79, 23"
+    },
+    {
+      "id": "zaleznosc",
+      "zdania": [
+        "c35",
+        "c36"
+      ],
+      "start_s": 144.7,
+      "blok": "wykres zależności",
+      "x": "density",
+      "y": "migration-balance"
+    },
+    {
+      "id": "koniec",
+      "zdania": [
+        "c38",
+        "c39"
+      ],
+      "start_s": 156.7,
+      "blok": "plansza końcowa bez napisu GUS",
+      "tekst": "Sprawdź swoje miejsce lub swoją gminę na faktografia.eu"
+    }
   ],
   "zrodlo": "Źródło: GUS, BDL, 2025",
   "lektor": "lektor.mp3",
