@@ -28,7 +28,7 @@ Jedno wezwanie na film, w głosie i w opisie. Na planszy końcowej zawsze tylko 
 
 | Wezwanie | Lektor / opis | Kiedy |
 |---|---|---|
-| **(a) Komentarz z gminą** | „Napisz swoją gminę w komentarzu – sprawdzimy ją.” | analizy miejsc (GMINY.md) i rankingi, po których widz pyta „a u mnie?”. Tylko TikTok i IG. |
+| **(a) Komentarz z gminą** | „Napisz swoją gminę w komentarzu – sprawdzimy ją.” | portrety miejsc (GMINY.md) i rankingi, po których widz pyta „a u mnie?”. Tylko TikTok i IG. |
 | **(b) Sprawdź sam** | „Sprawdź to sam na faktografia.eu.” | wszystko inne: nowe dane, porównania, analizy, momenty roku. Na IG „link w bio”, na X link w pierwszej odpowiedzi. |
 
 Gdy nie wiesz: (b). Wezwania (a) używaj tylko wtedy, gdy naprawdę odpowiemy (kolejka w `KOLEJKA.md`).
@@ -52,7 +52,7 @@ Gdy nie wiesz: (b). Wezwania (a) używaj tylko wtedy, gdy naprawdę odpowiemy (k
 - Naturalność robią też teksty: krótkie zdania, pytania w środku, pauzy zapisane jako wielokropek lub nowa linia, zdania nierówne w długości. Nie czytamy nagłówków.
 - Ustawienia na start: Stability **45–55%** (niżej = żywiej), Similarity **75%**, Style **10–20%**, Speaker boost **wł.**, tempo **1.0–1.08**.
 - **Liczby w skrypcie zapisuj słownie**, bo cyframi lektor potrafi źle odmienić. Nazwy miejscowości odsłuchaj i w razie błędu zapisz fonetycznie.
-- Długość skryptu wg formatu (ok. 2,5 słowa na sekundę): krótka ciekawostka 40–75 słów, porównanie lub ranking 75–150, analiza 150–220.
+- Długość skryptu zależy od tematu (ok. 2,5 słowa na sekundę): analiza i portret miejsca zwykle 150–300 słów, zestawienie lub pojedynek 100–250, krótka rzecz 40–75. To orientacja, nie limit.
 - Bez otwarcia „Czy wiesz, że…?”. Zaczynamy od faktu, obrazu albo zagadki, którą zaraz rozwiązujemy.
 
 ## 5. Oznaczenie treści AI (stan na 28.11.2026)
@@ -80,7 +80,7 @@ W pliku rolki jest lektor i (w jednej z wersji) nasz podkład. Dźwięk z biblio
 **Zasięg – co wiadomo na pewno:** TikTok nie publikuje, ile waży dźwięk w algorytmie. Liczby o „+30% zasięgu” z modnym dźwiękiem pochodzą z blogów firm muzycznych i raportów twórców, nie z badań. Pewne jest tylko, że dźwięk z biblioteki ma własną stronę z listą filmów (dodatkowe wejście dla widzów) i że muzyka spoza biblioteki platformy (np. wgrana z własnego pliku) grozi wyciszeniem. Wniosek: dodajemy zawsze, bo to tanie i bezpieczne, ale nie liczymy na cud – sprawdzamy w statystykach.
 
 **Nastroje (dobierz do filmu, wpisz w PAKIET.md):**
-- **ciekawski** – lekki, akustyczny, pizzicato lub marimba; krótkie ciekawostki.
+- **ciekawski** – lekki, akustyczny, pizzicato lub marimba; lekkie momenty i krótsze rzeczy.
 - **skupiony** – miękka elektronika, równy puls; porównania, rankingi, analizy.
 - **zabawowy** – figlarny, perkusja, smyczki; absurdy i zagadki.
 - **bez muzyki** – tematy trudne: tylko lektor, bez dźwięku z biblioteki.

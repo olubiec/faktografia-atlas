@@ -14,7 +14,7 @@
 Źródła: [Buffer – TikTok](https://buffer.com/resources/how-often-should-you-post-on-tiktok/), [Buffer – Instagram](https://buffer.com/resources/how-often-to-post-on-instagram/), [Buffer – częstotliwość](https://buffer.com/resources/social-media-frequency-guide/), [Sprout Social](https://sproutsocial.com/insights/how-often-to-post-on-social-media/), [Kapwing – wideo na X](https://www.kapwing.com/resources/how-to-post-videos-on-x-in-2025-vertical-video-tab/).
 
 ## Harmonogram (czas polski)
-Rolka dnia: temat i format wg TEMATY.md §4. Każda rolka idzie na wszystkie trzy platformy; pełny pakiet tekstów: PAKIET.md.
+Rolka dnia: temat i seria wg SERIE.md, układ tygodnia w pliku danego tygodnia. Każda rolka idzie na wszystkie trzy platformy; pełny pakiet tekstów: PAKIET.md.
 
 | Dzień | TikTok | Instagram | X |
 |---|---|---|---|
@@ -33,7 +33,7 @@ Rolka dnia: temat i format wg TEMATY.md §4. Każda rolka idzie na wszystkie trz
 Po 2 tygodniach sprawdź w statystykach, kiedy obserwujący są najbardziej aktywni, i przesuń godziny o ±1 h. Układu tygodnia nie zmieniaj częściej niż raz w miesiącu.
 
 ## Reagowanie na bieżąco ⚡
-**W poniedziałek rano (10 min):** sprawdź kalendarze publikacji źródeł danych atlasu i kalendarz roku (TEMATY.md §3). Wpisz trafienia do pliku tygodnia.
+**W poniedziałek rano (10 min):** sprawdź kalendarze publikacji źródeł danych atlasu i kalendarz roku (TEMATY.md §2). Wpisz trafienia do pliku tygodnia.
 
 **Co podmieniamy (od najważniejszego):**
 1. **Premiera danych** dla wskaźnika z atlasu (filar „Nowe dane”).
@@ -50,9 +50,9 @@ Po 2 tygodniach sprawdź w statystykach, kiedy obserwujący są najbardziej akty
 | następny dzień | rolka **zamiast** zaplanowanej |
 
 **Zasady podmiany:**
-- Najpierw podmieniamy **piątek**, potem **sobotnią analizę** i luźne wpisy na X. Analizy miejsc z komentarzy przesuwamy najwyżej o dzień.
+- Najpierw podmieniamy rolkę **piątkową**, potem jedną z analiz i luźne wpisy na X. Analizy miejsc z komentarzy przesuwamy najwyżej o dzień.
 - Najwyżej **2 podmiany w tygodniu**. Zdjęty materiał trafia do **zapasu**.
-- W zapasie zawsze trzymaj **2 gotowe krótkie rolki i 1 porównanie** na wypadek choroby lub braku czasu.
+- W zapasie zawsze trzymaj **2–3 gotowe analizy (portret, zestawienie lub pojedynek)** na wypadek choroby lub braku czasu.
 
 **Nie reagujemy:** na tragedie i katastrofy (nie doklejamy danych do żałoby), spory partyjne, plotki i niepotwierdzone liczby. Jeśli temat jest trudny, a dane ważne, publikujemy dopiero po 24 h, rzeczowo i bez muzyki.
 

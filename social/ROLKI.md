@@ -6,7 +6,7 @@ Specyfikacja dla generatora rolek (TikTok, IG Reels, X wideo). Rolka ma wygląda
 Kod generatora mieszka w osobnym, prywatnym repo (AGENTS.md: „Nigdy – kodu generatora serii slajdów”). Z tego repo bierze tylko **tokeny, fonty, logo, granice i dane**. Tu są wyłącznie specyfikacje.
 
 ## 1. Zasada nadrzędna: każda rolka inna, każda czytelna
-- **Bez stałych szablonów.** Każdy film składamy z klocków (sekcja 6) pod jego temat: raz krótka ciekawostka, raz porównanie, raz głębsza analiza (TEMATY.md §2).
+- **Bez stałych szablonów.** Każdy film składamy z klocków (sekcja 6) pod jego temat: portret miejsca, zestawienie, pojedynek, anomalia (SERIE.md); długość i liczba wskaźników wynikają z tematu.
 - Stałe są tylko zasady czytelności:
   - wszystko ważne w **strefie bezpiecznej** (sekcja 3);
   - liczba stoi na ekranie **min. 2 s**;
@@ -139,11 +139,11 @@ Rolka używa tych samych ruchów co strona (STYL.md §7–8), z tymi samymi toke
 - Dźwięk z biblioteki TikToka i IG dodajemy w aplikacji (ZASADY.md §6). Tematy trudne: tylko lektor.
 
 ## 10. Długość i tempo (zamiast szablonów)
-| Format | Długość | Typowy zestaw klocków (nie kolejność obowiązkowa) |
-|---|---|---|
-| Krótka ciekawostka | 15–30 s | otwarcie → mapa z najazdem → 1–2 karty → koniec |
-| Porównanie lub ranking | 30–60 s | otwarcie → para albo ranking → 2–4 karty → wniosek → koniec |
-| Głębsza analiza | 60–90 s | pytanie → mapa krajowa → 2–3 fakty (karty, wykres) → wyjaśnienie → wniosek → koniec |
+Długość wynika z tematu, nie z formatu. Orientacyjnie, bez obowiązku:
+- **Portret miejsca** (wiele wskaźników): zwykle 60–120 s. Otwarcie → mapa miejsca → wskaźniki jeden po drugim, każdy innym klockiem (liczba, para, wykres) → wątek łączący → koniec.
+- **Zestawienie i pojedynek:** 45–100 s. Otwarcie → ranking albo para → karty → wniosek → koniec.
+- **Anomalia i zmiana w czasie:** tyle, ile potrzeba na wyjaśnienie; mapa w ruchu zamiast ściany liczb.
+- **Krótka rzecz** (15–30 s): tylko gdy temat to jedno zdanie.
 
 **Zasady tempa:**
 - Hak w pierwszej sekundzie: liczba, zakreślone miejsce albo pytanie. Pierwsza klatka czytelna bez ruchu.

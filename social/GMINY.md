@@ -1,6 +1,6 @@
 # Analizy miejsc (roboczo: „Miejsca”)
 
-Seria **dodatkowa** (ok. 20% treści, TEMATY.md §1): jeden film = jedno miejsce i to, co w nim najciekawsze w danych.
+Jedna z głównych serii (SERIE.md, „Portret miejsca”): jeden film = jedno miejsce i kilka jego dziwnych wskaźników naraz.
 Etykieta „Miejsca” (dawniej „Gmina na życzenie”) jest **wewnętrzna** – nie pojawia się w filmach, opisach ani hashtagach. Publicznie film zaczyna się po prostu od miejsca i faktu.
 
 ## Kolejność
@@ -9,7 +9,7 @@ Etykieta „Miejsca” (dawniej „Gmina na życzenie”) jest **wewnętrzna** �
 3. Do listy miast wracamy, gdy kolejka jest pusta.
 
 **Tempo:** w fazie miast 2 filmy tygodniowo (śr i nd), potem 1–2. Na komentarze odpowiadamy w ciągu pierwszej godziny po publikacji.
-**Format:** miasta – porównanie albo analiza (30–90 s), bo jest o czym mówić; odpowiedzi na komentarze – zwykle krótka ciekawostka (15–30 s).
+**Format:** analiza z wieloma wskaźnikami (zwykle 60–120 s), także przy odpowiedziach na komentarze, bo wtedy ktoś czeka na swoje miejsce. Krótko tylko, gdy miejsce ma naprawdę jeden mocny fakt.
 
 ## Jak działa pętla
 1. Wezwanie (a) z ZASADY.md §2: **„Napisz swoją gminę w komentarzu – sprawdzimy ją.”** Na planszy końcowej i tak tylko `faktografia.eu`.
@@ -20,18 +20,12 @@ Etykieta „Miejsca” (dawniej „Gmina na życzenie”) jest **wewnętrzna** �
 **Kogo wybieramy z kolejki (od góry):** komentarz z największą liczbą polubień · gmina, o którą prosiło kilka osób · gmina z wyraźnym wyróżnikiem w danych · województwo, którego dawno nie było.
 
 ## Czego szukamy w miejscu
-Zasada: **każde miejsce ma jakiś rekord.** Jeśli nie w Polsce, to w województwie albo powiecie.
+Film o miejscu to **portret z wieloma dziwnymi wskaźnikami** (SERIE.md): zestaw rzeczy, które razem pokazują, czym to miejsce się różni. Zasada: **każde miejsce ma kilka rzeczy, które z niego wystają.** Jeśli nie w Polsce, to w województwie albo powiecie.
 
-| Typ | Przykład zdania |
-|---|---|
-| **Rekord** | „Najmniej ludna gmina w województwie: [liczba] osób.” |
-| **Paradoks** | „Tu mieszka więcej osób po 65. roku życia niż dzieci – i to od [liczba] lat.” |
-| **Proporcja** | „Na 100 mężczyzn przypada tu [liczba] kobiet. Średnia w Polsce: [liczba].” |
-| **Zmiana** | „Od [rok] liczba mieszkańców wzrosła o [liczba]%. Szybciej rośnie tylko [miejsce].” |
-| **Skala** | „Gmina jest większa niż [miasto], a mieszka w niej tyle osób co na jednym osiedlu.” |
-| **Geografia** | dwie oddzielne części, enklawa, rekordowa wysokość *(tylko gdy fakt ma źródło w danych)* |
+Sposoby szukania (to podpowiedzi, nie lista do odhaczenia): rekord kraju lub regionu · paradoks (dwa wskaźniki, które się „gryzą”) · proporcja do reszty · zmiana w czasie · skala (większa niż inne miejsca, mniejsza niż osiedle) · geografia, gdy fakt ma źródło w danych.
+Wybieramy wskaźniki pod miejsce, tyle ile są ciekawe: trzy, pięć albo dziesięć.
 
-W dużych miastach zamiast jednego rekordu szukamy **kontrastu wewnątrz albo wokół** (miasto kontra obwarzanek gmin, centrum kontra peryferie) i porównania z innym dużym miastem.
+W dużych miastach zamiast rekordu szukamy **kontrastu wewnątrz albo wokół** (miasto kontra obwarzanek gmin, centrum kontra peryferie) i porównania z innym dużym miastem.
 
 „Absurd” znaczy **zaskoczenie w danych**, nie wyśmiewanie miejsca. Nie piszemy „dziura” ani „nikt tu nie chce mieszkać”, tylko „gmina traci mieszkańców najszybciej w województwie”.
 

@@ -1,29 +1,19 @@
 # Tematy – o czym mówimy
 
-Główne treści to sensowne, merytoryczne tematy z danych. Analizy miejsc na życzenie z komentarzy (GMINY.md) to **seria dodatkowa**, nie główna.
-Wszystkie nazwy w tym pliku to **etykiety robocze** – nigdy nie pojawiają się w filmach, opisach ani hashtagach. Publicznie wszystko brzmi naturalnie („Gdzie w Polsce…”, „Ta gmina…”).
+Trzon to **analizy i zestawienia**: wiele wskaźników o jednym miejscu, rankingi dziwnych liczb, dwa światy obok siebie, anomalie z wyjaśnieniem. Luźne, pojedyncze ciekawostki to dodatek (głównie na X), nie podstawa rolek.
+**To kierunek, nie klatka.** Długość, liczba wskaźników, kolejność i ton wynikają z tematu, a nie z tabeli. Szczegóły serii: SERIE.md.
+Wszystkie nazwy w tych plikach to **etykiety robocze**, nigdy nie pojawiają się w filmach, opisach ani hashtagach. Publicznie wszystko brzmi naturalnie („Gdzie w Polsce…”, „Ta gmina…”).
 
-## 1. Filary treści
-| Filar (roboczo) | Udział | O czym | Przykład tematu |
-|---|---|---|---|
-| **Nowe dane** | 15% | wskaźnik, który właśnie pojawił się w atlasie (nowy rok, nowe źródło, dane historyczne, stara mapa) | „Nowe dane o [wskaźnik]: gdzie zmieniło się najwięcej” |
-| **Na czasie** | 20% | dane, które brzmią ciekawie w kontekście świeżych wydarzeń i trendów | temat z wiadomości, do którego mamy wskaźnik w atlasie |
-| **Momenty roku** | 20% | stałe punkty kalendarza (sekcja 3) | Barbórka → powiaty górnicze |
-| **Porównania i anomalie** | 25% | porównania, rankingi, ciekawostki i anomalie **zawsze z wyjaśnieniem**, skąd się biorą | „Dwa sąsiednie powiaty, dwa różne światy” |
-| **Miejsca** (seria dodatkowa) | 20% | analiza jednego miejsca: najpierw największe miasta, potem z komentarzy (GMINY.md) | „[Miasto nr 1] w liczbach” |
+## 1. Z czego składamy rolki
+Orientacyjnie, w skali miesiąca, bez liczenia co do filmu:
+- **Zdecydowana większość: analizy i zestawienia** (60–120 s, bywa dłużej, jeśli jest co pokazać): portret miejsca, ranking, pojedynek, anomalia, zmiana w czasie.
+- **Na czasie i momenty roku:** to samo, tylko z hakiem z kalendarza lub wiadomości (sekcja 2). Też analiza, nie ciekawostka.
+- **Nowe dane:** gdy w atlasie pojawia się nowy wskaźnik lub rok, wchodzi przed resztą.
+- **Krótka rzecz (15–30 s)** tylko wtedy, gdy temat naprawdę jest jednym zdaniem. Nie robimy jej, żeby wypełnić dzień.
 
-Udziały są orientacyjne (liczone w miesiącu, nie w tygodniu). Gdy jest premiera danych albo wydarzenie, „Na czasie” i „Nowe dane” rosną kosztem „Porównań”, nigdy kosztem regularności.
+Każdy film może zaczynać się inaczej i mieć inną długość. Jeśli temat potrzebuje 40 s, ma 40 s. Jeśli 110 s, ma 110 s.
 
-## 2. Formaty
-| Format | Długość | Udział | Kiedy |
-|---|---|---|---|
-| **Krótka ciekawostka** | 15–30 s | ok. 50% | jedna liczba, jeden zwrot akcji, anomalia, moment roku |
-| **Porównanie lub ranking** | 30–60 s | ok. 30% | A kontra B, miejsca 1–5, mapa „gdzie najwięcej / najmniej” |
-| **Głębsza analiza** | 60–90 s | ok. 20% | pytanie → 2–3 fakty → wyjaśnienie → wniosek; trend w czasie, przyczyny, mapa krok po kroku |
-
-Każdy filar może mieć każdy format. Klocki, tempo i ruch: ROLKI.md.
-
-## 3. Kalendarz roku (punkty zaczepienia)
+## 2. Kalendarz roku (punkty zaczepienia)
 Tylko tematy; dane dobieramy z atlasu, gdy wskaźnik jest dostępny. Święta ruchome – sprawdź datę w danym roku.
 
 | Miesiąc | Momenty | Tematy z danych |
@@ -43,20 +33,10 @@ Tylko tematy; dane dobieramy z atlasu, gdy wskaźnik jest dostępny. Święta ru
 
 **Przez cały rok:** premiery danych (kalendarz publikacji źródeł, sprawdzany w poniedziałek – TYDZIEN.md) i rocznice miejsc (prawa miejskie, zmiany granic), gdy mamy do nich dane.
 
-## 4. Tydzień: co w który dzień
-| Dzień | Rolka (TikTok 19:30, IG 18:00) | Format | Filar |
-|---|---|---|---|
-| **Pon** | temat tygodnia, często z nowych danych | porównanie lub ranking | Nowe dane / Porównania |
-| **Wt** | ciekawostka albo anomalia z wyjaśnieniem | krótka | Porównania i anomalie |
-| **Śr** | analiza miejsca | krótka lub porównanie | Miejsca |
-| **Czw** | porównanie albo ranking | porównanie | Porównania i anomalie |
-| **Pt** ⚡ | moment roku albo temat na czasie | krótka lub porównanie | Momenty roku / Na czasie |
-| **Sob** | głębsza analiza | analiza 60–90 s | dowolny (najczęściej Na czasie) |
-| **Nd** | druga analiza miejsca z komentarzy albo ciekawostka | krótka | Miejsca / Porównania |
+## 3. Tydzień
+Bez sztywnego podziału na dni. Zasada jedna: **w tygodniu jest kilka analiz o różnym charakterze** (np. portret miejsca, zestawienie, pojedynek, coś na czasie), a nie trzy takie same z rzędu. Kolejne miejsca z komentarzy wchodzą, kiedy jest kolejka (KOLEJKA.md). Godziny i liczbę publikacji ustala TYDZIEN.md, konkretny układ tygodnia leży w pliku danego tygodnia.
 
-Co 2–3 tygodnie zamień jedną krótką rolkę (wt lub pt) na drugą analizę, żeby utrzymać ok. 20% analiz. Godziny i reszta platform: TYDZIEN.md.
-
-## 5. X: dziwna liczba (roboczo „Absurd dnia”)
+## 4. X: dziwna liczba (roboczo „Absurd dnia”)
 Stały typ wpisu na X, 3 razy w tygodniu: zupełnie losowa, często absurdalna liczba z naszych danych. Krótko, bez morału, czasem z jednym lekkim zdaniem.
 - Liczba **wyłącznie ze wskaźnika w `public/data`**. Nie ma wskaźnika – nie ma wpisu. Nigdy nie wymyślamy ani nie zaokrąglamy „na oko”.
 - Żart z liczby, nie z ludzi (ZASADY.md §1).

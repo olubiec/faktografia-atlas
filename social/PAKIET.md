@@ -11,8 +11,8 @@ Skopiuj od linii poniżej:
 # Pakiet: [krótki tytuł roboczy]
 
 ## 0. Metryczka (wewnętrzna)
-- Format: [krótka | porównanie | analiza] · długość: [s]
-- Filar: [Nowe dane | Na czasie | Momenty roku | Porównania i anomalie | Miejsca]
+- Format: [portret | zestawienie | pojedynek | anomalia | zmiana | inny] · długość: [s]
+- Seria (SERIE.md, wewnętrznie): [portret miejsca | zestawienie | dwa światy | anomalia | zmiana w czasie | na czasie | nowe dane]
 - Wezwanie: [(a) komentarz | (b) faktografia.eu]
 - Dane: [wskaźnik] · [poziom] · [rok] · [plik w public/data] · TERYT: [TERYT]
 - Pliki: rolka.mp4 (X) · rolka-bez-podkladu.mp4 (TikTok, IG) · okladka.png · napisy.srt
