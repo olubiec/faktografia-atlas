@@ -7,7 +7,8 @@ Wszystkie wytyczne dla sociali są w tym folderze (`social/`):
 3. **GMINY.md** – główna seria na TikToku, „Gmina na życzenie”: co wyróżniamy, szablon filmu i jak odpowiadamy na komentarze.
 4. **KOLEJKA.md** – lista gmin, o które proszą widzowie.
 5. **ROLKI.md** – jak wygląda rolka z generatora: wymiar, strefy, kolory, kroje, elementy (karty, mapa, **rankingi, wykresy, zależności**), źródło, ruch, dźwięk, szablony czasowe i lista kontrolna.
-6. **2026-11-30.md** – pierwszy tydzień publikacji. Każdy kolejny tydzień to kopia tego pliku z nową datą.
+6. **ANALIZY.md** – skąd brać drugi wskaźnik, jakie zestawienia, wykresy i rankingi składają się w „małą analizę” (nie tylko jedna mapa).
+7. **2026-11-30.md** – pierwszy tydzień publikacji. Każdy kolejny tydzień to kopia tego pliku z nową datą.
 
 ## Jak to działa w 3 zdaniach
 - **TikTok rośnie na serii „Gmina na życzenie”:** codziennie jedna gmina i jej wyróżnik, widzowie piszą kolejne gminy w komentarzach, a my odpowiadamy filmem.
@@ -17,6 +18,7 @@ Wszystkie wytyczne dla sociali są w tym folderze (`social/`):
 ## Zasady, które wracają w każdej rolce (po uwagach z pierwszej Mapy tygodnia)
 - Bez sygnałów dźwiękowych na starcie i końcu (brzmiały jak dworzec). Logo duże (128 px).
 - Liczby zaokrąglone, każda ze średnią kraju. Nazwy jak w mowie („Warszawa”, nie „powiat Warszawa”).
+- Rolka to **mała analiza**: mapa województw, rankingi, wykres zależności z drugim wskaźnikiem z biblioteki (ANALIZY.md), zmiana w czasie, rozkład.
 - Źródło „GUS” widać cały czas i słychać na końcu. Kadr nigdy nie jest pusty: mapa + ranking, tabelka albo wykres zależności.
 - Grupa jednostek na mapie bez rozjaśniania reszty; mówimy też, **gdzie** leżą.
 - Koniec: „Sprawdź swoje miejsce lub swoją gminę na faktografia.eu”.
