@@ -1,116 +1,74 @@
 1
-00:00:00,080 --> 00:00:02,785
-Średnio w Polsce na
-kilometrze kwadratowym
+00:00:00,050 --> 00:00:03,708
+Ile osób mieszka na jednym
+kilometrze kwadratowym w Polsce?
 
 2
-00:00:02,845 --> 00:00:05,176
-mieszka prawie sto
-dwadzieścia osób.
+00:00:04,258 --> 00:00:10,099
+W Polsce średnia gęstość zaludnienia to sto
+dziewiętnaście osób na kilometr kwadratowy.
 
 3
-00:00:05,236 --> 00:00:07,644
-Ale to bardzo
-zależy od miejsca.
+00:00:10,649 --> 00:00:16,708
+W województwie śląskim najgęściej: trzysta
+czterdzieści sześć osób na kilometr kwadratowy.
 
 4
-00:00:07,804 --> 00:00:10,537
-Wśród województw
-najgęściej jest w śląskim:
+00:00:17,058 --> 00:00:21,470
+A w województwie warmińsko-mazurskim
+najrzadziej: pięćdziesiąt pięć.
 
 5
-00:00:10,597 --> 00:00:12,928
-prawie trzysta
-pięćdziesiąt osób.
+00:00:22,020 --> 00:00:25,689
+Połowa powiatów ma mniej niż
+siedemdziesiąt cztery osoby.
 
 6
-00:00:12,988 --> 00:00:15,314
-Najrzadziej w
-warmińsko-mazurskim:
+00:00:26,039 --> 00:00:30,269
+W siedemdziesięciu trzech powiatach
+mieszka mniej niż pięćdziesiąt osób.
 
 7
-00:00:15,374 --> 00:00:17,403
-około pięćdziesięciu pięciu.
+00:00:30,619 --> 00:00:36,393
+Najwięcej ich w województwach warmińsko-mazurskim,
+podlaskim i zachodniopomorskim.
 
 8
-00:00:17,563 --> 00:00:19,918
-W siedemdziesięciu
-trzech powiatach mieszka
+00:00:36,943 --> 00:00:41,049
+Najgęściej w Warszawie: ponad
+trzy tysiące sześćset osób.
 
 9
-00:00:19,978 --> 00:00:22,796
-mniej niż pięćdziesiąt
-osób na kilometr.
-
-10
-00:00:22,856 --> 00:00:26,108
-Najwięcej takich powiatów
-jest w warmińsko-mazurskim,
-
-11
-00:00:26,168 --> 00:00:28,232
-podlaskim i
-zachodniopomorskim.
-
-12
-00:00:28,392 --> 00:00:31,358
-Najrzadziej zaludniony
-jest powiat bieszczadzki:
-
-13
-00:00:31,418 --> 00:00:34,434
-blisko osiemnaście
-osób na kilometr.
-
-14
-00:00:34,494 --> 00:00:36,739
-W miastach rekord
-ma Warszawa:
-
-15
-00:00:36,799 --> 00:00:38,478
-ponad trzy tysiące sześćset,
-
-16
-00:00:38,538 --> 00:00:41,288
-czyli trzydzieści razy
+00:00:41,399 --> 00:00:43,855
+To trzydzieści razy
 więcej niż średnia.
 
-17
-00:00:41,448 --> 00:00:43,790
-Porównajmy typowe powiaty.
+10
+00:00:44,405 --> 00:00:47,805
+Najrzadziej w powiecie
+bieszczadzkim: osiemnaście osób.
 
-18
-00:00:43,850 --> 00:00:47,195
-W gęstszych, głównie wokół
-dużych miast i na Śląsku,
+11
+00:00:48,155 --> 00:00:50,925
+Ponad dwieście razy
+mniej niż w Warszawie.
 
-19
-00:00:47,255 --> 00:00:50,392
-przybywa mieszkańców i
-jest mniej bezrobocia.
+12
+00:00:51,475 --> 00:00:54,921
+Gęsto to zwykle więcej
+firm i mniej bezrobocia.
 
-20
-00:00:50,452 --> 00:00:52,014
-W rzadszych przez
-dziesięć lat
+13
+00:00:55,471 --> 00:01:01,061
+Od dwa tysiące drugiego roku Warszawa
+gęstnieje, a powiat bieszczadzki się wyludnia.
 
-21
-00:00:52,074 --> 00:00:54,284
-ubyło osiem procent
-mieszkańców.
+14
+00:01:01,611 --> 00:01:04,948
+Im gęściej, tym zwykle
+więcej osób się wprowadza.
 
-22
-00:00:54,444 --> 00:00:56,566
-Tam, gdzie jest
-gęściej, zwykle więcej
-
-23
-00:00:56,626 --> 00:00:59,237
-osób się wprowadza,
-niż wyprowadza.
-
-24
-00:00:59,367 --> 00:01:05,585
-Dane: GUS. Sprawdź swoje miejsce
-lub swoją gminę na faktografia.eu.
+15
+00:01:05,498 --> 00:01:08,920
+Sprawdź swoje miejsce
+na faktografia.eu.
