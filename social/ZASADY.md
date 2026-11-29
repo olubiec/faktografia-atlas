@@ -36,7 +36,7 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 - **Jeden głos na zawsze**, polski, natywny, średnia wysokość, ciepły i rzeczowy, w wieku 30–45 lat. Bez głosu „reklamowego” i bez szeptu ASMR.
 - Ustawienia na start: Stability **55%**, Similarity **75%**, Style **0–10%**, Speaker boost **wł.**, tempo **1.0** (maksymalnie 1.05).
 - **Liczby w skrypcie zapisuj słownie** („czterdzieści jeden powiatów”), bo cyframi lektor potrafi źle odmienić. Nazwy miejscowości odsłuchaj i w razie błędu zapisz fonetycznie.
-- Skrypt rolki (20–35 s, 60–90 słów; Mapa tygodnia 35–45 s, 100–130 słów): **hak z liczbą (1 zdanie)** → **kontekst ze średnią kraju (2 zdania)** → **gdzie leżą takie miejsca / zależność z drugim wskaźnikiem (1–2 zdania)** → **co z tego (1 zdanie)** → **„Dane: GUS. Sprawdź swoje miejsce lub swoją gminę na faktografia.eu.”**
+- Skrypt rolki (długość wg treści, bez sztywnego limitu; orientacyjnie 60–90 słów, Mapa tygodnia 100–180 słów): **hak z liczbą (1 zdanie)** → **kontekst ze średnią kraju (2 zdania)** → **gdzie leżą takie miejsca / zależność z drugim wskaźnikiem (1–2 zdania)** → **co z tego (1 zdanie)** → **„Dane: GUS. Sprawdź swoje miejsce lub swoją gminę na faktografia.eu.”**
 - Bez pytań retorycznych na otwarcie („Czy wiesz, że…?”). Zaczynamy od faktu.
 - W bio na IG i TikToku dopisz: „Lektor: głos syntetyczny”. To uczciwe i chroni przed zarzutem ukrywania AI.
 
@@ -74,7 +74,7 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 | **X – luźny wpis** | sam tekst | 1 liczba, 1 kontekst, czasem pytanie | – | bez grafiki, bez linku |
 | **X – wątek** (nd) | 3–4 wpisy | po jednej liczbie na wpis | – | ostatni wpis: link do atlasu |
 | **IG karuzela** | 4:5, 5–7 slajdów | 3–5 zdań, źródło, pytanie na końcu | – (opcjonalnie podkład „Mapa”) | slajd 1 = teza z liczbą; ostatni = źródło + „link w bio” |
-| **IG rolka** | 9:16, 20–35 s (Mapa tygodnia do 45 s) | 1–2 zdania | podkład + lektor | napisy wtopione w wideo; najważniejszy tekst w pierwszej sekundzie |
+| **IG rolka** | 9:16, długość wg treści (bez sztywnego limitu) | 1–2 zdania | podkład + lektor | napisy wtopione w wideo; najważniejszy tekst w pierwszej sekundzie |
 | **IG story** | 9:16 | krótki tekst na ekranie | opcjonalnie | naklejka z linkiem, ankieta albo quiz |
 | **TikTok** | ten sam plik co rolka IG | 1 zdanie + hashtagi | podkład + lektor | wrzucaj plik bez znaku wodnego; okładka z liczbą |
 
