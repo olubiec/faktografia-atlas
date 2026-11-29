@@ -1,28 +1,98 @@
 1
-00:00:01,900 --> 00:00:04,700
-Najgęściej zaludniony powiat
-w Polsce to Warszawa
+00:00:00,000 --> 00:00:02,827
+Średnio w Polsce na kilometrze
+kwadratowym
 
 2
-00:00:08,900 --> 00:00:11,100
-Najrzadziej:
-powiat bieszczadzki
+00:00:02,847 --> 00:00:05,268
+mieszka prawie sto dwadzieścia osób.
 
 3
-00:00:13,700 --> 00:00:15,900
-To ponad dwieście razy mniej
+00:00:05,288 --> 00:00:07,410
+Ale to bardzo zależy od miejsca.
 
 4
-00:00:15,900 --> 00:00:19,200
-Wśród województw najgęściej
-w śląskim
+00:00:07,730 --> 00:00:10,660
+Wśród województw najgęściej jest w
+śląskim:
 
 5
-00:00:22,200 --> 00:00:24,500
-Najluźniej: warmińsko-mazurskie
+00:00:10,680 --> 00:00:12,924
+prawie trzysta pięćdziesiąt osób.
 
 6
-00:00:27,000 --> 00:00:30,400
-W 73 powiatach mniej niż
-50 osób na km²
+00:00:12,944 --> 00:00:17,190
+Najrzadziej w warmińsko-mazurskim:
+około pięćdziesięciu pięciu.
+
+7
+00:00:17,510 --> 00:00:20,346
+W siedemdziesięciu trzech powiatach
+ziemskich
+
+8
+00:00:20,366 --> 00:00:23,393
+mieszka mniej niż pięćdziesiąt osób na
+kilometr.
+
+9
+00:00:23,413 --> 00:00:27,396
+Najwięcej takich powiatów jest w
+warmińsko-mazurskim, podlaskim
+
+10
+00:00:27,416 --> 00:00:28,730
+i zachodniopomorskim.
+
+11
+00:00:29,050 --> 00:00:32,362
+Najrzadziej zaludniony jest powiat
+bieszczadzki:
+
+12
+00:00:32,382 --> 00:00:34,861
+blisko osiemnaście osób na kilometr.
+
+13
+00:00:34,881 --> 00:00:38,909
+W miastach rekord ma Warszawa:
+ponad trzy tysiące sześćset,
+
+14
+00:00:38,929 --> 00:00:41,790
+czyli trzydzieści razy więcej niż
+średnia.
+
+15
+00:00:42,110 --> 00:00:44,542
+Porównajmy typowe powiaty ziemskie.
+
+16
+00:00:44,562 --> 00:00:47,302
+W gęstszych, głównie wokół dużych
+miast
+
+17
+00:00:47,322 --> 00:00:51,407
+i na Śląsku, przybywa mieszkańców
+i jest mniej bezrobocia.
+
+18
+00:00:51,427 --> 00:00:55,820
+W rzadszych przez dziesięć lat
+ubyło osiem procent mieszkańców.
+
+19
+00:00:56,140 --> 00:01:00,790
+Tam, gdzie jest gęściej, zwykle więcej
+osób się wprowadza, niż wyprowadza.
+
+20
+00:01:01,110 --> 00:01:02,010
+Dane: GUS.
+
+21
+00:01:02,030 --> 00:01:07,160
+Sprawdź swoje miejsce lub swoją gminę
+na faktografia.eu.
 

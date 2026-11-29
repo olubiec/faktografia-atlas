@@ -1,17 +1,22 @@
 {
   "szablon": "mapa",
-  "wskazniki": ["density"],
+  "wskazniki": ["density", "migration-balance"],
   "rok": 2025,
   "poziom": "powiat",
   "tytul": "Gęstość zaludnienia",
-  "podtytul": "powiaty, 2025",
-  "karty": [
-    { "naglowek": "Najgęściej: powiat Warszawa", "teryt": "1465", "wskaznik": "density", "zakreslenie": "kolko" },
-    { "naglowek": "Najrzadziej: powiat bieszczadzki", "teryt": "1801", "wskaznik": "density", "zakreslenie": "kolko" },
-    { "naglowek": "Województwa: najgęściej śląskie, najrzadziej warmińsko-mazurskie", "teryt": ["24", "28"], "wskaznik": "density" }
+  "podtytul": "średnio 119 osób na km², 2025",
+  "sceny": [
+    { "id": "A", "blok": "mapa województw", "wskaznik": "density", "srednia": 119 },
+    { "id": "B", "blok": "ranking województw", "wskaznik": "density" },
+    { "id": "C", "blok": "mapa powiatów + grupa 73 (<50 os./km², ziemskie, bez przyciemniania) + gdzie leżą" },
+    { "id": "D", "blok": "ranking powiatów ziemskich + kontekst miast (Warszawa) + karta rekordu", "teryt": "1801" },
+    { "id": "E", "blok": "tabela: typowy gęstszy vs rzadszy powiat ziemski + zmiana w czasie 2002–2025" },
+    { "id": "F", "blok": "wykres zależności", "x": "density", "y": "migration-balance" },
+    { "id": "G", "blok": "koniec", "tekst": "Sprawdź swoje miejsce lub swoją gminę na faktografia.eu" }
   ],
-  "lektor": "lektor/mapa-gestosc.mp3",
-  "napisy": "lektor/mapa-gestosc.json",
+  "zrodlo": "Źródło: GUS, BDL, 2025",
+  "lektor": "lektor.mp3",
+  "napisy": "napisy.srt",
   "podklad": "mapa",
-  "koniec": "sprawdz-gmine"
+  "koniec": "sprawdz-miejsce"
 }
