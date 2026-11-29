@@ -11,7 +11,7 @@ export interface ChartFrameProps {
   label: string;
   height: number;
   dist?: DistEntry;
-  /** Klasy legendy mapy: liczby progów i podpis klasy gminy pod osią. */
+  /** Progi klas legendy mapy: liczby progów pod osią (gdy jest rozkład) i podpis klasy gminy. */
   legend?: { bands: LegendBands; value: number; unit: string | null } | null;
   /** Treść HTML pod osią (np. tabelka wartości). */
   below?: ReactNode;
@@ -25,7 +25,7 @@ export function ChartFrame({ role, label, height, dist, legend, below, children 
         {children}
       </svg>
       {dist && <ChartAxis dist={dist} pad={PAD} width={W} />}
-      {dist && legend && <LegendNotes dist={dist} bands={legend.bands} value={legend.value} unit={legend.unit} />}
+      {legend && <LegendNotes dist={dist} bands={legend.bands} value={legend.value} unit={legend.unit} />}
       {below}
     </figure>
   );

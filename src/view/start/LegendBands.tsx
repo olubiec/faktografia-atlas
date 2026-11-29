@@ -1,56 +1,58 @@
-// Pasma klas legendy mapy na wykresach kart ról: kolory z tych samych tokenów co mapa, progi z liczbami i podpis klasy gminy.
-// SVG (pasma) i HTML (liczby, podpis) – napisy mają stały rozmiar z tokenów.
+// Progi klas legendy mapy na wykresach kart ról: cienkie linie z liczbami i podpis klasy gminy. Bez kolorów legendy – wykres jest neutralny.
+// SVG (linie) i HTML (liczby, podpis) – napisy mają stały rozmiar z tokenów.
 import { formatValue } from '../../core/format/number';
 import type { DistEntry } from '../../core/facts/percentile-types';
 import { bandText, labelledEdges, type LegendBands } from '../../core/facts/legend-bands';
-import { PAD, W, bgOf, fillOf } from './chartGeometry';
+import { PAD, W } from './chartGeometry';
 
 const span = W - 2 * PAD;
 
-export interface BandStripProps {
+export interface ThresholdLinesProps {
+  dist: DistEntry;
   bands: LegendBands;
-  y: number;
-  height: number;
-  /** Numer klasy gminy: jej pasmo dostaje obrys. */
-  active?: number;
+  y1: number;
+  y2: number;
 }
 
-/** Pasma klas legendy jako pasek na osi wykresu. */
-export function BandStrip({ bands, y, height, active }: BandStripProps) {
+/** Pionowe linie progów klas na osi wartości (tylko te, które mają podpisaną liczbę pod osią). */
+export function ThresholdLines({ dist, bands, y1, y2 }: ThresholdLinesProps) {
   return (
-    <g data-slot="legend-bands">
-      {bands.bands.map((b, i) => (
-        <rect key={i} data-band={i} x={PAD + b.from * span} y={y} width={Math.max(1, (b.to - b.from) * span)} height={height} className={`${fillOf(b.token)} ${i === active ? 'stroke-tusz' : 'stroke-arkusz'}`} strokeWidth={i === active ? 1.5 : 1} />
+    <g data-slot="legend-thresholds" aria-hidden={true}>
+      {labelledEdges(dist, bands.edges).map((t) => (
+        <line key={t.value} data-threshold={t.value} x1={PAD + t.pos * span} x2={PAD + t.pos * span} y1={y1} y2={y2} strokeWidth={0.75} strokeDasharray="2 2" className="stroke-olowek" />
       ))}
     </g>
   );
 }
 
 export interface LegendNotesProps {
-  dist: DistEntry;
+  /** Rozkład gmin: gdy podany, pod osią stoją liczby progów (wykresy poziome). */
+  dist?: DistEntry;
   bands: LegendBands;
   value: number;
   unit: string | null;
 }
 
-/** Liczby progów pod osią i podpis klasy legendy, w której leży gmina. */
+/** Liczby progów pod osią (gdy jest rozkład) i podpis klasy legendy, w której leży gmina. */
 export function LegendNotes({ dist, bands, value, unit }: LegendNotesProps) {
   const fmt = (v: number) => formatValue(v, unit);
   const k = bands.classOf(value);
-  const band = bands.bands[k];
   const left = (pos: number) => `${((PAD + pos * span) / W) * 100}%`;
+  const ticks = dist ? labelledEdges(dist, bands.edges) : [];
+  const rows = ticks.some((t) => t.row === 1) ? 'h-8' : 'h-4';
   return (
     <>
-      <div className="relative h-4 w-full text-xs tabular-nums text-olowek" data-slot="legend-ticks" aria-hidden={true}>
-        {labelledEdges(dist, bands.edges).map((t) => (
-          <span key={t.value} className="absolute top-0 -translate-x-1/2 whitespace-nowrap" style={{ left: left(t.pos) }}>
-            {formatValue(t.value, null)}
-          </span>
-        ))}
-      </div>
-      <p className="m-0 flex min-w-0 items-center gap-2 break-words text-xs text-olowek" data-slot="legend-class">
-        <span aria-hidden={true} className={`inline-block size-3 shrink-0 border border-tusz ${bgOf(band.token)}`} />
-        {`Klasa na mapie: ${k + 1} z ${bands.bands.length} (${bandText(band, fmt)})`}
+      {ticks.length > 0 && (
+        <div className={`relative w-full text-xs tabular-nums text-olowek ${rows}`} data-slot="legend-ticks" aria-hidden={true}>
+          {ticks.map((t) => (
+            <span key={t.value} className={`absolute -translate-x-1/2 whitespace-nowrap font-semibold text-tusz ${t.row ? 'top-4' : 'top-0'}`} style={{ left: left(t.pos) }}>
+              {formatValue(t.value, null)}
+            </span>
+          ))}
+        </div>
+      )}
+      <p className="m-0 break-words text-xs text-olowek" data-slot="legend-class">
+        {`Klasa na mapie: ${k + 1} z ${bands.bands.length} (${bandText(bands.bands[k], fmt)})`}
       </p>
     </>
   );
