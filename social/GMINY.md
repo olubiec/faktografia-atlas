@@ -36,7 +36,7 @@ Zasada: **każda gmina ma jakiś rekord.** Jeśli nie ma go w Polsce, szukamy w 
 | 0–2 s | napis: **„Gmina [nazwa], woj. [X]”** + logo 128 px (bez sygnału) | lektor zaczyna od razu |
 | 2–8 s | najazd mapy na gminę | **hak:** wyróżnik z liczbą |
 | 8–20 s | 2 karty z liczbami, **każda ze średnią kraju lub województwa**; w razie potrzeby ranking lub tabelka sąsiadów (ROLKI.md 6.8) | kontekst: z czym porównać, skąd to się bierze; liczby zaokrąglone |
-| 20–26 s | mapa powiatu, gmina podświetlona, adres faktografia.eu | „Dane: GUS. Sprawdź swoje miejsce lub swoją gminę na faktografia.eu.” |
+| 20–26 s | mapa powiatu, gmina podświetlona, adres faktografia.eu | „Sprawdź swoje miejsce na faktografia.eu.” (źródło na pasku i w opisie) |
 
 - **Wskaźniki i poziomy:** wyróżnik i drugi wskaźnik bierzemy z całej biblioteki GUS (ANALIZY.md §1), nie tylko z 20 plików startowych. Gminę porównujemy z podobnymi (wiejska z wiejskimi, miejska z miejskimi), z powiatem, województwem i średnią kraju. Opcjonalnie jedna ciekawostka o miejscu, jeśli ma sens i źródło.
 - **Źródło:** stały pasek „Źródło: GUS, BDL, [rok]” na każdym kadrze (ROLKI.md 6.9).
