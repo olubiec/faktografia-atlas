@@ -1,74 +1,69 @@
 1
-00:00:00,050 --> 00:00:03,390
-Ile osób mieszka na jednym kilometrze
-kwadratowym w Polsce?
-
-2
-00:00:03,940 --> 00:00:08,500
+00:00:00,050 --> 00:00:04,610
 W Polsce średnia gęstość zaludnienia to sto
 dziewiętnaście osób na kilometr kwadratowy.
 
-3
-00:00:09,050 --> 00:00:13,969
+2
+00:00:05,160 --> 00:00:10,079
 W województwie śląskim najgęściej: trzysta
 czterdzieści sześć osób na kilometr kwadratowy.
 
-4
-00:00:14,320 --> 00:00:17,919
+3
+00:00:10,430 --> 00:00:14,029
 A w województwie warmińsko-mazurskim
 najrzadziej: pięćdziesiąt pięć.
 
-5
-00:00:18,470 --> 00:00:21,403
+4
+00:00:14,580 --> 00:00:17,513
 Połowa powiatów ma mniej niż
 siedemdziesiąt cztery osoby.
 
-6
-00:00:21,753 --> 00:00:24,993
+5
+00:00:17,863 --> 00:00:21,103
 W siedemdziesięciu trzech powiatach
 mieszka mniej niż pięćdziesiąt osób.
 
-7
-00:00:25,343 --> 00:00:29,762
+6
+00:00:21,453 --> 00:00:25,872
 Najwięcej ich w województwach warmińsko-mazurskim,
 podlaskim i zachodniopomorskim.
 
-8
-00:00:30,313 --> 00:00:33,634
+7
+00:00:26,423 --> 00:00:29,744
 Najgęściej w Warszawie: ponad trzy
 tysiące sześćset osób.
 
-9
-00:00:33,983 --> 00:00:35,983
+8
+00:00:30,093 --> 00:00:32,093
 To trzydzieści razy więcej niż
 średnia.
 
-10
-00:00:36,534 --> 00:00:39,294
+9
+00:00:32,644 --> 00:00:35,404
 Najrzadziej w powiecie bieszczadzkim:
 osiemnaście osób.
 
-11
-00:00:39,644 --> 00:00:41,764
+10
+00:00:35,754 --> 00:00:37,874
 Ponad dwieście razy mniej niż w
 Warszawie.
 
-12
-00:00:42,314 --> 00:00:45,114
+11
+00:00:38,424 --> 00:00:41,224
 Gęsto to zwykle więcej firm i mniej
 bezrobocia.
 
-13
-00:00:45,663 --> 00:00:50,141
+12
+00:00:41,773 --> 00:00:46,251
 Od dwa tysiące drugiego roku Warszawa gęstnieje, a
 powiat bieszczadzki się wyludnia.
 
-14
-00:00:50,690 --> 00:00:53,464
+13
+00:00:46,800 --> 00:00:49,574
 Im gęściej, tym zwykle więcej osób się
 wprowadza.
 
-15
-00:00:54,013 --> 00:00:56,504
+14
+00:00:50,123 --> 00:00:52,614
 Sprawdź swoje miejsce na
 faktografia.eu.
