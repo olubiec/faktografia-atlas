@@ -4,9 +4,123 @@
     {
       "kind": "premiere",
       "premiere": {
-        "title": "Aktywność ekonomiczna ludności Polski w 2025 r.",
-        "href": "/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/aktywnosc-ekonomiczna-ludnosci-polski-w-2025-r-,4,62.html",
-        "date": "2026-11-27"
+        "title": "Nakłady inwestycyjne oraz środki trwałe  w gospodarce narodowej w 2025 r.",
+        "href": "/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/srodki-trwale/naklady-inwestycyjne-oraz-srodki-trwale-w-gospodarce-narodowej-w-2025-r-,2,9.html",
+        "date": "2026-11-30"
+      },
+      "indicatorId": "regon-per-10k",
+      "indicatorName": "Podmioty REGON na 10 tys. ludności",
+      "teryt": "0206011",
+      "unitName": "Karpacz",
+      "year": 2025,
+      "title": "Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2…",
+      "sentence": "Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce.",
+      "value": {
+        "value": 9518,
+        "unit": "na 10 tys.",
+        "text": "9 518,0 na 10 tys."
+      },
+      "ranking": {
+        "level": "gmi",
+        "compared": 1706,
+        "top": [
+          {
+            "rank": 1,
+            "teryt": "3207043",
+            "name": "Międzyzdroje",
+            "value": 3250,
+            "text": "3 250,0 na 10 tys."
+          },
+          {
+            "rank": 2,
+            "teryt": "1465011",
+            "name": "Warszawa",
+            "value": 3209,
+            "text": "3 209,0 na 10 tys."
+          },
+          {
+            "rank": 3,
+            "teryt": "1418032",
+            "name": "Lesznowola",
+            "value": 3083,
+            "text": "3 083,0 na 10 tys."
+          },
+          {
+            "rank": 4,
+            "teryt": "1217011",
+            "name": "Zakopane",
+            "value": 2713,
+            "text": "2 713,0 na 10 tys."
+          },
+          {
+            "rank": 5,
+            "teryt": "0206041",
+            "name": "Szklarska Poręba",
+            "value": 2635,
+            "text": "2 635,0 na 10 tys."
+          }
+        ],
+        "bottom": [
+          {
+            "rank": 1706,
+            "teryt": "1420043",
+            "name": "Czerwińsk nad Wisłą",
+            "value": 522,
+            "text": "522,0 na 10 tys."
+          },
+          {
+            "rank": 1705,
+            "teryt": "1804032",
+            "name": "Chłopice",
+            "value": 533,
+            "text": "533,0 na 10 tys."
+          },
+          {
+            "rank": 1704,
+            "teryt": "1804073",
+            "name": "Pruchnik",
+            "value": 541,
+            "text": "541,0 na 10 tys."
+          },
+          {
+            "rank": 1703,
+            "teryt": "0603153",
+            "name": "Rejowiec",
+            "value": 561,
+            "text": "561,0 na 10 tys."
+          },
+          {
+            "rank": 1702,
+            "teryt": "2801052",
+            "name": "Górowo Iławeckie",
+            "value": 578,
+            "text": "578,0 na 10 tys."
+          }
+        ]
+      },
+      "context": {
+        "average": {
+          "value": 1134.57,
+          "text": "1 134,6 na 10 tys.",
+          "basis": "średnia 1 706 gmin w rankingu"
+        },
+        "change10": "+1 564,0 na 10 tys. od 2015 r."
+      },
+      "source": {
+        "text": "GUS, BDL, 2025",
+        "bdlVarId": 60530,
+        "map": "/mapa?i=regon-per-10k&y=2025&u=0206011"
+      },
+      "warnings": [
+        "mała gmina (ok. 4 090 mieszkańców): liczby mogą silnie się wahać"
+      ]
+    },
+    {
+      "kind": "premiere",
+      "premiere": {
+        "title": "Rachunki leśne w Polsce w 2024 r.",
+        "href": "/obszary-tematyczne/rolnictwo-lesnictwo/lesnictwo/rachunki-lesne-w-polsce-w-2024-r-,2,9.html",
+        "date": "2026-11-30"
       },
       "indicatorId": "unemployed-share-working-age",
       "indicatorName": "Udział bezrobotnych w ludności w wieku produkcyjnym (%)",
@@ -118,9 +232,9 @@
     {
       "kind": "premiere",
       "premiere": {
-        "title": "Aktywność ekonomiczna ludności Polski w 2025 r.",
-        "href": "/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/aktywnosc-ekonomiczna-ludnosci-polski-w-2025-r-,4,62.html",
-        "date": "2026-11-27"
+        "title": "Wypadki przy pracy w 2025 r.",
+        "href": "/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html",
+        "date": "2026-11-30"
       },
       "indicatorId": "unemployment-rate",
       "indicatorName": "Stopa bezrobocia rejestrowanego (%)",
@@ -452,120 +566,6 @@
         "map": "/mapa?i=density&y=2025&u=1434031"
       },
       "warnings": []
-    },
-    {
-      "kind": "premiere",
-      "premiere": {
-        "title": "Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025",
-        "href": "/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html",
-        "date": "2026-11-26"
-      },
-      "indicatorId": "regon-per-10k",
-      "indicatorName": "Podmioty REGON na 10 tys. ludności",
-      "teryt": "0206011",
-      "unitName": "Karpacz",
-      "year": 2025,
-      "title": "Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2…",
-      "sentence": "Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce.",
-      "value": {
-        "value": 9518,
-        "unit": "na 10 tys.",
-        "text": "9 518,0 na 10 tys."
-      },
-      "ranking": {
-        "level": "gmi",
-        "compared": 1706,
-        "top": [
-          {
-            "rank": 1,
-            "teryt": "3207043",
-            "name": "Międzyzdroje",
-            "value": 3250,
-            "text": "3 250,0 na 10 tys."
-          },
-          {
-            "rank": 2,
-            "teryt": "1465011",
-            "name": "Warszawa",
-            "value": 3209,
-            "text": "3 209,0 na 10 tys."
-          },
-          {
-            "rank": 3,
-            "teryt": "1418032",
-            "name": "Lesznowola",
-            "value": 3083,
-            "text": "3 083,0 na 10 tys."
-          },
-          {
-            "rank": 4,
-            "teryt": "1217011",
-            "name": "Zakopane",
-            "value": 2713,
-            "text": "2 713,0 na 10 tys."
-          },
-          {
-            "rank": 5,
-            "teryt": "0206041",
-            "name": "Szklarska Poręba",
-            "value": 2635,
-            "text": "2 635,0 na 10 tys."
-          }
-        ],
-        "bottom": [
-          {
-            "rank": 1706,
-            "teryt": "1420043",
-            "name": "Czerwińsk nad Wisłą",
-            "value": 522,
-            "text": "522,0 na 10 tys."
-          },
-          {
-            "rank": 1705,
-            "teryt": "1804032",
-            "name": "Chłopice",
-            "value": 533,
-            "text": "533,0 na 10 tys."
-          },
-          {
-            "rank": 1704,
-            "teryt": "1804073",
-            "name": "Pruchnik",
-            "value": 541,
-            "text": "541,0 na 10 tys."
-          },
-          {
-            "rank": 1703,
-            "teryt": "0603153",
-            "name": "Rejowiec",
-            "value": 561,
-            "text": "561,0 na 10 tys."
-          },
-          {
-            "rank": 1702,
-            "teryt": "2801052",
-            "name": "Górowo Iławeckie",
-            "value": 578,
-            "text": "578,0 na 10 tys."
-          }
-        ]
-      },
-      "context": {
-        "average": {
-          "value": 1134.57,
-          "text": "1 134,6 na 10 tys.",
-          "basis": "średnia 1 706 gmin w rankingu"
-        },
-        "change10": "+1 564,0 na 10 tys. od 2015 r."
-      },
-      "source": {
-        "text": "GUS, BDL, 2025",
-        "bdlVarId": 60530,
-        "map": "/mapa?i=regon-per-10k&y=2025&u=0206011"
-      },
-      "warnings": [
-        "mała gmina (ok. 4 090 mieszkańców): liczby mogą silnie się wahać"
-      ]
     },
     {
       "kind": "premiere",

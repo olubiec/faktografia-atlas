@@ -6,7 +6,16 @@ _Odświeża robot (2026-11-30). Treść jest podmieniana automatycznie; nie edyt
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| — | | |
+| 2026-11-30 | [Szybki szacunek wskaźnika cen towarów i usług konsumpcyjnych w listopadzie 2026 r.](/obszary-tematyczne/ceny-handel/wskazniki-cen/szybki-szacunek-wskaznika-cen-towarow-i-uslug-konsumpcyjnych-w-listopadzie-2026-r-,21,47.html) | pobierzemy: 5384 zmienne biblioteki |
+| 2026-11-30 | [Obrót nieruchomościami w 2025 r.](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/obrot-nieruchomosciami-w-2025-r-,4,23.html) | pobierzemy: 8442 zmienne biblioteki |
+| 2026-11-30 | [Produkcja wyrobów przemysłowych w latach 2021–2025](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-wyrobow-przemyslowych-w-latach-20212025,14,8.html) | pobierzemy: 36109 zmiennych biblioteki |
+| 2026-11-30 | [Nakłady inwestycyjne oraz środki trwałe w gospodarce narodowej w 2025 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/srodki-trwale/naklady-inwestycyjne-oraz-srodki-trwale-w-gospodarce-narodowej-w-2025-r-,2,9.html) | pobierzemy: 1 wskaźnik główny, 32654 zmienne biblioteki |
+| 2026-11-30 | [Wstępny szacunek produktu krajowego brutto w 3 kwartale 2026 r.](/obszary-tematyczne/rachunki-narodowe/kwartalne-rachunki-narodowe/wstepny-szacunek-produktu-krajowego-brutto-w-3-kwartale-2026-r-,3,97.html) | pobierzemy: 2709 zmiennych biblioteki |
+| 2026-11-30 | [Rachunki leśne w Polsce w 2024 r.](/obszary-tematyczne/rolnictwo-lesnictwo/lesnictwo/rachunki-lesne-w-polsce-w-2024-r-,2,9.html) | pobierzemy: 1 wskaźnik główny, 18816 zmiennych biblioteki |
+| 2026-11-30 | [Wylęgi drobiu w październiku 2026 r.](/obszary-tematyczne/rolnictwo-lesnictwo/produkcja-zwierzeca-zwierzeta-gospodarskie/wylegi-drobiu-w-pazdzierniku-2026-r-,12,33.html) | pobierzemy: 676 zmiennych biblioteki |
+| 2026-11-30 | [Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html) | pobierzemy: 2 wskaźniki główne, 38904 zmienne biblioteki |
+| 2026-11-30 | [Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html) | pobierzemy: 43262 zmienne biblioteki |
+| 2026-11-30 | [Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html) | pobierzemy: 8650 zmiennych biblioteki |
 
 ## Czeka na BDL
 
@@ -63,7 +72,7 @@ _Odświeża robot (2026-11-30). Treść jest podmieniana automatycznie; nie edyt
 | od 2026-11-24 | udział wydatków inwestycyjnych gmin (łącznie z miastami na prawach powiatu) w wydatkach ogółem ([Wyniki finansowe przedsiębiorstw niefinansowych za 3 kwartały 2026 r. (wyniki wstępne)](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/wyniki-finansowe-przedsiebiorstw-niefinansowych-za-3-kwartaly-2026-r-wyniki-wstepne,12,65.html)) |
 | od 2026-11-25 | porady lekarzy podstawowej opieki zdrowotnej – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
 
-_i 299 więcej_
+_i 672 więcej_
 
 ## Pobrane
 
@@ -126,58 +135,58 @@ _i 180 więcej_
 
 | Data | Zmienna | Powód |
 | --- | --- | --- |
-| 2026-11-27 | pracownicy wykonujący prace proste | poza wytycznymi biblioteki |
-| 2026-11-27 | budynki – kanalizacja | poza wytycznymi biblioteki |
-| 2026-11-27 | mieszkania, których remont bezpośrednio dotyczył – kanalizacja | poza wytycznymi biblioteki |
-| 2026-11-27 | długość czynnej sieci kanalizacyjnej | poza wytycznymi biblioteki |
-| 2026-11-27 | przyłącza prowadzące do budynków mieszkalnych i zbiorowego zamieszkania | poza wytycznymi biblioteki |
-| 2026-11-27 | ludność korzystająca z sieci kanalizacyjnej w miastach | poza wytycznymi biblioteki |
-| 2026-11-27 | ścieki oczyszczane odprowadzone | poza wytycznymi biblioteki |
-| 2026-11-27 | mieszkania w budynkach mieszkalnych nowo dołączonych do sieci kanalizacyjnej | poza wytycznymi biblioteki |
-| 2026-11-27 | zużycie gazu w tys.m3 | poza wytycznymi biblioteki |
-| 2026-11-27 | zużycie energii elektrycznej | poza wytycznymi biblioteki |
-| 2026-11-27 | szkoły przysposobienia do zawodu bez specjalnych – ogółem | poza wytycznymi biblioteki |
-| 2026-11-27 | szkoły przysposobienia do zawodu bez specjalnych – oddziały | poza wytycznymi biblioteki |
-| 2026-11-27 | szkoły przysposobienia do zawodu bez specjalnych – pomieszczenia szkolne | poza wytycznymi biblioteki |
-| 2026-11-27 | szkoły przysposobienia do zawodu bez specjalnych – nauczyciele pełnozatrudnieni | poza wytycznymi biblioteki |
-| 2026-11-27 | szkoły przysposobienia do zawodu bez specjalnych – uczniowie | poza wytycznymi biblioteki |
-| 2026-11-27 | szkoły przysposobienia do zawodu bez specjalnych – absolwenci | poza wytycznymi biblioteki |
-| 2026-11-27 | szkoły przysposobienia do zawodu specjalne – ogółem | poza wytycznymi biblioteki |
-| 2026-11-27 | szkoły przysposobienia do zawodu specjalne – oddziały | poza wytycznymi biblioteki |
-| 2026-11-27 | szkoły przysposobienia do zawodu specjalne – pomieszczenia szkolne | poza wytycznymi biblioteki |
-| 2026-11-27 | szkoły przysposobienia do zawodu specjalne – nauczyciele pełnozatrudnieni | poza wytycznymi biblioteki |
-| 2026-11-27 | szkoły przysposobienia do zawodu specjalne – uczniowie | poza wytycznymi biblioteki |
-| 2026-11-27 | szkoły przysposobienia do zawodu specjalne – absolwenci | poza wytycznymi biblioteki |
-| 2026-11-27 | przychodnie służby medycyny pracy | poza wytycznymi biblioteki |
-| 2026-11-27 | ogółem – farmaceuci (pracujący w aptekach) | poza wytycznymi biblioteki |
-| 2026-11-27 | prywatne – farmaceuci (pracujący w aptekach) | poza wytycznymi biblioteki |
-| 2026-11-27 | zmienna 1457 | poza wytycznymi biblioteki |
-| 2026-11-27 | zmienna 1475 | poza wytycznymi biblioteki |
-| 2026-11-27 | zmienna 1476 | poza wytycznymi biblioteki |
-| 2026-11-27 | zmienna 1477 | poza wytycznymi biblioteki |
-| 2026-11-27 | zmienna 1571 | poza wytycznymi biblioteki |
-| 2026-11-27 | zmienna 1579 | poza wytycznymi biblioteki |
-| 2026-11-27 | zmienna 1580 | poza wytycznymi biblioteki |
-| 2026-11-27 | do sieci kanalizacyjnej bez oczyszczania – indywidualne gospodarstwa rolne | poza wytycznymi biblioteki |
-| 2026-11-27 | do sieci kanalizacyjnej z oczyszczaniem – indywidualne gospodarstwa rolne | poza wytycznymi biblioteki |
-| 2026-11-27 | brak kanalizacji – indywidualne gospodarstwa rolne | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – ogółem – ogółem | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem działki do 1 ha – ogółem – ogółem | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – poniżej 15 lat (urodzeni: 13.06.1981r.-12.06.1996r.) – ogółem | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem działki do 1 ha – poniżej 15 lat (urodzeni: 13.06.1981r.-12.06.1996r.) – ogółem | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – 15 lat i więcej (urodzeni przed 13.06.1981r.) – ogółem | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem działki do 1 ha – 15 lat i więcej (urodzeni przed 13.06.1981r.) – ogółem | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – wyższe | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – wyższe rolnicze | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – policealne | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – policealne rolnicze | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – średnie zawodowe | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – średnie zawodowe rolnicze | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – średnie ogólnokształcące | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem działki do 1 ha – średnie ogólnokształcące | poza wytycznymi biblioteki |
-| 2026-11-27 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – zasadnicze zawodowe | poza wytycznymi biblioteki |
+| 2026-11-30 | ogółem | poza wytycznymi biblioteki |
+| 2026-11-30 | pracownicy usług i sprzedawcy | poza wytycznymi biblioteki |
+| 2026-11-30 | w wieku przedprodukcyjnym – ogółem | poza wytycznymi biblioteki |
+| 2026-11-30 | w wieku przedprodukcyjnym – mężczyźni | poza wytycznymi biblioteki |
+| 2026-11-30 | w wieku przedprodukcyjnym – kobiety | poza wytycznymi biblioteki |
+| 2026-11-30 | w wieku produkcyjnym – ogółem | poza wytycznymi biblioteki |
+| 2026-11-30 | w wieku produkcyjnym – mężczyźni | poza wytycznymi biblioteki |
+| 2026-11-30 | w wieku produkcyjnym – kobiety | poza wytycznymi biblioteki |
+| 2026-11-30 | w wieku poprodukcyjnym – ogółem | poza wytycznymi biblioteki |
+| 2026-11-30 | w wieku poprodukcyjnym – mężczyźni | poza wytycznymi biblioteki |
+| 2026-11-30 | w wieku poprodukcyjnym – kobiety | poza wytycznymi biblioteki |
+| 2026-11-30 | powierzchnia użytków rolnych – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-11-30 | grunty orne – ogółem | poza wytycznymi biblioteki |
+| 2026-11-30 | grunty orne – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-11-30 | grunty orne – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-11-30 | sady – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-11-30 | łąki – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-11-30 | pastwiska – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-11-30 | ogółem | poza wytycznymi biblioteki |
+| 2026-11-30 | gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-11-30 | gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-11-30 | grunty leśne | poza wytycznymi biblioteki |
+| 2026-11-30 | pozyskanie drewna | poza wytycznymi biblioteki |
+| 2026-11-30 | ogółem | poza wytycznymi biblioteki |
+| 2026-11-30 | o nawierzchni twardej | poza wytycznymi biblioteki |
+| 2026-11-30 | o nawierzchni twardej ulepszonej | poza wytycznymi biblioteki |
+| 2026-11-30 | remonty dróg | poza wytycznymi biblioteki |
+| 2026-11-30 | mechaniczne | poza wytycznymi biblioteki |
+| 2026-11-30 | mechaniczno-chemiczne | poza wytycznymi biblioteki |
+| 2026-11-30 | biologiczne | poza wytycznymi biblioteki |
+| 2026-11-30 | z podwyższonym usuwaniem biogenów | poza wytycznymi biblioteki |
+| 2026-11-30 | mechaniczne | poza wytycznymi biblioteki |
+| 2026-11-30 | mechaniczno-chemiczne | poza wytycznymi biblioteki |
+| 2026-11-30 | biologiczne | poza wytycznymi biblioteki |
+| 2026-11-30 | z podwyższonym usuwaniem biogenów | poza wytycznymi biblioteki |
+| 2026-11-30 | ogółem | poza wytycznymi biblioteki |
+| 2026-11-30 | mechaniczne | poza wytycznymi biblioteki |
+| 2026-11-30 | biologiczne | poza wytycznymi biblioteki |
+| 2026-11-30 | z podwyższonym usuwaniem biogenów | poza wytycznymi biblioteki |
+| 2026-11-30 | ścieki wymagające oczyszczenia ogółem | poza wytycznymi biblioteki |
+| 2026-11-30 | ścieki wymagające oczyszczenia ogółem | poza wytycznymi biblioteki |
+| 2026-11-30 | ścieki oczyszczane razem | poza wytycznymi biblioteki |
+| 2026-11-30 | ścieki oczyszczane razem | poza wytycznymi biblioteki |
+| 2026-11-30 | ścieki oczyszczane mechanicznie | poza wytycznymi biblioteki |
+| 2026-11-30 | ścieki oczyszczane mechanicznie | poza wytycznymi biblioteki |
+| 2026-11-30 | ścieki oczyszczane biologicznie | poza wytycznymi biblioteki |
+| 2026-11-30 | ścieki oczyszczane biologicznie | poza wytycznymi biblioteki |
+| 2026-11-30 | ścieki nieoczyszczane | poza wytycznymi biblioteki |
+| 2026-11-30 | ścieki nieoczyszczane | poza wytycznymi biblioteki |
+| 2026-11-30 | oczyszczalnie – mechaniczne | poza wytycznymi biblioteki |
 
-_i 447381 więcej_
+_i 642614 więcej_
 
 ## Wdrożone (na stronie)
 
@@ -256,11 +265,11 @@ _i 180 więcej_
 
 | # | Rodzaj | Zdanie | Liczba | Źródło i mapa |
 | --- | --- | --- | --- | --- |
-| 1 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
-| 2 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
-| 3 | premiera GUS | Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 36,2 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052) |
-| 4 | premiera GUS | Gęstość zaludnienia: 4 157,9 os./km² w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 4 157,9 os./km² | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=density&y=2025&u=1434031) |
-| 5 | premiera GUS | Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2… | 9 518,0 na 10 tys. | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011) |
+| 1 | premiera GUS | Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2… | 9 518,0 na 10 tys. | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011) |
+| 2 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
+| 3 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
+| 4 | premiera GUS | Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 36,2 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052) |
+| 5 | premiera GUS | Gęstość zaludnienia: 4 157,9 os./km² w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 4 157,9 os./km² | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=density&y=2025&u=1434031) |
 | 6 | premiera GUS | Ludność korzystająca z kanalizacji: 100,0 % w 2025 r. – najwyższa wartość (ex aequo) z 2… | 100,0 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=sewerage-share&y=2025&u=0201062) |
 | 7 | premiera GUS | Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów… | 14 874 zł | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211) |
 | 8 | premiera GUS | Mediana wieku: 39,0 lat w 2026 r. – najniższa wartość z 2 473 gmin w Polsce. | 39,0 lat | [GUS, BDL, 2026](https://faktografia.eu/mapa?i=median-age&y=2026&u=2205042) |
