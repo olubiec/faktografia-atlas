@@ -9,7 +9,7 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 - Porównania, które da się sobie wyobrazić: „co trzeci mieszkaniec”, „tyle, ile ludzi mieszka w Opolu”.
 - Na końcu zaproszenie na stronę: **„Sprawdź swoje miejsce lub swoją gminę na faktografia.eu”**. Zaproszenie do komentarza („Napisz swoją gminę – odpowiem filmem”) idzie do przypiętego komentarza i opisu na TikToku.
 - **Zawsze z punktem odniesienia:** każda liczba ma obok średnią kraju (albo województwa, albo sąsiada). Sama liczba nic nie mówi.
-- **Źródło widać i słychać:** „GUS” na ekranie **tylko raz**, na stałym pasku (nie dublujemy go w napisach ani na planszy końcowej), i w ostatnim zdaniu lektora.
+- **Źródło widać:** „GUS” na ekranie **tylko raz**, na stałym pasku (nie dublujemy go w napisach ani na planszy końcowej), plus w opisie posta. W głosie nie powtarzamy (decyzja z 30.11).
 - Liczby tylko z naszego atlasu (`public/data`) lub bezpośrednio z GUS. Żadnych liczb „z pamięci”.
 - **Zaokrąglamy.** „345,5 osoby” brzmi źle. Mówimy „prawie trzysta pięćdziesiąt osób”, „ponad trzy tysiące”, „blisko osiemnaście”. Przecinki i „i pół” zostawiamy w danych, nie w głosie.
 - **Nazwy mówimy jak ludzie:** „Warszawa”, nie „powiat Warszawa”; miasto to miasto. Zwykły powiat to po prostu „powiat”: nie mówimy i nie piszemy „powiat ziemski” ani „na prawach powiatu” (widz tego nie zna; „ziemskie” to najczęstszy typ powiatu). Gdy trzeba rozróżnić: „powiaty” i „miasta”. „Powiat” przy nazwie tylko gdy konieczne, potem „tutaj”, „w Bieszczadach”.
@@ -36,8 +36,9 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 - **Jeden głos na zawsze:** „Faktografia lektor v2” (voice_id `sMFqNNk2AXwIgMKIdXwN`), model **eleven_v3**, polski, mężczyzna ok. 25–35 lat, niższa barwa, lekko chropowata, brzmi jak nagranie mikrofonem, nie ze studia. Spokojny, ale żywy; naturalny, nie idealny. Bez głosu „reklamowego”, bez szeptu ASMR i bez „rządowego” monotonu.
 - Czytamy **neutralnie, bez tagów emocji** (żadnego śmiechu ani „luźno”) i **całość jednym podejściem** (jedno nagranie na cały skrypt, zdania potem tnie się po czasach słów z transkrypcji). Tempo żwawe: zdania wchodzą jedno po drugim, przerwa 0,3 s (0,5 s przed zmianą sceny).
 - Poprzedni głos („Faktografia lektor”, `SzBP7LBg0gUXSg5RJkpO`, eleven_v4) wycofany: brzmiał zbyt lektorsko.
+- **Bez powtórzeń w skrypcie:** jednostkę („osób na kilometr kwadratowy”) mówimy raz, przy pierwszej liczbie; kolejne zdania to sama liczba (jednostka jest na ekranie). Nie zaczynamy dwóch zdań z rzędu tak samo.
 - **Liczby w skrypcie zapisuj słownie** („czterdzieści jeden powiatów”), bo cyframi lektor potrafi źle odmienić. Nazwy miejscowości odsłuchaj i w razie błędu zapisz fonetycznie.
-- Skrypt rolki (długość zależy od treści i bywa bardzo różna; liczba słów i sekund to tylko orientacja, nie limit): **hak z liczbą (1 zdanie)** → **kontekst ze średnią kraju (2 zdania)** → **gdzie leżą takie miejsca / zależność z drugim wskaźnikiem (1–2 zdania)** → **co z tego (1 zdanie)** → **„Dane: GUS. Sprawdź swoje miejsce lub swoją gminę na faktografia.eu.”**
+- Skrypt rolki (długość zależy od treści i bywa bardzo różna; liczba słów i sekund to tylko orientacja, nie limit): **hak z liczbą (1 zdanie)** → **kontekst ze średnią kraju (2 zdania)** → **gdzie leżą takie miejsca / zależność z drugim wskaźnikiem (1–2 zdania)** → **co z tego (1 zdanie)** → **„Sprawdź swoje miejsce na faktografia.eu.”** (bez „Dane: GUS.” w głosie, źródło jest na pasku i w opisie)
 - Bez pytań retorycznych na otwarcie („Czy wiesz, że…?”). Zaczynamy od faktu.
 - W bio na IG i TikToku dopisz: „Lektor: głos syntetyczny”. To uczciwe i chroni przed zarzutem ukrywania AI.
 
@@ -47,7 +48,9 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
   - **Mapa** (Mapa tygodnia, Gmina na życzenie): „minimal ambient piano, 85 BPM, warm pads, calm, documentary, no vocals”.
   - **Porównanie** (A kontra B, Kalendarium): „light pulsing electronic, 95 BPM, soft plucks, focused, no vocals”.
   - **Quiz** (Zgadnij): „playful pizzicato strings and light percussion, 100 BPM, no vocals”.
-- Muzyka zawsze **cicho pod lektorem** (ok. −20 dB, w aplikacji 10–15% głośności). Bez wokali i bez modnych utworów z biblioteki.
+- Muzyka zawsze **cicho pod lektorem** (ok. −20 dB w pliku). Bez wokali.
+- **Decyzja z 30.11 (zmiana):** na TikToku i IG wrzucamy plik **bez podkładu** (`rolka-bez-podkladu.mp4`, sam lektor) i dodajemy w aplikacji **modny, ale instrumentalny dźwięk na 5–10%** (oryginał 100%). Powód: dźwięk z biblioteki może lekko pomóc w odkrywaniu filmu, a własny podkład był i tak prawie niesłyszalny. To założenie, nie sprawdzony fakt: po dwóch–trzech filmach porównaj zasięg i oglądanie do końca z filmem bez dźwięku i zostaw to, co działa. Gdy w bibliotece nie ma nic bez wokalu, nie dodajemy nic. Konto firmowe ma tylko bibliotekę komercyjną (bez modnych utworów).
+- Plik z własnym podkładem (`rolka.mp4`) zostaje na X i jako zapas; **nie dodajemy muzyki z aplikacji do pliku, który ma już podkład**.
 - **Bez muzyki:** X (wideo może mieć sam lektor), tematy trudne (zgony, bezrobocie po zwolnieniach, tragedie).
 
 ## 4. Hashtagi

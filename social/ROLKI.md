@@ -9,7 +9,7 @@ Kod generatora mieszka w osobnym, prywatnym repo (AGENTS.md: „Nigdy – kodu g
 - **Jedna myśl na rolkę, jedna liczba na ekran, jedno zakreślenie na ekran.**
 - Ruch tylko wtedy, gdy coś wyjaśnia (najazd na gminę, przelanie koloru). Żadnego ruchu „dla energii”.
 - Widz bez dźwięku ma zrozumieć wszystko z ekranu. Widz bez obrazu – wszystko z lektora.
-- Rytm: nowy obraz co **3–6 s**, liczba stoi na ekranie **min. 2 s**, długość rolki wynika z treści i może być bardzo różna; podane czasy służą tylko orientacji i nigdy nie ograniczają treści (nie tniemy analizy, żeby zmieścić się w czasie).
+- Rytm: nowy obraz co **3–6 s**, liczba stoi na ekranie tyle, ile trwa zdanie, które o niej mówi (orientacyjnie ok. 2 s), długość rolki wynika z treści i może być bardzo różna; podane czasy służą tylko orientacji i nigdy nie ograniczają treści (nie tniemy analizy, żeby zmieścić się w czasie).
 - **Kadr nie jest pusty.** W każdym kadrze poza planszą tytułową i końcową są co najmniej **dwa elementy**: mapa lub wykres **oraz** liczba, ranking, tabelka albo porównanie (sekcja 6.8). Jedna liczba na ekran zostaje, ale obok niej jest kontekst, a nie biała kartka.
 - **Każda liczba ma punkt odniesienia:** średnia kraju, województwa albo sąsiad (sekcja 6.3).
 
@@ -150,7 +150,7 @@ Rolka z liczbą i samą mapą jest za uboga. Z klocków poniżej **każda Mapa t
 
 **Mapa jest bohaterem (wersja z mapą jako osią):**
 - Mapa (powiaty, województwa) jest głównym kadrem przez całą rolkę i płynnie najeżdża na to, o czym mowa (Polska → województwa → powiaty → Warszawa → Bieszczady). Kamera rusza się dopiero po końcu zdania, przed następnym.
-- Mapa jest w centrum luźno, bez okienek i kart: wartości, obrysy i kółka to etykiety bezpośrednio na mapie. Tabela i wykresy to dodatek: mapa lekko się zmniejsza i przygasa (nie znika), a zestawienie rysujemy luźno, bez tła karty.
+- Mapa jest w centrum luźno, bez okienek i kart: wartości, obrysy i kółka to etykiety bezpośrednio na mapie. Tabela i wykresy to dodatek: mapa się zmniejsza (**bez przygaszania**, kolory zostają), a zestawienie rysujemy luźno, bez tła karty.
 - Logo ma stały rozmiar (128 px) i stałą pozycję na wszystkich scenach, to ten sam element poza scenami.
 - Bez napisów-transkrypcji: na ekranie tylko tytuł, legenda, etykiety, karty z liczbą i adres końcowy.
 
@@ -159,10 +159,21 @@ Rolka z liczbą i samą mapą jest za uboga. Z klocków poniżej **każda Mapa t
 - **Scena zmienia się dopiero po zakończeniu zdania lektora**, nigdy w jego trakcie. Tempo i długość wynikają z treści i głosu (orientacyjnie jak w rolkach referencyjnych); zgranie słowo → element nie wydłuża rolki.
 - Napis na ekranie mówi to samo, co lektor w tej chwili; nie wyprzedza go i nie powtarza treści z karty.
 
+### 6.11 Rolka wzorcowa (referencja dla kolejnych)
+**Wzorzec: `social/rolki/2026-11-30-mapa-gestosc.md` + `.json` + `social/rolki-wyrenderowane/2026-11-30-mapa-gestosc/`** (53,1 s, 9:16, 30 fps, 15 zdań, głos „Faktografia lektor v2”). Kolejne rolki tego formatu (Mapa tygodnia, a po dostosowaniu także Gmina na życzenie) powstają jako kopia tego wejścia z nowym skryptem, nie od zera. Co w nim stałe:
+- **Start:** od pierwszej klatki tytuł („Gęstość zaludnienia. Osoby na km²”), mapa województw w kolorach i legenda; pierwsze zdanie to od razu liczba ze średnią kraju. Bez pytania na otwarcie.
+- **Oś to mapa:** Polska → województwa (najgęstsze, najrzadsze) → powiaty (mediana, grupa poniżej progu z obrysem i liczbą) → rekordy (miasto, powiat) → odjazd z rankingiem 5 + 5. Kamera rusza się po końcu zdania. Mapa nie szarzeje.
+- **Druga część (analiza):** mapa się zmniejsza (0,85), pod nią luźno: tabela (mieszkańcy, firmy, bezrobocie), wykres zmiany 2002–2025 (rok bazowy = 100), wykres zależności z drugim wskaźnikiem. Legenda, liczba i pasek źródła rozsunięte pod mapą (nie ściśnięte).
+- **Finał:** prawdziwa strona faktografia.eu na cały ekran, wjeżdża z dołu i dwa razy się przewija; bez stopki i bez napisu, zaproszenie mówi głos.
+- **Zgranie:** element wchodzi 0,12 s po początku słowa, nigdy przed; najwyżej 2 nowe elementy na zdanie; skrypt kontrolny liczy opóźnienia (26 elementów).
+- **Skrypt:** liczby słownie i zaokrąglone, jednostka raz, różne konstrukcje zdań (bez „ileś osób na km²” trzy razy z rzędu), wniosek ostrożny („zwykle”), zależność tylko tam, gdzie dane ją potwierdzają (migracje: powiaty poza miastami).
+- **Metodologia:** rankingi powiatów osobno od miast; mediana z 380 powiatów; Spearman, zależność nie przyczyna; sprawdzone w `public/data/values` (sekcja „Co sprawdzono” w md rolki).
+- **Pliki:** `rolka.mp4` (z podkładem), `rolka-bez-podkladu.mp4` (sam lektor), `lektor.mp3`, `napisy.srt`, `okladka.png` (logo 128 px, tytuł, „3 609” z czerwonym kółkiem, mapa).
+
 ### 6.9 Źródło widoczne zawsze
 - **Stały pasek źródła** na dole strefy treści (y 1440–1500, 32 px `olowek`): „Źródło: GUS, BDL, [rok]”. Widoczny na wszystkich kadrach, także tytułowym i końcowym, poza okładką. **To jedyne miejsce, w którym „GUS” jest na ekranie:** nie dublujemy go w napisie lektora, w podtytule ani w tekście planszy końcowej.
-- Plansza końcowa: tylko zaproszenie na faktografia.eu i pasek źródła; **bez drugiego „Dane: GUS” na środku**. W głosie „Dane: GUS.” zostaje.
-- Ostatnia fraza lektora: „Dane: GUS.” (ZASADY.md §2).
+- Plansza końcowa: tylko zaproszenie na faktografia.eu i pasek źródła; **bez drugiego „Dane: GUS” na środku**.
+- Od rolki wzorcowej (30.11) w głosie **nie ma „Dane: GUS.”**; ostatnie zdanie to samo zaproszenie („Sprawdź swoje miejsce na faktografia.eu.”), a źródło jest na pasku i w opisie posta.
 - W opisie posta: „Źródło: GUS, BDL, [rok]” z linkiem do wskaźnika w atlasie.
 
 ## 7. Okładka
@@ -189,7 +200,7 @@ Czasy i krzywa z tokenów `motion`, żeby rolka „ruszała się” jak strona:
 
 ## 9. Dźwięk
 - Lektor ElevenLabs (ZASADY.md §2), na nim cała głośność (ok. −14 LUFS).
-- Podkład z ZASADY.md §3 ok. **20 dB ciszej** niż lektor; wejście miękkie (0,5 s), wyciszenie podkładu 1 s przed końcem.
+- **Dwa pliki na wyjściu:** `rolka-bez-podkladu.mp4` (sam lektor; na TikTok i IG, dźwięk z biblioteki aplikacji dodaje się tam cicho, ZASADY.md §3) i `rolka.mp4` (z podkładem ok. **20 dB ciszej** niż lektor, wejście miękkie 0,5 s, wyciszenie 1 s przed końcem; na X i jako zapas). W rolce wzorcowej podkład był prawie niesłyszalny (średnia głośność −16,5 dB z podkładem, −16,6 dB bez).
 - **Żadnych sygnałów, gongów ani „kliknięć”** na początku i na końcu. Żadnych innych efektów. Dźwięk jest tylko lektor + podkład.
 - Tematy trudne: tylko lektor.
 
@@ -256,7 +267,9 @@ Każda rolka to jeden plik JSON. Generator nie zgaduje treści – wszystko jest
 - [ ] Na każdej karcie jest średnia kraju (lub województwa) w wierszu porównania.
 - [ ] Liczby zaokrąglone: ekran = liczba całkowita lub „ok./prawie”; lektor = zaokrąglone, bez „i pół”.
 - [ ] Brak „powiat” przed miastem; „powiat” najwyżej raz; nazwy brzmią jak w mowie.
-- [ ] „GUS” widać na stałym pasku źródła i słychać w ostatniej frazie.
+- [ ] „GUS” widać na stałym pasku źródła i jest w opisie (w głosie nie powtarzamy).
+- [ ] Jednostka („osób na km²”) pada w głosie raz; w kolejnych zdaniach tylko liczba (jednostka jest na ekranie).
+- [ ] Wyeksportowane oba pliki (z podkładem i bez), napisy `.srt` i okładka.
 - [ ] Mapa nie jest rozjaśniona przy grupie jednostek (filtr 35% tylko przy najeździe na jedną).
 - [ ] Ranking powiatów w dwóch ligach (ziemskie / miasta); zestawienie typowych gęstych i rzadkich z wyjaśnieniem różnicy.
 - [ ] Mapa tygodnia ma min. 5 klocków z ANALIZY.md §3, w tym mapę województw i zależność z drugim wskaźnikiem (albo informację, że zależności nie widać).
@@ -264,7 +277,7 @@ Każda rolka to jeden plik JSON. Generator nie zgaduje treści – wszystko jest
 - [ ] Gdy lektor mówi „w N jednostkach…”, widać **gdzie** (regiony) i jest mapa województw.
 - [ ] Koniec: „Sprawdź swoje miejsce lub swoją gminę na faktografia.eu”.
 - [ ] Żaden tekst nie wychodzi poza strefę 60–960 × 220–1500.
-- [ ] Każda liczba ma jednostkę, rok i poziom („dane dla gminy, 2024”) i stoi min. 2 s.
+- [ ] Każda liczba ma jednostkę, rok i poziom („dane dla gminy, 2024”) i stoi na ekranie tyle, ile trwa zdanie o niej.
 - [ ] Najwyżej jedna czerwona rzecz w kadrze, najwyżej 3 rozmiary tekstu.
 - [ ] Napisy po frazach, zgodne z lektorem, nazwa gminy odmieniona poprawnie.
 - [ ] Podkład wyraźnie ciszej niż lektor; brak innych efektów dźwiękowych.

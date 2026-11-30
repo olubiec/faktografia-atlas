@@ -1,4 +1,17 @@
-# Stan – 28.11.2026
+# Stan – 30.11.2026
+
+## Stan na 30.11.2026 (social: pierwsza rolka gotowa, wzorzec formatu; sekcje niżej są starsze – tam, gdzie się różnią, obowiązuje ta)
+Aktualizacja na polecenie właściciela (30.11). Zmiany tylko w `social/`, `docs/STAN.md` i plikach rolki; kod strony bez zmian.
+
+| Co | Gdzie | Efekt |
+|---|---|---|
+| Rolka „gęstość zaludnienia” | PR #765 (czeka na scalenie) | 53,1 s, 9:16, 30 fps; mapa jako oś z najazdami, tabela i wykresy, finał: strona faktografia.eu ze scrollem; głos „Faktografia lektor v2” (eleven_v3) |
+| Wzorzec formatu | `social/ROLKI.md` §6.11, `social/rolki/2026-11-30-mapa-gestosc.*` | kolejne rolki to kopia wejścia z nowym skryptem |
+| Dwa pliki wyjściowe | `rolka.mp4`, `rolka-bez-podkladu.mp4` | bez podkładu na TikTok i IG (modny, cichy dźwięk dodany w aplikacji), z podkładem na X i jako zapas |
+| Wytyczne | `social/ZASADY.md`, `ROLKI.md`, `GMINY.md`, `2026-11-30.md` | źródło GUS bez „Dane: GUS.” w głosie; jednostka w głosie raz; mapa nie szarzeje; dźwięk z aplikacji zamiast „bez modnych utworów” |
+
+**Do zrobienia:** scalić #765 po decyzji właściciela; Gmina #1 na wtorek 19:30; mapa 4:5 i karuzela gęstości; odsłuchać wymowę („warmińsko-mazurskim”, „bieszczadzkim”); sprawdzić, czy plan ElevenLabs obejmuje użytek komercyjny (głos i podkład); po 2–3 filmach porównać zasięg z dźwiękiem z aplikacji i bez.
+
 
 ## Stan na 28.11.2026 (SEO W35 S14–S17 scalone; sekcje niżej są starsze – tam, gdzie się różnią, obowiązuje ta)
 Plan i rutyna: `docs/SEO-AUTOMAT.md`. Scalone na polecenie właściciela (28.11, „scalaj wszystkie”); lint, typecheck, build lokalnie zielone, testy zadań zielone (pełny przebieg lokalnie: 3–4 testy `ui-global-legend-all` przekraczały limit 10 s przy obciążeniu, osobno przechodzą). CI testów w chwili scalania jeszcze trwało – **do sprawdzenia na `main`**.
