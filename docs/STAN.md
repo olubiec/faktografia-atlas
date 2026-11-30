@@ -10,7 +10,7 @@ Aktualizacja na polecenie właściciela (30.11). Zmiany tylko w `social/`, `docs
 | Dwa pliki wyjściowe | `rolka.mp4`, `rolka-bez-podkladu.mp4` | bez podkładu na TikTok i IG (modny, cichy dźwięk dodany w aplikacji), z podkładem na X i jako zapas |
 | Wytyczne | `social/ZASADY.md`, `ROLKI.md`, `GMINY.md`, `2026-11-30.md` | źródło GUS bez „Dane: GUS.” w głosie; jednostka w głosie raz; mapa nie szarzeje; dźwięk z aplikacji zamiast „bez modnych utworów” |
 
-**Do zrobienia:** scalić #765 po decyzji właściciela; Gmina #1 na wtorek 19:30; mapa 4:5 i karuzela gęstości; odsłuchać wymowę („warmińsko-mazurskim”, „bieszczadzkim”); sprawdzić, czy plan ElevenLabs obejmuje użytek komercyjny (głos i podkład); po 2–3 filmach porównać zasięg z dźwiękiem z aplikacji i bez.
+**Decyzje właściciela (30.11):** #765 scalony; wymowa odsłuchana, jest dobra; plan ElevenLabs (droższy) ma licencję komercyjną; **na razie brak planów marketingowych na kolejne dni** (właściciel planuje przebudowę), więc Gmina #1, mapa 4:5 i karuzela nie są w toku. Tydzień z `social/2026-11-30.md` zostaje jako szkic do wznowienia. Po 2–3 filmach porównać zasięg z dźwiękiem z aplikacji i bez.
 
 
 ## Stan na 28.11.2026 (SEO W35 S14–S17 scalone; sekcje niżej są starsze – tam, gdzie się różnią, obowiązuje ta)

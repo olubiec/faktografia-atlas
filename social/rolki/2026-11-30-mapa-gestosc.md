@@ -54,4 +54,4 @@ Logo 128 px, tytuł „Gęstość zaludnienia”, „3 609” z czerwonym kółk
 
 ## Kontrola
 - [x] Mapa w centrum, najazdy kamery po końcu zdań · [x] wartości jako etykiety na mapie, tabela i wykresy luźno · [x] logo 128 px stałe · [x] brak transkrypcji na wideo · [x] brak sygnałów · [x] średnia 119 przy liczbach · [x] „GUS” na ekranie tylko na pasku · [x] zakazane słowa sprawdzone wyszukiwaniem
-- [ ] Odsłuchać wymowę (województwie warmińsko-mazurskim, bieszczadzkim) · [ ] obejrzeć na telefonie bez dźwięku
+- [x] Odsłuchana wymowa (województwie warmińsko-mazurskim, bieszczadzkim) · [ ] obejrzeć na telefonie bez dźwięku
