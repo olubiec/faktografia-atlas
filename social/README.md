@@ -1,38 +1,36 @@
-# Social media – Faktografia
+# Social media – Faktografia (od 30.11.2026)
 
-Wszystkie wytyczne dla sociali są w tym folderze (`social/`):
+**Jedno zdanie:** pokazujemy **odkrycia, nie tematy** – każda rolka to jedna teza, jedna liczba z GUS i jedna mapa, napisana na ekranie od pierwszej klatki.
 
-1. **ZASADY.md** – ton, głos lektora (ElevenLabs), muzyka, hashtagi, formaty. Raz przeczytać, potem tylko sprawdzać.
-2. **TYDZIEN.md** – ile publikować na każdej platformie, stały harmonogram tygodnia i zasady reagowania na wydarzenia.
-3. **GMINY.md** – główna seria na TikToku, „Gmina na życzenie”: co wyróżniamy, szablon filmu i jak odpowiadamy na komentarze.
-4. **KOLEJKA.md** – lista gmin, o które proszą widzowie.
-5. **ROLKI.md** – jak wygląda rolka z generatora: wymiar, strefy, kolory, kroje, elementy (karty, mapa, **rankingi, wykresy, zależności**), źródło, ruch, dźwięk, szablony czasowe i lista kontrolna.
-6. **ANALIZY.md** – skąd brać drugi wskaźnik, jakie zestawienia, wykresy i rankingi składają się w „małą analizę” (nie tylko jedna mapa).
-7. **2026-11-30.md** – pierwszy tydzień publikacji. Każdy kolejny tydzień to kopia tego pliku z nową datą.
-8. **rolki/2026-11-30-mapa-gestosc.md** – **rolka wzorcowa**: kolejne rolki tego formatu robimy jako kopię jej wejścia (`.json`) z nowym skryptem. Opis wzorca: ROLKI.md §6.11.
+Ten folder zastępuje wszystkie wcześniejsze wytyczne (stary format „mała analiza”, 53 s, cała mapa w 5 przedziałach, „Mapa tygodnia”, „Gmina na życzenie”). Stare pliki są tylko w historii git (do commita `c601543`). **Gdy coś poza tym folderem mówi inaczej, obowiązuje ten folder.**
 
-## Jak to działa w 3 zdaniach
-- **TikTok rośnie na serii „Gmina na życzenie”:** codziennie jedna gmina i jej wyróżnik, widzowie piszą kolejne gminy w komentarzach, a my odpowiadamy filmem.
-- **Każdy film powstaje raz** (9:16, lektor + napisy) i trafia też na Instagram jako rolka oraz na X jako karta z liczbą. Mapa i karuzela trafiają na Instagram i X.
-- **Piątek i luźne wpisy na X to miejsce na bieżące tematy.** Gdy jest premiera GUS albo ważne wydarzenie, podmieniamy je, a zaplanowany materiał trafia do zapasu.
+## Pliki – w kolejności czytania
+| Plik | Po co | Kiedy otwierasz |
+|---|---|---|
+| `STRATEGIA.md` | diagnoza, pozycjonowanie, ton, czego uczymy się od innych | raz; wracasz przy zmianie kierunku |
+| `ZASADY.md` | 10 zasad ciekawości, granice, formuły hooków, język liczb i nazw | przy każdej tezie |
+| `ROLKA.md` | szablon czasowy, wygląd, głos, dźwięk, parametry pliku | przy każdym scenariuszu i renderze |
+| `TEMATY.md` | 5 filarów, proporcje, bank tematów **ze sprawdzonymi liczbami** | przy planowaniu tygodnia |
+| `PUBLIKACJA.md` | rytm, cykl 2-tygodniowy, serie, opis, hashtagi, dystrybucja | przy planowaniu i publikacji |
+| `WYNIKI.md` | metryki, testy, przegląd piątkowy, plan 30/60/90 | po publikacji i w piątek |
+| `BRIEF.md` | szablon jednej rolki + checklista przed publikacją | kopiujesz do `rolki/` dla każdej rolki |
+| `wyniki.csv` | arkusz wyników (wiersz na rolkę) | +48 h po publikacji |
+| `rolki/` | briefy rolek (`NN-krotka-nazwa.md`) | – |
 
-## Zasady, które wracają w każdej rolce (po uwagach z pierwszej Mapy tygodnia)
-- Bez sygnałów dźwiękowych na starcie i końcu (brzmiały jak dworzec). Logo duże (128 px).
-- Liczby zaokrąglone, każda ze średnią kraju. Nazwy jak w mowie („Warszawa”, nie „powiat Warszawa”).
-- Rolka to **mała analiza**: mapa województw, rankingi, wykres zależności z drugim wskaźnikiem z biblioteki (ANALIZY.md), zmiana w czasie, rozkład.
-- Wskaźniki z **pełnej biblioteki GUS** (ok. 64 tys. zmiennych, rośnie), nie tylko z 20 plików startowych; ciekawostka „obok” tylko z sensem i źródłem. Zasady na **każdym poziomie** (kraj, województwo, powiat, gmina, miejscowość).
-- Podobne z podobnym: powiaty osobno, miasta (Warszawa) jako kontekst; mówimy „powiat”, nie „powiat ziemski”; zestawiamy typowe gęste i rzadkie i wyjaśniamy różnicę.
-- Źródło „GUS” widać cały czas tylko na pasku (raz) i słychać na końcu. Kadr nigdy nie jest pusty: mapa + ranking, tabelka albo wykres zależności.
-- Grupa jednostek na mapie bez rozjaśniania reszty; mówimy też, **gdzie** leżą.
-- Układ równy, obraz wchodzi razem z głosem, bez etykiety „Mapa tygodnia” na tytule (ROLKI.md 6.10).
-- Koniec: „Sprawdź swoje miejsce lub swoją gminę na faktografia.eu”.
+## Jak zaplanować jedną rolkę (6 kroków)
+1. **Temat** – weź następny z cyklu w `PUBLIKACJA.md` §2 i tezę z banku w `TEMATY.md` (albo nową, sprawdzoną zasadami 1–2).
+2. **Liczba** – sprawdź ją w `public/data/values/<wskaźnik>.json` (lub w BDL, jeśli wskaźnika nie ma u nas – patrz `TEMATY.md` §4). Jeśli dane nie potwierdzają tezy, **zmieniasz tezę, nie dane**.
+3. **Brief** – skopiuj `BRIEF.md` do `rolki/NN-nazwa.md`, wypełnij belkę, etykietę, porównanie, twist i pytanie końcowe.
+4. **Scenariusz** – według szablonu czasowego z `ROLKA.md` §1 (18–30 s).
+5. **Checklista** – wszystkie punkty z `BRIEF.md` §Checklista odhaczone, łącznie z testem stołu na osobie spoza projektu.
+6. **Po publikacji** – po 48 h dopisz wiersz do `wyniki.csv`; w piątek przegląd (`WYNIKI.md` §3).
 
-## Serie
-| Seria | Dzień | O czym | Gdzie |
-|---|---|---|---|
-| **Gmina na życzenie** ⭐ | wt, śr, czw, sob, nd | jedna gmina: rekord, paradoks lub anomalia; temat z komentarzy | TikTok codziennie · IG 2 najlepsze w tygodniu · X karta następnego dnia |
-| **Mapa tygodnia** | pon | jeden wskaźnik na mapie powiatów | X, IG karuzela + rolka, TikTok |
-| **Liczba dnia** | wt, sob | jedna liczba i jedno zdanie kontekstu | X, IG story |
-| **A kontra B** | czw | porównanie dwóch jednostek | X, IG karuzela |
-| **Kalendarium / Zgadnij** | pt | temat z kalendarza (premiera GUS, święto); gdy nic nie wypada, quiz | X, IG rolka + story, TikTok |
-| Podsumowanie | nd | 3 najważniejsze liczby tygodnia | X wątek, IG story |
+## Co poprawiono względem dokumentu „nowy plan marketingowy” (30.11)
+Treść dokumentu jest tu w całości, z tymi zmianami:
+- **Rotacja filarów była sprzeczna z proporcjami** (stały dzień na filar = po 20%, a Kasa miała mieć 30%). Teraz: cykl 2 tygodni / 10 rolek, który daje dokładnie 30/20/20/15/15 (`PUBLIKACJA.md` §2).
+- **„Sprawdzam Twoją gminę” w czwartek nie zadziała bez komentarzy** (dziś 0–1 na rolkę). Dodany plan zastępczy na pierwsze tygodnie.
+- **Bank tematów sprawdzony na naszych danych** (GUS BDL, rok 2025). Kilka tez okazało się mocniejszych niż w szkicu (np. najgęściej zaludnione miejsce w Polsce to Ząbki, nie Warszawa), kilka trzeba było zmienić, a 5 wymaga danych, których jeszcze nie mamy.
+- **Ujednolicone limity belki** (dokument podawał raz 8–10, raz 10 słów): maks. 10 słów, 2 linijki.
+- **Źródło jednoznacznie:** „GUS, BDL · dane za 2025”, czyli rok danych, nie rok publikacji.
+- **Metryka utrzymania także w %** (średni czas ÷ długość), bo długość rolek się różni; próg płatnej promocji opiera się na niej.
+- Dopisane z poprzednich ustaleń, które nadal obowiązują: głos lektora, strefy bezpieczne, nazwy jednostek po ludzku, zaokrąglanie, informacja o głosie syntetycznym.
