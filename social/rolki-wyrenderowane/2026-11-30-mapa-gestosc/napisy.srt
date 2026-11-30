@@ -1,69 +1,67 @@
 1
-00:00:00,050 --> 00:00:04,610
+00:00:00,000 --> 00:00:04,610
 W Polsce średnia gęstość zaludnienia to sto
 dziewiętnaście osób na kilometr kwadratowy.
 
 2
-00:00:05,160 --> 00:00:10,079
-W województwie śląskim najgęściej: trzysta
-czterdzieści sześć osób na kilometr kwadratowy.
+00:00:05,110 --> 00:00:08,550
+W województwie śląskim najgęściej:
+trzysta czterdzieści sześć.
 
 3
-00:00:10,430 --> 00:00:14,029
+00:00:08,850 --> 00:00:12,500
 A w województwie warmińsko-mazurskim
 najrzadziej: pięćdziesiąt pięć.
 
 4
-00:00:14,580 --> 00:00:17,513
+00:00:13,000 --> 00:00:15,800
 Połowa powiatów ma mniej niż
-siedemdziesiąt cztery osoby.
+osiemdziesiąt siedem.
 
 5
-00:00:17,863 --> 00:00:21,103
+00:00:16,100 --> 00:00:19,390
 W siedemdziesięciu trzech powiatach
 mieszka mniej niż pięćdziesiąt osób.
 
 6
-00:00:21,453 --> 00:00:25,872
-Najwięcej ich w województwach warmińsko-mazurskim,
-podlaskim i zachodniopomorskim.
+00:00:19,690 --> 00:00:24,160
+Najwięcej ich w województwach warmińsko-
+mazurskim, podlaskim i zachodniopomorskim.
 
 7
-00:00:26,423 --> 00:00:29,744
-Najgęściej w Warszawie: ponad trzy
-tysiące sześćset osób.
+00:00:24,660 --> 00:00:28,031
+Najgęściej w Warszawie: ponad
+trzy tysiące sześćset osób.
 
 8
-00:00:30,093 --> 00:00:32,093
-To trzydzieści razy więcej niż
-średnia.
+00:00:28,331 --> 00:00:30,381
+To trzydzieści razy więcej niż średnia.
 
 9
-00:00:32,644 --> 00:00:35,404
-Najrzadziej w powiecie bieszczadzkim:
-osiemnaście osób.
+00:00:30,881 --> 00:00:33,691
+Najrzadziej w powiecie
+bieszczadzkim: osiemnaście
 
 10
-00:00:35,754 --> 00:00:37,874
-Ponad dwieście razy mniej niż w
-Warszawie.
+00:00:33,991 --> 00:00:36,161
+Ponad dwieście razy mniej
+niż w Warszawie.
 
 11
-00:00:38,424 --> 00:00:41,224
-Gęsto to zwykle więcej firm i mniej
-bezrobocia.
+00:00:36,661 --> 00:00:39,511
+Gęsto to zwykle więcej firm
+i mniej bezrobocia.
 
 12
-00:00:41,773 --> 00:00:46,251
-Od dwa tysiące drugiego roku Warszawa gęstnieje, a
-powiat bieszczadzki się wyludnia.
+00:00:40,011 --> 00:00:44,538
+Od dwa tysiące drugiego roku Warszawa
+gęstnieje, a powiat bieszczadzki się wyludnia.
 
 13
-00:00:46,800 --> 00:00:49,574
-Im gęściej, tym zwykle więcej osób się
-wprowadza.
+00:00:45,038 --> 00:00:49,358
+W powiatach poza miastami im gęściej, tym
+zwykle więcej osób się wprowadza.
 
 14
-00:00:50,123 --> 00:00:52,614
-Sprawdź swoje miejsce na
-faktografia.eu.
+00:00:49,858 --> 00:00:52,398
+Sprawdź swoje miejsce na faktografia.eu.
