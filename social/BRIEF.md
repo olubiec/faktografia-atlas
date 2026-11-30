@@ -26,10 +26,22 @@ Kopiuj do `rolki/NN-krotka-nazwa.md` (NN = kolejny numer). Wypełnione pola = go
 | Hashtagi (3–5) | … |
 | Lokalizacja posta | … |
 | Test tej rolki (jeśli jest) | jedna zmienna: … |
+| Godzina publikacji | 7:30 / 19:30 (`PLATFORMY.md` §6) |
+| Tytuł Shorts (maks. 60 znaków) | … |
+| Słowa akcentu w napisach | … (na czerwono) |
+| Podkład | spokojny-01 / ciekawski-01 / pojedynek-01 / brak |
 
-## Skrypt lektora (45–75 słów)
+## Skrypt lektora (45–75 słów, liczby słowami – `ROLKA.md` §4)
 1. …
+
+## Pakiet publikacji (`PLATFORMY.md` §2)
+TikTok / Instagram:
+    {opis 1} / {pytanie} / Dane: GUS, Bank Danych Lokalnych, {rok}. / #… #… #…
+Shorts: tytuł + opis z adresem faktografia.eu
+Przypięty komentarz: „Napisz swoją gminę – sprawdzę ją w kolejnym filmie.”
 ```
+
+Plik dla generatora: `rolki/NN-nazwa.json` (`PRODUKCJA.md` §4) – Claude robi go z briefu.
 
 ## Checklista przed publikacją
 Rolka idzie na profil dopiero, gdy wszystko jest odhaczone.
@@ -54,5 +66,6 @@ Rolka idzie na profil dopiero, gdy wszystko jest odhaczone.
 **Publikacja**
 - [ ] Pytanie do widza na końcu rolki i w 2. linijce opisu.
 - [ ] Lokalizacja posta = miejsce z rolki, 3–5 hashtagów, przypięty komentarz.
-- [ ] Oznaczenie treści AI (głos), jeśli aplikacja o nie pyta.
+- [ ] Oznaczenie treści AI (głos) – TikTok zawsze, IG gdy pyta (`PLATFORMY.md` §1).
+- [ ] Zaplanowane w TikTok Studio, Meta Business Suite i YouTube Studio na tę samą godzinę.
 - [ ] Wiersz w `wyniki.csv` zaplanowany na +48 h.

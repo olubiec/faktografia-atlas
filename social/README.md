@@ -12,10 +12,14 @@ Ten folder zastępuje wszystkie wcześniejsze wytyczne (stary format „mała an
 | `ROLKA.md` | szablon czasowy, wygląd, głos, dźwięk, parametry pliku | przy każdym scenariuszu i renderze |
 | `TEMATY.md` | 5 filarów, proporcje, bank tematów **ze sprawdzonymi liczbami** | przy planowaniu tygodnia |
 | `PUBLIKACJA.md` | rytm, cykl 2-tygodniowy, serie, opis, hashtagi, dystrybucja | przy planowaniu i publikacji |
+| `PLATFORMY.md` | pola, okładka, hashtagi, oznaczenie AI, planery – osobno TikTok, IG, Shorts, FB; szablony opisów | przy każdej publikacji |
+| `SPOLECZNOSC.md` | odpowiedzi na komentarze, sprostowania, relacje IG, kamienie milowe | codziennie |
+| `PRODUKCJA.md` | narzędzia (generator, ElevenLabs, Canva), przebieg tygodnia, wejście generatora, limity | przy produkcji |
+| `PROMPTY.md` | gotowe polecenia dla Claude na każdy krok | zawsze, gdy zaczynasz sesję |
 | `WYNIKI.md` | metryki, testy, przegląd piątkowy, plan 30/60/90 | po publikacji i w piątek |
 | `BRIEF.md` | szablon jednej rolki + checklista przed publikacją | kopiujesz do `rolki/` dla każdej rolki |
 | `wyniki.csv` | arkusz wyników (wiersz na rolkę) | +48 h po publikacji |
-| `rolki/` | briefy rolek (`NN-krotka-nazwa.md`) | – |
+| `rolki/` | briefy rolek (`NN-krotka-nazwa.md`) i pliki dla generatora (`NN-krotka-nazwa.json`) | – |
 
 ## Jak zaplanować jedną rolkę (6 kroków)
 1. **Temat** – weź następny z cyklu w `PUBLIKACJA.md` §2 i tezę z banku w `TEMATY.md` (albo nową, sprawdzoną zasadami 1–2).

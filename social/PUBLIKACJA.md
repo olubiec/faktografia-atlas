@@ -41,3 +41,10 @@ Przez pierwsze 2 tygodnie testujemy 2 okna na przemian: **ok. 7:30** i **19:00�
 - Do portalu: 2–3 zdania, główna liczba, źródło, link do rolki i do `faktografia.eu`.
 - **Komentujemy merytorycznie** pod rolkami większych kont z tej niszy (krajopis i podobne) – liczba, która coś dodaje, bez linków i bez spamu.
 - **Nie płacimy za promowanie postów** (np. „3 € za 5606 wyświetleń”), dopóki średni czas oglądania nie przekroczy **40% długości rolki** (`WYNIKI.md`). Płatny zasięg słabej treści nic nie daje.
+
+## 7. Porządek profilu
+- **Nie usuwamy rolek – archiwizujemy** (IG: Archiwizuj; TikTok: „Tylko ja”; YouTube: Prywatny). Statystyki zostają do porównań, a ukrycie jednej rolki nie wpływa na zasięgi konta.
+- Archiwizujemy: rolkę z błędem, który zmienia tezę (od razu, `SPOLECZNOSC.md` §3), i starą wersję tematu w dniu premiery remake'u (rolka z 30.11 → 1.12).
+- Słabych, ale poprawnych rolek nie chowamy – siatka profilu ma pokazywać ciągłość.
+
+Pola i ustawienia każdej platformy: `PLATFORMY.md`. Relacje z widzami: `SPOLECZNOSC.md`. Narzędzia i przebieg tygodnia: `PRODUKCJA.md`.
