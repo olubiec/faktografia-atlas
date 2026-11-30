@@ -1,6 +1,6 @@
 # Rolka pon 30.11.2026: gęstość zaludnienia (TikTok 19:30, IG rolka 18:00)
 
-Wersja z **mapą jako osią**: mapa jest w centrum przez większość czasu, luźno, bez okienek i kart; wartości, obrysy i kółka są etykietami bezpośrednio na mapie, a kamera płynnie najeżdża (Polska → województwa → powiaty → Warszawa → Bieszczady). Przy tabeli i wykresach mapa zmniejsza się (bez przygaszania), a tabela i wykresy są rysowane luźno, bez tła karty. **54,9 s**, 15 zdań lektora (każde to osobny klip ElevenLabs „Faktografia lektor”, `eleven_v4`), podkład „Mapa” bez sygnałów (−20 dB), bez napisów-transkrypcji na wideo. Na ekranie od pierwszej klatki: „Gęstość zaludnienia. Osoby na km²” i mapa województw z kolorami i legendą (bez pytania otwierającego). Finał: prawdziwa strona faktografia.eu na cały ekran, wjeżdża z dołu i dwa razy się przewija, bez napisów i stopki. Wejście: `2026-11-30-mapa-gestosc.json`. Pliki: `social/rolki-wyrenderowane/2026-11-30-mapa-gestosc/` (`rolka.mp4`, `lektor.mp3`, `napisy.srt` jako osobny plik, `okladka.png`).
+Wersja z **mapą jako osią**: mapa jest w centrum przez większość czasu, luźno, bez okienek i kart; wartości, obrysy i kółka są etykietami bezpośrednio na mapie, a kamera płynnie najeżdża (Polska → województwa → powiaty → Warszawa → Bieszczady). Przy tabeli i wykresach mapa zmniejsza się (bez przygaszania), a tabela i wykresy są rysowane luźno, bez tła karty. **53,3 s**, 15 zdań lektora (każde to osobny klip ElevenLabs „Faktografia lektor”, `eleven_v4`), podkład „Mapa” bez sygnałów (−20 dB), bez napisów-transkrypcji na wideo. Na ekranie od pierwszej klatki: „Gęstość zaludnienia. Osoby na km²” i mapa województw z kolorami i legendą (bez pytania otwierającego). Finał: prawdziwa strona faktografia.eu na cały ekran, wjeżdża z dołu i dwa razy się przewija, bez napisów i stopki. Wejście: `2026-11-30-mapa-gestosc.json`. Pliki: `social/rolki-wyrenderowane/2026-11-30-mapa-gestosc/` (`rolka.mp4`, `lektor.mp3`, `napisy.srt` jako osobny plik, `okladka.png`).
 Liczby: `public/data`, rok 2025, osób na km². Średnia Polski ≈ 119 (118,9). Powiaty (314) osobno od miast (66).
 
 ## Zasada zgrania
@@ -26,7 +26,7 @@ Liczby: `public/data`, rok 2025, osób na km². Średnia Polski ≈ 119 (118,9).
 | Im gęściej, tym zwykle więcej osób się wprowadza. | 61,6 | j.w. | wykres zależności: gęstość a saldo migracji |
 | Sprawdź swoje miejsce na faktografia.eu. | 65,4 | strona faktografia.eu na cały ekran, wjazd z dołu, dwa scrolle | zaproszenie głosem, bez napisu |
 
-(kolumny: zdanie | co dzieje się z mapą od początku zdania | liczba lub zestawienie luźno pod mapą; starty zdań w sekundach: m02 0.0, m03 5.1, m04 10.4, n04 14.5, n05 17.8, m06 21.4, n07 26.4, n08 30.0, n09 32.6, n10 35.7, n11 38.4, n12 41.7, n13 46.7, n15 50.1; długość 54,9 s, głos „Faktografia lektor v2” (eleven_v3, bez tagów))
+(kolumny: zdanie | co dzieje się z mapą od początku zdania | liczba lub zestawienie luźno pod mapą; starty zdań w sekundach: m02 0.0, m03 5.1, m04 10.4, n04 14.5, n05 17.8, m06 21.4, n07 26.4, n08 30.0, n09 32.6, n10 35.7, n11 38.4, n12 41.7, n13 46.7, n15 50.1; długość 53,3 s, głos „Faktografia lektor v2” (eleven_v3, bez tagów))
 
 ## Co sprawdzono na danych (`public/data/values`)
 - Średnia Polski 118,9 (119). Warszawa 3 609,3, czyli 30,4 razy średnia (30×). Powiat bieszczadzki 17,7 (18), 204 razy mniej niż Warszawa (ponad 200×).
