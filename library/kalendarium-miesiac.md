@@ -1,6 +1,6 @@
 # Kalendarium: miesiąc po miesiącu
 
-_Odświeża robot (2026-11-29). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
+_Odświeża robot (2026-11-30). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
 
 ✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media · 🤖 nasze działania (zrobione / tygodniowe) · ⚠️ coś się nie wykonało
 
@@ -10,7 +10,7 @@ _Odświeża robot (2026-11-29). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |   |   |   |   |   |   | 1 |
 | [**2**](#2026-11-02)<br>🤖 | 3 | 4 | 5 | 6 | 7 | 8 |
-| [**9**](#2026-11-09)<br>🤖 | 10 | 11 | 12 | 13 | 14 | [**15**](#2026-11-15)<br>⚠️ |
+| [**9**](#2026-11-09)<br>🤖 | 10 | 11 | 12 | 13 | 14 | 15 |
 | [**16**](#2026-11-16)<br>⚠️ | [**17**](#2026-11-17)<br>⚠️ | [**18**](#2026-11-18)<br>⚠️ | [**19**](#2026-11-19)<br>⚠️ | [**20**](#2026-11-20)<br>⚠️ | [**21**](#2026-11-21)<br>⚠️ | [**22**](#2026-11-22)<br>⚠️ |
 | [**23**](#2026-11-23)<br>⚠️ | [**24**](#2026-11-24)<br>⏳✅⚠️ | [**25**](#2026-11-25)<br>⏳✅📣⚠️ | [**26**](#2026-11-26)<br>✅⏳📣⚠️ | [**27**](#2026-11-27)<br>✅⏳📣⚠️ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
 | [**30**](#2026-11-30)<br>🤖 |   |   |   |   |   |   |
@@ -172,10 +172,18 @@ _poniedziałek_
 
 _poniedziałek_
 
-**🤖 Nasze zaplanowane działania (tygodniowe):**
+**🤖 Nasze działania tego dnia:**
 
-- 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
+- 🕐 jeszcze nie było przebiegu:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+  - 02:10 · Pobranie danych GUS do mapy
+  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - 05:17 · Kontrola strony na produkcji
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+  - 06:17 · Raport tygodniowy SEO (Search Console)
+  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - 06:47 · Mnożniki tematów z Search Console
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-11-29
 
@@ -188,17 +196,16 @@ _niedziela_
   - 02:10 · Pobranie danych GUS do mapy
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - 05:17 · Kontrola strony na produkcji
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-- 🕐 jeszcze nie było przebiegu:
-  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ❌ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46269033472)
+- ⚠️ Biblioteka zmiennych BDL: kolejne pobrania · 2 przebiegi (✅ 1, ❌ 1) · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46269033472)
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46267184162)
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46273580784)
-- ✅ Odświeżenie tego kalendarza · 10 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46200418892)
+- ✅ Odświeżenie tego kalendarza · 11 przebiegów · harmonogram, po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46200418892)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46243800797)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46297627215)
 - ❌ Testy (CI) · 26 przebiegów · push, pull request, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46199639508)
@@ -343,7 +350,7 @@ _czwartek_
 
 **GUS publikuje:** [Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](https://stat.gov.pl/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)
 
-<details><summary>✅ 16 pobrane · ⏳ 20 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 16 pobrane · ⏳ 19 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [miejscowe zagrożenia na 1000 ludności](https://faktografia.eu/mapa?i=b1365292&y=2025) (2026-11-27)
 - ✅ [osoby fizyczne prowadzące działalność gospodarczą na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b1548701&y=2025) (2026-11-27)
@@ -379,14 +386,13 @@ _czwartek_
 - ⏳ miejsca w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-11-26)
 - ⏳ udział powierzchni gminnych parków spacerowo-wypoczynkowych w łącznej powierzchni terenów zieleni danej jednostki terytorialnej (2026-11-26)
 - ⏳ udział powierzchni gminnych terenów zieleni w powierzchni danej jednostki terytorialnej (2026-11-26)
-- ⏳ zmienna 59636 (2026-11-26)
 - ⏳ żłobki (2026-11-26)
 
 </details>
 
 **GUS publikuje:** [Działalność gospodarcza przedsiębiorstw z kapitałem zagranicznym w 2025 r.](https://stat.gov.pl/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/dzialalnosc-gospodarcza-przedsiebiorstw-z-kapitalem-zagranicznym-w-2025-r-,26,9.html)
 
-<details><summary>✅ 21 pobrane · ⏳ 14 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 21 pobrane · ⏳ 13 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b288095&y=2025) (2026-11-27)
 - ✅ [fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców](https://faktografia.eu/mapa?i=b454061&y=2025) (2026-11-27)
@@ -422,7 +428,6 @@ _czwartek_
 - ⏳ w wieku produkcyjnym (2026-11-26)
 - ⏳ w wieku przedprodukcyjnym (2026-11-26)
 - ⏳ wskaźnik przedsiębiorstw realizujących odbiór zmieszanych odpadów komunalnych (2026-11-26)
-- ⏳ zmienna 748610 (2026-11-26)
 
 </details>
 
@@ -453,7 +458,7 @@ _czwartek_
 
 **GUS publikuje:** [Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](https://stat.gov.pl/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)
 
-<details><summary>✅ 13 pobrane · ⏳ 51 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 13 pobrane · ⏳ 37 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności](https://faktografia.eu/mapa?i=b60529&y=2025) (2026-11-28)
 - ✅ [jednostki nowo zarejestrowane w rejestrze REGON na 1000 ludności](https://faktografia.eu/mapa?i=b1548707&y=2025) (2026-11-27)
@@ -495,7 +500,7 @@ _czwartek_
 - ⏳ podmioty wpisane do rejestru REGON na 10 tys. ludności (2026-11-26)
 - ⏳ przeciętna liczba izb w 1 mieszkaniu (2026-11-26)
 - ⏳ przeciętna liczba osób na 1 izbę (2026-11-26)
-- … i 24 kolejnych
+- … i 10 kolejnych
 
 </details>
 
@@ -599,7 +604,7 @@ _środa_
 
 **GUS publikuje:** [Biuletyn Statystyczny Nr 10/2026](https://stat.gov.pl/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)
 
-<details><summary>✅ 63 pobrane · ⏳ 131 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 63 pobrane · ⏳ 111 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [biblioteki publiczne na 10 tys. ludności](https://faktografia.eu/mapa?i=b1609347&y=2025) (2026-11-28)
 - ✅ [dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-5 lat](https://faktografia.eu/mapa?i=b458614&y=2025) (2026-11-27)
@@ -641,7 +646,7 @@ _środa_
 - ✅ [podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b1620132&y=2025) (2026-11-28)
 - ✅ [podmioty na 1000 mieszkańców w wieku produkcyjnym](https://faktografia.eu/mapa?i=b410785&y=2025) (2026-11-27)
 - ✅ [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) (2026-11-28)
-- … i 154 kolejnych
+- … i 134 kolejnych
 
 </details>
 
@@ -725,7 +730,7 @@ _środa_
 
 **GUS publikuje:** [Produkcja ważniejszych wyrobów przemysłowych w październiku 2026 r.](https://stat.gov.pl/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-wazniejszych-wyrobow-przemyslowych-w-pazdzierniku-2026-r-,2,175.html)
 
-<details><summary>✅ 15 pobrane · ⏳ 10 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 15 pobrane · ⏳ 9 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [liczba mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności](https://faktografia.eu/mapa?i=b1646041&y=2025) (2026-11-27)
 - ✅ [liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646039&y=2025) (2026-11-28)
@@ -751,7 +756,6 @@ _środa_
 - ⏳ przeciętna miesięczna liczba rodzin otrzymujących świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-11-25)
 - ⏳ styczeń – mediana wieku – ogółem (2026-11-25)
 - ⏳ w wieku przedprodukcyjnym (2026-11-25)
-- ⏳ zmienna 748610 (2026-11-25)
 
 </details>
 
@@ -821,7 +825,7 @@ _wtorek_
 
 **GUS publikuje:** [Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)
 
-<details><summary>✅ 21 pobrane · ⏳ 34 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 21 pobrane · ⏳ 28 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646039&y=2025) (2026-11-28)
 - ✅ [liczba nowych budynków niemieszkalnych oddanych do użytkowania na 1000 ludności](https://faktografia.eu/mapa?i=b1725584&y=2025) (2026-11-27)
@@ -863,13 +867,13 @@ _wtorek_
 - ⏳ ogółem – wodociąg (2026-11-24)
 - ⏳ ogółem – wodociąg (2026-11-24)
 - ⏳ powierzchnia istniejących - stan w dniu 31 grudnia (2026-11-24)
-- … i 15 kolejnych
+- … i 9 kolejnych
 
 </details>
 
 **GUS publikuje:** [Koniunktura gospodarcza (2000-2026) - listopad 2026](https://stat.gov.pl/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-listopad-2026,4,115.html)
 
-<details><summary>✅ 25 pobrane · ⏳ 14 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 25 pobrane · ⏳ 8 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [liczba mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności](https://faktografia.eu/mapa?i=b1646041&y=2025) (2026-11-27)
 - ✅ [liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646039&y=2025) (2026-11-28)
@@ -904,31 +908,22 @@ _wtorek_
 - ⏳ wskaźnik przedsiębiorstw realizujących odbiór zmieszanych odpadów komunalnych (2026-11-24)
 - ⏳ wskaźnik świadczenia usług odbioru odpadów komunalnych z nieruchomości niezamieszkanych (2026-11-24)
 - ⏳ wskaźnik świadczenia usług odbioru odpadów komunalnych z nieruchomości zamieszkanych (2026-11-24)
-- ⏳ zmienna 748604 (2026-11-24)
-- ⏳ zmienna 748607 (2026-11-24)
-- ⏳ zmienna 748610 (2026-11-24)
-- ⏳ zmienna 748616 (2026-11-24)
-- ⏳ zmienna 748619 (2026-11-24)
-- ⏳ zmienna 748622 (2026-11-24)
 
 </details>
 
 **GUS publikuje:** [Sprzedaż detaliczna w październiku 2026 r.](https://stat.gov.pl/obszary-tematyczne/ceny-handel/handel/sprzedaz-detaliczna-w-pazdzierniku-2026-r-,14,144.html)
 
-<details><summary>⏳ 3 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 2 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-11-24)
 - ⏳ przeciętna miesięczna liczba rodzin otrzymujących świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-11-24)
-- ⏳ zmienna 748610 (2026-11-24)
 
 </details>
 
 **GUS publikuje:** [Turyści w bazie noclegowej. Wrzesień 2026 r.](https://stat.gov.pl/obszary-tematyczne/kultura-turystyka-sport/turystyka/turysci-w-bazie-noclegowej-wrzesien-2026-r-,5,171.html)
 
-<details><summary>⏳ 2 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
 
-- ⏳ zmienna 1726220 (2026-11-24)
-- ⏳ zmienna 1726221 (2026-11-24)
 
 </details>
 
@@ -1233,45 +1228,14 @@ _poniedziałek_
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 06:47 · Mnożniki tematów z Search Console
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-- ↪ przeniesione z 2026-11-15 (tam się nie wykonały):
-  - Odświeżenie tego kalendarza
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-  - Premiery GUS z dnia: sprawdzenie i pobranie
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ✅ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/43872610180)
-- ✅ Jules Loop · 4 przebiegi · harmonogram · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/43776507678)
+- ✅ Jules Loop · 3 przebiegi · harmonogram · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/43797438993)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/43827405888)
 - ✅ PR #451 · 1 przebieg · dynamic · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/43838891674)
 - ❌ Testy (CI) · 2 przebiegi · pull request, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/43838889608)
-
-### 2026-11-15
-
-_niedziela_
-
-**🤖 Nasze działania tego dnia:**
-
-- ✅ zrobione:
-  - 02:10 · Pobranie danych GUS do mapy
-  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-
-**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
-
-- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/43712778084)
-- ✅ Jules Loop · 4 przebiegi · harmonogram · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/43659786754)
-- ✅ Odświeżenie wzorców zrzutów · 1 przebieg · ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/43759479819)
-- ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/43691613048)
-- ✅ PR #451 · 1 przebieg · dynamic · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/43697233730)
-- ❌ Testy (CI) · 2 przebiegi · pull request, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/43697234213)
 
 ### 2026-11-09
 

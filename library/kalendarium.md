@@ -1,6 +1,6 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-11-29). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-11-30). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
@@ -37,19 +37,6 @@ _Odświeża robot (2026-11-29). Treść jest podmieniana automatycznie; nie edyt
 | od 2026-11-24 | odpady komunalne wytworzone przez jednego mieszkańca ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
 | od 2026-11-24 | mieszkania oddane do użytkowania na 1000 ludności ([Koniunktura gospodarcza (2000-2026) - listopad 2026](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-listopad-2026,4,115.html)) |
 | od 2026-11-24 | mieszkania oddane do użytkowania na 1000 ludności ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
-| od 2026-11-24 | zmienna 748604 ([Koniunktura gospodarcza (2000-2026) - listopad 2026](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-listopad-2026,4,115.html)) |
-| od 2026-11-24 | zmienna 748604 ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
-| od 2026-11-24 | zmienna 748607 ([Koniunktura gospodarcza (2000-2026) - listopad 2026](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-listopad-2026,4,115.html)) |
-| od 2026-11-24 | zmienna 748607 ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
-| od 2026-11-24 | zmienna 748610 ([Sprzedaż detaliczna w październiku 2026 r.](/obszary-tematyczne/ceny-handel/handel/sprzedaz-detaliczna-w-pazdzierniku-2026-r-,14,144.html)) |
-| od 2026-11-24 | zmienna 748610 ([Koniunktura gospodarcza (2000-2026) - listopad 2026](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-listopad-2026,4,115.html)) |
-| od 2026-11-24 | zmienna 748610 ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
-| od 2026-11-24 | zmienna 748616 ([Koniunktura gospodarcza (2000-2026) - listopad 2026](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-listopad-2026,4,115.html)) |
-| od 2026-11-24 | zmienna 748616 ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
-| od 2026-11-24 | zmienna 748619 ([Koniunktura gospodarcza (2000-2026) - listopad 2026](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-listopad-2026,4,115.html)) |
-| od 2026-11-24 | zmienna 748619 ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
-| od 2026-11-24 | zmienna 748622 ([Koniunktura gospodarcza (2000-2026) - listopad 2026](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-listopad-2026,4,115.html)) |
-| od 2026-11-24 | zmienna 748622 ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
 | od 2026-11-24 | wskaźnik przedsiębiorstw realizujących odbiór zmieszanych odpadów komunalnych ([Koniunktura gospodarcza (2000-2026) - listopad 2026](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-listopad-2026,4,115.html)) |
 | od 2026-11-24 | wskaźnik przedsiębiorstw realizujących odbiór zmieszanych odpadów komunalnych ([Wyniki finansowe przedsiębiorstw niefinansowych za 3 kwartały 2026 r. (wyniki wstępne)](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/wyniki-finansowe-przedsiebiorstw-niefinansowych-za-3-kwartaly-2026-r-wyniki-wstepne,12,65.html)) |
 | od 2026-11-24 | wskaźnik przedsiębiorstw realizujących odbiór zmieszanych odpadów komunalnych ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
@@ -62,8 +49,21 @@ _Odświeża robot (2026-11-29). Treść jest podmieniana automatycznie; nie edyt
 | od 2026-11-24 | przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 ([Ceny produktów rolnych w październiku 2026 r.](/obszary-tematyczne/ceny-handel/ceny/ceny-produktow-rolnych-w-pazdzierniku-2026-r-,4,174.html)) |
 | od 2026-11-24 | przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 ([Sprzedaż detaliczna w październiku 2026 r.](/obszary-tematyczne/ceny-handel/handel/sprzedaz-detaliczna-w-pazdzierniku-2026-r-,14,144.html)) |
 | od 2026-11-24 | przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 lipca 2019 do 31 grudnia 2019 ([Ceny produktów rolnych w październiku 2026 r.](/obszary-tematyczne/ceny-handel/ceny/ceny-produktow-rolnych-w-pazdzierniku-2026-r-,4,174.html)) |
+| od 2026-11-24 | ogółem – wodociąg ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
+| od 2026-11-24 | ogółem – łazienka ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
+| od 2026-11-24 | ogółem – centralne ogrzewanie ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
+| od 2026-11-24 | ogółem – gaz sieciowy ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
+| od 2026-11-24 | maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych ([Koniunktura gospodarcza (2000-2026) - listopad 2026](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-listopad-2026,4,115.html)) |
+| od 2026-11-24 | maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw ([Koniunktura gospodarcza (2000-2026) - listopad 2026](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-listopad-2026,4,115.html)) |
+| od 2026-11-24 | maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw ([Wyniki finansowe przedsiębiorstw niefinansowych za 3 kwartały 2026 r. (wyniki wstępne)](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/wyniki-finansowe-przedsiebiorstw-niefinansowych-za-3-kwartaly-2026-r-wyniki-wstepne,12,65.html)) |
+| od 2026-11-24 | maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych ([Koniunktura gospodarcza (2000-2026) - listopad 2026](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-listopad-2026,4,115.html)) |
+| od 2026-11-24 | maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw ([Koniunktura gospodarcza (2000-2026) - listopad 2026](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-listopad-2026,4,115.html)) |
+| od 2026-11-24 | maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw ([Wyniki finansowe przedsiębiorstw niefinansowych za 3 kwartały 2026 r. (wyniki wstępne)](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/wyniki-finansowe-przedsiebiorstw-niefinansowych-za-3-kwartaly-2026-r-wyniki-wstepne,12,65.html)) |
+| od 2026-11-24 | powierzchnia terenów zieleni ogółem na 1 mieszkańca ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
+| od 2026-11-24 | udział wydatków inwestycyjnych gmin (łącznie z miastami na prawach powiatu) w wydatkach ogółem ([Wyniki finansowe przedsiębiorstw niefinansowych za 3 kwartały 2026 r. (wyniki wstępne)](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/wyniki-finansowe-przedsiebiorstw-niefinansowych-za-3-kwartaly-2026-r-wyniki-wstepne,12,65.html)) |
+| od 2026-11-25 | porady lekarzy podstawowej opieki zdrowotnej – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
 
-_i 351 więcej_
+_i 299 więcej_
 
 ## Pobrane
 
@@ -177,7 +177,7 @@ _i 180 więcej_
 | 2026-11-27 | z użytkownikiem działki do 1 ha – średnie ogólnokształcące | poza wytycznymi biblioteki |
 | 2026-11-27 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – zasadnicze zawodowe | poza wytycznymi biblioteki |
 
-_i 447329 więcej_
+_i 447381 więcej_
 
 ## Wdrożone (na stronie)
 
