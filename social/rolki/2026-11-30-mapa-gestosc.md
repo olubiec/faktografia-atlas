@@ -45,6 +45,7 @@ Liczby: `public/data`, rok 2025, osób na km². Średnia Polski ≈ 119 (118,9).
 - **TikTok:** Średnio 119 osób na km², ale od 18 w powiecie bieszczadzkim do ponad 3,6 tys. w Warszawie. Gdzie gęściej, zwykle więcej osób się wprowadza. Źródło: GUS, BDL, 2025. Sprawdź swoje miejsce na faktografia.eu. `#Faktografia #PolskaWLiczbach #mapa #demografia #ciekawostki`
 - **IG rolka:** to samo, ostatnie zdanie: „Link w bio.” `#Faktografia #PolskaWLiczbach #mapa #demografia`
 - Bio: „Lektor: głos syntetyczny”.
+- Wersja do dodania muzyki w aplikacji: `rolka-bez-podkladu.mp4` (sam lektor, bez podkładu); dźwięk z biblioteki TikToka/IG dodaje się w aplikacji cicho (ok. 5–10%), utwór instrumentalny.
 
 ## Okładka (PNG 1080×1920)
 Logo 128 px, tytuł „Gęstość zaludnienia”, „3 609” z czerwonym kółkiem („osób na km² w Warszawie”, „średnia w Polsce: 119”), mapa gęstości powiatów.
