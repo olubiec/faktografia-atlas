@@ -1,74 +1,74 @@
 1
-00:00:00,050 --> 00:00:03,708
-Ile osób mieszka na jednym
-kilometrze kwadratowym w Polsce?
+00:00:00,050 --> 00:00:03,390
+Ile osób mieszka na jednym kilometrze
+kwadratowym w Polsce?
 
 2
-00:00:04,258 --> 00:00:10,099
+00:00:03,940 --> 00:00:08,500
 W Polsce średnia gęstość zaludnienia to sto
 dziewiętnaście osób na kilometr kwadratowy.
 
 3
-00:00:10,649 --> 00:00:16,708
+00:00:09,050 --> 00:00:13,969
 W województwie śląskim najgęściej: trzysta
 czterdzieści sześć osób na kilometr kwadratowy.
 
 4
-00:00:17,058 --> 00:00:21,470
+00:00:14,320 --> 00:00:17,919
 A w województwie warmińsko-mazurskim
 najrzadziej: pięćdziesiąt pięć.
 
 5
-00:00:22,020 --> 00:00:25,689
+00:00:18,470 --> 00:00:21,403
 Połowa powiatów ma mniej niż
 siedemdziesiąt cztery osoby.
 
 6
-00:00:26,039 --> 00:00:30,269
+00:00:21,753 --> 00:00:24,993
 W siedemdziesięciu trzech powiatach
 mieszka mniej niż pięćdziesiąt osób.
 
 7
-00:00:30,619 --> 00:00:36,393
+00:00:25,343 --> 00:00:29,762
 Najwięcej ich w województwach warmińsko-mazurskim,
 podlaskim i zachodniopomorskim.
 
 8
-00:00:36,943 --> 00:00:41,049
-Najgęściej w Warszawie: ponad
-trzy tysiące sześćset osób.
+00:00:30,313 --> 00:00:33,634
+Najgęściej w Warszawie: ponad trzy
+tysiące sześćset osób.
 
 9
-00:00:41,399 --> 00:00:43,855
-To trzydzieści razy
-więcej niż średnia.
+00:00:33,983 --> 00:00:35,983
+To trzydzieści razy więcej niż
+średnia.
 
 10
-00:00:44,405 --> 00:00:47,805
-Najrzadziej w powiecie
-bieszczadzkim: osiemnaście osób.
+00:00:36,534 --> 00:00:39,294
+Najrzadziej w powiecie bieszczadzkim:
+osiemnaście osób.
 
 11
-00:00:48,155 --> 00:00:50,925
-Ponad dwieście razy
-mniej niż w Warszawie.
+00:00:39,644 --> 00:00:41,764
+Ponad dwieście razy mniej niż w
+Warszawie.
 
 12
-00:00:51,475 --> 00:00:54,921
-Gęsto to zwykle więcej
-firm i mniej bezrobocia.
+00:00:42,314 --> 00:00:45,114
+Gęsto to zwykle więcej firm i mniej
+bezrobocia.
 
 13
-00:00:55,471 --> 00:01:01,061
-Od dwa tysiące drugiego roku Warszawa
-gęstnieje, a powiat bieszczadzki się wyludnia.
+00:00:45,663 --> 00:00:50,141
+Od dwa tysiące drugiego roku Warszawa gęstnieje, a
+powiat bieszczadzki się wyludnia.
 
 14
-00:01:01,611 --> 00:01:04,948
-Im gęściej, tym zwykle
-więcej osób się wprowadza.
+00:00:50,690 --> 00:00:53,464
+Im gęściej, tym zwykle więcej osób się
+wprowadza.
 
 15
-00:01:05,498 --> 00:01:08,920
-Sprawdź swoje miejsce
-na faktografia.eu.
+00:00:54,013 --> 00:00:56,504
+Sprawdź swoje miejsce na
+faktografia.eu.

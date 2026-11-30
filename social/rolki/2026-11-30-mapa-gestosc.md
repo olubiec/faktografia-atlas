@@ -27,7 +27,7 @@ Liczby: `public/data`, rok 2025, osób na km². Średnia Polski ≈ 119 (118,9).
 | Im gęściej, tym zwykle więcej osób się wprowadza. | 61,6 | j.w. | wykres zależności: gęstość a saldo migracji |
 | Sprawdź swoje miejsce na faktografia.eu. | 65,4 | mapa województw na pełnym kadrze | zaproszenie i adres |
 
-(kolumny: zdanie | co dzieje się z mapą od początku zdania | liczba lub zestawienie luźno pod mapą; starty zdań w sekundach: m01 0.0, m02 4.2, m03 10.6, m04 17.0, n04 22.0, n05 26.0, m06 30.6, n07 36.9, n08 41.3, n09 44.4, n10 48.1, n11 51.4, n12 55.4, n13 61.6, n15 65.4)
+(kolumny: zdanie | co dzieje się z mapą od początku zdania | liczba lub zestawienie luźno pod mapą; starty zdań w sekundach: m01 0.0, m02 3.9, m03 9.0, m04 14.3, n04 18.4, n05 21.7, m06 25.3, n07 30.3, n08 33.9, n09 36.5, n10 39.6, n11 42.3, n12 45.6, n13 50.6, n15 54.0; długość 57,0 s, głos „Faktografia lektor v2” (eleven_v3, bez tagów))
 
 ## Co sprawdzono na danych (`public/data/values`)
 - Średnia Polski 118,9 (119). Warszawa 3 609,3, czyli 30,4 razy średnia (30×). Powiat bieszczadzki 17,7 (18), 204 razy mniej niż Warszawa (ponad 200×).

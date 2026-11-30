@@ -33,8 +33,9 @@ Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzli
 | „Ta gmina to dno” | „Gmina [Y] ma najniższy w województwie odsetek dzieci: [X]%.” |
 
 ## 2. Głos lektora (ElevenLabs)
-- **Jeden głos na zawsze**, polski, natywny, średnia wysokość, ciepły i rzeczowy, w wieku 30–45 lat. Bez głosu „reklamowego” i bez szeptu ASMR.
-- Ustawienia na start: Stability **55%**, Similarity **75%**, Style **0–10%**, Speaker boost **wł.**, tempo **1.0** (maksymalnie 1.05).
+- **Jeden głos na zawsze:** „Faktografia lektor v2” (voice_id `sMFqNNk2AXwIgMKIdXwN`), model **eleven_v3**, polski, mężczyzna ok. 25–35 lat, niższa barwa, lekko chropowata, brzmi jak nagranie mikrofonem, nie ze studia. Spokojny, ale żywy; naturalny, nie idealny. Bez głosu „reklamowego”, bez szeptu ASMR i bez „rządowego” monotonu.
+- Czytamy **neutralnie, bez tagów emocji** (żadnego śmiechu ani „luźno”) i **całość jednym podejściem** (jedno nagranie na cały skrypt, zdania potem tnie się po czasach słów z transkrypcji). Tempo żwawe: zdania wchodzą jedno po drugim, przerwa 0,3 s (0,5 s przed zmianą sceny).
+- Poprzedni głos („Faktografia lektor”, `SzBP7LBg0gUXSg5RJkpO`, eleven_v4) wycofany: brzmiał zbyt lektorsko.
 - **Liczby w skrypcie zapisuj słownie** („czterdzieści jeden powiatów”), bo cyframi lektor potrafi źle odmienić. Nazwy miejscowości odsłuchaj i w razie błędu zapisz fonetycznie.
 - Skrypt rolki (długość zależy od treści i bywa bardzo różna; liczba słów i sekund to tylko orientacja, nie limit): **hak z liczbą (1 zdanie)** → **kontekst ze średnią kraju (2 zdania)** → **gdzie leżą takie miejsca / zależność z drugim wskaźnikiem (1–2 zdania)** → **co z tego (1 zdanie)** → **„Dane: GUS. Sprawdź swoje miejsce lub swoją gminę na faktografia.eu.”**
 - Bez pytań retorycznych na otwarcie („Czy wiesz, że…?”). Zaczynamy od faktu.
