@@ -26,19 +26,19 @@ Kopiuj do `rolki/NN-krotka-nazwa.md` (NN = kolejny numer). Wypełnione pola = go
 | Hashtagi (3–5) | … |
 | Lokalizacja posta | … |
 | Test tej rolki (jeśli jest) | jedna zmienna: … |
-| Godzina publikacji | 7:30 / 19:30 (`PLATFORMY.md` §6) |
-| Tytuł Shorts (maks. 60 znaków) | … |
-| Słowa akcentu w napisach | … (na czerwono) |
-| Podkład | spokojny-01 / ciekawski-01 / pojedynek-01 / brak |
+| Godzina publikacji | TikTok i IG 7:30 / 19:30; X 7:30 / 12:00 (`PLATFORMY.md` §7) |
+| Post na X (1. zdanie = teza z liczbą) | … |
+| Słowa akcentu w napisach | … (na czerwono, tak jak w napisach – cyframi) |
+| Podpisy orientacyjne na mapie | … / brak |
 
 ## Skrypt lektora (45–75 słów, liczby słowami – `ROLKA.md` §4)
 1. …
 
-## Pakiet publikacji (`PLATFORMY.md` §2)
+## Pakiet publikacji (`PLATFORMY.md` §3)
 TikTok / Instagram:
     {opis 1} / {pytanie} / Dane: GUS, Bank Danych Lokalnych, {rok}. / #… #… #…
-Shorts: tytuł + opis z adresem faktografia.eu
-Przypięty komentarz: „Napisz swoją gminę – sprawdzę ją w kolejnym filmie.”
+X: post (teza z liczbą + kontekst) i pierwsza odpowiedź (źródło + faktografia.eu + pytanie)
+Przypięty komentarz (TikTok, IG): „Napisz swoją gminę – sprawdzę ją w kolejnym filmie.”
 ```
 
 Plik dla generatora: `rolki/NN-nazwa.json` (`PRODUKCJA.md` §4) – Claude robi go z briefu.
@@ -60,12 +60,14 @@ Rolka idzie na profil dopiero, gdy wszystko jest odhaczone.
 - [ ] Pierwsza klatka: mapa przybliżona na bohatera, kolor akcentu, ruch od 0 s.
 - [ ] Belka, etykieta i napisy w strefach bezpiecznych (`ROLKA.md` §3); okładka czytelna w kadrze 3:4.
 - [ ] Lektor + napisy, słowo kluczowe w kolorze akcentu; wymowa nazw odsłuchana.
+- [ ] TikTok / IG: dodany dźwięk z trendów (instrumentalny, 5–10%), lektor zrozumiały bez słuchawek (`PLATFORMY.md` §2).
 - [ ] Źródło „GUS, BDL · dane za RRRR” widoczne przez cały film.
 - [ ] Długość 18–30 s; ostatnia klatka zbliżona do pierwszej.
 
 **Publikacja**
 - [ ] Pytanie do widza na końcu rolki i w 2. linijce opisu.
-- [ ] Lokalizacja posta = miejsce z rolki, 3–5 hashtagów, przypięty komentarz.
+- [ ] TikTok / IG: 3–5 hashtagów, przypięty komentarz; IG: lokalizacja = miejsce z rolki.
+- [ ] X: post bez linku, link w pierwszej odpowiedzi.
 - [ ] Oznaczenie treści AI (głos) – TikTok zawsze, IG gdy pyta (`PLATFORMY.md` §1).
-- [ ] Zaplanowane w TikTok Studio, Meta Business Suite i YouTube Studio na tę samą godzinę.
+- [ ] Zaplanowane: IG w aplikacji, X na x.com, TikTok w aplikacji (albo wersja robocza z godziną w kalendarzu).
 - [ ] Wiersz w `wyniki.csv` zaplanowany na +48 h.

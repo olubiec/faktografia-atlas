@@ -16,7 +16,7 @@ Cele są robocze: po 4 tygodniach ustawiamy je od nowa według własnej mediany.
 
 ## 2. Jak testujemy
 - **Jedna zmienna naraz.** Ta sama mapa i dane, dwie różne belki, publikowane w różne dni o tej samej porze. Porównujemy utrzymanie.
-- Kolejka testów (po jednym na tydzień, od tygodnia 2): belka-pytanie vs belka-twierdzenie · formuła „Zgadnij” vs „Kontrast” · podkład własny vs dźwięk z aplikacji (`ROLKA.md` §4) · 20 s vs 30 s · rano vs wieczór (§4 w `PUBLIKACJA.md`).
+- Kolejka testów (po jednym na tydzień, od tygodnia 2): belka-pytanie vs belka-twierdzenie · formuła „Zgadnij” vs „Kontrast” · dźwięk z trendów vs sam lektor (`PLATFORMY.md` §2) · 20 s vs 30 s · rano vs wieczór (§4 w `PUBLIKACJA.md`).
 - **Arkusz po każdej rolce:** `wyniki.csv`, wiersz +48 h po publikacji, osobno dla każdej platformy.
 - **Recykling:** rolka 2× lepsza niż mediana dostaje kontynuację lub wersję dla innego miejsca w ciągu 7 dni.
 

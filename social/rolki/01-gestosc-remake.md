@@ -9,7 +9,7 @@ Pierwsza rolka nowego formatu. Ten sam wskaźnik co rolka z 30.11 (średni czas 
 | Data publikacji | 2026-12-01 (wtorek), okno: wieczór |
 | Wskaźnik i poziom | `density`, gminy |
 | Rok danych | 2025 |
-| **Belka** | „Tu żyją 4 osoby na km²” / „W Ząbkach ponad 4 tys.” (linijki po 22 znaki – mieszczą się w szablonie z `ROLKA.md` §6) |
+| **Belka** | „Tu żyją 4 osoby na km²” / „Ząbki: ponad 4 tys.” (10 słów; generator zmierzył – mieszczą się w belce) |
 | **Etykieta** | „4 os./km² · gmina Lutowiska, Bieszczady” |
 | Główna liczba – sprawdzona | `public/data`: Lutowiska 4,0 (1925 mieszk., ok. 481 km²); Ząbki 4157,9 (45 654 mieszk., ok. 11 km²). BDL: **do potwierdzenia przed renderem** |
 | Punkt odniesienia | Polska: ok. 120 os./km² |
@@ -25,10 +25,11 @@ Pierwsza rolka nowego formatu. Ten sam wskaźnik co rolka z 30.11 (średni czas 
 | Hashtagi | `#polska` `#ciekawostki` `#demografia` `#bieszczady` `#faktografia` |
 | Lokalizacja posta | Lutowiska |
 | Test tej rolki | nowy format vs rolka z 30.11 (ten sam wskaźnik) |
-| Godzina publikacji | 19:30 (TikTok, IG, Shorts) |
-| Tytuł Shorts | Tu żyją 4 osoby na km². W Ząbkach ponad 4 tys. |
-| Słowa akcentu w napisach | „cztery osoby”, „ponad cztery tysiące” |
-| Podkład | spokojny-01 (jeśli biblioteka gotowa; inaczej brak) |
+| Godzina publikacji | TikTok i IG 19:30; X 12:00 |
+| Słowa akcentu w napisach | „4 osoby”, „ponad 4 tys.” |
+| Podpisy orientacyjne | Warszawa (przy Ząbkach) |
+| Dźwięk w aplikacji | instrumentalny z trendów, spokojny, 5–10% (`PLATFORMY.md` §2) |
+| Lektor | nagrany 30.11 (413 znaków), plik w `faktografia-rolki/wyjscie/01-gestosc-remake/lektor.mp3` |
 | Po premierze | rolkę z 30.11 archiwizujemy (`PUBLIKACJA.md` §7) |
 
 ## Skrypt lektora (ok. 60 słów, ok. 24 s)
@@ -50,14 +51,16 @@ Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #ciekawostki #demografia #bieszczady #faktografia
 ```
-**YouTube Shorts** – tytuł: `Tu żyją 4 osoby na km². W Ząbkach ponad 4 tys.`
+**X – post (12:00)**
 ```
-W najgęściej zaludnionej gminie Polski na km² mieszka ponad tysiąc razy więcej ludzi niż w najrzadszej.
+W Lutowiskach w Bieszczadach mieszkają 4 osoby na km². W Ząbkach pod Warszawą – ponad 4 tysiące.
+Najgęściej zaludniona gmina w Polsce to nie Warszawa.
+```
+**X – pierwsza odpowiedź pod postem**
+```
+Źródło: GUS, Bank Danych Lokalnych, 2025. Każda gmina na mapie: faktografia.eu
 Twoja gmina: gęściej niż średnia Polski czy rzadziej?
-Dane: GUS, Bank Danych Lokalnych, 2025. Sprawdź swoją gminę: faktografia.eu
-
-#polska #ciekawostki #demografia
 ```
-**Przypięty komentarz:** „Napisz swoją gminę – sprawdzę ją w kolejnym filmie.”
+**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – sprawdzę ją w kolejnym filmie.”
 
 Plik dla generatora: `01-gestosc-remake.json`.

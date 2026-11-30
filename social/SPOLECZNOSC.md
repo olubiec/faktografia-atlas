@@ -27,7 +27,7 @@ Algorytm daje pierwsze wyświetlenia. Obserwujący zostają, bo **czują, że kt
 
 ## 3. Sprostowania – wiarygodność to nasz kapitał
 1. Błąd w liczbie albo nazwie → **w ciągu 24 h** przypięty komentarz: „Sprostowanie: {co było źle}, poprawnie {co}. Dzięki, {nick}.”
-2. Błąd zmienia tezę → rolkę **archiwizujemy** (IG) / ustawiamy „Tylko ja” (TikTok) / „Prywatny” (YouTube) i publikujemy poprawioną wersję z podziękowaniem dla osoby, która zauważyła.
+2. Błąd zmienia tezę → rolkę **archiwizujemy** (IG) / ustawiamy „Tylko ja” (TikTok) / na X cytujemy własny post ze sprostowaniem i publikujemy poprawioną wersję z podziękowaniem dla osoby, która zauważyła.
 3. Wpis w `wyniki.csv` (kolumna `uwagi`: „sprostowanie”) i jedna linijka w `ZASADY.md`, jeśli błąd mógłby się powtórzyć.
 
 **Rolek nie usuwamy** – tylko archiwizujemy. Zostają statystyki do porównań, a ukrycie nie szkodzi zasięgom konta (dotyczy też słabych rolek w starym formacie).
@@ -40,7 +40,7 @@ Relacje widzą obserwujący – to kanał dla tych, którzy już są. Trzy stał
 | środa | **„Zgadnij”** | quiz z naklejką: „Gdzie w Polsce jest najwięcej…? A / B / C” – odpowiedź w jutrzejszej rolce albo relacji |
 | sobota | **„Wy wybieracie”** | ankieta: „Którą gminę sprawdzić w przyszłym tygodniu?” (2 kandydatki z komentarzy) – wygrana idzie do planu |
 
-Na TikToku i YouTube relacji nie robimy – za mało czasu na trzy platformy.
+Na TikToku relacji nie robimy – za mało czasu. Na X ich odpowiednikiem jest wątek „5 liczb tygodnia” w piątek (`PLATFORMY.md` §6).
 
 ## 5. Cotygodniowa porcja (bez dodatkowych narzędzi)
 - **Komentujemy merytorycznie** pod 3 rolkami większych kont z niszy (mapy, dane, ciekawostki o Polsce): liczba, która coś dodaje. Bez linków.

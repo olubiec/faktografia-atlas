@@ -2,7 +2,7 @@
 
 ## 1. Rytm
 - **5 rolek tygodniowo przez pierwsze 8 tygodni.** Na starcie liczba testów jest ważniejsza niż perfekcja jednej rolki.
-- **Ta sama rolka** na TikToku, Instagramie (Reels) i YouTube Shorts, tego samego dnia. X i strona na Facebooku – opcjonalnie, bez dodatkowej pracy.
+- **Ta sama rolka** na TikToku, Instagramie (Reels) i X, tego samego dnia – każda platforma po swojemu (dźwięk z trendów na TikToku i IG, post z liczbą na X; `PLATFORMY.md`). YouTube Shorts – ewentualnie później, gdy rytm 5 rolek/tydz. będzie stały.
 - **Produkcja partiami:** piątek – plan i briefy na kolejny tydzień (po przeglądzie wyników); poniedziałek–wtorek – render 5 rolek. Zapas: zawsze 2 gotowe rolki na wypadek choroby albo wpadki z danymi.
 
 ## 2. Cykl dwutygodniowy (10 rolek)
@@ -43,7 +43,7 @@ Przez pierwsze 2 tygodnie testujemy 2 okna na przemian: **ok. 7:30** i **19:00�
 - **Nie płacimy za promowanie postów** (np. „3 € za 5606 wyświetleń”), dopóki średni czas oglądania nie przekroczy **40% długości rolki** (`WYNIKI.md`). Płatny zasięg słabej treści nic nie daje.
 
 ## 7. Porządek profilu
-- **Nie usuwamy rolek – archiwizujemy** (IG: Archiwizuj; TikTok: „Tylko ja”; YouTube: Prywatny). Statystyki zostają do porównań, a ukrycie jednej rolki nie wpływa na zasięgi konta.
+- **Nie usuwamy rolek – archiwizujemy** (IG: Archiwizuj; TikTok: „Tylko ja”; X: postów nie ukryjemy – usuwamy tylko przy błędzie, z postem-sprostowaniem). Statystyki zostają do porównań, a ukrycie jednej rolki nie wpływa na zasięgi konta.
 - Archiwizujemy: rolkę z błędem, który zmienia tezę (od razu, `SPOLECZNOSC.md` §3), i starą wersję tematu w dniu premiery remake'u (rolka z 30.11 → 1.12).
 - Słabych, ale poprawnych rolek nie chowamy – siatka profilu ma pokazywać ciągłość.
 
