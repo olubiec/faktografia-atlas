@@ -15,8 +15,8 @@ Nie patrzymy na obserwujących, dopóki nie działa pierwsza sekunda.
 Cele są robocze: po 4 tygodniach ustawiamy je od nowa według własnej mediany. Porównujemy **medianę**, nie średnią – jedna rolka, która „wystrzeli”, nie zmienia oceny formatu.
 
 ## 2. Jak testujemy
-- **Jedna zmienna naraz.** Ta sama mapa i dane, dwie różne belki, publikowane w różne dni o tej samej porze. Porównujemy utrzymanie.
-- Kolejka testów (po jednym na tydzień, od tygodnia 2): belka-pytanie vs belka-twierdzenie · formuła „Zgadnij” vs „Kontrast” · dźwięk z trendów vs sam lektor (`PLATFORMY.md` §2) · 20 s vs 30 s · rano vs wieczór (§4 w `PUBLIKACJA.md`).
+- **Jedna zmienna naraz.** Ta sama mapa i dane, dwie różne tezy, publikowane w różne dni o tej samej porze. Porównujemy utrzymanie.
+- Kolejka testów (po jednym na tydzień, od tygodnia 2): teza-pytanie vs teza-twierdzenie · napisy wtopione w obraz vs napisy automatyczne platformy · formuła „Zgadnij” vs „Kontrast” · dźwięk z trendów vs sam lektor (`PLATFORMY.md` §2) · 20 s vs 30 s · rano vs wieczór (§4 w `PUBLIKACJA.md`).
 - **Arkusz po każdej rolce:** `wyniki.csv`, wiersz +48 h po publikacji, osobno dla każdej platformy.
 - **Recykling:** rolka 2× lepsza niż mediana dostaje kontynuację lub wersję dla innego miejsca w ciągu 7 dni.
 
@@ -29,7 +29,7 @@ Kolumny `wyniki.csv`: `nr, data, platforma, filar, formula, teza, dlugosc_s, wys
 4. Plan 5 rolek + 2 w zapasie (`PUBLIKACJA.md` §1).
 
 ## 4. Plan 30/60/90 dni (start: 1.12.2026)
-1. **Dni 1–30 (do 30.12): naprawiamy pierwszą sekundę.** Nowy szablon wizualny i belka. ok. 20 rolek z banku. **Remake rolki o gęstości jako pierwszy test** (`rolki/01-gestosc-remake.md`, porównanie przed/po). Profil: nowe bio z obietnicą, przypięte 3 najlepsze rolki (po 2 tygodniach).
+1. **Dni 1–30 (do 30.12): naprawiamy pierwszą sekundę.** Teza od pierwszej klatki w wyglądzie strony (decyzja 30.11 wieczór). ok. 20 rolek z banku. **Remake rolki o gęstości jako pierwszy test** (`rolki/01-gestosc-remake.md`, porównanie przed/po). Profil: nowe bio z obietnicą, przypięte 3 najlepsze rolki (po 2 tygodniach).
 2. **Dni 31–60 (do 29.01): skalujemy, co działa.** Rezygnujemy z 1–2 najsłabszych formuł lub filarów (filar „Kasa” zostaje, dopóki nie przegra 3 razy z rzędu z medianą). Pełna seria „Sprawdzam Twoją gminę” i „Pojedynek”. Pierwsze wysyłki do lokalnych grup i portali.
 3. **Dni 61–90 (do 28.02): budujemy markę.** Stałe dni serii, które widzowie znają. Współpraca lub duet z kontem z tej niszy. Jeśli utrzymanie przekracza 40% – test małej płatnej promocji najlepszej rolki.
 

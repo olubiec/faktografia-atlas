@@ -1,0 +1,15 @@
+{
+  "slug": "x-03-bezrobocie-powiaty",
+  "typ": "ranking",
+  "wskaznik": "unemployment-rate",
+  "poziom": "powiat",
+  "rok": 2025,
+  "kierunek": "najwyzsze",
+  "n": 5,
+  "zaokraglenie": 1,
+  "przedzialy": [3, 5, 8, 12],
+  "tytul": "Stopa bezrobocia rejestrowanego.",
+  "podtytul": "Procent, powiaty, 2025",
+  "teza": ["Najwyższe bezrobocie", "w Polsce"],
+  "zaznacz": 1
+}

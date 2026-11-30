@@ -1,66 +1,58 @@
 # 01 – Gęstość: remake (test przed/po)
 
-Pierwsza rolka nowego formatu. Ten sam wskaźnik co rolka z 30.11 (średni czas 1 s), żeby porównanie mierzyło **format**, a nie temat.
+Pierwsza rolka nowego formatu. Ten sam wskaźnik i **ten sam wygląd** co rolka z 30.11 (wygląd strony), ale z tezą od pierwszej klatki i w 23 s zamiast 53 s. Porównanie mierzy więc **konstrukcję**: tezę, długość i punkt skupienia.
 
 | Pole | Treść |
 |---|---|
 | Filar | Rekordy |
-| Formuła hooka | Kontrast dwóch miejsc |
-| Data publikacji | 2026-12-01 (wtorek), okno: wieczór |
+| Formuła hooka | Kontrast dwóch miejsc + obalenie mitu (nie Warszawa) |
+| Data publikacji | 2026-12-01 (wtorek), 19:30 |
 | Wskaźnik i poziom | `density`, gminy |
 | Rok danych | 2025 |
-| **Belka** | „Tu żyją 4 osoby na km²” / „Ząbki: ponad 4 tys.” (10 słów; generator zmierzył – mieszczą się w belce) |
-| **Etykieta** | „4 os./km² · gmina Lutowiska, Bieszczady” |
-| Główna liczba – sprawdzona | `public/data`: Lutowiska 4,0 (1925 mieszk., ok. 481 km²); Ząbki 4157,9 (45 654 mieszk., ok. 11 km²). BDL: **do potwierdzenia przed renderem** |
-| Punkt odniesienia | Polska: ok. 120 os./km² |
-| Porównanie „do poczucia” | Lutowiska: na jednego mieszkańca ok. 35 boisk piłkarskich (1 os. na 0,25 km²; boisko ≈ 0,007 km²). Ząbki: ok. 30 osób na jednym boisku. Lutowiska są ok. 44 razy większe od Ząbek, a mieszka w nich ok. 24 razy mniej ludzi |
-| Odpowiedź na hook pada w | ok. 6 s (Ząbki pokazane na mapie) |
-| Twist | Najgęściej zaludnione miejsce w Polsce to nie Warszawa (ok. 3,6 tys.), tylko Ząbki pod Warszawą. Drugi: Piastów (3918), trzeci: Legionowo (3831) |
-| Pytanie końcowe | „Twoja gmina: gęściej niż średnia Polski czy rzadziej?” |
-| Kamera | 0 s: zbliżenie na Lutowiska (puls) → oddalenie na Polskę → zbliżenie na Ząbki obok Warszawy → koniec: znów Lutowiska |
-| Bohater na czerwono | Lutowiska; Ząbki – biały kontur |
-| Opis – linijka 1 | W najgęściej zaludnionej gminie Polski na km² mieszka ponad tysiąc razy więcej ludzi niż w najrzadszej. |
-| Opis – linijka 2 | Twoja gmina: gęściej niż średnia Polski czy rzadziej? |
+| **Teza** | „Tu mieszkają” / „4 osoby na km²” → na końcu „Którą gminę sprawdzić następną?” |
+| Tytuł i podtytuł | „Gęstość zaludnienia.” / „Osoby na km², gminy, 2025” |
+| Progi kartogramu | 50 / 100 / 200 / 500 |
+| Główna liczba – sprawdzona | `public/data`: Lutowiska 4,0; Ząbki 4157,9; Warszawa 3609,3; średnia Polski 118,9 (suma ludności ÷ suma powierzchni gmin). Ząbki ÷ Lutowiska = 1039. BDL: **do potwierdzenia** |
+| Punkt odniesienia | średnia Polski 119 os./km² |
+| Porównanie „do poczucia” | „ponad tysiąc razy więcej niż w Lutowiskach” (iloraz z danych) |
+| Odpowiedź na hook pada w | ok. 7 s (rekord), twist ok. 9 s |
+| Twist | najgęściej zaludniona gmina to nie Warszawa (4. miejsce), tylko Ząbki |
+| Pytanie końcowe | „Którą gminę sprawdzić następną? Napisz w komentarzu.” |
+| Zakreślone na czerwono | Lutowiska (sceny 1–3, ostatnia), Ząbki (sceny 4–5) |
+| Opis – linijka 1 | Najrzadziej zaludniona gmina w Polsce to Lutowiska w Bieszczadach, najgęściej zaludniona – Ząbki pod Warszawą. |
+| Opis – linijka 2 | Którą gminę sprawdzić następną? Napisz w komentarzu. |
 | Opis – linijka 3 | Dane: GUS, Bank Danych Lokalnych, 2025. |
 | Hashtagi | `#polska` `#ciekawostki` `#demografia` `#bieszczady` `#faktografia` |
 | Lokalizacja posta | Lutowiska |
-| Test tej rolki | nowy format vs rolka z 30.11 (ten sam wskaźnik) |
-| Godzina publikacji | TikTok i IG 19:30; X 12:00 |
-| Słowa akcentu w napisach | „4 osoby”, „ponad 4 tys.” |
-| Podpisy orientacyjne | Warszawa (przy Ząbkach) |
+| Test tej rolki | nowa konstrukcja vs rolka z 30.11 (ten sam wskaźnik i wygląd) |
+| Godzina publikacji | TikTok i IG 19:30; na X wpis nr 1 i ranking nr 2 z `X.md` |
 | Dźwięk w aplikacji | instrumentalny z trendów, spokojny, 5–10% (`PLATFORMY.md` §2) |
-| Lektor | nagrany 30.11 (413 znaków), plik w `faktografia-rolki/wyjscie/01-gestosc-remake/lektor.mp3` |
+| Lektor | nagrany 30.11 wieczorem (386 znaków), plik `faktografia-rolki/wyjscie/01-gestosc-remake/lektor.mp3`. Pierwsza wersja (z boiskami) – odrzucona |
 | Po premierze | rolkę z 30.11 archiwizujemy (`PUBLIKACJA.md` §7) |
 
-## Skrypt lektora (ok. 60 słów, ok. 24 s)
-1. W Lutowiskach w Bieszczadach na jednego mieszkańca przypada tyle miejsca, co trzydzieści pięć boisk piłkarskich.
-2. To najrzadziej zaludniona gmina w Polsce: cztery osoby na kilometr kwadratowy.
-3. Średnia kraju to około stu dwudziestu.
-4. A najgęściej? Nie w Warszawie.
-5. W Ząbkach tuż obok – ponad cztery tysiące osób na kilometr. Trzydzieści osób na jednym boisku.
-6. Twoja gmina: gęściej niż średnia czy rzadziej?
+## Sceny i skrypt lektora (57 słów, 23,5 s)
+| # | Lektor | Kamera | Zakreślenie / etykiety | Liczba pod mapą |
+|---|---|---|---|---|
+| 1 | W gminie Lutowiska w Bieszczadach na kilometr kwadratowy przypadają cztery osoby. | Lutowiska (powolny najazd) | Lutowiska / Lutowiska 4 | 4 – osoby na km² w gminie Lutowiska |
+| 2 | To najmniej w całej Polsce. | – | – | – |
+| 3 | Średnia dla kraju to sto dziewiętnaście. | Polska | Lutowiska (małe kółko) | 119 – średnia w Polsce |
+| 4 | Najgęściej zaludniona gmina to wcale nie Warszawa, tylko sąsiednie Ząbki. | Ząbki z Warszawą obok | Ząbki / Warszawa 3 609, Ząbki 4 158 | 4 158 – osób na km² w gminie Ząbki |
+| 5 | Na kilometrze kwadratowym mieszka tam ponad cztery tysiące osób, ponad tysiąc razy więcej niż w Lutowiskach. | – | – | 1 039× – gęściej niż w Lutowiskach |
+| 6 | Którą gminę sprawdzić następną? Napisz w komentarzu. | powrót do sceny 1 | jak scena 1 | jak scena 1 |
 
-Uwaga do wymowy: „w Lutowiskach”, „w Ząbkach” – odsłuchać.
+Wymowa „w gminie Lutowiska”, „Ząbki” – odsłuchać.
 
 ## Pakiet publikacji
 **TikTok / Instagram**
 ```
-W najgęściej zaludnionej gminie Polski na km² mieszka ponad tysiąc razy więcej ludzi niż w najrzadszej.
-Twoja gmina: gęściej niż średnia Polski czy rzadziej?
+Najrzadziej zaludniona gmina w Polsce to Lutowiska w Bieszczadach, najgęściej zaludniona – Ząbki pod Warszawą.
+Którą gminę sprawdzić następną? Napisz w komentarzu.
 Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #ciekawostki #demografia #bieszczady #faktografia
 ```
-**X – post (12:00)**
-```
-W Lutowiskach w Bieszczadach mieszkają 4 osoby na km². W Ząbkach pod Warszawą – ponad 4 tysiące.
-Najgęściej zaludniona gmina w Polsce to nie Warszawa.
-```
-**X – pierwsza odpowiedź pod postem**
-```
-Źródło: GUS, Bank Danych Lokalnych, 2025. Każda gmina na mapie: faktografia.eu
-Twoja gmina: gęściej niż średnia Polski czy rzadziej?
-```
+**X:** wpisy nr 1 i 2 z `X.md` (12:30 ranking z grafiką `x-01`).
+
 **Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – sprawdzę ją w kolejnym filmie.”
 
 Plik dla generatora: `01-gestosc-remake.json`.

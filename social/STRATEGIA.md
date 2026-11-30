@@ -19,6 +19,8 @@ Pierwsza rolka („Gęstość zaludnienia”): **średni czas oglądania 1 s**. 
 
 **Do zachowania:** pytanie „Którą gminę sprawdzić jutro?”. To zalążek serii „Sprawdzam Twoją gminę”.
 
+**Korekta diagnozy (30.11 wieczór, po porównaniu z wersją na ciemnym tle):** styl pierwszej rolki był dobry – wyglądała jak strona, a nie jak szablon z generatora AI, i jej lektor mówił naturalną polszczyzną. Zostają więc: **wygląd strony** (jasna kalka, kartogram, czerwona korekta), **sposób mówienia** lektora i **płynna kamera**. Poprawiamy to, co naprawdę zabiło pierwszą sekundę: brak tezy na ekranie, 53 s zamiast 20, brak jednego punktu skupienia (teraz kamera na jednym miejscu + kółko korekty) i brak „ja” widza (pytanie o jego gminę). Szczegóły: `ROLKA.md`.
+
 ## 2. Pozycjonowanie
 **Faktografia = Polska, której nie znasz, policzona przez GUS.**
 Pokazujemy rzeczy, które brzmią jak plotka albo mit, i rozstrzygamy je twardą liczbą.
@@ -35,10 +37,10 @@ Lektor: głos syntetyczny
 | Było | Jest |
 |---|---|
 | Temat („Gęstość zaludnienia”) | Teza („W Lutowiskach 4 osoby na km². W Ząbkach ponad 4 tysiące”) |
-| Cała mapa, 5 przedziałów | Jedna mapa, 1 podświetlony obszar, reszta wyszarzona |
+| Cała Polska naraz, bez punktu skupienia | Kartogram jak na stronie, ale kamera na jednym miejscu i jedno kółko korekty |
 | Województwa | Gminy, powiaty, miasta, konkretne miejsca |
 | Statystyka sama w sobie | Liczba jako dowód w sporze lub zaskoczeniu |
-| Muzyka trendowa | Głos lektora + napisy, muzyka tylko cicho w tle |
+| Muzyka trendowa | Głos lektora (naturalna polszczyzna), dźwięk z trendów cicho w tle |
 | Ciekawostka w opisie | Ciekawostka w pierwszej klatce |
 | 53 s „małej analizy” | 18–30 s, jedna liczba |
 | „Którą gminę sprawdzić jutro?” w komentarzu | Seria „Sprawdzam Twoją gminę” jako silnik zaangażowania |
@@ -54,13 +56,13 @@ Rzeczowy, z lekkim przymrużeniem oka. **Jak znajomy, który zna liczby i lubi w
 Robią to samo co my (mapy + dane publiczne), ale sprzedają **wniosek, nie temat**. Każda miniatura w ich siatce czyta się jak zdanie, które chcesz powtórzyć znajomemu.
 
 Bierzemy **mechanikę**:
-1. **Teza w belce na górze, od pierwszej klatki.** Widz zna puentę, zanim zacznie oglądać, i zostaje, żeby zobaczyć dowód.
+1. **Teza na ekranie na górze, od pierwszej klatki.** Widz zna puentę, zanim zacznie oglądać, i zostaje, żeby zobaczyć dowód.
 2. **Obalanie przekonań.** Konflikt z tym, co widz myśli, że wie.
 3. **„Ty” w centrum.** Temat dotyczy widza osobiście.
-4. **Jedna liczba w małej etykiecie pod belką.** Dowód krótki i konkretny.
-5. **Napisy z głosu jako drugi hook.** Duże słowa na dole, narrator nadaje tempo.
+4. **Jedna liczba pod mapą.** Dowód krótki i konkretny.
+5. **Liczba na ekranie w każdej scenie.** Kto ogląda bez dźwięku, i tak rozumie (u nas liczba pod mapą i etykiety na mapie, napisy automatyczne platformy).
 6. **Szczegółowe dane.** Gminy, miejscowości, pojedyncze punkty – tam są anomalie.
-7. **Jedna rozpoznawalna estetyka.** Ta sama belka, ten sam font – każda rolka wygląda jak część serii.
+7. **Jedna rozpoznawalna estetyka.** Ten sam układ, ten sam font – każda rolka wygląda jak część serii. U nas to wygląd strony (`ROLKA.md` §3).
 8. **Tematy z emocją:** pieniądze, tożsamość, duma lokalna, nostalgia.
 
-**Nie kopiujemy:** ich tematyki (imiona, historia, przyroda), wyglądu mapy fizycznej ani formy belki 1:1. Nasze pole to **liczby GUS o codziennym życiu**: pieniądze, praca, mieszkania, demografia, porównania między miejscami. Nasza estetyka to granat + czerwony „długopis korektora” z logo (`ROLKA.md` §2).
+**Nie kopiujemy:** ich tematyki (imiona, historia, przyroda), wyglądu mapy fizycznej ani formy ich nagłówków 1:1. Nasze pole to **liczby GUS o codziennym życiu**: pieniądze, praca, mieszkania, demografia, porównania między miejscami. Nasza estetyka to wygląd strony: jasna kalka, granatowy kartogram i czerwony „długopis korektora” z logo (`ROLKA.md` §3).

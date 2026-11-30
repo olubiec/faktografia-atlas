@@ -25,6 +25,20 @@ Algorytm daje pierwsze wyświetlenia. Obserwujący zostają, bo **czują, że kt
 | Pochwała | „Dzięki. Co sprawdzić następne?” |
 | Pytanie o stronę | „faktografia.eu – mapa wszystkich gmin, za darmo, bez logowania.” |
 
+## 2a. „Sprawdzam Twoją gminę” – od komentarza do filmu (24–48 h)
+To główny sposób na rozmowę: ktoś pisze gminę, my odpowiadamy filmem. Widz widzi, że go słuchamy. Inni widzą, że warto napisać.
+
+1. **Komentarz z nazwą miejsca** (TikTok, IG, odpowiedź na X) → od razu odpowiedź tekstem: „Zapisane, film będzie jutro.” Polub komentarz.
+2. **Analiza (1 minuta):** w repo `faktografia-rolki` uruchom `node src/gmina.js "<nazwa>"`. Narzędzie pokazuje wszystkie wskaźniki gminy z miejscem w Polsce i w województwie, najciekawsze na górze. Gdy nazw jest kilka (gmina miejska i wiejska), podaje kody TERYT do wyboru.
+3. **Teza:** bierzemy 1 rzecz z góry tabeli (rekord w województwie albo czołówka lub koniec Polski) i jedną liczbę odniesienia (średnia Polski, sąsiednie miasto). Zasady `ZASADY.md` obowiązują, a zwłaszcza ta, że **nie wyśmiewamy miejsca**. Gdy w gminie nie ma nic skrajnego, tezą jest „najbardziej przeciętna gmina”, „bliżej średniej niż Warszawa” itp.
+4. **Rolka 15–22 s** (4–5 scen, ok. 45 słów): scena 1 – gmina z kółkiem korekty i tezą („Wieliczka buduje najwięcej w Małopolsce”), scena 2 – liczba i miejsce w rankingu, scena 3 – odniesienie (Polska albo sąsiad), scena 4 – drugi ciekawy wskaźnik albo twist, ostatnia: „Którą gminę sprawdzić następną? Napisz w komentarzu.” Wzór JSON-a: `rolki/01-gestosc-remake.json` (inne `wskaznik`, `kamera`, `zakresl`).
+5. **Publikacja:** TikTok → komentarz widza → „Odpowiedz filmem” → wgraj plik (naklejka z komentarzem na mapę, nie na tezę). Na IG zwykła rolka z opisem „Sprawdzam gminę z komentarza: {gmina}” i oznaczeniem autora komentarza, jeśli ma publiczne konto. Na X wpis z liczbą i odpowiedź pod pytaniem widza.
+6. **Domknięcie:** pod komentarzem: „Sprawdziłem – film jest na profilu.” Gmina trafia do `wyniki.csv` (`uwagi`: „sprawdzam, prośba od widza”).
+
+Gdy próśb jest więcej niż 1 dziennie: kolejka w kolejności zgłoszeń, a każdy dostaje od razu odpowiedź tekstem z jedną liczbą z `gmina.js` („Wieliczka: 13 nowych mieszkań na 1000 mieszkańców, najwięcej w Małopolsce. Film w kolejce, ok. {N} dni.”).
+
+**Nigdy nie wymyślamy komentarzy** i nie podpisujemy rolki jako odpowiedzi, jeśli nikt nie pytał.
+
 ## 3. Sprostowania – wiarygodność to nasz kapitał
 1. Błąd w liczbie albo nazwie → **w ciągu 24 h** przypięty komentarz: „Sprostowanie: {co było źle}, poprawnie {co}. Dzięki, {nick}.”
 2. Błąd zmienia tezę → rolkę **archiwizujemy** (IG) / ustawiamy „Tylko ja” (TikTok) / na X cytujemy własny post ze sprostowaniem i publikujemy poprawioną wersję z podziękowaniem dla osoby, która zauważyła.
@@ -33,14 +47,14 @@ Algorytm daje pierwsze wyświetlenia. Obserwujący zostają, bo **czują, że kt
 **Rolek nie usuwamy** – tylko archiwizujemy. Zostają statystyki do porównań, a ukrycie nie szkodzi zasięgom konta (dotyczy też słabych rolek w starym formacie).
 
 ## 4. Relacje na Instagramie (3 razy w tygodniu, 5 minut)
-Relacje widzą obserwujący – to kanał dla tych, którzy już są. Trzy stałe szablony z Canvy (`PRODUKCJA.md` §6):
+Relacje widzą obserwujący – to kanał dla tych, którzy już są. Trzy stałe szablony z Canvy (`PRODUKCJA.md` §6), w kolorach strony (jasne tło `#EEF1EF`, granat, czerwień korekty):
 | Dzień | Szablon | Treść |
 |---|---|---|
 | dzień rolki | **„Nowa rolka”** | rolka udostępniona w relacji + ankieta z pytaniem końcowym |
 | środa | **„Zgadnij”** | quiz z naklejką: „Gdzie w Polsce jest najwięcej…? A / B / C” – odpowiedź w jutrzejszej rolce albo relacji |
 | sobota | **„Wy wybieracie”** | ankieta: „Którą gminę sprawdzić w przyszłym tygodniu?” (2 kandydatki z komentarzy) – wygrana idzie do planu |
 
-Na TikToku relacji nie robimy – za mało czasu. Na X ich odpowiednikiem jest wątek „5 liczb tygodnia” w piątek (`PLATFORMY.md` §6).
+Na TikToku relacji nie robimy – za mało czasu. Na X ich odpowiednikiem jest wątek „5 liczb tygodnia” w piątek (`PLATFORMY.md` §4, `X.md`).
 
 ## 5. Cotygodniowa porcja (bez dodatkowych narzędzi)
 - **Komentujemy merytorycznie** pod 3 rolkami większych kont z niszy (mapy, dane, ciekawostki o Polsce): liczba, która coś dodaje. Bez linków.

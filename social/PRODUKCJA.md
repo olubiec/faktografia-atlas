@@ -5,7 +5,7 @@ Cel: **każdą rolkę robimy z gotowych części**. Nowa rolka = nowy brief i no
 ## 1. Narzędzia – co do czego (decyzja 30.11.2026)
 | Narzędzie | Rola | Czy wystarczy | Koszt |
 |---|---|---|---|
-| **Generator rolek** (własny kod, prywatne repo) | mapa, animacja kamery, belka, etykieta, napisy, miks dźwięku, eksport mp4 i okładki | **tak, to serce produkcji** – mapa z prawdziwymi granicami i liczbami z danych nie da się porządnie zrobić w Canvie | 0 zł |
+| **Generator rolek** (własny kod, prywatne repo) | rolki w wyglądzie strony (kartogram, kamera, kółko korekty, liczby z danych), grafiki rankingów na X, analiza gminy z komentarza, eksport mp4, okładki i napisów | **tak, to serce produkcji** – mapa z prawdziwymi granicami i liczbami z danych nie da się porządnie zrobić w Canvie | 0 zł |
 | **ElevenLabs** (plan Starter) | lektor (`eleven_v3`) | tak | plan, który już masz |
 | **Claude Code** (ta sesja albo nowa) | plan tygodnia, briefy, skrypty, opisy, sprawdzanie liczb, uruchomienie generatora | tak | w ramach planu Claude |
 | **Aplikacje platform**: TikTok i Instagram na telefonie, X w przeglądarce (x.com) | publikacja, **dźwięk z trendów** (TikTok, IG), planowanie na godzinę | tak – zamiast płatnych narzędzi | 0 zł |
@@ -15,18 +15,18 @@ Cel: **każdą rolkę robimy z gotowych części**. Nowa rolka = nowy brief i no
 **Wniosek:** ElevenLabs + generator + aplikacje platform wystarczą. Muzyki nie generujemy – dźwięk dodajemy w aplikacji (`PLATFORMY.md` §2). Canva jest dodatkiem do relacji i grafik profilu. Nie kupujemy niczego więcej, dopóki średni czas oglądania nie przekroczy 40% (`WYNIKI.md`).
 
 ## 2. Generator – brakujące ogniwo (do zrobienia raz)
-**Stan (30.11):** ✅ generator zbudowany i sprawdzony na rolce 01 – prywatne repo `faktografia-rolki` (instrukcja w jego `README.md`). Nie może być w tym repo (AGENTS.md).
+**Stan (30.11, wieczór):** ✅ generator przebudowany na wygląd strony (jak pierwsza rolka) i sprawdzony na rolce 01 – prywatne repo `faktografia-rolki` (instrukcja w jego `README.md`). Nie może być w tym repo (AGENTS.md).
 
 Jak działa:
 - rysowanie klatek: SVG + przeglądarka Chromium (Playwright) – działa w każdej sesji Claude Code bez instalacji,
 - składanie wideo i dźwięku: `ffmpeg`,
 - dane, granice, tokeny i logo pobierane z tego repo (`faktografia-atlas`, gałąź `main`) – zawsze aktualne,
 - wejście: jeden plik `rolki/NN.json` (§4) + `lektor.mp3`, wyjście: pliki z `ROLKA.md` §5,
-- render 25 s rolki trwa ok. 1 minuty; `--podglad` daje 3 kadry bez wideo i bez lektora (za darmo).
+- render 25 s rolki trwa ok. 1 minuty; `--podglad` daje 3 kadry bez wideo i bez lektora (za darmo), `--kadry 3,8,12` – dodatkowe kadry z wybranych sekund.
 
 Bez płatnych bibliotek i bez licencji do sprawdzania (Playwright – Apache-2.0, ffmpeg – LGPL jako osobny program). Alternatywa „ładniejsza”, ale z licencją firmową przy większej skali: Remotion – na teraz zbędny.
 
-Każda rolka to tylko JSON. Zmiana wyglądu = zmiana w generatorze **i** w `ROLKA.md` §6 (jedno i drugie naraz).
+Każda rolka to tylko JSON. Zmiana wyglądu = zmiana w generatorze **i** w `ROLKA.md` §3–§5 (jedno i drugie naraz). Wygląd wynika z `docs/STYL.md` – zmiany stylu strony przenosimy też do rolek.
 
 ## 3. Przebieg tygodnia (ok. 3–4 h pracy właściciela)
 | Kiedy | Kto | Co | Wynik |
@@ -51,35 +51,40 @@ Brief (`rolki/NN-nazwa.md`) jest dla ludzi, JSON dla generatora. Pełny wzorzec:
   "wskaznik": "density",
   "poziom": "gmina",
   "rok": 2025,
-  "bohater": { "teryt": "1801052", "rola": "korekta" },
-  "drugi": [{ "teryt": "1434031", "rola": "kontur" }],
-  "podpisy": ["1465011"],
-  "belka": ["Tu żyją 4 osoby na km²", "Ząbki: ponad 4 tys."],
-  "etykieta": { "szablon": "{wartosc} os./km² · gmina {nazwa}, Bieszczady", "teryt": "1801052", "zaokraglenie": 0 },
-  "kamera": [
-    { "do": "bohater", "od_s": 0 },
-    { "do": "polska", "po_zdaniu": 2 },
-    { "do": "drugi", "po_zdaniu": 4 },
-    { "do": "bohater", "po_zdaniu": 5 }
+  "tytul": "Gęstość zaludnienia.",
+  "podtytul": "Osoby na km², gminy, 2025",
+  "przedzialy": [50, 100, 200, 500],
+  "teza": ["Tu mieszkają", "4 osoby na km²"],
+  "pytanie": "Którą gminę sprawdzić następną?",
+  "sceny": [
+    {
+      "kamera": "1801052",
+      "zakresl": "1801052",
+      "etykiety": ["1801052"],
+      "liczba": { "teryt": "1801052", "podpis": "osoby na km² w gminie {nazwa}" },
+      "lektor": "W gminie Lutowiska w Bieszczadach na kilometr kwadratowy przypadają cztery osoby.",
+      "napis": "W gminie Lutowiska w Bieszczadach na km² przypadają 4 osoby."
+    },
+    { "lektor": "To najmniej w całej Polsce." },
+    { "kamera": "polska", "liczba": { "teryt": "polska", "podpis": "średnia w Polsce, osób na km²" }, "lektor": "Średnia dla kraju to sto dziewiętnaście." },
+    { "kamera": "1434031", "zakresl": "1434031", "etykiety": ["1465011", "1434031"], "liczba": { "teryt": "1434031", "podpis": "osób na km² w gminie {nazwa}" }, "lektor": "…" },
+    { "liczba": { "iloraz": ["1434031", "1801052"], "podpis": "gęściej niż w Lutowiskach" }, "lektor": "…" },
+    { "lektor": "Którą gminę sprawdzić następną? Napisz w komentarzu." }
   ],
-  "lektor": [
-    "W Lutowiskach w Bieszczadach…",
-    "…"
-  ],
-  "napisy": [
-    "W Lutowiskach w Bieszczadach…",
-    "…"
-  ],
-  "slowa_akcentu": ["4 osoby", "ponad 4 tys."],
-  "pytanie": "Twoja gmina: gęściej niż średnia czy rzadziej?",
   "glos": { "voice_id": "sMFqNNk2AXwIgMKIdXwN", "model": "eleven_v3", "stabilnosc": 0.5 }
 }
 ```
-- `teryt` – kody z `public/data/units.json` (string, 7 cyfr dla gmin). W przykładzie prawdziwe kody: Lutowiska `1801052`, Ząbki `1434031`.
-- Kamera zmienia ujęcie **po końcu zdania** lektora (`po_zdaniu`), nie po sekundach – czasy wynikają z nagrania. Cele: `bohater`, `polska`, `drugi`. Na końcu kamera sama wraca do kadru z klatki 0.
-- `lektor` – tekst dla głosu (liczby słowami); `napisy` – to samo zdanie w zdanie, liczby cyframi; `slowa_akcentu` – frazy z `napisy` na czerwono.
-- `podpisy` – opcjonalne nazwy miejsc dla orientacji (bez liczby), np. Warszawa przy Ząbkach.
-- Generator sprawdza: belka ≤ 10 słów i ≤ 2 linijki, długość 18–30 s, liczba w etykiecie = liczba w danych. Którykolwiek warunek nie przechodzi → przerywa z komunikatem.
+- **Jedna scena = jedno zdanie lektora.** Pole, którego scena nie ma, zostaje z poprzedniej sceny. Ostatnia scena bez `kamera` wraca do wyglądu sceny 1 (zapętlenie).
+- `kamera` – `"polska"` albo kod TERYT miejsca (z `public/data/units.json`, string; 7 cyfr dla gmin). Kamera rusza **po końcu poprzedniego zdania**.
+- `zakresl` – jedno miejsce z obrysem i kółkiem korekty; `null` = bez zakreślenia. `etykiety` – miejsca z nazwą i liczbą na mapie.
+- `liczba` – duża liczba pod mapą: `teryt` (wartość miejsca), `"polska"` (średnia kraju liczona z danych, na razie dla gęstości) albo `iloraz` [A, B] (A ÷ B, „razy więcej”). `{nazwa}` w podpisie = nazwa miejsca.
+- `lektor` – tekst dla głosu (liczby słowami, bez cyfr); `napis` – to samo zdanie z cyframi do `napisy.srt` (gdy brak, bierze `lektor`).
+- `przedzialy` – 4 progi kartogramu (5 klas jak na stronie); dobierz tak, żeby kontrast był widoczny na poziomie rolki.
+- Kontrole generatora: `ROLKA.md` §8. Którykolwiek warunek nie przechodzi → render się nie zaczyna.
+
+**Grafiki na X i karuzele:** `social/grafiki/*.json` → `node src/grafika.js <plik>` (PNG 1080 × 1350: teza, ranking 1–5 liczony z danych, mała mapa z kropkami, legenda, źródło). Pola: `wskaznik`, `poziom`, `rok`, `kierunek` (`najwyzsze`/`najnizsze`), `n`, `przedzialy`, `tytul`, `podtytul`, `teza`, `zaznacz` (który wiersz w ramce korekty), opcjonalnie `zaokraglenie`, `typ_gminy` (np. `[1]` = tylko gminy miejskie).
+
+**Analiza gminy z komentarza:** `node src/gmina.js "<nazwa albo TERYT>"` – wszystkie wskaźniki z miejscem w Polsce i województwie (`SPOLECZNOSC.md` §2a).
 
 ## 5. Gdzie trzymamy pliki
 | Co | Gdzie |
@@ -93,25 +98,27 @@ Brief (`rolki/NN-nazwa.md`) jest dla ludzi, JSON dla generatora. Pełny wzorzec:
 | Element | Stan | Gdzie |
 |---|---|---|
 | Głos „Faktografia lektor v2” | ✅ gotowy | ElevenLabs, `sMFqNNk2AXwIgMKIdXwN` |
-| Ustawienia głosu i zapis skryptu | ✅ opisane | `ROLKA.md` §4 |
-| Słownik wymowy | ✅ start, dopisujemy po każdym odsłuchu | `ROLKA.md` §4 |
-| Paleta, kroje, strefy, wymiary belki i napisów, animacje | ✅ opisane | `ROLKA.md` §2, §3, §6 |
+| Ustawienia głosu i zapis skryptu | ✅ opisane | `ROLKA.md` §6 |
+| Słownik wymowy | ✅ start, dopisujemy po każdym odsłuchu | `ROLKA.md` §6 |
+| Język lektora, paleta, kroje, strefy, ruch | ✅ opisane | `ROLKA.md` §2–§5 |
 | Szablon wideo w kodzie | ✅ gotowy (30.11) | `faktografia-rolki` |
-| Zdjęcie profilowe, baner X (1500 × 500) | ❌ do zrobienia raz | Canva (darmowa): znak `public/brand/faktografia-znak-jasny.svg` na tle `#0F1A30` |
-| 3 szablony relacji IG (quiz, „za kulisami”, „nowa rolka”) | ❌ do zrobienia raz | Canva, paleta z `ROLKA.md` §2 |
+| Zdjęcie profilowe, baner X (1500 × 500) | ❌ do zrobienia raz | Canva (darmowa): znak `public/brand/faktografia-znak-granat.svg` na tle `#EEF1EF` – jak strona i rolki |
+| 3 szablony relacji IG („Nowa rolka”, „Zgadnij”, „Wy wybieracie”) | ❌ do zrobienia raz | Canva, paleta z `ROLKA.md` §3 |
+| Grafiki rankingów na X i karuzele | ✅ generator (`src/grafika.js`) | `social/grafiki/*.json` |
 | Bio, przypięty komentarz, odpowiedzi na typowe komentarze | ✅ gotowe | `STRATEGIA.md` §2, `SPOLECZNOSC.md` §2 |
 | Opisy pod każdą platformę (TikTok, IG, X) | ✅ szablony | `PLATFORMY.md` |
 | Muzyka | ✅ nie robimy – dźwięk z trendów w aplikacji | `PLATFORMY.md` §2 |
 | Gotowe polecenia dla Claude | ✅ | `PROMPTY.md` |
 
 ## 7. Limity i jak ich nie marnować
-**ElevenLabs Starter** (stan 30.11): limit ok. 39 tys. znaków w miesiącu, zużyte ok. 10 tys. (w tym lektor rolki 01: 413), odnowienie 27.12. Lektor `eleven_v3` liczy się od znaku tekstu.
+**ElevenLabs Starter** (stan 30.11, wieczór): limit ok. 39 tys. znaków w miesiącu, zużyte ok. 10,5 tys. (lektor rolki 01: 413 + nowa wersja 386), odnowienie 27.12. Przy rolce codziennie i odpowiedziach „Sprawdzam” (ok. 300 znaków) wystarcza na ok. 60 rolek do odnowienia. Lektor `eleven_v3` liczy się od znaku tekstu.
 
 | Pozycja | Znaki |
 |---|---|
 | Skrypt rolki (60 słów) | ok. 400–450 |
 | Próba wymowy nowej nazwy (jedno krótkie zdanie) | ok. 60 |
-| **Miesiąc: 22 rolki × (1 nagranie + 0,5 poprawki) + próby nazw** | **ok. 16 tys.** |
+| Rolka „Sprawdzam” (ok. 45 słów) | ok. 300 |
+| **Miesiąc: 30 rolek × (1 nagranie + 0,3 poprawki) + próby nazw** | **ok. 17 tys.** |
 
 Zasady:
 1. **Najpierw próba trudnej nazwy jednym zdaniem**, potem całość. Nigdy całego skryptu „na próbę”.

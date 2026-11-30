@@ -19,11 +19,11 @@ Jeden wskaźnik = kilka anomalii. Przykład dla gęstości zaludnienia:
 4. „Twoja gmina: gęściej czy rzadziej niż Holandia?” – **Sprawdzam** (wymaga liczby dla Holandii ze źródłem).
 
 ## 3. Bank tematów – sprawdzony na danych
-Liczby z `public/data/values/*.json`, **dane za 2025** (GUS, BDL), stan pobrania z października 2026. Przed publikacją i tak sprawdź jeszcze raz w BDL (zasada: liczba w belce = liczba w danych). „Mediana” = mediana wśród jednostek danego poziomu.
+Liczby z `public/data/values/*.json`, **dane za 2025** (GUS, BDL), stan pobrania z października 2026. Przed publikacją i tak sprawdź jeszcze raz w BDL (zasada: liczba w tezie = liczba w danych). „Mediana” = mediana wśród jednostek danego poziomu.
 
 **Gotowe (dane są u nas):**
 
-| # | Filar | Teza w belce (robocza) | Liczby, które ją niosą | Wskaźnik | Twist / uwaga |
+| # | Filar | Teza na ekranie (robocza) | Liczby, które ją niosą | Wskaźnik | Twist / uwaga |
 |---|---|---|---|---|---|
 | 1 | Rekordy | „Tu 4 osoby na km². W Ząbkach ponad 4 tysiące” | Lutowiska 4,0; Ząbki 4157,9 (Warszawa 3609) | `density`, gminy | **Remake pierwszej rolki** – test przed/po. Twist: najgęściej nie jest w Warszawie |
 | 2 | Kasa | „Najwyższe pensje w Polsce. I to nie Warszawa” | powiat lubiński 14 874 zł; Warszawa 11 678 zł; mediana powiatów 8 099 zł | `avg-wage`, powiaty | Najpewniej miedź (KGHM) – podać jako hipotezę lub ze źródłem. Uwaga: GUS liczy tu płace w firmach powyżej 9 osób – napisać w opisie |

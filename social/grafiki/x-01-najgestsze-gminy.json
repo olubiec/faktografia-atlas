@@ -1,0 +1,14 @@
+{
+  "slug": "x-01-najgestsze-gminy",
+  "typ": "ranking",
+  "wskaznik": "density",
+  "poziom": "gmina",
+  "rok": 2025,
+  "kierunek": "najwyzsze",
+  "n": 5,
+  "przedzialy": [50, 100, 200, 500],
+  "tytul": "Gęstość zaludnienia.",
+  "podtytul": "Osoby na km², gminy, 2025",
+  "teza": ["Najgęściej zaludnione gminy.", "Warszawa dopiero czwarta"],
+  "zaznacz": 4
+}

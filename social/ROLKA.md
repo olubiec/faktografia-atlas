@@ -1,114 +1,111 @@
-# Rolka – szablon, wygląd, dźwięk, plik
+# Rolka – szablon, wygląd, język, dźwięk, plik
+
+**Decyzja 30.11 (wieczór):** rolka wygląda jak **strona Faktografii** (`docs/STYL.md`, „Kalka i korekta”, tryb jasny), tak jak pierwsza rolka z 30.11, i mówi **naturalną polszczyzną** jak jej lektor. Z nowego formatu zostaje to, co poprawia zasięg: **teza od pierwszej klatki, 18–30 s, jedna główna liczba na scenę, pytanie na końcu.** Odrzucone jako „AI slop”: ciemne tło z szarą mapą, biała belka-pudełko, wielkie napisy karaoke z obrysem, pulsowanie, kalki z angielskiego („tyle miejsca, co 35 boisk”, „A najgęściej? Nie w Warszawie.”).
 
 ## 1. Szablon czasowy
-Długość **18–30 s**. Krócej niż 15 s nie zdążymy z dowodem; dłużej niż 35 s tracimy widza przy tej skali konta. Czasy są orientacyjne – **scena zmienia się dopiero po końcu zdania lektora**, nigdy w jego trakcie.
+Długość **18–30 s**, 5–7 zdań lektora, **jedno zdanie = jedna scena**. Scena zmienia się dopiero **po końcu zdania** (kamera rusza, gdy lektor skończy mówić), nigdy w jego trakcie.
 
-| Czas | Na ekranie | Lektor | Cel |
+| Scena | Na ekranie | Lektor | Cel |
 |---|---|---|---|
-| 0–1 s | Belka z tezą + mapa **już** przybliżona na anomalię, obszar pulsuje kolorem akcentu | Pierwsze zdanie od środka akcji (nie czyta belki) | Zatrzymać kciuk |
-| 1–4 s | Mała etykieta pod belką z **jedną** liczbą | Dlaczego to dziwne – porównanie z czymś znanym | Otworzyć lukę |
-| 4–15 s | Oddalenie na całą Polskę, podświetlenie 2–3 innych miejsc | Dowód: gdzie najwięcej, najmniej, ile średnio | Dać odpowiedź |
-| 15–25 s | Zbliżenie na drugie miejsce lub warstwa z przyczyną | Twist albo „dlaczego” (ze źródłem lub jako hipoteza) | Powód do udostępnienia |
-| ostatnie 3 s | Pytanie na ekranie (źródło nadal widoczne) | Pytanie do widza | Komentarze, zapętlenie |
+| 1 (od 0 s) | teza u góry + mapa już na miejscu z tezy, kółko korekty, liczba pod mapą; kamera powoli podjeżdża | pełne zdanie z miejscem i liczbą (nie czyta tezy słowo w słowo) | zatrzymać kciuk |
+| 2 | to samo ujęcie | dlaczego to dziwne: rekord, „najmniej w Polsce” | otworzyć lukę |
+| 3 | odjazd na Polskę, liczba pod mapą = punkt odniesienia (średnia kraju) | średnia albo znane miejsce | dać skalę |
+| 4–5 | najazd na drugie miejsce (twist), etykiety z nazwą i liczbą na mapie | twist: „wcale nie Warszawa, tylko…”, porównanie | powód, by wysłać dalej |
+| ostatnia | teza zmienia się w pytanie, kamera wraca do kadru z 0 s | pytanie + zaproszenie do komentarza | komentarze, zapętlenie |
 
-**Skrypt lektora:** 45–75 słów (ok. 2,5 słowa/s). 5–7 zdań. Ostatnie zdanie = pytanie, nie „obserwuj”, nie „link w bio”.
+**Skrypt:** 40–75 słów (generator pilnuje), ok. 2,5 słowa/s. Ostatnie zdanie: pytanie, na które da się odpowiedzieć w komentarzu nazwą gminy albo jednym słowem („Którą gminę sprawdzić następną? Napisz w komentarzu.”). Nie „obserwuj”, nie „link w bio”.
 
-**Zapętlenie:** ostatnia klatka podobna do pierwszej (ta sama mapa, ten sam kadr) – przy autopowtórce widz nie zauważa cięcia, a średni czas rośnie.
+**Zapętlenie:** ostatnia scena bez własnej kamery wraca do wyglądu sceny 1 – przy autopowtórce cięcie jest prawie niewidoczne.
 
-## 2. Wygląd
-Paleta z `config/tokens.json` (wariant ciemny), żeby rolka wyglądała jak Faktografia:
+## 2. Język – jak mówi lektor
+Wzorzec: lektor pierwszej rolki z 30.11 („W województwie śląskim najgęściej: trzysta czterdzieści sześć.”). Spokojny, rzeczowy, polski szyk zdania. Jak dziennikarz radiowy, który zna liczby – nie jak reklama i nie jak tłumaczenie z angielskiego.
+
+| Zasada | Źle (kalka, „AI”) | Dobrze |
+|---|---|---|
+| Pełne zdania z orzeczeniem | „A najgęściej? Nie w Warszawie.” | „Najgęściej zaludniona gmina to wcale nie Warszawa, tylko sąsiednie Ząbki.” |
+| Polskie porównania: miejsce, średnia, „razy więcej” | „tyle miejsca, co trzydzieści pięć boisk piłkarskich” | „ponad tysiąc razy więcej niż w Lutowiskach”, „średnia dla kraju to sto dziewiętnaście” |
+| Pytanie jak w rozmowie | „Twoja gmina: gęściej niż średnia czy rzadziej?” | „Którą gminę sprawdzić następną? Napisz w komentarzu.” |
+| Polskie konstrukcje | „na jednego mieszkańca przypada tyle miejsca…”, „tuż obok – ponad cztery tysiące” | „na kilometr kwadratowy przypadają cztery osoby”, „na kilometrze kwadratowym mieszka tam…” |
+| Bez retorycznych pytań w środku i bez myślników dramatycznych | „A teraz uwaga…”, „– i to nie koniec” | zwykłe zdanie oznajmujące |
+| Bez zwrotów influencerskich | „Zobacz to”, „serio”, „szok”, „hit” | – |
+| Liczba z kontekstem, jednostka raz | „cztery osoby na kilometr… ponad cztery tysiące osób na kilometr…” | jednostka w pierwszym zdaniu, potem „tam”, „tu” |
+| Nazwy po ludzku | „jednostka”, „powiat ziemski” | „gmina Lutowiska w Bieszczadach”, „Ząbki pod Warszawą” |
+
+Test przed nagraniem: **przeczytaj skrypt na głos.** Jeśli brzmi jak coś, czego nikt by tak nie powiedział w polskim radiu – przepisz. Porównania „do poczucia” (`ZASADY.md` zasada 7) – tylko takie, których używa się po polsku na co dzień (inne miejsce, średnia kraju, „razy więcej”, „co trzeci mieszkaniec”), a nie obrazki z anglojęzycznych rolek (boiska, słonie, autobusy).
+
+## 3. Wygląd – jak strona
+Kolory z `config/tokens.json` (**tryb jasny**), krój Atkinson Hyperlegible Next, logo `public/brand/faktografia-logo-granat.svg`. Zasady `docs/STYL.md` obowiązują w rolce tak samo jak na stronie.
 
 | Rola | Token | Wartość |
 |---|---|---|
-| Tło | `dark.kalka` (granat) | `#0F1A30` |
-| Mapa – reszta kraju | `dark.linia` | `#2A3A5C` |
-| Granice | `dark.arkusz` | `#16233D` |
-| Tekst | `dark.tusz` | `#E7ECF3` |
-| Tekst drugiego planu (źródło) | `dark.olowek` | `#A9B6CA` |
-| **Akcent – wyłącznie bohater rolki** | `dark.korekta` (czerwień z podkreślenia logo) | `#FF5A5F` |
+| Tło | `light.kalka` | `#EEF1EF` |
+| Szczeliny między jednostkami | `light.arkusz` | `#F8FAF9` |
+| Tekst, kontur kraju | `light.tusz` | `#15233F` |
+| Tekst drugiego planu (podtytuł, źródło, legenda) | `light.olowek` | `#4D5B72` |
+| **Korekta** – obrys i ręczne kółko wokół miejsca, o którym mowa | `light.korekta` | `#E3242B` |
+| Kartogram (5 klas, jasne = mniej) | `data.sequential.light` | `#D6DEEA` `#A9B8CF` `#7088AE` `#3D5A8A` `#15233F` |
 
-- **Jeden kolor akcentu, jeden bohater.** Na czerwono tylko miejsce z tezy i słowo kluczowe w napisach. Drugie podświetlone miejsce (porównanie, twist) – biały kontur, nie drugi kolor.
-- **Wysoki kontrast.** Bez skali pięciu odcieni. Legenda zredukowana do 2–3 pozycji albo wcale – jeśli liczba stoi na mapie, legenda jest zbędna.
-- **Liczba na mapie,** przy obszarze, a nie w legendzie.
-- **Belka z tezą:** zawsze w tym samym miejscu, gruby bezszeryfowy krój (Atkinson Hyperlegible Next, 700–800), maks. 2 linijki, tło belki `tusz`, tekst `kalka` – albo odwrotnie, ale tak samo w każdej rolce.
-- **Etykieta pod belką:** mniejsza, jedna liczba + jednostka + miejsce („17,7 os./km² · powiat bieszczadzki”).
-- **Napisy z głosu:** duże (72–88 px), 2–4 słowa naraz, słowo kluczowe w kolorze akcentu.
-- **Linia marki** przez cały film, jedna linijka nad zasłoniętym dołem: znak Faktografii (`public/brand/faktografia-znak-jasny.svg`) + „faktografia.eu · GUS, BDL · dane za 2025”. Logo nie zajmuje miejsca belki.
-- **Ruch:** najazd/oddalenie kamery płynny (ease-in-out), puls bohatera 1–2 razy, licznik może rosnąć do wartości. Bez przejść „z efektami”.
+- **Mapa to kartogram jak na stronie:** 5 klas z progów w JSON-ie (`przedzialy`), legenda pod mapą, szczeliny `arkusz`, kontur kraju `tusz`.
+- **Korekta tylko na jednym miejscu naraz:** obrys 4 px + ręczne, lekko nierówne kółko (2 przebiegi, jak rough-notation na stronie). Nowe kółko usuwa poprzednie.
+- **Liczby na mapie** jako etykiety: nazwa (30 px, 700) i wartość (48 px, 800) z jasną obwódką `kalka`. Przy małym miejscu etykieta stoi obok kółka.
+- **Liczba pod mapą** (jak „119 średnia w Polsce” w pierwszej rolce): 120 px, 800 + podpis 31 px `olowek`. Zmienia się przenikaniem 0,3 s.
+- **Bez:** ciemnego tła, pudełek, cieni, gradientów, zaokrągleń, emoji, wyróżniania słowa w nagłówku kolorem, kropek między metadanymi (`STYL.md` §3), napisów karaoke w obrazie.
+- **Napisy:** nie wtapiamy ich w obraz. Generator daje `napisy.srt`. Na TikToku i Instagramie włączasz automatyczne napisy platformy, a na X wgrywasz `napisy.srt` (`PLATFORMY.md` §1). Test „napisy w obrazie vs bez” – `WYNIKI.md` §2.
 
-## 3. Strefy na ekranie (1080 × 1920)
-Interfejsy TikToka i Instagrama zasłaniają górę, dół i prawą krawędź (X na telefonie też nakłada przyciski na dół) – ten sam układ pasuje wszędzie.
+## 4. Strefy na ekranie (1080 × 1920)
+Interfejsy TikToka i Instagrama zasłaniają górę, dół i prawą krawędź. X na telefonie nakłada przyciski na dół, więc ten sam układ pasuje wszędzie.
 
-| Strefa | Piksele (y od góry) | Co tam jest |
+| Strefa | y (px) | Co tam jest |
 |---|---|---|
-| Góra – zasłonięta | 0–220 | nic ważnego |
-| **Belka** | ok. 250–420 (13–22%) | teza, 2 linijki |
-| Etykieta | pod belką, do ok. 500 | jedna liczba |
-| Mapa | środek | bohater w środkowym pasie |
-| **Napisy** | ok. 1250–1500 | słowa lektora |
-| Linia marki | ok. 1500–1530 | znak + adres + źródło |
-| Dół – zasłonięty | 1536–1920 (dolne 20%) | nic ważnego (opis, przyciski) |
-| Prawa krawędź | x > 940 | nic ważnego (ikony) |
+| Góra – zasłonięta | 0–220 | nic |
+| Głowa | 236–312 | logo (76 px) + tytuł wskaźnika (34 px, 800) i podtytuł (31 px, `olowek`), np. „Gęstość zaludnienia.” / „Osoby na km², gminy, 2025” |
+| **Teza** | 352–520 | 80 px, 800, interlinia 1,02, tracking −0,02 em, maks. 2 linijki i 8 słów; na końcu zamienia się w pytanie (72 px) |
+| **Mapa** | 560–1220 | pas na całą szerokość, kamera w środku pasu (y 890) |
+| Liczba pod mapą | 1252–1372 | liczba + podpis |
+| Legenda | 1396 | 5 klas, krój Mono 24 px |
+| Źródło | 1446 | „Źródło: GUS, Bank Danych Lokalnych, 2025” |
+| Adres | 1484 | „faktografia.eu” (700) |
+| Dół – zasłonięty | 1536–1920 | nic |
 
-- **Okładka = pierwsza klatka.** Siatka profilu przycina do 3:4 (pas y 240–1680), więc belka musi się w nim mieścić i być czytelna na miniaturze wielkości kciuka.
-- **Odpowiedź filmem na komentarz** (TikTok): naklejka z komentarzem ląduje u góry ekranu – w tych rolkach belka zaczyna się niżej (ok. y 520) przez pierwsze 3 s albo naklejkę przesuwamy na mapę.
-- Każdy kadr oglądamy na zrzucie w rozmiarze telefonu przed renderem całości.
+**Okładka = klatka 0 s.** Siatka profilu przycina do 3:4 (y 240–1680) – teza i mapa są w środku tego pasa.
 
-## 4. Głos i dźwięk
-- **Lektor (ElevenLabs):** jeden głos na stałe – „Faktografia lektor v2” (voice_id `sMFqNNk2AXwIgMKIdXwN`), model `eleven_v3`, polski. Spokojny, ale żywy; naturalny, nie reklamowy. Plan ElevenLabs obejmuje użytek komercyjny (decyzja właściciela 30.11).
-- **Ustawienia stałe:** stabilność 0,5 („Natural”), język `pl`, wyjście mp3 44,1 kHz. Nie zmieniamy ich między rolkami – głos ma brzmieć zawsze tak samo.
-- **Zapis skryptu dla lektora** (tekst do ElevenLabs różni się od napisów):
-  - liczby **słowami** i już zaokrąglone („ponad cztery tysiące”, „trzydzieści pięć”), skróty rozwinięte („kilometr kwadratowy”, nie „km²”; „złotych”, nie „zł”);
-  - jedno zdanie = jedna linijka; pauzę robi kropka albo wielokropek, nie znaczniki;
-  - znaczniki emocji `eleven_v3` najwyżej jeden na rolkę i tylko z listy: `[curious]` przed pytaniem, `[calm]` na start; żadnych `[excited]`, `[laughs]`;
-  - napisy na ekranie są w JSON-ie osobno (`napisy`, zdanie w zdanie jak `lektor`), z liczbami cyframi („4 tys.”, „km²”); `slowa_akcentu` zapisujemy tak jak w napisach.
-- **Słownik wymowy** – po każdym odsłuchu dopisujemy, jak zapisać trudną nazwę w skrypcie. Zapis działa za darmo przy każdym kolejnym nagraniu:
+## 5. Ruch – jak na stronie (`STYL.md` §8)
+| Ruch | Czas | Jak |
+|---|---|---|
+| Start | cała scena 1 | kamera już na miejscu z tezy, powoli podjeżdża ze skali 1,08 do 1,0 (klatka 0 ≠ klatka 1 s) |
+| Najazd / odjazd | 1,4 s po końcu zdania | krzywa strony `cubic-bezier(0.2, 0, 0, 1)`, jedna ciągła kamera, bez cięć; małe miejsca z sąsiedztwem (przybliżenie maks. ×10) |
+| Etykiety i liczba pod mapą | 0,3 s | przenikanie po dojechaniu kamery; w czasie jazdy etykiety znikają |
+| Kółko korekty | 0,6 s | rysowane jak długopisem, po dojechaniu kamery |
+| Pytanie | ostatnie zdanie | teza zmienia się w pytanie, kamera wraca do kadru z 0 s |
+
+Bez: pulsowania, liczników „od zera”, sprężyn, odbić, przejść „z efektami”.
+
+## 6. Głos i dźwięk
+- **Lektor (ElevenLabs):** jeden głos – „Faktografia lektor v2” (`sMFqNNk2AXwIgMKIdXwN`), model `eleven_v3`, polski. Ustawienia stałe: stabilność 0,5, wyjście mp3 44,1 kHz. Bez znaczników emocji (dopuszczalny jeden: `[curious]` albo `[calm]`, generator pilnuje).
+- **Zapis skryptu:** liczby **słowami**, zaokrąglone („sto dziewiętnaście”, „ponad cztery tysiące”), skróty rozwinięte („kilometr kwadratowy”, „złotych”). Generator przerywa, gdy w tekście lektora jest cyfra. Napis do pliku `napisy.srt` (pole `napis`) – to samo zdanie z cyframi.
+- **Jedno nagranie na całą rolkę** (wszystkie zdania naraz, każde w osobnej linijce). Generator sam znajduje granice zdań w pauzach.
+- **Słownik wymowy** – dopisujemy po każdym odsłuchu:
 
 | Nazwa | W skrypcie | Uwagi |
 |---|---|---|
-| Lutowiska | „w Lutowiskach” | do odsłuchu przy rolce 01 |
-| Ząbki | „w Ząbkach” | do odsłuchu przy rolce 01 |
-| km² | „na kilometr kwadratowy” | zawsze słownie |
-| TERYT, GUS, BDL | „GUS” (gie-u-es), BDL nie czytamy – w głosie „dane GUS” | |
+| Lutowiska | „w gminie Lutowiska”, „w Lutowiskach” | rolka 01 – do odsłuchu |
+| Ząbki | „Ząbki”, „w Ząbkach” | rolka 01 – do odsłuchu |
+| km² | „na kilometr kwadratowy” / „na kilometrze kwadratowym” | zawsze słownie |
+| GUS, BDL | w głosie nie czytamy – źródło jest na ekranie | |
 
 - Głos syntetyczny jest **oznaczony**: w bio („Lektor: głos syntetyczny”) i przełącznikiem treści AI (`PLATFORMY.md` §1).
-- Czasy zdań generator bierze z pauz w nagraniu (koniec zdania = kropka w tekście lektora), napisy rozkłada w zdaniu według długości tekstu. Nic nie ustawiamy ręcznie.
 - **Głośność:** lektor ok. −14 LUFS, wchodzi 0,2 s po klatce 0.
-- **Muzyka: tylko w aplikacji, nie w pliku.** Generator daje sam lektor. Na TikToku i Instagramie dodajemy popularny instrumentalny dźwięk z biblioteki platformy (głośność 5–10%, oryginał 100%) – to pomaga w zasięgu (`PLATFORMY.md` §2). Na X film idzie z samym lektorem. Lektor zawsze musi być w pełni zrozumiały.
-- Bez sygnałów dźwiękowych na starcie i końcu.
-- Limity i oszczędzanie znaków: `PRODUKCJA.md` §7.
+- **Muzyka tylko w aplikacji** (TikTok, IG: popularny instrumentalny dźwięk, 5–10%, `PLATFORMY.md` §2). Plik ma sam lektor. Bez sygnałów na starcie i końcu.
 
-## 5. Plik
+## 7. Plik
 - 1080 × 1920 (9:16), 30 kl./s, H.264, AAC, 18–30 s.
-- **Na wyjściu:** `rolka.mp4` (sam lektor), `okladka.png` (klatka 0 s), `kadr-srodek.png`, `kadr-koniec.png`, `napisy.srt`, `plan.json` (czasy zdań i ruchy kamery).
-- Ten sam plik na TikTok, Instagram i X; wrzucamy plik bez znaku wodnego innej platformy.
-- **Generator** mieszka w osobnym, prywatnym repo (AGENTS.md). Z tego repo bierze tylko tokeny, krój, logo, granice (`public/geo`) i liczby (`public/data`). Mapę rysuje w SVG. Liczb nie wpisujemy ręcznie – generator czyta je z danych; brak danych → przerywa, nie wstawia zera.
+- **Na wyjściu:** `rolka.mp4` (sam lektor), `okladka.png` (klatka 0 s), `kadr-srodek.png`, `kadr-koniec.png`, `napisy.srt`, `plan.json` (czasy zdań, ruchy kamery, co jest w każdej scenie).
+- Ten sam plik na TikTok, Instagram i X, bez znaku wodnego innej platformy.
+- **Generator** mieszka w osobnym, prywatnym repo `faktografia-rolki` (AGENTS.md). Z tego repo bierze tylko tokeny, krój, logo, granice (`public/geo`) i liczby (`public/data`). Liczb nie wpisujemy ręcznie: generator czyta je z danych (także średnią kraju i ilorazy „razy więcej”), a gdy brakuje danych – przerywa, nie wstawia zera.
 
-## 6. Szablon wizualny – wymiary i animacje (stałe, 1080 × 1920)
-Te wartości są wpisane w generator raz. Rolka nie zmienia ich – zmienia tylko treść.
-
-**Typografia** – Atkinson Hyperlegible Next (krój strony, `docs/STYL.md`):
-| Element | Położenie | Krój | Kolor | Uwagi |
-|---|---|---|---|---|
-| Belka | pudełko x 60–1020, od y 250, wcięcie 28 px pion / 36 px poziom | 64 px, 800, interlinia 1,1 | tekst `kalka` na tle `tusz` | maks. 2 linijki (ok. 24 znaki); za długi tekst → generator przerywa, nie zmniejsza czcionki. Słowo z liczbą podkreślone kreską `korekta` 8 px (motyw z logo) |
-| Etykieta | od y 450, x 60 | 40 px, 700 | `tusz` na tle `kalka` 85% | jedna liczba + jednostka + miejsce |
-| Liczba przy obszarze na mapie | przy bohaterze / drugim miejscu, poza obrysem | 56 px, 800; pod nią nazwa 32 px, 700 `olowek` | `tusz`, obrys `kalka` 6 px | przy bohaterze od klatki 0 (okładka), przy drugim miejscu rośnie licznikiem |
-| Podpisy orientacyjne (`podpisy` w JSON, np. Warszawa obok Ząbek) | środek jednostki | 32 px, 700 | `olowek`, obrys `kalka` | tylko po przybliżeniu, bez liczby |
-| Napisy z głosu | środek linii y ok. 1380, maks. szer. 900 | 76 px, 800 | `tusz`, obrys `kalka` 6 px; słowo akcentu `korekta` | 2–4 słowa naraz, bez tła |
-| Pytanie końcowe | w pudełku belki (ostatnie 3 s) | jak belka | jak belka | belka zmienia treść, układ zostaje |
-| Linia marki | y ok. 1510, x 44 | 28 px, 400 | `olowek`; logo `faktografia-logo-jasne.svg` wys. 52 px (sam znak był nieczytelny) | przez cały film |
-
-**Mapa:** cała Polska mieści się w x 90–990, y 560–1240. Reszta kraju `linia`, granice `arkusz` 1 px (gminy) / 2 px (województwa), bohater `korekta`, drugie miejsce – kontur `tusz` 4 px. Pozostałe jednostki bez kolorowania wartościami (nie ma skali odcieni).
-
-**Animacje** (30 kl./s, krzywa ease-in-out, chyba że napisano inaczej):
-| Ruch | Czas | Jak |
-|---|---|---|
-| Ruch w klatce 0 | 0–1 s | kamera już na bohaterze, powoli przybliża ze skali 1,08 do 1,0 – klatka 0 i 1 s różnią się |
-| Puls bohatera | 2 razy po 0,8 s | krycie wypełnienia 100% → 65% → 100% (okładka w pełnym kolorze) |
-| Najazd / oddalenie | 1,2 s | po końcu zdania lektora; bez cięć między scenami – jedna ciągła kamera |
-| Licznik liczby | 0,8 s, ease-out | od 0 do wartości, format polski (spacja w tysiącach, przecinek) |
-| Pojawienie się konturu drugiego miejsca | 0,4 s | obrys rysowany od zera |
-| Napisy | od sygnatur czasowych | pojawiają się bez animacji (twarde cięcie czyta się szybciej) |
-| Koniec | ostatnie 1,5 s | kamera wraca do kadru z klatki 0 (zapętlenie), belka pokazuje pytanie |
-
-**Zakazane w szablonie:** przejścia „z efektami”, cienie, gradienty, zaokrąglone rogi, drugi kolor akcentu, legenda z 5 przedziałami, logo w rogu ekranu poza linią marki.
+## 8. Kontrola w generatorze (przerywa render)
+- teza 1–2 linijki, maks. 8 słów, każda linijka mieści się w 960 px; pytanie w 2 linijkach; podpis liczby w 2 linijkach,
+- liczby w tezie zgadzają się z liczbami pokazanymi w scenach,
+- co najmniej 3 sceny, 40–75 słów lektora, bez cyfr w tekście lektora, najwyżej jeden znacznik emocji,
+- 4 rosnące progi kartogramu,
+- długość 18–30 s z prawdziwym lektorem.

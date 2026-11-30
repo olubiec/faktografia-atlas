@@ -5,23 +5,23 @@ Każda rolka przechodzi wszystkie 10. **Nie przechodzi zasady 1 albo 2 → nie r
 
 | # | Zasada | Test (odpowiedź musi być „tak”) | Źle → dobrze |
 |---|---|---|---|
-| 1 | **Teza, nie temat.** Belka to pełne zdanie z orzeczeniem i liczbą lub kontrastem. | Czy da się z nią nie zgodzić? | „Bezrobocie w powiatach” → „Najwyższe bezrobocie w Polsce? Na Mazowszu” |
+| 1 | **Teza, nie temat.** Teza (na górze ekranu) to pełne zdanie z orzeczeniem i liczbą lub kontrastem. | Czy da się z nią nie zgodzić? | „Bezrobocie w powiatach” → „Najwyższe bezrobocie w Polsce? Na Mazowszu” |
 | 2 | **Test stołu.** | Czy ktoś przy obiedzie powie „serio?” (a nie „no tak, wiadomo”)? | „Na Śląsku jest gęsto” → „Najgęściej w Polsce nie jest w Warszawie” |
 | 3 | **Luka ciekawości.** Hook otwiera pytanie, odpowiedź pada po 5–15 s. Najpierw zaskoczenie, potem „dlaczego”. | Czy po 1. sekundzie widz ma pytanie? | Odpowiedź i wyjaśnienie w pierwszym zdaniu → odpowiedź w 5.–15. s |
 | 4 | **Jedna rolka = jedna liczba = jedna mapa.** Reszta do opisu albo do kolejnej rolki. Z jednego zestawu danych robimy 3–5 rolek. | Czy da się wskazać *tę jedną* liczbę? | 5 wskaźników w jednej rolce → 5 rolek |
 | 5 | **Anomalia, nie średnia.** Najbardziej, najmniej, jedyny, odwrotnie niż wszędzie. Średnia kraju to tylko punkt odniesienia. | Czy bohater rolki to miejsce, a nie „Polska średnio”? | „Średnio w Polsce…” → „Tylko w 9 powiatach…” |
 | 6 | **Ty, twoje miasto, twoja kasa.** Pieniądze, praca, mieszkanie, rodzina, miejsce pochodzenia – albo spór: wschód–zachód, miasto–wieś, Kraków–Warszawa. | Czy widz może odnieść to do siebie? | „Wskaźnik feminizacji” → „W tym mieście na 100 mężczyzn przypada…” |
-| 7 | **Porównanie, które da się poczuć.** Liczba + coś, co widz zna. | Czy liczba ma obok „to tak, jakby…”? | „4 os./km²” → „na boisku piłkarskim nie stałby ani jeden człowiek” |
-| 8 | **Ruch w pierwszej sekundzie.** Mapa już przybliżona na anomalię, pulsujący obszar albo rosnący licznik. | Czy klatka 0 s różni się od klatki 1 s? | Statyczny slajd → najazd już trwa |
+| 7 | **Porównanie, które da się poczuć.** Liczba + coś, co widz zna: inne miejsce, średnia kraju, „razy więcej”, „co trzeci mieszkaniec”. Bez obrazków z anglojęzycznych rolek (boiska, słonie). | Czy liczba ma obok punkt odniesienia, który brzmi naturalnie po polsku? | „4 os./km² – tyle miejsca, co 35 boisk” → „4 osoby na km², średnia dla kraju to 119” |
+| 8 | **Ruch w pierwszej sekundzie.** Mapa już przybliżona na anomalię, kółko korekty, kamera powoli podjeżdża. | Czy klatka 0 s różni się od klatki 1 s? | Statyczny slajd → najazd już trwa |
 | 9 | **Twist na końcu.** Ostatnie 3–5 s: druga, mniejsza niespodzianka albo przyczyna (ze źródłem lub jako hipoteza). | Czy jest powód, by obejrzeć do końca i wysłać dalej? | Koniec na liczbie → „…a druga jest gmina obok” |
 | 10 | **Koniec pytaniem, które dzieli.** | Czy na pytanie da się odpowiedzieć jednym słowem w komentarzu? | „Co o tym myślicie?” → „Twoja gmina: powyżej czy poniżej?” |
 
-Porównania do zasady 7 – **każde przeliczamy**, zanim trafi do rolki (boisko 105 × 68 m ≈ 0,007 km²; przy 4 os./km² wypada 0,03 osoby na boisko). Porównanie z innym krajem czy znanym obiektem wymaga źródła w briefie.
+Porównania do zasady 7 – **każde przeliczamy z danych** (iloraz „razy więcej” liczy generator), zanim trafi do rolki. Porównanie z innym krajem czy znanym obiektem wymaga źródła w briefie.
 
 ## 2. Granice: ciekawie, ale bez clickbaitu
 - Hook jest **dosłownie prawdziwy** i rozstrzygnięty w filmie. Żadnej obietnicy bez dowodu.
-- **Zakazane:** „nie uwierzysz”, „szok”, „to cię zniszczy”, „musisz to zobaczyć”, wielkie litery dla emocji, emoji 😱🤯, wykrzykniki w belce.
-- **Liczba w belce = dokładnie ta z danych**, zaokrąglona uczciwie (17,7 → „18”, nie „ponad 20”; 3609 → „ponad 3,6 tys.”, nie „4 tysiące”).
+- **Zakazane:** „nie uwierzysz”, „szok”, „to cię zniszczy”, „musisz to zobaczyć”, wielkie litery dla emocji, emoji 😱🤯, wykrzykniki w tezie.
+- **Liczba w tezie = dokładnie ta z danych**, zaokrąglona uczciwie (17,7 → „18”, nie „ponad 20”; 3609 → „ponad 3,6 tys.”, nie „4 tysiące”).
 - **Źródło i rok danych widoczne przez cały film** („GUS, BDL · dane za 2025”).
 - **Korelacja to nie przyczyna.** „Dlaczego” podajemy tylko ze źródłem albo jako hipotezę („najpewniej”, „jedno z wyjaśnień”). „A powód to zabory” bez źródła jest zakazane.
 - **Artefakty danych mówimy wprost.** Gdy liczba wynika z rejestracji, a nie z życia (np. samochody zarejestrowane na firmy leasingowe, zameldowanie zamiast zamieszkania), to jest twist, a nie rzecz do ukrycia.
@@ -30,7 +30,7 @@ Porównania do zasady 7 – **każde przeliczamy**, zanim trafi do rolki (boisko
 - **Nie piszemy „najwięcej w Polsce”, jeśli sprawdziliśmy jeden poziom.** Mówimy „wśród powiatów”, „wśród gmin” albo sprawdzamy wszystkie.
 
 ## 3. Formuły hooków
-Belka: **maks. 10 słów, 2 linijki** (ok. 20–24 znaki na linijkę). 1. linijka = zaczepka, 2. linijka = doprecyzowanie z liczbą. Przykłady poniżej mają **liczby sprawdzone w `public/data` (dane za 2025)**; `[X]` = do sprawdzenia.
+Teza: **maks. 8 słów, 2 linijki** (ok. 20 znaków na linijkę przy 80 px). 1. linijka = zaczepka, 2. linijka = liczba. Działa też krótkie „Tu…” przy zakreślonym miejscu („Tu mieszkają / 4 osoby na km²”). Przykłady poniżej mają **liczby sprawdzone w `public/data` (dane za 2025)**; `[X]` = do sprawdzenia.
 
 | Formuła | Szablon | Przykład |
 |---|---|---|
@@ -43,10 +43,11 @@ Belka: **maks. 10 słów, 2 linijki** (ok. 20–24 znaki na linijkę). 1. linijk
 | Zgadnij | „Zgadnij, które…” (odpowiedź w ok. 3. s) | „Zgadnij, które miasto buduje najwięcej mieszkań na osobę” |
 | Niewidzialna granica | „Granicy nie ma od 100 lat. W danych ją widać” | „Granicę zaborów widać w [wskaźnik]” – tylko gdy mapa to naprawdę pokazuje |
 
-**Pierwsza klatka = belka + mapa przybliżona na miejsce, o którym mowa.** Lektor **nie czyta belki** słowo w słowo: mówi to samo innymi słowami albo zaczyna od drugiego zdania – widz dostaje dwa bodźce naraz.
+**Pierwsza klatka = teza + mapa przybliżona na miejsce, o którym mowa.** Lektor **nie czyta tezy** słowo w słowo: mówi to samo innymi słowami albo zaczyna od drugiego zdania – widz dostaje dwa bodźce naraz.
 
-## 4. Język liczb i nazw (głos, napisy, belka)
-- **Zaokrąglamy w głosie.** „Trzy i pół tysiąca”, „prawie osiemnaście”, „ponad czterdzieści pięć procent”. Przecinki zostają w danych. W belce i etykiecie: jedna cyfra po przecinku najwyżej, spacja w tysiącach („14 874 zł”), skróty „tys.”, „mln”.
+## 4. Język liczb i nazw (głos, napisy, teza)
+- **Polska składnia, pełne zdania** – wzorce dobrego i złego zdania: `ROLKA.md` §2.
+- **Zaokrąglamy w głosie.** „Trzy i pół tysiąca”, „prawie osiemnaście”, „ponad czterdzieści pięć procent”. Przecinki zostają w danych. W tezie i liczbach na ekranie: jedna cyfra po przecinku najwyżej, spacja w tysiącach („14 874 zł”), skróty „tys.”, „mln”.
 - **Liczba z punktem odniesienia.** Główna liczba raz zestawiona ze średnią kraju albo z miejscem, które widz zna.
 - **Jednostkę mówimy raz.** Potem „tu”, „tam”, „w Bieszczadach”.
 - **Nazwy po ludzku.** „Warszawa”, „Kraków”, nie „powiat Warszawa”. Zwykły powiat to „powiat” – **nigdy „ziemski”** ani „na prawach powiatu”. Gdy trzeba odróżnić: „powiaty” i „miasta”. „Powiat bieszczadzki” przy pierwszym użyciu, potem „Bieszczady”.

@@ -4,67 +4,45 @@
   "wskaznik": "density",
   "poziom": "gmina",
   "rok": 2025,
-  "bohater": {
-    "teryt": "1801052",
-    "rola": "korekta"
-  },
-  "drugi": [
+  "tytul": "Gęstość zaludnienia.",
+  "podtytul": "Osoby na km², gminy, 2025",
+  "przedzialy": [50, 100, 200, 500],
+  "teza": ["Tu mieszkają", "4 osoby na km²"],
+  "pytanie": "Którą gminę sprawdzić następną?",
+  "sceny": [
     {
-      "teryt": "1434031",
-      "rola": "kontur"
+      "kamera": "1801052",
+      "zakresl": "1801052",
+      "etykiety": ["1801052"],
+      "liczba": { "teryt": "1801052", "podpis": "osoby na km² w gminie {nazwa}" },
+      "lektor": "W gminie Lutowiska w Bieszczadach na kilometr kwadratowy przypadają cztery osoby.",
+      "napis": "W gminie Lutowiska w Bieszczadach na km² przypadają 4 osoby."
+    },
+    {
+      "lektor": "To najmniej w całej Polsce."
+    },
+    {
+      "kamera": "polska",
+      "liczba": { "teryt": "polska", "podpis": "średnia w Polsce, osób na km²" },
+      "lektor": "Średnia dla kraju to sto dziewiętnaście.",
+      "napis": "Średnia dla kraju to 119."
+    },
+    {
+      "kamera": "1434031",
+      "zakresl": "1434031",
+      "etykiety": ["1465011", "1434031"],
+      "liczba": { "teryt": "1434031", "podpis": "osób na km² w gminie {nazwa}" },
+      "lektor": "Najgęściej zaludniona gmina to wcale nie Warszawa, tylko sąsiednie Ząbki."
+    },
+    {
+      "liczba": { "iloraz": ["1434031", "1801052"], "podpis": "gęściej niż w Lutowiskach" },
+      "lektor": "Na kilometrze kwadratowym mieszka tam ponad cztery tysiące osób, ponad tysiąc razy więcej niż w Lutowiskach.",
+      "napis": "Na km² mieszka tam ponad 4 tys. osób, ponad 1000 razy więcej niż w Lutowiskach."
+    },
+    {
+      "lektor": "Którą gminę sprawdzić następną? Napisz w komentarzu."
     }
   ],
-  "podpisy": [
-    "1465011"
-  ],
-  "belka": [
-    "Tu żyją 4 osoby na km²",
-    "Ząbki: ponad 4 tys."
-  ],
-  "etykieta": {
-    "szablon": "{wartosc} os./km² · gmina {nazwa}, Bieszczady",
-    "teryt": "1801052",
-    "zaokraglenie": 0
-  },
-  "kamera": [
-    {
-      "do": "bohater",
-      "od_s": 0
-    },
-    {
-      "do": "polska",
-      "po_zdaniu": 2
-    },
-    {
-      "do": "drugi",
-      "po_zdaniu": 4
-    },
-    {
-      "do": "bohater",
-      "po_zdaniu": 5
-    }
-  ],
-  "lektor": [
-    "W Lutowiskach w Bieszczadach na jednego mieszkańca przypada tyle miejsca, co trzydzieści pięć boisk piłkarskich.",
-    "To najrzadziej zaludniona gmina w Polsce: cztery osoby na kilometr kwadratowy.",
-    "Średnia kraju to około stu dwudziestu.",
-    "A najgęściej? Nie w Warszawie.",
-    "W Ząbkach tuż obok – ponad cztery tysiące osób na kilometr. Trzydzieści osób na jednym boisku.",
-    "[curious] Twoja gmina: gęściej niż średnia czy rzadziej?"
-  ],
-  "napisy": [
-    "W Lutowiskach w Bieszczadach na jednego mieszkańca przypada tyle miejsca, co 35 boisk piłkarskich.",
-    "To najrzadziej zaludniona gmina w Polsce: 4 osoby na km².",
-    "Średnia kraju to około 120.",
-    "A najgęściej? Nie w Warszawie.",
-    "W Ząbkach tuż obok – ponad 4 tys. osób na km². 30 osób na jednym boisku.",
-    "Twoja gmina: gęściej niż średnia czy rzadziej?"
-  ],
-  "slowa_akcentu": [
-    "4 osoby",
-    "ponad 4 tys."
-  ],
-  "pytanie": "Twoja gmina: gęściej niż średnia czy rzadziej?",
   "glos": {
     "voice_id": "sMFqNNk2AXwIgMKIdXwN",
     "model": "eleven_v3",
