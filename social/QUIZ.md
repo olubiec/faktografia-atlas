@@ -1,0 +1,62 @@
+# Format: pytanie z danych (propozycja, 1.12)
+
+Status: propozycja do akceptacji. Do czasu decyzji nie nagrywamy lektora do rolek quizowych (04, 05, 11, 12, 18, 19).
+
+## Co poszło nie tak w 04
+- „To czy to” z dwoma miastami wygląda na pojedynek, a tego zabraniają wytyczne (żadnego „miasto kontra miasto”).
+- „Trafiłeś?” jest w rodzaju męskim i brzmi jak przynęta.
+- „Jakie pytanie zadać następnym razem?” to pusta prośba o komentarz, która nic nie wnosi.
+- „Napisz swoją odpowiedź w komentarzu” to ta sama przynęta.
+
+## Zasada
+Jedna rolka zadaje jedno pytanie, pokazuje trzy odpowiedzi i w tej samej rolce wyjaśnia wynik. Widz ma się czegoś dowiedzieć, a nie tylko zgadywać.
+
+Dlaczego jedno pytanie, a nie kilka:
+- Przy 20–25 s na pytanie, mapę, odpowiedź i wyjaśnienie zostaje po 6–8 s. To za mało, żeby odczytać mapę.
+- Kilka pytań pod rząd zamienia się w test, a liczby przestają zapadać w pamięć.
+- Serię 3–5 pytań lepiej zrobić jako karuzelę na IG (slajd z pytaniem, potem slajd z odpowiedzią). Ta karuzela może korzystać z tych samych danych co rolki.
+
+## Trzy warianty (wszystkie z trzema odpowiedziami, nie z dwiema)
+1. **Które z trzech miejsc** (główny wariant)
+   - Widz dostaje trzy gminy albo powiaty z różnych regionów i jeden wskaźnik.
+   - Przykład: „Gdzie las zajmuje największą część gminy: A, B czy C?”
+   - Trzy miejsca zamiast dwóch: wynik nie wygląda na wygraną jednego miasta z drugim.
+2. **Ile**
+   - Jedno miejsce, jeden wskaźnik i trzy możliwe wartości.
+   - Przykład: „Jaką część mieszkańców Bełchatowa stanowią osoby 65+: 14%, 19% czy 24%?”
+3. **Wtedy czy dziś**
+   - To samo miejsce w dwóch latach i trzy możliwe kierunki zmiany: wzrost, spadek albo bez zmian.
+   - Ten wariant nadaje się do danych z długim szeregiem.
+
+## Przebieg rolki (ok. 22 s)
+| Czas | Ekran | Lektor |
+|---|---|---|
+| 0–3 s | Teza jako pytanie, mapa Polski z trzema zakreślonymi miejscami, etykiety A/B/C bez liczb | Pytanie w jednym zdaniu |
+| 3–6 s | Pasek odliczania 3 s nad liczbą, mapa bez wartości | „A, B czy C?” (cisza na odliczanie) |
+| 6–12 s | Mapa się koloruje, przy etykietach pojawiają się liczby, poprawna odpowiedź zakreślona | Odpowiedź z liczbą |
+| 12–19 s | Zbliżenie na wynik, liczba duża | Jedno lub dwa zdania wyjaśnienia (dlaczego tak jest), bez ocen |
+| 19–22 s | Mapa całej Polski dla tego wskaźnika | Rzeczowe zamknięcie (niżej) |
+
+## Język
+- **Pytanie** jest rzeczowe i pełne: „Gdzie las zajmuje największą część gminy?”
+  - Nie: „Zgadniesz?”, „Mało kto wie”, „Nie uwierzysz”, „To czy to?”.
+- **Odpowiedź** to sama liczba i miejsce, bez „Brawo” i bez „Trafiłeś?”.
+- **Zamknięcie** to fakt albo wskazanie, gdzie sprawdzić dane. Nie zadajemy pytania do widza.
+  - Przykład: „Dane dla każdej gminy są na mapie Faktografii.”
+  - Przykład: „Średnia dla Polski to 30%.”
+  - Nie: „Napisz w komentarzu”, „Jakie pytanie następnym razem?”.
+- **Formy** są bezosobowe albo w liczbie mnogiej. Bez rodzaju gramatycznego widza.
+- **Tytuł** w opisie posta to temat, a nie zagadka.
+  - Przykład: „Lesistość gmin w Polsce: trzy przykłady”.
+
+## Co trzeba zmienić w generatorze (osobne zadanie)
+- Etykiety A/B/C przed odsłoną. Dziś w trybie `zagadka` przy etykietach jest tylko „?”.
+- Pasek odliczania 3 s.
+- Większe etykiety z liczbami przy odsłonie (problem z małym „9,8” w 04).
+- `przyrostek` w liczbie, np. „%” (dodane 1.12 przy poprawce 02).
+
+## Wpływ na plan 2–7.12
+- **04 (Kraków–Wrocław):** do przerobienia na wariant 1 z trzema miejscami. Potrzebne nowe nagranie lektora, za zgodą na limit ElevenLabs.
+- **11 (Gdańsk–Gdynia), 18 (Poznań–Łódź):** ten sam problem pojedynku. Proponuję je przerobić na wariant 1 albo 3.
+- **05, 12, 19 („zgadnij”):** zmieniamy nazwę na „pytanie”, a scenariusze piszemy według tej struktury.
+- Nazwy plików zostają (robocze, nie trafiają na ekran).

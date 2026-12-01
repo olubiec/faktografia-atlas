@@ -24,7 +24,8 @@
       "zakresl": "1001011",
       "liczba": {
         "teryt": "1001011",
-        "podpis": "% mieszkańców w wieku 65+ w Bełchatowie, 2003"
+        "podpis": "mieszkańców w wieku 65+ w Bełchatowie, 2003",
+        "przyrostek": "%"
       },
       "lektor": "W Bełchatowie w dwa tysiące trzecim roku tylko pięć procent mieszkańców miało sześćdziesiąt pięć lat albo więcej.",
       "napis": "W Bełchatowie w 2003 roku tylko 5% mieszkańców miało 65 lat albo więcej."
@@ -34,7 +35,8 @@
       "podtytul": "Osoby 65+, % mieszkańców, gminy, 2025",
       "liczba": {
         "teryt": "1001011",
-        "podpis": "% mieszkańców w wieku 65+ w Bełchatowie, 2025"
+        "podpis": "mieszkańców w wieku 65+ w Bełchatowie, 2025",
+        "przyrostek": "%"
       },
       "lektor": "Dziś to ponad dwadzieścia cztery procent, prawie co czwarty.",
       "napis": "Dziś to ponad 24%, prawie co czwarty."
