@@ -62,10 +62,10 @@ Interfejsy TikToka i Instagrama zasłaniają górę, dół i prawą krawędź. X
 | Góra – zasłonięta | 0–210 | nic |
 | Logo | 212–292 | samo logo (80 px – decyzja 1.12: 58 px było nieczytelne na telefonie), bez tytułu wskaźnika: tytuł powtarzał tezę |
 | **Teza** | 322–490 | 80 px, 800, interlinia 1,02, tracking −0,02 em, maks. 2 linijki i 8 słów; na końcu zamienia się w pytanie (72 px) |
-| **Mapa** | 560–1290 | pas na całą szerokość, kamera w środku pasa (y 925); odstęp logo–teza 30 px, teza–mapa ok. 70 px (decyzja 1.12: wcześniej było ciasno); pasek odliczania / wynik quizu w y 500; **bez ramki** (decyzja 1.12): mapa wygasa do tła ok. 40 px nad i pod pasem, jak otwarta mapa na stronie, a nie obrazek w okienku. Kółko korekty nie wygasa |
-| Liczba pod mapą | 1300–1455 | liczba, pod nią podpis (wyśrodkowane); **w ostatnim zdaniu jej miejsce zajmuje adres** „faktografia.eu” (84 px, 800) z podpisem „sprawdź swoją gminę na mapie” |
-| Legenda | 1474 | 5 klas, krój Mono 24 px |
-| Jednostka i źródło | 1512 | jedna linijka 25 px `olowek`: „Osoby na km², gminy, 2025. Źródło: GUS BDL”; **źródło tylko w pierwszym i ostatnim zdaniu**, w środku sama jednostka (przenikanie 0,3 s) |
+| **Mapa** | 560–1220 | pas na całą szerokość, kamera w środku pasa (y 890); odstępy symetryczne (decyzja 1.12: wcześniej było ciasno): logo–teza 30 px, teza–mapa ok. 70 px, mapa–liczba 70 px, liczba–legenda ok. 35 px; pasek odliczania / wynik quizu w y 500; **bez ramki** (decyzja 1.12): mapa wygasa do tła ok. 40 px nad i pod pasem, jak otwarta mapa na stronie, a nie obrazek w okienku. Kółko korekty nie wygasa |
+| Liczba pod mapą | 1290–1445 | liczba, pod nią podpis (wyśrodkowane); **w ostatnim zdaniu jej miejsce zajmuje adres** „faktografia.eu” (84 px, 800) z podpisem „sprawdź swoją gminę na mapie” |
+| Legenda | 1480 | 5 klas, krój Mono 24 px |
+| Jednostka i źródło | 1520 | jedna linijka 25 px `olowek`: „Osoby na km², gminy, 2025. Źródło: GUS BDL”; **źródło tylko w pierwszym i ostatnim zdaniu**, w środku sama jednostka (przenikanie 0,3 s) |
 | Dół – zasłonięty | 1560–1920 | nic (opis i przyciski aplikacji) |
 
 **Mniej naraz (decyzja 1.12):** stałe są tylko logo, teza, mapa, liczba i legenda z jednostką. Adres strony nie wisi przez cały film: pojawia się w ostatnim zdaniu, razem z pytaniem, czyli wtedy, gdy zapraszamy na stronę (link jest też w bio i w opisie). Źródło stoi na okładce (zrzuty i pierwsze wrażenie) i na końcu. Ta sama liczba nie stoi dwa razy: gdy duża liczba pod mapą dotyczy zakreślonego miejsca, etykieta na mapie pokazuje samą nazwę.
