@@ -1,0 +1,19 @@
+1
+00:00:00,200 --> 00:00:05,999
+Gdzie oddaje się najwięcej nowych mieszkań na tysiąc mieszkańców: w Krakowie, w Łodzi czy we Wrocławiu?
+
+2
+00:00:06,224 --> 00:00:07,241
+Trzy sekundy na typ.
+
+3
+00:00:10,129 --> 00:00:15,831
+Najwięcej we Wrocławiu: ponad 11 na 1000 osób. W Krakowie prawie 10, w Łodzi 9.
+
+4
+00:00:16,287 --> 00:00:21,042
+Najwięcej spośród wszystkich powiatów w Polsce buduje Rzeszów: ponad 15 na 1000.
+
+5
+00:00:21,188 --> 00:00:23,898
+Sprawdź swój powiat na faktografia.eu.

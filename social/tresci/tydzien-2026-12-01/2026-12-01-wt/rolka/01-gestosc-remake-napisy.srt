@@ -1,0 +1,23 @@
+1
+00:00:00,200 --> 00:00:04,433
+W gminie Lutowiska w Bieszczadach na km² przypadają 4 osoby.
+
+2
+00:00:04,631 --> 00:00:06,092
+To najmniej w całej Polsce.
+
+3
+00:00:06,262 --> 00:00:08,138
+Średnia dla kraju to 119.
+
+4
+00:00:08,395 --> 00:00:12,208
+Najgęściej zaludniona gmina to wcale nie Warszawa, tylko sąsiednie Ząbki.
+
+5
+00:00:12,406 --> 00:00:17,714
+Na km² mieszka tam ponad 4 tys. osób, ponad 1000 razy więcej niż w Lutowiskach.
+
+6
+00:00:17,914 --> 00:00:20,837
+Którą gminę sprawdzić następną? Napisz w komentarzu.
