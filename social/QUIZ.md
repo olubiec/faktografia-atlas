@@ -41,10 +41,12 @@ Dlaczego jedno pytanie, a nie kilka:
 - **Pytanie** jest rzeczowe i pełne: „Gdzie las zajmuje największą część gminy?”
   - Nie: „Zgadniesz?”, „Mało kto wie”, „Nie uwierzysz”, „To czy to?”.
 - **Odpowiedź** to sama liczba i miejsce, bez „Brawo” i bez „Trafiłeś?”.
-- **Zamknięcie** to fakt albo wskazanie, gdzie sprawdzić dane. Nie zadajemy pytania do widza.
-  - Przykład: „Dane dla każdej gminy są na mapie Faktografii.”
-  - Przykład: „Średnia dla Polski to 30%.”
-  - Nie: „Napisz w komentarzu”, „Jakie pytanie następnym razem?”.
+- **Zamknięcie** wskazuje, co widz może zrobić z własnymi danymi. Zmieniamy je z rolki na rolkę, żeby kolejne filmy nie kończyły się tym samym zdaniem. Dwa typy, na zmianę:
+  1. **Wskazanie danych:** „Sprawdź swoje dane na faktografia.eu.” Warianty: „Dane dla Twojej gminy są na faktografia.eu.”, „Swój powiat znajdziesz na faktografia.eu.”
+  2. **Zaproszenie do komentarza z konkretem:** „Napisz w komentarzu, jak wypada Twoja gmina.” Jednostka dopasowana do rolki (miasto, powiat, gmina albo województwo), zgodnie z poziomem danych w rolce.
+  - Nie: „Zgadniesz?”, „Trafiłeś?”, „Jakie pytanie następnym razem?”, „Napisz swoją odpowiedź”. Komentarz ma dotyczyć danych widza, a nie oceny odpowiedzi.
+  - Co najwyżej co druga rolka z rzędu kończy się zaproszeniem do komentarza. Pozostałe kończą się wskazaniem danych albo faktem (np. średnia dla Polski).
+  - Zakończenie z faktem: „Średnia dla Polski to 30%.”
 - **Formy** są bezosobowe albo w liczbie mnogiej. Bez rodzaju gramatycznego widza.
 - **Tytuł** w opisie posta to temat, a nie zagadka.
   - Przykład: „Lesistość gmin w Polsce: trzy przykłady”.

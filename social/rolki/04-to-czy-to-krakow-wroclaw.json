@@ -17,7 +17,7 @@
     "Gdzie więcej mieszkań?",
     "Kraków, Łódź, Wrocław"
   ],
-  "pytanie": "Sprawdź swój powiat na mapie Faktografii.",
+  "pytanie": "Sprawdź swoje dane na faktografia.eu",
   "tempo": 1.08,
   "sceny": [
     {
@@ -71,7 +71,7 @@
       "napis": "Najwięcej spośród wszystkich powiatów w Polsce buduje Rzeszów: ponad 15 na 1000."
     },
     {
-      "lektor": "Dane dla każdego powiatu są na mapie Faktografii."
+      "lektor": "Sprawdź swoje dane na faktografia.eu."
     }
   ],
   "glos": {
