@@ -14,15 +14,16 @@
   ],
   "zaokraglenie": 1,
   "teza": [
-    "Zgadnij, gdzie jest",
-    "najwięcej lasu"
+    "Gdzie w Polsce jest",
+    "najwięcej lasu?"
   ],
   "pytanie": "Zgadłeś? Napisz, co obstawiałeś.",
   "tempo": 1.08,
   "sceny": [
     {
       "kamera": "polska",
-      "lektor": "Która gmina w Polsce ma największą część powierzchni pod lasem?"
+      "lektor": "Która gmina w Polsce ma największą część powierzchni pod lasem? Zatrzymaj i wpisz typ.",
+      "zagadka": true
     },
     {
       "kamera": "2005022",
@@ -50,8 +51,8 @@
       "napis": "Ale więcej ma gmina Cisna w Bieszczadach, ponad 88%."
     },
     {
-      "lektor": "W typowej gminie las zajmuje dwadzieścia dwa procent, czyli cztery razy mniej.",
-      "napis": "W typowej gminie las zajmuje 22%, czyli 4 razy mniej."
+      "lektor": "W typowej gminie las zajmuje dwadzieścia dwa procent.",
+      "napis": "W typowej gminie las zajmuje 22%."
     },
     {
       "kamera": "polska",

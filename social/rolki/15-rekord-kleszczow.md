@@ -1,10 +1,10 @@
-# 15 – Rekord: Kleszczów, najbogatsza gmina
+# 15 – Rekord (robocza nazwa): Kleszczów, najwyższe dochody budżetu gminy
 
 | Pole | Treść |
 |---|---|
 | Rama / filar | Rekord / Kasa |
 | Formuła hooka | Ekstremum |
-| Data publikacji | 2026-12-15 (wtorek), 7:30 (test godziny) |
+| Data publikacji | **zapas** (bez terminu; 15.12 zajmuje rolka 24 – seniorzy w Sopocie; Kleszczów jest w 4 wpisach na X) |
 | Wskaźnik i poziom | `income-per-capita`, gmina (rok 2025) |
 | **Teza** | „Ta gmina ma” / „35 tys. zł na osobę” → na końcu „Którą gminę sprawdzić następną?” |
 | Progi kartogramu | 8000 / 9000 / 10500 / 13000 |
@@ -38,6 +38,6 @@ Dane: GUS, Bank Danych Lokalnych, 2025. Przyczyna to hipoteza.
 ```
 **X:** wpisy z tego dnia w `X.md` (tydzień 3); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
 
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – sprawdzę ją w kolejnym filmie.”
+**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `15-rekord-kleszczow.json`.

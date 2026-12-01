@@ -40,6 +40,6 @@ Dane: GUS, Bank Danych Lokalnych, 2025. Przyczyna to hipoteza.
 ```
 **X:** wpisy z tego dnia w `X.md` (tydzień 2); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
 
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – sprawdzę ją w kolejnym filmie.”
+**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `13-krynica-morska-sprawdzam.json`.

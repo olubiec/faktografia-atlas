@@ -15,15 +15,45 @@ Ten folder zastępuje wszystkie wcześniejsze wytyczne (stary format „mała an
 | `PUBLIKACJA.md` | rytm, serie, opis, hashtagi, dystrybucja | przy planowaniu i publikacji |
 | `PLATFORMY.md` | TikTok i Instagram (rolki), X (wpisy) – co gdzie wpisać, dźwięk z trendów, planowanie, szablony tekstów | przy każdej publikacji |
 | `X.md` | bank wpisów na X ze sprawdzonymi liczbami: tygodnie 1–3 (1–21.12) i bank bez terminu | codziennie (X) |
-| `SERIE.md` | 6 ram rolek (Rekord, Było–jest, Sprawdzam, Pojedynek, Zgadnij, Mit) i plan rolek na 1–21.12 ze sprawdzonymi liczbami i kolumną „Gotowe” | co tydzień |
+| `SERIE.md` | ramy rolek (robocze nazwy, nigdy na ekranie: Rekord, Było–jest, Sprawdzam, To czy to? / Zgadnij, Absurdy w danych, Mit) i plan rolek na 1–21.12 ze sprawdzonymi liczbami i kolumną „Gotowe” | co tydzień |
 | `SPOLECZNOSC.md` | odpowiedzi na komentarze, sprostowania, relacje IG, kamienie milowe | codziennie |
 | `PRODUKCJA.md` | narzędzia (generator `faktografia-rolki`, ElevenLabs, Canva), przebieg tygodnia, wejście generatora, limity | przy produkcji |
 | `PROMPTY.md` | gotowe polecenia dla Claude na każdy krok | zawsze, gdy zaczynasz sesję |
 | `WYNIKI.md` | metryki, testy, przegląd piątkowy, plan 30/60/90 | po publikacji i w piątek |
 | `BRIEF.md` | szablon jednej rolki + checklista przed publikacją | kopiujesz do `rolki/` dla każdej rolki |
 | `wyniki.csv` | arkusz wyników (wiersz na rolkę) | +48 h po publikacji |
-| `rolki/` | briefy rolek (`NN-krotka-nazwa.md`) i pliki dla generatora (`NN-krotka-nazwa.json`); **gotowe 01–21** (cały plan 1–21.12). Rolki „Sprawdzam” 03, 06, 10, 13, 17, 20 to zapas na dzień bez komentarza | – |
+| `rolki/` | briefy rolek (`NN-krotka-nazwa.md`) i pliki dla generatora (`NN-krotka-nazwa.json`); **gotowe 01–24** (cały plan 1–21.12). Rolki „Sprawdzam” 03, 06, 10, 13, 17, 20 to zapas na dzień bez komentarza; 09, 14, 15 – zapas bez terminu (ich dni zajęły 22–24). Spis niżej | – |
 | `grafiki/` | pliki JSON grafik rankingów na X i karuzele (PNG robi generator), `x-01` … `x-06` | – |
+
+## Spis rolek (`rolki/`)
+Nazwy ram w nazwach plików są robocze – nie pojawiają się na ekranie ani w lektorze. Odpowiedź na każde pytanie pada w tej samej rolce.
+
+| Nr | Data | Rama (robocza) | Teza / pytanie na ekranie | Plik |
+|---|---|---|---|---|
+| 01 | wt 1.12 | Rekord | „Tu mieszkają 4 osoby na km²” | `01-gestosc-remake` |
+| 02 | śr 2.12 | Było–jest | „Tu seniorów było 5%, dziś 24%” | `02-belchatow-seniorzy` |
+| 03 | czw 3.12 (zapas) | Sprawdzam | „Wieliczka buduje najwięcej w Małopolsce” | `03-wieliczka-sprawdzam` |
+| 04 | pt 4.12 | To czy to? | „Gdzie więcej mieszkań: Kraków czy Wrocław?” | `04-to-czy-to-krakow-wroclaw` |
+| 05 | sob 5.12 | Zgadnij | „Gdzie w Polsce jest najwięcej lasu?” | `05-zgadnij-las` |
+| 06 | nd 6.12 (zapas) | Sprawdzam | „Tu na dwie osoby prawie jedna firma” | `06-rewal-sprawdzam` |
+| 07 | pn 7.12 | Mit | „Najwięcej zarabia się w Warszawie? Nie.” | `07-mit-place` |
+| 08 | wt 8.12 | Rekord | „Tu 36% mieszkańców to seniorzy” | `08-rekord-seniorzy` |
+| 22 | śr 9.12 | Absurdy w danych | „Tu jest więcej aut niż mieszkańców” | `22-absurd-auta` |
+| 10 | czw 10.12 (zapas) | Sprawdzam | „Tu co drugi czyta w bibliotece” | `10-sucha-beskidzka-sprawdzam` |
+| 11 | pt 11.12 | To czy to? | „Gdzie więcej seniorów: Gdańsk czy Gdynia?” | `11-to-czy-to-gdansk-gdynia` |
+| 12 | sob 12.12 | Zgadnij | „Gdzie śpi najwięcej turystów na mieszkańca?” | `12-zgadnij-turysci` |
+| 13 | nd 13.12 (zapas) | Sprawdzam | „Tu mieszka tylko 1127 osób” | `13-krynica-morska-sprawdzam` |
+| 23 | pn 14.12 | Absurdy w danych | „Dwie gminy, jedna nazwa: przedszkola 173% i 20%” | `23-absurd-przedszkola` |
+| 24 | wt 15.12 | Absurdy w danych | „Najwięcej seniorów wśród powiatów ma Sopot” | `24-absurd-sopot` |
+| 16 | śr 16.12 | Było–jest | „Tu buduje się 11 razy więcej” | `16-lesznowola-mieszkania` |
+| 17 | czw 17.12 (zapas) | Sprawdzam | „Najwyższy przyrost naturalny na Pomorzu” | `17-sierakowice-sprawdzam` |
+| 18 | pt 18.12 | To czy to? | „Gdzie więcej czytelników: Poznań czy Łódź?” | `18-to-czy-to-poznan-lodz` |
+| 19 | sob 19.12 | Zgadnij | „Gdzie jest najwięcej m² na osobę?” | `19-zgadnij-mieszkania` |
+| 20 | nd 20.12 (zapas) | Sprawdzam | „Tu mediana wieku to 49 lat” | `20-podkowa-lesna-sprawdzam` |
+| 21 | pn 21.12 | Mit | „Wieś się wyludnia? Nie każda.” | `21-mit-wies` |
+| 09 | zapas | Było–jest | „Ubył tu co czwarty mieszkaniec” (tylko z kontekstem) | `09-bytom-ludnosc` |
+| 14 | zapas | Mit | „Najmniej bezrobotnych w Warszawie? Nie.” | `14-mit-bezrobocie` |
+| 15 | zapas | Rekord | „Ta gmina ma 35 tys. zł na osobę” | `15-rekord-kleszczow` |
 
 ## Jak zaplanować jedną rolkę (6 kroków)
 1. **Temat** – weź następny z cyklu w `PUBLIKACJA.md` §2 i tezę z banku w `TEMATY.md` (albo nową, sprawdzoną zasadami 1–2).

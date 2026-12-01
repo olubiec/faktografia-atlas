@@ -4,7 +4,7 @@
 |---|---|
 | Rama / filar | Było–jest / Polska podzielona |
 | Formuła hooka | Dawniej vs dziś |
-| Data publikacji | 2026-12-09 (środa), 7:30 (test godziny) |
+| Data publikacji | **zapas** (bez terminu; 9.12 zajmuje rolka 22 – więcej aut niż mieszkańców). Spadek ludności to temat wrażliwy dla mieszkańców – tylko z kontekstem, nigdy jako „wymierające miasto” |
 | Wskaźnik i poziom | `population`, gmina (rok 2025) |
 | **Teza** | „Ubył tu co czwarty” / „mieszkaniec” → na końcu „Jak zmieniła się Twoja gmina?” |
 | Progi kartogramu | 5000 / 10000 / 20000 / 50000 |
@@ -38,6 +38,6 @@ Dane: GUS, Bank Danych Lokalnych, 2025. Część spadku to korekta po spisie pow
 ```
 **X:** wpisy z tego dnia w `X.md` (tydzień 2); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
 
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – sprawdzę ją w kolejnym filmie.”
+**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `09-bytom-ludnosc.json`.

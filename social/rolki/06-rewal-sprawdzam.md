@@ -40,6 +40,6 @@ Dane: GUS, Bank Danych Lokalnych, 2025. Firmy = podmioty w rejestrze REGON.
 ```
 **X:** wpisy z tego dnia w `X.md` (tydzień 1); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
 
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – sprawdzę ją w kolejnym filmie.”
+**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `06-rewal-sprawdzam.json`.

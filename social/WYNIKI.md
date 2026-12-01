@@ -30,7 +30,7 @@ Kolumny `wyniki.csv`: `nr, data, platforma, filar, formula, teza, dlugosc_s, wys
 
 ## 4. Plan 30/60/90 dni (start: 1.12.2026)
 1. **Dni 1–30 (do 30.12): naprawiamy pierwszą sekundę.** Teza od pierwszej klatki w wyglądzie strony (decyzja 30.11 wieczór). ok. 20 rolek z banku. **Remake rolki o gęstości jako pierwszy test** (`rolki/01-gestosc-remake.md`, porównanie przed/po). Profil: nowe bio z obietnicą, przypięte 3 najlepsze rolki (po 2 tygodniach).
-2. **Dni 31–60 (do 29.01): skalujemy, co działa.** Rezygnujemy z 1–2 najsłabszych formuł lub filarów (filar „Kasa” zostaje, dopóki nie przegra 3 razy z rzędu z medianą). Pełna seria „Sprawdzam Twoją gminę” i „Pojedynek”. Pierwsze wysyłki do lokalnych grup i portali.
+2. **Dni 31–60 (do 29.01): skalujemy, co działa.** Rezygnujemy z 1–2 najsłabszych formuł lub filarów (filar „Kasa” zostaje, dopóki nie przegra 3 razy z rzędu z medianą). Pełna seria „Sprawdzam Twoją gminę” i quizy „To czy to?” (odpowiedź zawsze w tej samej rolce). Pierwsze wysyłki do lokalnych grup i portali.
 3. **Dni 61–90 (do 28.02): budujemy markę.** Stałe dni serii, które widzowie znają. Współpraca lub duet z kontem z tej niszy. Jeśli utrzymanie przekracza 40% – test małej płatnej promocji najlepszej rolki.
 
 **Kryterium zmiany kierunku:** jeśli po 30 rolkach średni czas oglądania jest nadal **poniżej 3 s**, problem jest w formacie (głos, wygląd), a nie w tematach. Wtedy testujemy format z twarzą prowadzącego w rogu ekranu.

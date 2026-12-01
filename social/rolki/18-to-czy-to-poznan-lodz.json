@@ -1,0 +1,67 @@
+{
+  "nr": "18",
+  "slug": "to-czy-to-poznan-lodz",
+  "wskaznik": "library-readers-per-1000",
+  "poziom": "powiat",
+  "rok": 2025,
+  "tytul": "Biblioteki: Poznań i Łódź.",
+  "podtytul": "Czytelnicy bibliotek publicznych na 1000 mieszkańców, powiaty, 2025",
+  "przedzialy": [
+    100,
+    125,
+    150,
+    250
+  ],
+  "zaokraglenie": 0,
+  "teza": [
+    "Gdzie więcej czytelników:",
+    "Poznań czy Łódź?"
+  ],
+  "pytanie": "Trafiłeś? Jakie pytanie zadać następnym razem?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": [
+        "3064",
+        "1061"
+      ],
+      "etykiety": [
+        "3064",
+        "1061"
+      ],
+      "zagadka": true,
+      "lektor": "W którym mieście więcej osób korzysta z bibliotek publicznych: w Poznaniu czy w Łodzi?"
+    },
+    {
+      "zagadka": true,
+      "lektor": "Zatrzymaj film i wpisz swój typ w komentarzu."
+    },
+    {
+      "zakresl": "1061",
+      "liczba": {
+        "teryt": "1061",
+        "podpis": "czytelników bibliotek na 1000 mieszkańców, {nazwa}"
+      },
+      "lektor": "W Łodzi: dwustu dziesięciu czytelników na tysiąc mieszkańców, czyli co piąty. W Poznaniu stu dwudziestu dziewięciu.",
+      "napis": "W Łodzi: 210 czytelników na 1000 mieszkańców, czyli co piąty. W Poznaniu 129."
+    },
+    {
+      "zakresl": "3064",
+      "liczba": {
+        "teryt": "3064",
+        "rok": 2002,
+        "podpis": "czytelników bibliotek na 1000 mieszkańców w 2002 roku, {nazwa}"
+      },
+      "lektor": "W dwa tysiące drugim roku było odwrotnie: Poznań miał ich więcej niż Łódź.",
+      "napis": "W 2002 roku było odwrotnie: Poznań 194, Łódź 183 na 1000 mieszkańców."
+    },
+    {
+      "lektor": "Trafiłeś? Jakie pytanie zadać następnym razem? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

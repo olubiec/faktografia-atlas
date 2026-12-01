@@ -1,0 +1,77 @@
+{
+  "nr": "23",
+  "slug": "absurd-przedszkola",
+  "wskaznik": "preschool-3-6",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Dwie gminy, jedna nazwa.",
+  "podtytul": "Dzieci w przedszkolach na 100 dzieci w wieku 3–6 lat, gminy, 2025",
+  "przedzialy": [
+    70,
+    85,
+    100,
+    130
+  ],
+  "zaokraglenie": 0,
+  "teza": [
+    "Dwie gminy, jedna nazwa:",
+    "przedszkola 173% i 20%"
+  ],
+  "pytanie": "Jak jest w Twojej gminie?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": [
+        "2013011",
+        "2013102"
+      ],
+      "etykiety": [
+        "2013011",
+        "2013102"
+      ],
+      "lektor": "Wysokie Mazowieckie to dwie gminy: miasto i gmina wiejska dookoła."
+    },
+    {
+      "zakresl": "2013011",
+      "liczba": {
+        "teryt": "2013011",
+        "podpis": "dzieci w przedszkolach na 100 dzieci w wieku 3–6 lat, miasto {nazwa}"
+      },
+      "lektor": "Do przedszkoli w mieście chodzi sto siedemdziesiąt troje dzieci na każde sto, które tu mieszkają.",
+      "napis": "Do przedszkoli w mieście chodzi 173 dzieci na każde 100, które tu mieszkają."
+    },
+    {
+      "zakresl": "2013102",
+      "liczba": {
+        "teryt": "2013102",
+        "podpis": "dzieci w przedszkolach na 100 dzieci w wieku 3–6 lat, gmina wiejska {nazwa}"
+      },
+      "lektor": "W gminie wiejskiej tylko dwadzieścia na sto, najmniej w Polsce.",
+      "napis": "W gminie wiejskiej tylko 20 na 100, najmniej w Polsce."
+    },
+    {
+      "lektor": "Najpewniej dzieci ze wsi chodzą do przedszkola w mieście i tam są liczone."
+    },
+    {
+      "kamera": "1405021",
+      "zakresl": "1405021",
+      "etykiety": [
+        "1405021"
+      ],
+      "liczba": {
+        "teryt": "1405021",
+        "podpis": "dzieci w przedszkolach na 100 dzieci w wieku 3–6 lat, {nazwa}"
+      },
+      "lektor": "Rekord ma Podkowa Leśna: ponad dwieście na sto.",
+      "napis": "Rekord ma Podkowa Leśna: ponad 200 na 100."
+    },
+    {
+      "lektor": "Jak jest w Twojej gminie? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

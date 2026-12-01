@@ -41,7 +41,7 @@ Kopiuj do `rolki/NN-krotka-nazwa.md` (NN = kolejny numer). Wypełnione pola = go
 TikTok / Instagram:
     {opis 1} / {pytanie} / Dane: GUS, Bank Danych Lokalnych, {rok}. / #… #… #…
 X: post (teza z liczbą + kontekst) i pierwsza odpowiedź (źródło + faktografia.eu + pytanie)
-Przypięty komentarz (TikTok, IG): „Napisz swoją gminę – sprawdzę ją w kolejnym filmie.”
+Przypięty komentarz (TikTok, IG): „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 ```
 
 Plik dla generatora: `rolki/NN-nazwa.json` (`PRODUKCJA.md` §4) – Claude robi go z briefu.

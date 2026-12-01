@@ -13,15 +13,16 @@
     41
   ],
   "teza": [
-    "Zgadnij, gdzie jest",
-    "najwięcej m² na osobę"
+    "Gdzie jest najwięcej",
+    "m² na osobę?"
   ],
   "pytanie": "Zgadłeś? Napisz, co obstawiałeś.",
   "tempo": 1.08,
   "sceny": [
     {
       "kamera": "polska",
-      "lektor": "W której gminie na jednego mieszkańca przypada najwięcej metrów kwadratowych mieszkania?"
+      "lektor": "W której gminie na jednego mieszkańca przypada najwięcej metrów kwadratowych mieszkania? Zatrzymaj i wpisz typ.",
+      "zagadka": true
     },
     {
       "lektor": "W typowej gminie są to trzydzieści dwa metry na osobę.",

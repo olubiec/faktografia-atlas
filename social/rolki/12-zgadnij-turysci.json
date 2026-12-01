@@ -13,15 +13,16 @@
     10000
   ],
   "teza": [
-    "Zgadnij, gdzie śpi",
-    "najwięcej turystów"
+    "Gdzie śpi najwięcej",
+    "turystów na mieszkańca?"
   ],
   "pytanie": "Zgadłeś? Napisz, co obstawiałeś.",
   "tempo": 1.08,
   "sceny": [
     {
       "kamera": "polska",
-      "lektor": "Który powiat ma najwięcej noclegów turystów w przeliczeniu na mieszkańca?"
+      "lektor": "Który powiat ma najwięcej noclegów turystów w przeliczeniu na mieszkańca? Zatrzymaj i wpisz typ.",
+      "zagadka": true
     },
     {
       "kamera": "1217",

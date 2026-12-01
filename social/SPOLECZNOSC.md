@@ -13,7 +13,7 @@ Algorytm daje pierwsze wyświetlenia. Obserwujący zostają, bo **czują, że kt
 ## 2. Gotowe odpowiedzi (do przerobienia, nie kopiowania 1:1)
 | Sytuacja | Odpowiedź |
 |---|---|
-| Przypięty komentarz (każda rolka) | „Napisz swoją gminę – sprawdzę ją w kolejnym filmie.” |
+| Przypięty komentarz (każda rolka) | „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.” |
 | Ktoś podał swoją gminę | „{Gmina} – {liczba z danych}. To {więcej/mniej} niż średnia Polski. Pełny film wkrótce.” albo „Zapisane. Film w ciągu tygodnia.” |
 | „Skąd te dane?” | „GUS, Bank Danych Lokalnych, dane za {rok}. Każdą gminę sprawdzisz na faktografia.eu.” |
 | „U mnie jest inaczej” | „Możliwe, że czujesz to inaczej – GUS liczy {jak liczy, np. zameldowanych}. Która gmina? Sprawdzę.” |
@@ -40,7 +40,7 @@ To główny sposób na rozmowę: ktoś pisze gminę, my odpowiadamy filmem. Widz
 **Dlaczego to działa:**
 - **Pytanie do mieszkańców** („wiecie, dlaczego?”) daje najwięcej komentarzy. Lokalni chętnie tłumaczą swoją gminę (fabryka, autostrada, sanatorium). Ich odpowiedzi to dla nas także tematy i wyjaśnienia na kolejne filmy.
 - **Imię i komentarz na ekranie.** Na TikToku naklejka z komentarzem widza jest częścią filmu. Autor udostępnia film, bo jest o nim. Inni piszą, bo też chcą „swój” film.
-- **Sąsiad i duma.** Porównanie z sąsiednią gminą wywołuje spór w komentarzach („u nas lepiej”). To dobry spór, o ile liczby są rzetelne i nikogo nie wyśmiewamy.
+- **Sąsiad i duma.** Porównanie z sąsiednią gminą wywołuje rozmowę w komentarzach. Zestawiamy liczby, nie wydajemy werdyktu „kto lepszy”; nikogo nie wyśmiewamy, a rywalizację miast gasimy liczbą i kontekstem.
 - **Kolejka na widoku.** Odpowiedź od razu: „Zapisane, jesteś {N}. w kolejce, film w ciągu 2 dni” + jedna liczba z `gmina.js`. Widz wraca, żeby sprawdzić, czy film już jest. Inni widzą, że kolejka działa.
 - **Za mało albo za dużo:** 3 liczby, ok. 20 s. Jedna to za mało, by mówić o „analizie”. Pięć i więcej to tabela, a nie historia.
 
@@ -68,7 +68,7 @@ Relacje widzą obserwujący – to kanał dla tych, którzy już są. Trzy stał
 | Dzień | Szablon | Treść |
 |---|---|---|
 | dzień rolki | **„Nowa rolka”** | rolka udostępniona w relacji + ankieta z pytaniem końcowym |
-| środa | **„Zgadnij”** | quiz z naklejką: „Gdzie w Polsce jest najwięcej…? A / B / C” – odpowiedź w jutrzejszej rolce albo relacji |
+| środa i dzień quizu | **„To czy to?”** | quiz z naklejką: „Gdzie więcej…? A / B” – odpowiedź w relacji tego samego dnia wieczorem (z liczbą i źródłem) |
 | sobota | **„Wy wybieracie”** | ankieta: „Którą gminę sprawdzić w przyszłym tygodniu?” (2 kandydatki z komentarzy) – wygrana idzie do planu |
 
 Na TikToku relacji nie robimy – za mało czasu. Na X ich odpowiednikiem jest wątek „5 liczb tygodnia” w piątek (`PLATFORMY.md` §4, `X.md`).

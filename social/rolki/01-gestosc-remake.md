@@ -53,6 +53,6 @@ Dane: GUS, Bank Danych Lokalnych, 2025.
 ```
 **X:** wpisy nr 1 i 2 z `X.md` (12:30 ranking z grafiką `x-01`).
 
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – sprawdzę ją w kolejnym filmie.”
+**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `01-gestosc-remake.json`.

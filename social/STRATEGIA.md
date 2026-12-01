@@ -46,7 +46,7 @@ Lektor: głos syntetyczny
 | „Którą gminę sprawdzić jutro?” w komentarzu | Seria „Sprawdzam Twoją gminę” jako silnik zaangażowania |
 
 ## 3. Ton
-Rzeczowy, z lekkim przymrużeniem oka. **Jak znajomy, który zna liczby i lubi wygrywać spory przy stole.** Nie jak spiker, nie jak influencer krzyczący „NIE UWIERZYSZ”.
+Rzeczowy, z lekkim przymrużeniem oka. **Jak znajomy, który zna liczby i spokojnie mówi przy stole, jak jest naprawdę.** Nie jak spiker, nie jak influencer krzyczący „NIE UWIERZYSZ”.
 
 - Krótkie zdania. Jedno zdanie = jedna myśl.
 - Mówimy „tu”, „tam”, „u ciebie” – nie „w jednostce terytorialnej”.

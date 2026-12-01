@@ -1,0 +1,76 @@
+{
+  "nr": "24",
+  "slug": "absurd-sopot",
+  "wskaznik": "share-65plus",
+  "poziom": "powiat",
+  "rok": 2025,
+  "tytul": "Seniorzy w Sopocie.",
+  "podtytul": "Osoby w wieku 65 lat i więcej, % mieszkańców, powiaty, 2025",
+  "przedzialy": [
+    19,
+    21,
+    23,
+    26
+  ],
+  "zaokraglenie": 1,
+  "teza": [
+    "Najwięcej seniorów wśród",
+    "powiatów ma Sopot"
+  ],
+  "pytanie": "Ilu seniorów jest u Ciebie? Jak myślisz?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "2264",
+      "zakresl": "2264",
+      "etykiety": [
+        "2264"
+      ],
+      "liczba": {
+        "teryt": "2264",
+        "podpis": "% mieszkańców w wieku 65+, {nazwa}"
+      },
+      "lektor": "W Sopocie ponad trzydzieści procent mieszkańców ma sześćdziesiąt pięć lat albo więcej.",
+      "napis": "W Sopocie ponad 30% mieszkańców ma 65 lat albo więcej."
+    },
+    {
+      "kamera": [
+        "2264",
+        "2005"
+      ],
+      "etykiety": [
+        "2264",
+        "2005"
+      ],
+      "lektor": "To najwięcej spośród wszystkich powiatów w Polsce. Drugi jest hajnowski na Podlasiu.",
+      "napis": "To najwięcej spośród wszystkich powiatów w Polsce. Drugi jest hajnowski na Podlasiu."
+    },
+    {
+      "kamera": "2264",
+      "etykiety": [
+        "2264"
+      ],
+      "liczba": {
+        "teryt": "2264",
+        "rok": 2003,
+        "podpis": "% mieszkańców w wieku 65+ w 2003 roku, {nazwa}"
+      },
+      "lektor": "W dwa tysiące trzecim roku seniorów było tu dziewiętnaście procent.",
+      "napis": "W 2003 roku seniorów było tu 19%."
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "lektor": "W typowym powiecie to dziś nieco ponad dwadzieścia jeden procent.",
+      "napis": "W typowym powiecie to dziś nieco ponad 21%."
+    },
+    {
+      "lektor": "Ilu seniorów jest u Ciebie? Jak myślisz? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

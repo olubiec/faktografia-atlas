@@ -19,23 +19,24 @@ Ten plik spina wszystkie pozostałe w jeden plan: **komu, co, gdzie, jak często
 |---|---|---|---|---|---|
 | **Lokalny patriota** | 25–60 lat, mieszka w małym albo średnim mieście lub na wsi, zna swoją gminę | Facebook (grupy lokalne), Instagram, TikTok | zobaczyć swoje miejsce „w telewizji”; pochwalić się albo pospierać z sąsiadem | nazwa jego gminy w tezie, rekord województwa, porównanie z sąsiadem | **komentuje nazwą gminy**, udostępnia w grupie lokalnej |
 | **Ciekawski przewijacz** | 16–34 lata, ogląda ciekawostki i quizy | TikTok, Reels, Shorts | szybkie „serio?”, coś do powtórzenia znajomym | zagadka od pierwszej klatki, twist, pętla | ogląda do końca, zapisuje, wysyła znajomym |
-| **Dyskutant od danych** | 25–45 lat, lubi wykresy i spory | X, Wykop, Reddit | wygrać spór liczbą, znaleźć błąd | ranking, porównanie dwóch miast, źródło pod ręką | cytuje, kłóci się (zasięg), wyłapuje błędy (wiarygodność) |
+| **Dyskutant od danych** | 25–45 lat, lubi wykresy i dyskusje | X, Wykop, Reddit | sprawdzić coś liczbą, znaleźć błąd | ranking, zaskakujące „A czy B?”, źródło pod ręką | cytuje, dyskutuje (zasięg), wyłapuje błędy (wiarygodność) |
 | **Zawodowiec** | dziennikarz lokalny, samorządowiec, nauczyciel geografii lub WOS, analityk | X, LinkedIn, poczta | gotowej, sprawdzonej liczby o swoim terenie | konkret o jego gminie + źródło + możliwość cytowania | cytuje w artykule, poleca na lekcji, linkuje stronę |
-| **Szukający miejsca do życia** | 25–40 lat, myśli o przeprowadzce lub kupnie mieszkania | TikTok, Instagram, Google | porównać miejsca: praca, mieszkania, płace, wiek sąsiadów | Pojedynek, Kasa, „gdzie się buduje” | **wchodzi na stronę** i porównuje gminy |
+| **Szukający miejsca do życia** | 25–40 lat, myśli o przeprowadzce lub kupnie mieszkania | TikTok, Instagram, Google | porównać miejsca: praca, mieszkania, płace, wiek sąsiadów | „To czy to?”, Kasa, „gdzie się buduje” | **wchodzi na stronę** i porównuje gminy |
 
 **Zasada:** każda rolka ma jedną personę główną (wpisz ją w briefie w polu „Filar”). Lokalny patriota jest najważniejszy, bo daje komentarze, a komentarze napędzają cały silnik (§5).
 
 ## 3. Filary treści i ramy
-Tematy dobierasz z **5 filarów** (`TEMATY.md` §1), a podajesz w jednej z **6 ram** (`SERIE.md`). Filar mówi *o czym*, rama mówi *jak*.
+Tematy dobierasz z **5 filarów** (`TEMATY.md` §1), a podajesz w jednej z **ram** (`SERIE.md`; nazwy ram są robocze – nigdy na ekranie ani w lektorze). Filar mówi *o czym*, rama mówi *jak*.
 
 | Rama | Najlepsza dla persony | Co ma dać | Mierzymy |
 |---|---|---|---|
 | Rekord | przewijacz, patriota | zasięg u nowych | odsetek obejrzeń 3 s, średni czas |
 | Było–jest | patriota, zawodowiec | zapisy, komentarze „u nas też” | zapisy, komentarze |
 | Sprawdzam Twoją gminę | patriota | komentarze, powroty, obserwacje | komentarze z nazwą gminy, nowi obserwujący |
-| Pojedynek | dyskutant, szukający | spór w komentarzach, udostępnienia | komentarze, udostępnienia |
-| Zgadnij | przewijacz | oglądanie do końca, komentarze „obstawiałem…” | odsetek do końca, komentarze |
-| Mit | dyskutant, przewijacz | udostępnienia („wysyłam szwagrowi”) | udostępnienia |
+| To czy to? (quiz A czy B) | przewijacz, szukający | typ w komentarzu przed odpowiedzią, powtórne obejrzenie | komentarze z typem, odsetek do końca |
+| Absurdy w danych | przewijacz, dyskutant | „serio?” i wysłanie znajomym | udostępnienia, zapisy |
+| Zgadnij (ta sama rodzina co „To czy to?”) | przewijacz | oglądanie do końca, komentarze „obstawiałem…” | odsetek do końca, komentarze |
+| Mit | dyskutant, przewijacz | udostępnienia („wysyłam znajomym”) | udostępnienia |
 
 Proporcje na tydzień: jak w `SERIE.md` (jedna rama na dzień, „Sprawdzam” 2 razy). Po przeglądzie 18.12 zmieniamy proporcje według reguł z §10.
 
@@ -49,10 +50,10 @@ Formuły tez są w `ZASADY.md` §3, a układ ekranu w `ROLKA.md` §1 i §4. Tu �
 4. **Nazwa miejsca, które widz zna albo w którym mieszka**, w tezie albo w pierwszym zdaniu.
 5. **Ruch od klatki 0:** kamera już jedzie (generator robi to sam).
 6. **Bez dźwięku też działa:** liczba i nazwa są na ekranie, napisy platformy włączone.
-7. **Odpowiedź nie w pierwszym zdaniu:** pytanie otwarte w 0 s, odpowiedź w 6.–10. s (Zgadnij), rekord w 2. zdaniu, twist na końcu.
+7. **Odpowiedź nie w pierwszym zdaniu, ale zawsze w tej samej rolce:** pytanie otwarte w 0 s, ok. 3 s na typ (scena `zagadka`), odpowiedź ok. 10. s; rekord w 2. zdaniu, twist na końcu. Nigdy „odpowiedź w następnym filmie”.
 
 **Utrzymanie do końca (co trzyma widza po 3. sekundzie):**
-- *Pętla otwarta:* „Zgadnij…”, wynik pojedynku widoczny na ekranie (2 : 1) – widz czeka na ostatnią rundę.
+- *Pętla otwarta, zamknięta w tej samej rolce:* pytanie „A czy B?” z paskiem odliczania i „?” na mapie – widz zostaje, żeby sprawdzić swój typ.
 - *Druga niespodzianka* w ostatnich 5 s (`ZASADY.md` zasada 9) – np. „W sąsiednim Bełchatowie niecałe osiem tysięcy”.
 - *Zapętlenie:* ostatnia klatka wygląda jak pierwsza – autopowtórka liczy się jako drugie obejrzenie.
 - *18–30 s.* Dłużej tylko wtedy, gdy średni czas przekroczy 40% (wtedy test 35 s).
@@ -61,11 +62,29 @@ Formuły tez są w `ZASADY.md` §3, a układ ekranu w `ROLKA.md` §1 i §4. Tu �
 | Formuła | Przykład | Rolka |
 |---|---|---|
 | Obalenie mitu | „Najwięcej zarabia się w Warszawie? Nie.” | 07 |
-| Zgadnij + fałszywy trop | „Zgadnij, gdzie śpi najwięcej turystów” (Tatry dopiero drugie) | 12 |
+| Pytanie + fałszywy trop | „Gdzie śpi najwięcej turystów na mieszkańca?” (Tatry dopiero drugie) | 12 |
 | Dawniej vs dziś | „Tu seniorów było 5%, dziś 24%” | 02 |
 | Ekstremum lokalne | „Wieliczka buduje najwięcej w Małopolsce” | 03 |
 | Kontrast w jednym zdaniu | „Tu na dwie osoby prawie jedna firma” | 06 |
-| Wynik na żywo | „Gdańsk kontra Gdynia. Pięć rund.” | 11 |
+| A czy B (zaskakująca odpowiedź) | „Gdzie więcej czytelników: Poznań czy Łódź?” | 18 |
+| Dziwna, ale prawdziwa liczba | „Tu jest więcej aut niż mieszkańców” | 22 |
+
+### Ton i czego unikamy (decyzja 1.12)
+Rolka ma być ciekawa, bo **fakt** zaskakuje, a nie dlatego, że krzyczy słowo. Spokojnie, precyzyjnie, z ciekawością. Pełne granice: `ZASADY.md` §2.
+
+| Zamiast (nie robimy) | Piszemy (robimy) | Dlaczego |
+|---|---|---|
+| „Szok! Nie uwierzysz, ile aut jest pod Warszawą” | „Tu jest więcej aut niż mieszkańców” + „najpewniej rejestracje firm i leasingu” | liczba wystarczy; wyjaśnienie w tej samej rolce |
+| „Kraków kontra Wrocław – które lepsze?” | „Gdzie więcej mieszkań: Kraków czy Wrocław?” | jedno pytanie, bez zwycięzcy i bez hejtu na miasto |
+| „Najgorsza gmina w Polsce”, „wymierające miasto”, „dno” | „Ubył tu co czwarty mieszkaniec” + kontekst (spis 2021, przemiany przemysłu) | opisujemy liczbę, nie oceniamy ludzi |
+| „Najbogatsza gmina w Polsce” | „Najwyższe dochody budżetu gminy na mieszkańca” | mówimy dokładnie tyle, ile mierzy wskaźnik |
+| „Najstarszy powiat to Sopot” | „Najwięcej seniorów wśród powiatów ma Sopot” | odsetek 65+ to nie mediana wieku |
+| zapowiedź odpowiedzi „w kolejnym filmie” albo „podam jutro” | odpowiedź w tej samej rolce (ok. 0:10) i czas w przypiętym komentarzu | ciekawość domykamy od razu |
+| „Tego ci nie powiedzą”, „władza ukrywa” | „Dane: GUS, Bank Danych Lokalnych, 2025” | bez polityki i teorii spisku |
+| nazwa serii albo numer na ekranie (np. „To czy to? #3”) | sama teza albo samo pytanie | nazwy ram są robocze, tylko w plikach |
+| „Wszyscy wyjeżdżają ze wsi!” | „Wieś się wyludnia? Nie każda.” + dwie gminy z liczbami | bez uogólnień ponad to, co mówi liczba |
+
+**Kontrola przed publikacją:** (1) czy teza mówi dokładnie to, co mierzy wskaźnik (poziom, rok, definicja)? (2) czy mieszkaniec tego miejsca poczułby się wyśmiany? (3) czy w tekście jest słowo, które obiecuje więcej niż liczba? (4) czy odpowiedź pada w tej samej rolce lub wpisie? Jedno „tak” w 2–3 albo „nie” w 1 i 4 → poprawiamy.
 
 ## 5. Pętla zaangażowania – silnik konta
 Algorytm pokazuje rolkę dalej, gdy ludzie **piszą** i **wysyłają**. U nas najmocniejszy powód do komentarza to własna gmina. Dlatego wszystko kręci się wokół jednej pętli:
@@ -79,10 +98,14 @@ rolka kończy się pytaniem o gminę → widz pisze „a Kutno?” → odpowied�
 | Element | Jak | Gdzie opisane |
 |---|---|---|
 | **Pytanie na końcu** | na każde da się odpowiedzieć jednym słowem albo nazwą gminy | `ROLKA.md` §1 |
-| **Przypięty komentarz** | „Napisz swoją gminę – sprawdzę ją w kolejnym filmie.” (TikTok, IG, Shorts) | `SPOLECZNOSC.md` §2 |
+| **Przypięty komentarz** | „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.” (TikTok, IG, Shorts); przy quizie – czas odpowiedzi (wyżej) | `SPOLECZNOSC.md` §2 |
 | **Odpowiedź tekstem w 1 h** | liczba z `gmina.js` + „jesteś N. w kolejce” | `SPOLECZNOSC.md` §2a |
 | **Odpowiedź filmem** | TikTok: „Odpowiedz filmem” z naklejką komentarza na mapie; IG: rolka z oznaczeniem autora | `SPOLECZNOSC.md` §2a |
-| **Ankiety** | relacje IG (sobota „Wy wybieracie”), ankieta na X (raz w tygodniu), ankieta na stronie FB (od stycznia) | `SPOLECZNOSC.md` §4, `X.md` |
+| **Typ przed odpowiedzią** | rolki-quizy: „Zatrzymaj i wpisz typ w komentarzu” w scenie `zagadka`; odpowiadamy na typy („Dobry trop!”, „Prawie – to Wrocław”) | `SERIE.md` |
+| **Przypięty komentarz z czasem odpowiedzi** | przy quizie: „Odpowiedź od 0:10. Wpisz swój typ, zanim obejrzesz.” – kto chce, sprawdza od razu, reszta typuje | briefy 04, 11, 18 |
+| **Relacje „To czy to?”** | w dniu quizu rano naklejka-ankieta z tym samym pytaniem (A / B); wieczorem relacja z rolką i odpowiedzią – tego samego dnia | `SPOLECZNOSC.md` §4 |
+| **Ankieta na X jako cytat** | w dniu quizu cytujemy własny wpis z rolką i dodajemy ankietę A / B (2–4 h); odpowiedź z liczbą i źródłem w wątku pod ankietą **tego samego dnia** | `X.md` |
+| **Ankiety** | relacje IG (sobota „Wy wybieracie”), ankieta na X (raz w tygodniu, wynik tego samego dnia), ankieta na stronie FB (od stycznia) | `SPOLECZNOSC.md` §4, `X.md` |
 | **Duet / Stitch** | włączone na TikToku; gdy ktoś zrobi duet z naszą rolką – odpowiadamy pod nim liczbą o jego gminie | `PLATFORMY.md` §5 |
 | **Polubienie i odpowiedź** | na każdy komentarz w pierwszych 2 h | `SPOLECZNOSC.md` §1 |
 | **Zbiorcze „Sprawdzam 3 gminy”** | gdy próśb jest więcej niż 2 dziennie | `SPOLECZNOSC.md` §2a |
@@ -127,7 +150,7 @@ Wspólne dla wszystkich: plik 1080 × 1920, 18–30 s, bez znaku wodnego innej p
 - Karuzela zbiera **zapisy i udostępnienia** – tematy rankingowe: „5 gmin, które budują najwięcej”, „Top 5 najstarszych gmin”. Grafiki rankingów już są (`grafiki/x-01` … `x-06`).
 - Opis jak przy rolce; pierwsze słowa = teza z liczbą.
 
-**Relacje – 3 w tygodniu, 5 minut** (`SPOLECZNOSC.md` §4): „Nowa rolka” + ankieta, środa „Zgadnij” (quiz), sobota „Wy wybieracie” (ankieta: która gmina w przyszłym tygodniu). Naklejka z pytaniem („Napisz swoją gminę”) raz w tygodniu – odpowiedzi idą do kolejki.
+**Relacje – 3 w tygodniu, 5 minut** (`SPOLECZNOSC.md` §4): „Nowa rolka” + ankieta, środa „To czy to?” (naklejka-quiz A / B, odpowiedź wieczorem tego samego dnia), sobota „Wy wybieracie” (ankieta: która gmina w przyszłym tygodniu). Naklejka z pytaniem („Napisz swoją gminę”) raz w tygodniu – odpowiedzi idą do kolejki.
 
 **Przypięte rolki na profilu:** po 2 tygodniach 3 najlepsze według utrzymania (`PLATFORMY.md` §6). **Collab** z kontem z niszy – od 1000 obserwujących (`SPOLECZNOSC.md` §6).
 
@@ -146,7 +169,7 @@ Wspólne dla wszystkich: plik 1080 × 1920, 18–30 s, bez znaku wodnego innej p
 Pełne zasady: `PLATFORMY.md` §4, bank wpisów: `X.md` (tygodnie 1–3 gotowe).
 | | Zasada |
 |---|---|
-| Format | jedno zdanie z miejscem i liczbą; ranking z grafiką; porównanie; zgadywanka; ankieta; wątek piątkowy; rolka najlepsza z tygodnia z `napisy.srt` |
+| Format | jedno zdanie z miejscem i liczbą; ranking z grafiką; porównanie; zgadywanka i ankieta (odpowiedź zawsze tego samego dnia, w odpowiedzi pod wpisem); wątek piątkowy; rolka najlepsza z tygodnia z `napisy.srt` |
 | Godziny | 8:00, 12:30, 21:00 (+17:00 przy temacie dnia); planowanie rano na x.com |
 | Hashtag | najwyżej jeden i tylko popularny tego dnia |
 | Pierwsze słowa | miejsce albo liczba |
@@ -168,7 +191,7 @@ Wiecie, dlaczego tak jest? Krótki film z mapą: {link w komentarzu}
 ### 7.6 LinkedIn (od stycznia)
 - **Dla kogo:** dziennikarze, samorządowcy, nauczyciele, analitycy, ludzie od nieruchomości. Nie rolki z dźwiękiem z trendów, tylko **dokument (karuzela PDF) albo jedna grafika**.
 - **Format:** wtorek–czwartek 8:00, raz w tygodniu. Pierwsza linijka = liczba („W 93 gminach na 100 więcej ludzi umiera, niż się rodzi.”), potem 3–4 krótkie akapity: co pokazują dane, jakie są zastrzeżenia, skąd dane, link do strony na końcu.
-- **Tematy:** Polska w skali, Było–jest, Kasa (budżety gmin, płace, mieszkania). Bez Pojedynków i zgadywanek.
+- **Tematy:** Polska w skali, Było–jest, Kasa (budżety gmin, płace, mieszkania). Bez quizów i zgadywanek.
 - **CTA:** „Dane każdej gminy: faktografia.eu” + pytanie zawodowe („Widzicie to u siebie w powiecie?”).
 - Publikuje właściciel ze swojego profilu albo ze strony Faktografii – decyzja właściciela; treść przygotowuje Claude.
 
@@ -183,7 +206,7 @@ Wiecie, dlaczego tak jest? Krótki film z mapą: {link w komentarzu}
 |---|---|---|---|
 | **Media lokalne** | rolka o konkretnej gminie → mail do lokalnego portalu, gazety albo radia tej okolicy (szablon niżej). Najlepsze: rekordy województwa, Było–jest, Sprawdzam | 2 maile/tydz. | od 7.12 |
 | **Grupy lokalne FB** | §7.5 | 2–3/tydz. | już |
-| **Współprace z twórcami** | konta o geografii, mapach, danych, historii lokalnej. Oferta: „zrobię mapę gmin do Twojego tematu” albo wspólny Pojedynek (ich miasto kontra nasze) jako IG Collab lub duet | 1 rozmowa/2 tyg. | od 1000 obserwujących (IG Collab), duety wcześniej |
+| **Współprace z twórcami** | konta o geografii, mapach, danych, historii lokalnej. Oferta: „zrobię mapę gmin do Twojego tematu” albo wspólne pytanie „A czy B?” o ich okolicy (bez rywalizacji miast) jako IG Collab lub duet | 1 rozmowa/2 tyg. | od 1000 obserwujących (IG Collab), duety wcześniej |
 | **Komentarze u większych kont** | liczba, która coś dodaje, bez linku (`SPOLECZNOSC.md` §5) | 3/tydz. | już |
 | **Nauczyciele** | od lutego: karuzela/PDF „Twoja gmina w liczbach – na lekcję geografii”, rozesłana na LinkedIn i w grupach nauczycieli | 1 raz | luty |
 | **Newsletter lub kanał nadawczy IG** | dopiero gdy komentarzy jest > 15 na rolkę (`SPOLECZNOSC.md` §6); pomysł: „Gmina tygodnia” w piątek | – | decyzja po 90 dniach |
@@ -201,7 +224,7 @@ Wysyłamy w dniu rolki rano, jeden mail na redakcję, bez ponaglania. Gdy redakc
 
 **Wiadomość do twórcy (współpraca):**
 ```
-Cześć, robię Faktografię – mapy gmin z danymi GUS. Oglądam Twoje {o czym}. Mam pomysł: {wspólny Pojedynek / mapa do Twojego tematu}.
+Cześć, robię Faktografię – mapy gmin z danymi GUS. Oglądam Twoje {o czym}. Mam pomysł: {wspólne pytanie z mapą / mapa do Twojego tematu}.
 Liczby i mapę przygotuję ja, Ty dodajesz swoją opowieść. Wrzucamy jako wspólny post (Collab). Daj znać, czy ma sens.
 ```
 
@@ -265,7 +288,7 @@ Razem ok. 3–4 h tygodniowo dla właściciela, jak w `PRODUKCJA.md`; nowe platf
 
 **Neutralność polityczna:** pokazujemy liczby, nie oceniamy władz ani partii; żadnych nazwisk polityków; w kampaniach wyborczych bez tematów, które da się przypiąć do sporu partyjnego (wyniki wyborów, „która władza zbudowała”). Komentarze polityczne: „Pokazujemy tylko liczby – ocenę zostawiamy Tobie.” (`SPOLECZNOSC.md` §2). Obraźliwe – ukryj.
 
-**Bez wyśmiewania miejsc:** słaby wynik zawsze obok mocnego (Łódź wygrywa bibliotekami, Bytom bez żartów); nigdy „najgorsza”, „dno”, „zadupie” (`ZASADY.md` §2). Gdy mieszkańcy poczują się urażeni – odpowiadamy rzeczowo, a jeśli mają rację co do tonu, poprawiamy opis i dziękujemy.
+**Bez wyśmiewania miejsc:** słaby wynik zawsze obok mocnego (Łódź – czytelnicy bibliotek, Bytom bez żartów); bez rywalizacji „miasto kontra miasto” i bez werdyktów „kto lepszy”; nigdy „najgorsza”, „dno”, „zadupie” (`ZASADY.md` §2). Gdy mieszkańcy poczują się urażeni – odpowiadamy rzeczowo, a jeśli mają rację co do tonu, poprawiamy opis i dziękujemy.
 
 **Inne ryzyka:**
 | Ryzyko | Co robimy |
@@ -284,9 +307,10 @@ Ostateczny plan piszemy po przeglądzie 18.12 (`SERIE.md`). Propozycja do decyzj
 
 1. **22.12–3.01 – święta:** bez nowych rolek z planu 22–24.12 (decyzja w `SERIE.md`); od 27.12 (nowe znaki ElevenLabs) 2–3 rolki „Sprawdzam” z kolejki i jedna zbiorcza **„Najczęściej pytaliście w grudniu”** (gminy z komentarzy, po jednej liczbie). Na X: wątek „10 liczb z grudnia” (najlepsze wpisy według odpowiedzi).
 2. **Rytm styczniowy (od 4.01):** 6 rolek w tygodniu zamiast 7 (jeden dzień wolny na odpowiedzi), w tym **2 dni „Sprawdzam”** (gminy z komentarzy), 2 najlepsze ramy z przeglądu po 1 dniu więcej, reszta po jednym; najsłabsza rama wypada.
-3. **Nowa seria: „Turniej miast”** (Pojedynek w drabince): 8 miast wojewódzkich, każdy piątek jeden pojedynek, zwycięzcy grają dalej; widzowie w ankiecie (relacje IG, X) wybierają, które pary grają i jakie rundy. Łączy dwie najsilniejsze rzeczy: spór i udział widza. Finał na koniec lutego.
+3. **„Wasze pytania”** (rozwinięcie „To czy to?”): widzowie w komentarzach i ankietach proponują pytania „A czy B?” albo „zgadnij wartość”; co piątek jedno z nich jako quiz, z podziękowaniem dla autora. Wariant 3 pytań w jednej rolce („ile trafiłeś na 3?”) testujemy w styczniu. Udział widza bez rywalizacji miast.
 4. **„Twoja gmina: wyżej czy niżej?”** – rolka z mapą całej Polski i jednym wskaźnikiem, w której widz sam szuka swojej gminy (komentarz: „u mnie ciemno”). Test jako nowe pytanie końcowe (reguła 5 w §10).
 5. **Starty platform:** YouTube Shorts i strona FB od 4.01 (ta sama rolka); LinkedIn – co tydzień „Polska w skali”; pierwszy wpis na Wykop/Reddit z najlepszym rankingiem grudnia.
 6. **Media lokalne:** 2 maile tygodniowo z rolkami „Sprawdzam” i rekordami województw.
-7. **Tematy z banku na styczeń** (liczby już sprawdzone w `TEMATY.md` i `SERIE.md`, zapas): Sierakowice i Podkowa Leśna, jeśli nie poszły w grudniu; Długołęka (wieś większa niż 217 z 302 gmin miejskich); kurorty, które się wyludniają (Hel, Łeba); 191 gmin, w których z kanalizacji korzysta mniej niż co dziesiąty mieszkaniec; tylko 9 z 380 powiatów z dodatnim przyrostem naturalnym.
-8. **Pomiar:** w piątek 29.01 raport miesiąca wg §10 i decyzja o lutym (współprace, nauczyciele, ewentualny test promocji).
+7. **Absurdy w danych** – zapas tematów do sprawdzenia: Grabówka pod Białymstokiem (saldo migracji +41 na 1000, 1. w Polsce), gminy z przedszkolami powyżej 150% (Sejny 186, Tomaszów Lubelski 168), Cisna (najwięcej lasu i jednocześnie najwyższy udział bezrobotnych, 16,6%) – przed użyciem sprawdzić szereg lat.
+8. **Tematy z banku na styczeń** (liczby już sprawdzone w `TEMATY.md` i `SERIE.md`, zapas): Sierakowice i Podkowa Leśna, jeśli nie poszły w grudniu; Długołęka (wieś większa niż 217 z 302 gmin miejskich); kurorty, które się wyludniają (Hel, Łeba); 191 gmin, w których z kanalizacji korzysta mniej niż co dziesiąty mieszkaniec; tylko 9 z 380 powiatów z dodatnim przyrostem naturalnym.
+9. **Pomiar:** w piątek 29.01 raport miesiąca wg §10 i decyzja o lutym (współprace, nauczyciele, ewentualny test promocji).

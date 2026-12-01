@@ -1,0 +1,70 @@
+{
+  "nr": "04",
+  "slug": "to-czy-to-krakow-wroclaw",
+  "wskaznik": "dwellings-per-1000",
+  "poziom": "powiat",
+  "rok": 2025,
+  "tytul": "Nowe mieszkania: Kraków i Wrocław.",
+  "podtytul": "Nowe mieszkania na 1000 mieszkańców, powiaty, 2025",
+  "przedzialy": [
+    2,
+    4,
+    6,
+    10
+  ],
+  "zaokraglenie": 1,
+  "teza": [
+    "Gdzie więcej mieszkań:",
+    "Kraków czy Wrocław?"
+  ],
+  "pytanie": "Trafiłeś? Jakie pytanie zadać następnym razem?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": [
+        "1261",
+        "0264"
+      ],
+      "etykiety": [
+        "1261",
+        "0264"
+      ],
+      "zagadka": true,
+      "lektor": "Gdzie oddaje się więcej nowych mieszkań na tysiąc mieszkańców: w Krakowie czy we Wrocławiu?"
+    },
+    {
+      "zagadka": true,
+      "lektor": "Zatrzymaj film i wpisz swój typ w komentarzu."
+    },
+    {
+      "zakresl": "0264",
+      "liczba": {
+        "teryt": "0264",
+        "podpis": "nowych mieszkań na 1000 mieszkańców, {nazwa}"
+      },
+      "lektor": "Więcej oddaje Wrocław: ponad jedenaście na tysiąc osób. W Krakowie prawie dziesięć.",
+      "napis": "Więcej oddaje Wrocław: ponad 11 na 1000 osób. W Krakowie prawie 10."
+    },
+    {
+      "kamera": "1863",
+      "zakresl": "1863",
+      "etykiety": [
+        "1863"
+      ],
+      "liczba": {
+        "teryt": "1863",
+        "podpis": "nowych mieszkań na 1000 mieszkańców, {nazwa}"
+      },
+      "lektor": "A najwięcej spośród wszystkich powiatów w Polsce buduje Rzeszów: ponad piętnaście na tysiąc.",
+      "napis": "A najwięcej spośród wszystkich powiatów w Polsce buduje Rzeszów: ponad 15 na 1000."
+    },
+    {
+      "lektor": "Trafiłeś? Jakie pytanie zadać następnym razem? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

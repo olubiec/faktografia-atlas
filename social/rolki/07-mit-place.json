@@ -16,7 +16,7 @@
     "Najwięcej zarabia się",
     "w Warszawie? Nie."
   ],
-  "pytanie": "Jaki mit sprawdzić następny?",
+  "pytanie": "Co jeszcze sprawdzić?",
   "tempo": 1.08,
   "sceny": [
     {
@@ -62,7 +62,7 @@
       "napis": "GUS liczy tu tylko firmy, w których pracuje więcej niż 9 osób."
     },
     {
-      "lektor": "Jaki mit sprawdzić następny? Napisz w komentarzu."
+      "lektor": "Co jeszcze sprawdzić? Napisz w komentarzu."
     }
   ],
   "glos": {

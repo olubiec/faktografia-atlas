@@ -84,7 +84,7 @@ Zasady wpisów:
 - **Dźwięk z trendów** (§2) – w każdej rolce.
 - **Odpowiedź filmem na komentarz** – seria „Sprawdzam Twoją gminę” (`SPOLECZNOSC.md` §2a). Tylko z aplikacji. Naklejka z komentarzem ląduje u góry – przesuń ją na mapę, żeby nie zasłaniała tezy.
 - **Słowa kluczowe** – TikTok działa jak wyszukiwarka: nazwa miejsca i zjawiska w 1. linijce opisu i w tezie.
-- **Playlisty profilu:** „Sprawdzam Twoją gminę”, „Rekordy”, „Pojedynek” – od 3 rolek w serii.
+- **Playlisty profilu:** opisowe nazwy, np. „Sprawdzam Twoją gminę”, „Rekordy”, „Quizy z mapą” – od 3 rolek w serii (w samych rolkach nazw serii nie ma).
 - **Duet / Stitch włączone** – inni mogą reagować na nasze liczby (darmowy zasięg).
 - Publikacja: aplikacja → wideo z Dysku → dźwięk → napisy → opis → „Więcej opcji”. Jeśli aplikacja ma „Zaplanuj” – planujesz na godzinę z §6; jeśli nie – „Wersja robocza” i publikujesz o tej godzinie (1 minuta).
 

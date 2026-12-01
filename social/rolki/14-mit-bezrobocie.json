@@ -17,7 +17,7 @@
     "Najmniej bezrobotnych",
     "w Warszawie? Nie."
   ],
-  "pytanie": "Jaki mit sprawdzić następny?",
+  "pytanie": "Co jeszcze sprawdzić?",
   "tempo": 1.08,
   "sceny": [
     {
@@ -70,7 +70,7 @@
       "napis": "To ponad 18 razy więcej niż pod Poznaniem."
     },
     {
-      "lektor": "Jaki mit sprawdzić następny? Napisz w komentarzu."
+      "lektor": "Co jeszcze sprawdzić? Napisz w komentarzu."
     }
   ],
   "glos": {

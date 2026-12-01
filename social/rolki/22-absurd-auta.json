@@ -1,0 +1,67 @@
+{
+  "nr": "22",
+  "slug": "absurd-auta",
+  "wskaznik": "cars-per-1000",
+  "poziom": "powiat",
+  "rok": 2025,
+  "tytul": "Więcej aut niż mieszkańców.",
+  "podtytul": "Samochody osobowe na 1000 mieszkańców, powiaty, 2025",
+  "przedzialy": [
+    600,
+    650,
+    700,
+    800
+  ],
+  "zaokraglenie": 0,
+  "teza": [
+    "Tu jest więcej aut",
+    "niż mieszkańców"
+  ],
+  "pytanie": "Ile aut jest w Twoim powiecie? Jak myślisz?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "1432",
+      "zakresl": "1432",
+      "etykiety": [
+        "1432"
+      ],
+      "liczba": {
+        "teryt": "1432",
+        "podpis": "samochodów osobowych na 1000 mieszkańców, {nazwa}"
+      },
+      "lektor": "W powiecie warszawskim zachodnim na tysiąc mieszkańców przypada tysiąc dwadzieścia zarejestrowanych samochodów osobowych.",
+      "napis": "W powiecie warszawskim zachodnim na 1000 mieszkańców przypada 1020 zarejestrowanych samochodów osobowych."
+    },
+    {
+      "lektor": "Czyli więcej aut niż ludzi, licząc razem z dziećmi."
+    },
+    {
+      "liczba": {
+        "teryt": "1432",
+        "rok": 2009,
+        "podpis": "samochodów osobowych na 1000 mieszkańców w 2009 roku, {nazwa}"
+      },
+      "lektor": "W dwa tysiące dziewiątym roku było ich tu nieco ponad pięćset.",
+      "napis": "W 2009 roku było ich tu nieco ponad 500."
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "lektor": "Najpewniej to sprawa rejestracji: firmy i leasing zapisują tu całe floty.",
+      "napis": "Najpewniej to sprawa rejestracji: firmy i leasing zapisują tu całe floty."
+    },
+    {
+      "lektor": "W typowym powiecie: około sześciuset pięćdziesięciu na tysiąc.",
+      "napis": "W typowym powiecie: ok. 650 na 1000."
+    },
+    {
+      "lektor": "Ile aut jest w Twoim powiecie? Jak myślisz? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}
