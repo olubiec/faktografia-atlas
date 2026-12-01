@@ -24,7 +24,7 @@ Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w oso
 
 ## Odpowiedzi na komentarze
 - Gmina z komentarza → „[Gmina]: w 2003 roku [x]% mieszkańców miało 65+, dziś [y]%.” Liczby z `public/data/values/share-65plus.json`.
-- „Skąd wiadomo, że to kopalnia?” → „Nie wiadomo na pewno, dlatego w filmie jest »najpewniej«. Dane pokazują tylko zmianę udziału seniorów.”
+- „Skąd wiadomo, że to kopalnia?” → „Nie wiadomo na pewno: film mówi tylko, że miasto wyrosło przy kopalni i przyjeżdżali młodzi. Dane pokazują zmianę udziału seniorów, przyczyna to hipoteza.”
 - Bez ocen miasta („starzeje się”, „umiera”).
 
 ## Poza algorytmem

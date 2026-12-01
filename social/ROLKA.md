@@ -2,6 +2,15 @@
 
 **Decyzja 30.11 (wieczór):** rolka wygląda jak **strona Faktografii** (`docs/STYL.md`, „Kalka i korekta”, tryb jasny), tak jak pierwsza rolka z 30.11, i mówi **naturalną polszczyzną** jak jej lektor. Z nowego formatu zostaje to, co poprawia zasięg: **teza od pierwszej klatki, 18–30 s, jedna główna liczba na scenę, pytanie na końcu.** Odrzucone jako „AI slop”: ciemne tło z szarą mapą, biała belka-pudełko, wielkie napisy karaoke z obrysem, pulsowanie, kalki z angielskiego („tyle miejsca, co 35 boisk”, „A najgęściej? Nie w Warszawie.”).
 
+## Długość i tempo (od 2.12, po statystykach 01)
+Dane: TikTok 1.12, rolka 01 (22 s) – po 1 s zostaje 76% widzów, po 3 s ok. 50%, do końca ogląda 9,45%, średnio 9,2 s z 22 s. Te zasady mają pierwszeństwo przed „18–30 s” i „5–7 zdań” w §1, §7 i §8.
+1. **Długość 12–15 s** (rolka z pytaniem i odliczaniem najwyżej ok. 17 s; odliczanie jedno, 3 s).
+2. **Ruch i lektor od pierwszej klatki** – zero ciszy i statycznej klatki na starcie (generator: lektor od 0 s, wyraźniejszy najazd kamery od pierwszej klatki).
+3. **Kluczowa liczba i jej sens w pierwszych 5 s**; kontekst najwyżej jedno zdanie.
+4. **Zakończenie:** lektor nie czyta osobno „Sprawdź swój powiat na faktografia.eu” – zostaje tylko napis nad mapą na ostatnie ok. 1,5 s (pole `koniec: 1.5` w JSON-ie, opcjonalnie `koniecKamera: "polska"`). W 02 tak samo potraktowane pytanie końcowe.
+
+Skracanie gotowej rolki bez nowego lektora (bez kosztów ElevenLabs): w scenach pole `wycinek: [od, do]` (sekundy w `lektor.mp3`), opcjonalnie `pauza` (s ciszy po scenie, np. odliczanie). Tak skrócone 1.12 wieczorem rolki 02 (14,8 s) i 04 (16,3 s).
+
 ## 1. Szablon czasowy
 Długość **18–30 s**, 5–7 zdań lektora, **jedno zdanie = jedna scena**. Scena zmienia się dopiero **po końcu zdania** (kamera rusza, gdy lektor skończy mówić), nigdy w jego trakcie.
 

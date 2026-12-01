@@ -32,11 +32,21 @@
         "0264"
       ],
       "zagadka": true,
-      "lektor": "Gdzie oddaje się najwięcej nowych mieszkań na tysiąc mieszkańców: w Krakowie, w Łodzi czy we Wrocławiu?"
+      "lektor": "Gdzie oddaje się najwięcej nowych mieszkań na tysiąc mieszkańców?",
+      "napis": "Gdzie oddaje się najwięcej nowych mieszkań na 1000 mieszkańców?",
+      "wycinek": [
+        0,
+        3.69
+      ]
     },
     {
       "zagadka": true,
-      "lektor": "Trzy sekundy na typ."
+      "lektor": "Trzy sekundy na typ.",
+      "wycinek": [
+        6.48,
+        7.65
+      ],
+      "pauza": 1.9
     },
     {
       "kamera": [
@@ -54,8 +64,12 @@
         "teryt": "0264",
         "podpis": "nowych mieszkań na 1000 mieszkańców, {nazwa}"
       },
-      "lektor": "Najwięcej we Wrocławiu: ponad jedenaście na tysiąc osób. W Krakowie prawie dziesięć, w Łodzi dziewięć.",
-      "napis": "Najwięcej we Wrocławiu: ponad 11 na 1000 osób. W Krakowie prawie 10, w Łodzi 9."
+      "lektor": "Najwięcej we Wrocławiu: ponad jedenaście na tysiąc osób.",
+      "napis": "Najwięcej we Wrocławiu: ponad 11 na 1000 osób.",
+      "wycinek": [
+        10.71,
+        14.01
+      ]
     },
     {
       "kamera": "1863",
@@ -68,15 +82,18 @@
         "podpis": "nowych mieszkań na 1000 mieszkańców, {nazwa}"
       },
       "lektor": "Najwięcej spośród wszystkich powiatów w Polsce buduje Rzeszów: ponad piętnaście na tysiąc.",
-      "napis": "Najwięcej spośród wszystkich powiatów w Polsce buduje Rzeszów: ponad 15 na 1000."
-    },
-    {
-      "lektor": "Sprawdź swój powiat na faktografia.eu."
+      "napis": "Najwięcej spośród wszystkich powiatów w Polsce buduje Rzeszów: ponad 15 na 1000.",
+      "wycinek": [
+        17.36,
+        22.53
+      ]
     }
   ],
   "glos": {
     "voice_id": "sMFqNNk2AXwIgMKIdXwN",
     "model": "eleven_v3",
     "stabilnosc": 0.5
-  }
+  },
+  "koniec": 1.5,
+  "koniecKamera": "polska"
 }

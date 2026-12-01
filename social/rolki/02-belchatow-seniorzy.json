@@ -28,7 +28,11 @@
         "przyrostek": "%"
       },
       "lektor": "W Bełchatowie w dwa tysiące trzecim roku tylko pięć procent mieszkańców miało sześćdziesiąt pięć lat albo więcej.",
-      "napis": "W Bełchatowie w 2003 roku tylko 5% mieszkańców miało 65 lat albo więcej."
+      "napis": "W Bełchatowie w 2003 roku tylko 5% mieszkańców miało 65 lat albo więcej.",
+      "wycinek": [
+        0,
+        6.13
+      ]
     },
     {
       "rok": 2025,
@@ -39,9 +43,20 @@
         "przyrostek": "%"
       },
       "lektor": "Dziś to ponad dwadzieścia cztery procent, prawie co czwarty.",
-      "napis": "Dziś to ponad 24%, prawie co czwarty."
+      "napis": "Dziś to ponad 24%, prawie co czwarty.",
+      "wycinek": [
+        6.24,
+        9.53
+      ]
     },
     {
+      "kamera": "polska",
+      "lektor": "Miasto wyrosło w latach siedemdziesiątych przy kopalni, do pracy przyjeżdżali młodzi.",
+      "napis": "Miasto wyrosło w latach 70. przy kopalni, do pracy przyjeżdżali młodzi.",
+      "wycinek": [
+        15.29,
+        19.65
+      ],
       "liczba": {
         "iloraz": [
           "1001011",
@@ -53,25 +68,13 @@
         ],
         "zaokraglenie": 1,
         "podpis": "tyle razy większy udział seniorów niż w 2003"
-      },
-      "lektor": "Ich udział wzrósł cztery i pół raza, najszybciej wśród gmin powyżej pięciu tysięcy mieszkańców.",
-      "napis": "Ich udział wzrósł 4,5 raza, najszybciej wśród gmin powyżej 5 tys. mieszkańców."
-    },
-    {
-      "kamera": "polska",
-      "lektor": "Miasto wyrosło w latach siedemdziesiątych przy kopalni, do pracy przyjeżdżali młodzi.",
-      "napis": "Miasto wyrosło w latach 70. przy kopalni, do pracy przyjeżdżali młodzi."
-    },
-    {
-      "lektor": "Najpewniej to oni są dziś na emeryturze."
-    },
-    {
-      "lektor": "Jak zmieniła się Twoja gmina? Napisz w komentarzu."
+      }
     }
   ],
   "glos": {
     "voice_id": "sMFqNNk2AXwIgMKIdXwN",
     "model": "eleven_v3",
     "stabilnosc": 0.5
-  }
+  },
+  "koniec": 1.5
 }

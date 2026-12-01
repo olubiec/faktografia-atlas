@@ -1,23 +1,11 @@
 1
-00:00:00,200 --> 00:00:05,850
+00:00:00,000 --> 00:00:05,676
 W Bełchatowie w 2003 roku tylko 5% mieszkańców miało 65 lat albo więcej.
 
 2
-00:00:06,000 --> 00:00:08,990
+00:00:05,861 --> 00:00:08,907
 Dziś to ponad 24%, prawie co czwarty.
 
 3
-00:00:09,159 --> 00:00:14,109
-Ich udział wzrósł 4,5 raza, najszybciej wśród gmin powyżej 5 tys. mieszkańców.
-
-4
-00:00:14,373 --> 00:00:18,374
+00:00:09,093 --> 00:00:13,130
 Miasto wyrosło w latach 70. przy kopalni, do pracy przyjeżdżali młodzi.
-
-5
-00:00:18,513 --> 00:00:20,809
-Najpewniej to oni są dziś na emeryturze.
-
-6
-00:00:21,008 --> 00:00:23,736
-Jak zmieniła się Twoja gmina? Napisz w komentarzu.
