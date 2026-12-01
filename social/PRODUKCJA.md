@@ -77,7 +77,8 @@ Brief (`rolki/NN-nazwa.md`) jest dla ludzi, JSON dla generatora. Pełny wzorzec:
 - **Jedna scena = jedno zdanie lektora.** Pole, którego scena nie ma, zostaje z poprzedniej sceny. Ostatnia scena bez `kamera` wraca do wyglądu sceny 1 (zapętlenie).
 - `kamera` – `"polska"` albo kod TERYT miejsca (z `public/data/units.json`, string; 7 cyfr dla gmin). Kamera rusza **po końcu poprzedniego zdania**.
 - `zakresl` – jedno miejsce z obrysem i kółkiem korekty; `null` = bez zakreślenia. `etykiety` – miejsca z nazwą i liczbą na mapie.
-- `liczba` – duża liczba pod mapą: `teryt` (wartość miejsca), `"polska"` (średnia kraju liczona z danych, na razie dla gęstości) albo `iloraz` [A, B] (A ÷ B, „razy więcej”). `{nazwa}` w podpisie = nazwa miejsca.
+- `liczba` – duża liczba pod mapą: `teryt` (wartość miejsca), `"polska"` (średnia kraju liczona z danych, na razie dla gęstości) albo `iloraz` [A, B] (A ÷ B, „razy więcej”). `{nazwa}` w podpisie = nazwa miejsca. Opcjonalnie `rok` – liczba z innego roku niż rolka (rama „Było–jest”: `{"teryt": "1001011", "rok": 2003, …}`; przy ilorazie `"rok": [2025, 2003]`).
+- `tempo` (na górze pliku, np. `1.08`) – przyspiesza nagranie lektora bez zmiany wysokości głosu i bez nowego nagrania (`ROLKA.md` §6).
 - `lektor` – tekst dla głosu (liczby słowami, bez cyfr); `napis` – to samo zdanie z cyframi do `napisy.srt` (gdy brak, bierze `lektor`).
 - `przedzialy` – 4 progi kartogramu (5 klas jak na stronie); dobierz tak, żeby kontrast był widoczny na poziomie rolki.
 - Kontrole generatora: `ROLKA.md` §8. Którykolwiek warunek nie przechodzi → render się nie zaczyna.

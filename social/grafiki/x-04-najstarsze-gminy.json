@@ -1,0 +1,15 @@
+{
+  "slug": "x-04-najstarsze-gminy",
+  "typ": "ranking",
+  "wskaznik": "share-65plus",
+  "poziom": "gmina",
+  "rok": 2025,
+  "kierunek": "najwyzsze",
+  "n": 5,
+  "zaokraglenie": 1,
+  "przedzialy": [16, 19, 22, 26],
+  "tytul": "Mieszkańcy w wieku 65+.",
+  "podtytul": "Procent ludności, gminy, 2025",
+  "teza": ["Najstarsze gminy w Polsce.", "Cztery z pięciu na Podlasiu"],
+  "zaznacz": 1
+}

@@ -6,15 +6,29 @@
   "rok": 2025,
   "tytul": "Gęstość zaludnienia.",
   "podtytul": "Osoby na km², gminy, 2025",
-  "przedzialy": [50, 100, 200, 500],
-  "teza": ["Tu mieszkają", "4 osoby na km²"],
+  "przedzialy": [
+    50,
+    100,
+    200,
+    500
+  ],
+  "teza": [
+    "Tu mieszkają",
+    "4 osoby na km²"
+  ],
   "pytanie": "Którą gminę sprawdzić następną?",
+  "tempo": 1.08,
   "sceny": [
     {
       "kamera": "1801052",
       "zakresl": "1801052",
-      "etykiety": ["1801052"],
-      "liczba": { "teryt": "1801052", "podpis": "osoby na km² w gminie {nazwa}" },
+      "etykiety": [
+        "1801052"
+      ],
+      "liczba": {
+        "teryt": "1801052",
+        "podpis": "osoby na km² w gminie {nazwa}"
+      },
       "lektor": "W gminie Lutowiska w Bieszczadach na kilometr kwadratowy przypadają cztery osoby.",
       "napis": "W gminie Lutowiska w Bieszczadach na km² przypadają 4 osoby."
     },
@@ -23,19 +37,34 @@
     },
     {
       "kamera": "polska",
-      "liczba": { "teryt": "polska", "podpis": "średnia w Polsce, osób na km²" },
+      "liczba": {
+        "teryt": "polska",
+        "podpis": "średnia w Polsce, osób na km²"
+      },
       "lektor": "Średnia dla kraju to sto dziewiętnaście.",
       "napis": "Średnia dla kraju to 119."
     },
     {
       "kamera": "1434031",
       "zakresl": "1434031",
-      "etykiety": ["1465011", "1434031"],
-      "liczba": { "teryt": "1434031", "podpis": "osób na km² w gminie {nazwa}" },
+      "etykiety": [
+        "1465011",
+        "1434031"
+      ],
+      "liczba": {
+        "teryt": "1434031",
+        "podpis": "osób na km² w gminie {nazwa}"
+      },
       "lektor": "Najgęściej zaludniona gmina to wcale nie Warszawa, tylko sąsiednie Ząbki."
     },
     {
-      "liczba": { "iloraz": ["1434031", "1801052"], "podpis": "gęściej niż w Lutowiskach" },
+      "liczba": {
+        "iloraz": [
+          "1434031",
+          "1801052"
+        ],
+        "podpis": "gęściej niż w Lutowiskach"
+      },
       "lektor": "Na kilometrze kwadratowym mieszka tam ponad cztery tysiące osób, ponad tysiąc razy więcej niż w Lutowiskach.",
       "napis": "Na km² mieszka tam ponad 4 tys. osób, ponad 1000 razy więcej niż w Lutowiskach."
     },

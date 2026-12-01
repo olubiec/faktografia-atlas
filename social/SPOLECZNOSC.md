@@ -28,14 +28,31 @@ Algorytm daje pierwsze wyświetlenia. Obserwujący zostają, bo **czują, że kt
 ## 2a. „Sprawdzam Twoją gminę” – od komentarza do filmu (24–48 h)
 To główny sposób na rozmowę: ktoś pisze gminę, my odpowiadamy filmem. Widz widzi, że go słuchamy. Inni widzą, że warto napisać.
 
-1. **Komentarz z nazwą miejsca** (TikTok, IG, odpowiedź na X) → od razu odpowiedź tekstem: „Zapisane, film będzie jutro.” Polub komentarz.
-2. **Analiza (1 minuta):** w repo `faktografia-rolki` uruchom `node src/gmina.js "<nazwa>"`. Narzędzie pokazuje wszystkie wskaźniki gminy z miejscem w Polsce i w województwie, najciekawsze na górze. Gdy nazw jest kilka (gmina miejska i wiejska), podaje kody TERYT do wyboru.
-3. **Teza:** bierzemy 1 rzecz z góry tabeli (rekord w województwie albo czołówka lub koniec Polski) i jedną liczbę odniesienia (średnia Polski, sąsiednie miasto). Zasady `ZASADY.md` obowiązują, a zwłaszcza ta, że **nie wyśmiewamy miejsca**. Gdy w gminie nie ma nic skrajnego, tezą jest „najbardziej przeciętna gmina”, „bliżej średniej niż Warszawa” itp.
-4. **Rolka 15–22 s** (4–5 scen, ok. 45 słów): scena 1 – gmina z kółkiem korekty i tezą („Wieliczka buduje najwięcej w Małopolsce”), scena 2 – liczba i miejsce w rankingu, scena 3 – odniesienie (Polska albo sąsiad), scena 4 – drugi ciekawy wskaźnik albo twist, ostatnia: „Którą gminę sprawdzić następną? Napisz w komentarzu.” Wzór JSON-a: `rolki/01-gestosc-remake.json` (inne `wskaznik`, `kamera`, `zakresl`).
+**Koncepcja (decyzja 1.12): nie „metryczka”, tylko 3 liczby, które coś mówią.** Sama ludność albo powierzchnia nikogo nie obchodzi, a mieszkaniec zna je i tak. Chwyta to, czego nie wie: **w czym jego gmina jest wyjątkowa na tle Polski albo sąsiada.** Każda liczba ma więc miejsce w rankingu albo porównanie.
+
+| Rola | Co | Skąd (`gmina.js`) | Przykład (Wieliczka) |
+|---|---|---|---|
+| 1. **Rekord** – teza | wskaźnik z samej góry tabeli: miejsce w województwie albo w Polsce | kolumny „Miejsce w Polsce”, „W województwie” | „Wieliczka buduje najwięcej w Małopolsce: 13 nowych mieszkań na tysiąc mieszkańców” |
+| 2. **Zmiana** | to samo miejsce kiedyś i dziś | kolumna „Było” | „W 1995 roku mieszkało tu 43 tysiące osób, dziś ponad 70 tysięcy” |
+| 3. **Zaskoczenie albo sąsiad** | coś, czego nikt by nie zgadł, albo porównanie z sąsiednią gminą lub miastem powiatowym | dalsze wiersze tabeli, `gmina.js "<sąsiad>"` | „Dochody gminy na mieszkańca są tu niższe niż w 8 na 10 gmin w Małopolsce” |
+| Koniec | **pytanie do mieszkańców** | – | „Kto jest z Wieliczki – wiecie, dlaczego tak się buduje? Którą gminę sprawdzić następną?” |
+
+**Dlaczego to działa:**
+- **Pytanie do mieszkańców** („wiecie, dlaczego?”) daje najwięcej komentarzy. Lokalni chętnie tłumaczą swoją gminę (fabryka, autostrada, sanatorium). Ich odpowiedzi to dla nas także tematy i wyjaśnienia na kolejne filmy.
+- **Imię i komentarz na ekranie.** Na TikToku naklejka z komentarzem widza jest częścią filmu. Autor udostępnia film, bo jest o nim. Inni piszą, bo też chcą „swój” film.
+- **Sąsiad i duma.** Porównanie z sąsiednią gminą wywołuje spór w komentarzach („u nas lepiej”). To dobry spór, o ile liczby są rzetelne i nikogo nie wyśmiewamy.
+- **Kolejka na widoku.** Odpowiedź od razu: „Zapisane, jesteś {N}. w kolejce, film w ciągu 2 dni” + jedna liczba z `gmina.js`. Widz wraca, żeby sprawdzić, czy film już jest. Inni widzą, że kolejka działa.
+- **Za mało albo za dużo:** 3 liczby, ok. 20 s. Jedna to za mało, by mówić o „analizie”. Pięć i więcej to tabela, a nie historia.
+
+**Przebieg:**
+1. **Komentarz z nazwą miejsca** (TikTok, IG, odpowiedź na X) → w ciągu godziny odpowiedź tekstem z jedną liczbą i miejscem w kolejce. Polub komentarz.
+2. **Analiza (1 minuta):** w repo `faktografia-rolki` uruchom `node src/gmina.js "<nazwa>"`. Narzędzie pokazuje wszystkie wskaźniki gminy z miejscem w Polsce i w województwie, wartość z pierwszego roku (kolumna „Było”) i najciekawsze wskaźniki na górze. Gdy nazw jest kilka (gmina miejska i wiejska), podaje kody TERYT do wyboru.
+3. **Wybór 3 liczb** jak w tabeli wyżej. Sprawdzasz szereg lat: skok w jednym roku to zwykle zmiana w rejestrze (`SERIE.md`, „Jak sprawdzać”). Zasady `ZASADY.md` obowiązują, a zwłaszcza ta, że **nie wyśmiewamy miejsca**: słaby wynik podajemy obok mocnego. Gdy w gminie nie ma nic skrajnego, tezą jest „najbardziej przeciętna gmina w województwie” – to też ciekawe.
+4. **Rolka 18–24 s** (5 scen, ok. 50 słów): 1 – „Sprawdziłem gminę {nazwa}” + teza-rekord z kółkiem korekty, 2 – miejsce w rankingu, 3 – zmiana (liczba z roku „Było”, pole `rok` w liczbie, `PRODUKCJA.md` §4), 4 – zaskoczenie albo sąsiad (etykiety obu gmin), 5 – pytanie do mieszkańców. Wzór JSON-a: `rolki/01-gestosc-remake.json`.
 5. **Publikacja:** TikTok → komentarz widza → „Odpowiedz filmem” → wgraj plik (naklejka z komentarzem na mapę, nie na tezę). Na IG zwykła rolka z opisem „Sprawdzam gminę z komentarza: {gmina}” i oznaczeniem autora komentarza, jeśli ma publiczne konto. Na X wpis z liczbą i odpowiedź pod pytaniem widza.
 6. **Domknięcie:** pod komentarzem: „Sprawdziłem – film jest na profilu.” Gmina trafia do `wyniki.csv` (`uwagi`: „sprawdzam, prośba od widza”).
 
-Gdy próśb jest więcej niż 1 dziennie: kolejka w kolejności zgłoszeń, a każdy dostaje od razu odpowiedź tekstem z jedną liczbą z `gmina.js` („Wieliczka: 13 nowych mieszkań na 1000 mieszkańców, najwięcej w Małopolsce. Film w kolejce, ok. {N} dni.”).
+Gdy próśb jest więcej niż 2 dziennie: kolejka w kolejności zgłoszeń, a gminy, które nie zmieszczą się w tygodniu, dostają odpowiedź tekstem z 2 liczbami albo zbiorczy film „Sprawdzam 3 gminy z komentarzy” (po 7 s na gminę, tylko rekord).
 
 **Nigdy nie wymyślamy komentarzy** i nie podpisujemy rolki jako odpowiedzi, jeśli nikt nie pytał.
 

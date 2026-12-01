@@ -1,6 +1,6 @@
 # 01 – Gęstość: remake (test przed/po)
 
-Pierwsza rolka nowego formatu. Ten sam wskaźnik i **ten sam wygląd** co rolka z 30.11 (wygląd strony), ale z tezą od pierwszej klatki i w 23 s zamiast 53 s. Porównanie mierzy więc **konstrukcję**: tezę, długość i punkt skupienia.
+Pierwsza rolka nowego formatu. Ten sam wskaźnik i **ten sam wygląd** co rolka z 30.11 (wygląd strony), ale z tezą od pierwszej klatki i w 22 s zamiast 53 s. Porównanie mierzy więc **konstrukcję**: tezę, długość i punkt skupienia.
 
 | Pole | Treść |
 |---|---|
@@ -30,7 +30,7 @@ Pierwsza rolka nowego formatu. Ten sam wskaźnik i **ten sam wygląd** co rolka 
 | Lektor | nagrany 30.11 wieczorem (386 znaków), plik `faktografia-rolki/wyjscie/01-gestosc-remake/lektor.mp3`. Pierwsza wersja (z boiskami) – odrzucona |
 | Po premierze | rolkę z 30.11 archiwizujemy (`PUBLIKACJA.md` §7) |
 
-## Sceny i skrypt lektora (57 słów, 23,5 s)
+## Sceny i skrypt lektora (57 słów, 21,8 s przy tempie 1,08)
 | # | Lektor | Kamera | Zakreślenie / etykiety | Liczba pod mapą |
 |---|---|---|---|---|
 | 1 | W gminie Lutowiska w Bieszczadach na kilometr kwadratowy przypadają cztery osoby. | Lutowiska (powolny najazd) | Lutowiska / Lutowiska 4 | 4 – osoby na km² w gminie Lutowiska |

@@ -11,25 +11,18 @@
 | TikTok | „Sprawdzam Twoją gminę” jako odpowiedź filmem – **zawsze, gdy ktoś poda gminę** | ponad plan, w ciągu 24–48 h |
 
 - **Priorytet ma gmina z komentarza.** Gdy ktoś poprosi o gminę, rolka-odpowiedź zastępuje zaplanowaną rolkę dnia (zaplanowana idzie do zapasu). To najmocniejszy silnik rozmowy: widz widzi, że go słuchamy, a inni piszą swoje gminy.
-- **Testujemy formaty, nie tylko tematy:** w każdym tygodniu co najmniej jedna rolka „Sprawdzam”, jeden „Pojedynek” (dwie gminy), jeden „Rekord”, jeden „Mit”. Po 2 tygodniach zostawiamy to, co ma najwyższe utrzymanie i najwięcej komentarzy (`WYNIKI.md`).
+- **Testujemy formaty, nie tylko tematy:** w każdym tygodniu każda z 6 ram z `SERIE.md` (Rekord, Było–jest, Sprawdzam, Pojedynek, Zgadnij, Mit). Po 2 tygodniach zostawiamy to, co ma najwyższe utrzymanie i najwięcej komentarzy (`WYNIKI.md`).
 - **Ta sama rolka** na TikToku i Instagramie, tego samego dnia, każda platforma po swojemu (`PLATFORMY.md`). YouTube Shorts – ewentualnie później.
 - **Produkcja partiami:** rolki z planu – 3–4 naraz (render to ok. 1 minuta na rolkę); rolki „Sprawdzam” – na bieżąco, jedna sesja Claude (`PROMPTY.md` §9). Zapas: zawsze 2 gotowe rolki.
 - Po 2 tygodniach: decyzja w piątkowym przeglądzie, czy zostajemy przy 7 rolkach, czy wracamy do 5 (jeśli jakość spada albo brakuje czasu).
 
-## 2. Cykl dwutygodniowy (rolki z planu)
-Przy rolce codziennie weekend wypełniają „Sprawdzam Twoją gminę” (z komentarzy) albo rolki z zapasu. Cykl daje proporcje filarów z `TEMATY.md` (Kasa 30%, Mit 20%, Rekordy 20%, Podziały i Gmina średnio po 15%) i żaden filar nie wypada dwa razy z rzędu.
+## 2. Tydzień i plan
+**Od 1.12 rytm tygodnia i plan na 3 tygodnie są w `SERIE.md`** (6 ram: Rekord, Było–jest, Sprawdzam, Pojedynek, Zgadnij, Mit; jedna rama na dzień). Wcześniejszy cykl dwutygodniowy z filarami przestaje obowiązywać. Filary z `TEMATY.md` dalej służą do szukania tematów.
 
-| Dzień | Tydzień A | Tydzień B |
-|---|---|---|
-| Poniedziałek | Mit kontra dane (seria „Mit tygodnia”) | Kasa |
-| Wtorek | Rekordy | Rekordy |
-| Środa | Kasa | Mit kontra dane |
-| Czwartek | Sprawdzam Twoją gminę | Kasa |
-| Piątek lub sobota | Polska podzielona / „Pojedynek” | tyg. 1–4: Polska podzielona · od tyg. 5: Sprawdzam Twoją gminę |
-
-Dzień z premierą GUS (`public/data/calendar.json`) lub głośnym wydarzeniem: możemy podmienić rolkę na świeży temat z tego samego filaru; zaplanowana idzie do zapasu.
+Dzień z premierą GUS (`public/data/calendar.json`) lub głośnym wydarzeniem: możemy podmienić rolkę na świeży temat; zaplanowana idzie do zapasu.
 
 ## 3. Serie, które budują nawyk
+Pełny opis ram i ich psychologii: `SERIE.md`. Niżej szczegóły trzech najważniejszych.
 - **„Sprawdzam Twoją gminę”** – na TikToku jako „odpowiedź wideo na komentarz” (komentarz widza na ekranie). Każdy komentarz może być kolejnym filmem, a widzowie dostają powód, by pisać. Cały przebieg od komentarza do filmu: `SPOLECZNOSC.md` §2a.
   - **Dopóki komentarzy jest mało (pierwsze tygodnie):** bierzemy miejsce z komentarza na dowolnej platformie albo z wiadomości; gdy nie ma żadnego – gminę z największą anomalią w okolicy dużego miasta i tezę „Sprawdziłem gminę pod [miastem]. Wynik: …”. **Nigdy nie wymyślamy komentarzy** i nie podpisujemy rolki jako odpowiedzi, jeśli nikt nie pytał.
   - Każdy komentarz z nazwą miejsca → kandydat na listę (kolumna `kandydaci` w briefie tygodnia albo osobna notatka). Odpowiadamy filmem w ciągu 7 dni, pisząc pod komentarzem „Sprawdziłem – film jest na profilu”.

@@ -11,9 +11,10 @@ Ten folder zastępuje wszystkie wcześniejsze wytyczne (stary format „mała an
 | `ZASADY.md` | 10 zasad ciekawości, granice, formuły hooków, język liczb i nazw | przy każdej tezie |
 | `ROLKA.md` | szablon czasowy, **język lektora**, wygląd strony, ruch, głos, dźwięk, plik | przy każdym scenariuszu i renderze |
 | `TEMATY.md` | 5 filarów, proporcje, bank tematów **ze sprawdzonymi liczbami** | przy planowaniu tygodnia |
-| `PUBLIKACJA.md` | rytm, cykl 2-tygodniowy, serie, opis, hashtagi, dystrybucja | przy planowaniu i publikacji |
+| `PUBLIKACJA.md` | rytm, serie, opis, hashtagi, dystrybucja | przy planowaniu i publikacji |
 | `PLATFORMY.md` | TikTok i Instagram (rolki), X (wpisy) – co gdzie wpisać, dźwięk z trendów, planowanie, szablony tekstów | przy każdej publikacji |
 | `X.md` | bank wpisów na X ze sprawdzonymi liczbami, rytm na 2 tygodnie | codziennie (X) |
+| `SERIE.md` | 6 ram rolek (Rekord, Było–jest, Sprawdzam, Pojedynek, Zgadnij, Mit) i plan rolek na 1–21.12 ze sprawdzonymi liczbami | co tydzień |
 | `SPOLECZNOSC.md` | odpowiedzi na komentarze, sprostowania, relacje IG, kamienie milowe | codziennie |
 | `PRODUKCJA.md` | narzędzia (generator `faktografia-rolki`, ElevenLabs, Canva), przebieg tygodnia, wejście generatora, limity | przy produkcji |
 | `PROMPTY.md` | gotowe polecenia dla Claude na każdy krok | zawsze, gdy zaczynasz sesję |

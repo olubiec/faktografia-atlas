@@ -28,6 +28,7 @@ Wzorzec: lektor pierwszej rolki z 30.11 („W województwie śląskim najgęści
 | Polskie konstrukcje | „na jednego mieszkańca przypada tyle miejsca…”, „tuż obok – ponad cztery tysiące” | „na kilometr kwadratowy przypadają cztery osoby”, „na kilometrze kwadratowym mieszka tam…” |
 | Bez retorycznych pytań w środku i bez myślników dramatycznych | „A teraz uwaga…”, „– i to nie koniec” | zwykłe zdanie oznajmujące |
 | Bez zwrotów influencerskich | „Zobacz to”, „serio”, „szok”, „hit” | – |
+| Mówi osoba, nie instytucja (od 1.12) | „Gmina Lutowiska charakteryzuje się…” | „Sprawdziłem gminę Lutowiska.”, „Twoja gmina pewnie wypada inaczej.” |
 | Liczba z kontekstem, jednostka raz | „cztery osoby na kilometr… ponad cztery tysiące osób na kilometr…” | jednostka w pierwszym zdaniu, potem „tam”, „tu” |
 | Nazwy po ludzku | „jednostka”, „powiat ziemski” | „gmina Lutowiska w Bieszczadach”, „Ząbki pod Warszawą” |
 
@@ -46,9 +47,10 @@ Kolory z `config/tokens.json` (**tryb jasny**), krój Atkinson Hyperlegible Next
 | Kartogram (5 klas, jasne = mniej) | `data.sequential.light` | `#D6DEEA` `#A9B8CF` `#7088AE` `#3D5A8A` `#15233F` |
 
 - **Mapa to kartogram jak na stronie:** 5 klas z progów w JSON-ie (`przedzialy`), legenda pod mapą, szczeliny `arkusz`, kontur kraju `tusz`.
-- **Korekta tylko na jednym miejscu naraz:** obrys 4 px + ręczne, lekko nierówne kółko (2 przebiegi, jak rough-notation na stronie). Nowe kółko usuwa poprzednie.
+- **Korekta tylko na jednym miejscu naraz:** czerwone jest tylko ręczne kółko (2 przebiegi, jak rough-notation na stronie, prawie okrągłe – bez „jajek”). Granica zakreślonej gminy – cienka linia `tusz` 3,5 px, nie druga czerwona adnotacja. Nowe kółko usuwa poprzednie.
+- **Układ wyśrodkowany** (decyzja 1.12): głowa, teza, liczba pod mapą (liczba nad podpisem), legenda i źródło na osi ekranu. Wyrównanie do lewej dawało wrażenie ucięcia ekranu i pustej prawej połowy.
 - **Liczby na mapie** jako etykiety: nazwa (30 px, 700) i wartość (48 px, 800) z jasną obwódką `kalka`. Przy małym miejscu etykieta stoi obok kółka.
-- **Liczba pod mapą** (jak „119 średnia w Polsce” w pierwszej rolce): 120 px, 800 + podpis 31 px `olowek`. Zmienia się przenikaniem 0,3 s.
+- **Liczba pod mapą** (jak „119 średnia w Polsce” w pierwszej rolce): 112 px, 800, pod nią podpis 31 px `olowek` (do 2 linijek, 820 px). Zmienia się przenikaniem 0,3 s.
 - **Bez:** ciemnego tła, pudełek, cieni, gradientów, zaokrągleń, emoji, wyróżniania słowa w nagłówku kolorem, kropek między metadanymi (`STYL.md` §3), napisów karaoke w obrazie.
 - **Napisy:** nie wtapiamy ich w obraz. Generator daje `napisy.srt`. Na TikToku i Instagramie włączasz automatyczne napisy platformy, a na X wgrywasz `napisy.srt` (`PLATFORMY.md` §1). Test „napisy w obrazie vs bez” – `WYNIKI.md` §2.
 
@@ -61,11 +63,13 @@ Interfejsy TikToka i Instagrama zasłaniają górę, dół i prawą krawędź. X
 | Głowa | 236–312 | logo (76 px) + tytuł wskaźnika (34 px, 800) i podtytuł (31 px, `olowek`), np. „Gęstość zaludnienia.” / „Osoby na km², gminy, 2025” |
 | **Teza** | 352–520 | 80 px, 800, interlinia 1,02, tracking −0,02 em, maks. 2 linijki i 8 słów; na końcu zamienia się w pytanie (72 px) |
 | **Mapa** | 560–1220 | pas na całą szerokość, kamera w środku pasu (y 890) |
-| Liczba pod mapą | 1252–1372 | liczba + podpis |
-| Legenda | 1396 | 5 klas, krój Mono 24 px |
-| Źródło | 1446 | „Źródło: GUS, Bank Danych Lokalnych, 2025” |
-| Adres | 1484 | „faktografia.eu” (700) |
-| Dół – zasłonięty | 1536–1920 | nic |
+| Liczba pod mapą | 1240–1400 | liczba, pod nią podpis (wyśrodkowane) |
+| Legenda | 1420 | 5 klas, krój Mono 24 px |
+| Źródło | 1470 | „Źródło: GUS, Bank Danych Lokalnych, 2025” |
+| Adres | 1508 | „faktografia.eu” (700) |
+| Dół – zasłonięty | 1560–1920 | nic (opis i przyciski aplikacji) |
+
+Wszystko poza mapą stoi na osi ekranu. Szerokość tekstu najwyżej 960 px (teza) i 820 px (podpis), więc prawa kolumna przycisków TikToka (x > 960) nie zasłania słów.
 
 **Okładka = klatka 0 s.** Siatka profilu przycina do 3:4 (y 240–1680) – teza i mapa są w środku tego pasa.
 
@@ -73,7 +77,7 @@ Interfejsy TikToka i Instagrama zasłaniają górę, dół i prawą krawędź. X
 | Ruch | Czas | Jak |
 |---|---|---|
 | Start | cała scena 1 | kamera już na miejscu z tezy, powoli podjeżdża ze skali 1,08 do 1,0 (klatka 0 ≠ klatka 1 s) |
-| Najazd / odjazd | 1,4 s po końcu zdania | krzywa strony `cubic-bezier(0.2, 0, 0, 1)`, jedna ciągła kamera, bez cięć; małe miejsca z sąsiedztwem (przybliżenie maks. ×10) |
+| Najazd / odjazd | 1,4 s po końcu zdania | krzywa strony `cubic-bezier(0.2, 0, 0, 1)`, jedna ciągła kamera, bez cięć; małe miejsca zawsze z sąsiedztwem (przybliżenie maks. ×4,5 – przy większym granice z uproszczonej mapy wyglądają jak „jajka”); przy gminie na granicy kraju kamera dosuwa się w głąb Polski, żeby kadr nie był w połowie pusty |
 | Etykiety i liczba pod mapą | 0,3 s | przenikanie po dojechaniu kamery; w czasie jazdy etykiety znikają |
 | Kółko korekty | 0,6 s | rysowane jak długopisem, po dojechaniu kamery |
 | Pytanie | ostatnie zdanie | teza zmienia się w pytanie, kamera wraca do kadru z 0 s |
@@ -81,6 +85,12 @@ Interfejsy TikToka i Instagrama zasłaniają górę, dół i prawą krawędź. X
 Bez: pulsowania, liczników „od zera”, sprężyn, odbić, przejść „z efektami”.
 
 ## 6. Głos i dźwięk
+**Decyzja 1.12 – głos: zostaje, zmieniamy sposób mówienia, potem test.**
+Problem „zbyt lektorowo” w 80% bierze się ze skryptu i tempa, a nie z barwy. Głos „radiowy” jest w porządku na kontach z faktami (widz przychodzi po liczby, nie po osobę), ale tekst nie może brzmieć jak dokument z telewizji. Udawać „zwykłego człowieka z TikToka” głosem syntetycznym nie chcemy: łatwo to wyczuć, a mamy oznaczone AI. Dlatego:
+1. **Od teraz (bez kosztów):** tempo **1,08** (pole `tempo` w JSON-ie; generator przyspiesza nagranie bez zmiany wysokości głosu). Skrypt mówi do widza: pierwsza osoba przy sprawdzaniu („Sprawdziłem…”, „Policzyłem…”), druga osoba w pytaniu („Twoja gmina”), krótsze zdania (do 14 słów). Dalej bez influencerskich zwrotów (tabela niżej).
+2. **Tydzień 2 (8–14.12) – test A/B głosu:** ta sama rolka w dwóch wersjach jako rolka próbna na IG (`PLATFORMY.md` §6): obecny głos i drugi głos, swobodniejszy (młodszy, mniej „radiowy”, wybrany w ElevenLabs Voice Design z opisu po polsku; koszt: ok. 400 znaków na wersję). Wygrywa wyższy odsetek obejrzeń 3 s i średni czas oglądania. Nie zmieniamy głosu po jednej rolce: decyzja po 2 parach.
+3. **Najmocniejsza opcja, gdy będziesz gotów:** Twój własny głos (nagranie telefonem w cichym pokoju, 1 podejście na rolkę). Prawdziwy głos zwykle wygrywa zaufaniem i komentarzami. Generator przyjmie dowolny plik `lektor.mp3`.
+
 - **Lektor (ElevenLabs):** jeden głos – „Faktografia lektor v2” (`sMFqNNk2AXwIgMKIdXwN`), model `eleven_v3`, polski. Ustawienia stałe: stabilność 0,5, wyjście mp3 44,1 kHz. Bez znaczników emocji (dopuszczalny jeden: `[curious]` albo `[calm]`, generator pilnuje).
 - **Zapis skryptu:** liczby **słowami**, zaokrąglone („sto dziewiętnaście”, „ponad cztery tysiące”), skróty rozwinięte („kilometr kwadratowy”, „złotych”). Generator przerywa, gdy w tekście lektora jest cyfra. Napis do pliku `napisy.srt` (pole `napis`) – to samo zdanie z cyframi.
 - **Jedno nagranie na całą rolkę** (wszystkie zdania naraz, każde w osobnej linijce). Generator sam znajduje granice zdań w pauzach.
