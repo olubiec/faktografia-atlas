@@ -4,7 +4,7 @@
   "wskaznik": "dwellings-per-1000",
   "poziom": "powiat",
   "rok": 2025,
-  "tytul": "Nowe mieszkania: Kraków i Wrocław.",
+  "tytul": "Nowe mieszkania w trzech miastach.",
   "podtytul": "Nowe mieszkania na 1000 mieszkańców, powiaty, 2025",
   "przedzialy": [
     2,
@@ -14,36 +14,48 @@
   ],
   "zaokraglenie": 1,
   "teza": [
-    "Gdzie więcej mieszkań:",
-    "Kraków czy Wrocław?"
+    "Gdzie więcej mieszkań?",
+    "Kraków, Łódź, Wrocław"
   ],
-  "pytanie": "Trafiłeś? Jakie pytanie zadać następnym razem?",
+  "pytanie": "Sprawdź swój powiat na mapie Faktografii.",
   "tempo": 1.08,
   "sceny": [
     {
       "kamera": [
         "1261",
+        "1061",
         "0264"
       ],
       "etykiety": [
         "1261",
+        "1061",
         "0264"
       ],
       "zagadka": true,
-      "lektor": "Gdzie oddaje się więcej nowych mieszkań na tysiąc mieszkańców: w Krakowie czy we Wrocławiu?"
+      "lektor": "Gdzie oddaje się najwięcej nowych mieszkań na tysiąc mieszkańców: w Krakowie, w Łodzi czy we Wrocławiu?"
     },
     {
       "zagadka": true,
-      "lektor": "Zatrzymaj film i wpisz swój typ w komentarzu."
+      "lektor": "Trzy sekundy na typ."
     },
     {
+      "kamera": [
+        "1261",
+        "1061",
+        "0264"
+      ],
+      "etykiety": [
+        "1261",
+        "1061",
+        "0264"
+      ],
       "zakresl": "0264",
       "liczba": {
         "teryt": "0264",
         "podpis": "nowych mieszkań na 1000 mieszkańców, {nazwa}"
       },
-      "lektor": "Więcej oddaje Wrocław: ponad jedenaście na tysiąc osób. W Krakowie prawie dziesięć.",
-      "napis": "Więcej oddaje Wrocław: ponad 11 na 1000 osób. W Krakowie prawie 10."
+      "lektor": "Najwięcej we Wrocławiu: ponad jedenaście na tysiąc osób. W Krakowie prawie dziesięć, w Łodzi dziewięć.",
+      "napis": "Najwięcej we Wrocławiu: ponad 11 na 1000 osób. W Krakowie prawie 10, w Łodzi 9."
     },
     {
       "kamera": "1863",
@@ -55,11 +67,11 @@
         "teryt": "1863",
         "podpis": "nowych mieszkań na 1000 mieszkańców, {nazwa}"
       },
-      "lektor": "A najwięcej spośród wszystkich powiatów w Polsce buduje Rzeszów: ponad piętnaście na tysiąc.",
-      "napis": "A najwięcej spośród wszystkich powiatów w Polsce buduje Rzeszów: ponad 15 na 1000."
+      "lektor": "Najwięcej spośród wszystkich powiatów w Polsce buduje Rzeszów: ponad piętnaście na tysiąc.",
+      "napis": "Najwięcej spośród wszystkich powiatów w Polsce buduje Rzeszów: ponad 15 na 1000."
     },
     {
-      "lektor": "Trafiłeś? Jakie pytanie zadać następnym razem? Napisz w komentarzu."
+      "lektor": "Dane dla każdego powiatu są na mapie Faktografii."
     }
   ],
   "glos": {
