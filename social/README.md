@@ -36,3 +36,6 @@ Wszystkie wytyczne dla sociali są w tym folderze (`social/`):
 | **A kontra B** | czw | porównanie dwóch jednostek | X, IG karuzela |
 | **Kalendarium / Zgadnij** | pt | temat z kalendarza (premiera GUS, święto); gdy nic nie wypada, quiz | X, IG rolka + story, TikTok |
 | Podsumowanie | nd | 3 najważniejsze liczby tygodnia | X wątek, IG story |
+
+## Materiały dzienne
+**Zasada materiałów:** gotowe teksty, grafiki i filmy każdego dnia trafiają do `social/dni/RRRR-MM-DD/{tiktok,instagram,x}/` (opis w `social/dni/README.md`). Plan mówi co i kiedy, folder dnia zawiera wykonanie.

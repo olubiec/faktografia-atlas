@@ -1,5 +1,7 @@
 # Zasady – ton, głos, muzyka, hashtagi, formaty
 
+**Zasada materiałów:** gotowe teksty, grafiki i filmy każdego dnia trafiają do `social/dni/RRRR-MM-DD/{tiktok,instagram,x}/` (opis w `social/dni/README.md`). Plan mówi co i kiedy, folder dnia zawiera wykonanie.
+
 ## 1. Ton: „spokojny przewodnik po liczbach”
 Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzliwie, bez napinki.
 
