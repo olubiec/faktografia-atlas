@@ -1,0 +1,86 @@
+{
+  "nr": "06",
+  "slug": "rewal-sprawdzam",
+  "wskaznik": "regon-per-10k",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Sprawdzam gminę Rewal.",
+  "podtytul": "Firmy (REGON) na 10 tys. mieszkańców, gminy, 2025",
+  "przedzialy": [
+    800,
+    1000,
+    1300,
+    2000
+  ],
+  "teza": [
+    "Tu na dwie osoby",
+    "prawie jedna firma"
+  ],
+  "pytanie": "Którą gminę sprawdzić następną?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "3205072",
+      "zakresl": "3205072",
+      "liczba": {
+        "teryt": "3205072",
+        "podpis": "firm na 10 tys. mieszkańców, gmina {nazwa}"
+      },
+      "lektor": "Sprawdziłem gminę Rewal nad morzem: na dziesięć tysięcy mieszkańców przypada tu ponad cztery i pół tysiąca firm.",
+      "napis": "Sprawdziłem gminę Rewal nad morzem: na 10 tys. mieszkańców przypada tu ponad 4,5 tys. firm."
+    },
+    {
+      "liczba": {
+        "teryt": "1465011",
+        "podpis": "firm na 10 tys. mieszkańców w Warszawie"
+      },
+      "lektor": "To najwięcej w zachodniopomorskim i dużo więcej niż w Warszawie."
+    },
+    {
+      "liczba": {
+        "teryt": "3205072",
+        "rok": 2002,
+        "podpis": "firm na 10 tys. mieszkańców, gmina Rewal, 2002"
+      },
+      "lektor": "W dwa tysiące drugim roku było ich tu niecałe trzy tysiące.",
+      "napis": "W 2002 roku było ich tu niecałe 3 tys."
+    },
+    {
+      "wskaznik": "income-per-capita",
+      "przedzialy": [
+        8000,
+        9000,
+        10500,
+        13000
+      ],
+      "podtytul": "Dochody budżetu gminy na mieszkańca, zł, gminy, 2025",
+      "liczba": {
+        "teryt": "3205072",
+        "podpis": "zł dochodu budżetu gminy na mieszkańca, {nazwa}"
+      },
+      "lektor": "Dochody gminy to ponad dwadzieścia cztery tysiące złotych na mieszkańca, trzeci wynik w Polsce.",
+      "napis": "Dochody gminy to ponad 24 tys. zł na mieszkańca, trzeci wynik w Polsce."
+    },
+    {
+      "lektor": "Najpewniej to zasługa turystów i pensjonatów."
+    },
+    {
+      "lektor": "Którą gminę sprawdzić następną? Napisz w komentarzu.",
+      "wskaznik": "regon-per-10k",
+      "poziom": "gmina",
+      "rok": 2025,
+      "podtytul": "Firmy (REGON) na 10 tys. mieszkańców, gminy, 2025",
+      "przedzialy": [
+        800,
+        1000,
+        1300,
+        2000
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

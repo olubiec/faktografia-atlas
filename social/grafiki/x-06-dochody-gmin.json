@@ -1,0 +1,14 @@
+{
+  "slug": "x-06-dochody-gmin",
+  "typ": "ranking",
+  "wskaznik": "income-per-capita",
+  "poziom": "gmina",
+  "rok": 2025,
+  "kierunek": "najwyzsze",
+  "n": 5,
+  "przedzialy": [8000, 9000, 10500, 13000],
+  "tytul": "Dochody budżetu gminy.",
+  "podtytul": "Złote na mieszkańca, gminy, 2025",
+  "teza": ["Kleszczów ma", "35 169 zł na mieszkańca"],
+  "zaznacz": 1
+}

@@ -1,0 +1,62 @@
+{
+  "nr": "19",
+  "slug": "zgadnij-mieszkania",
+  "wskaznik": "dwelling-area-per-person",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Metry mieszkania na osobę.",
+  "podtytul": "Powierzchnia mieszkań na osobę, m², gminy, 2025",
+  "przedzialy": [
+    29,
+    32,
+    35,
+    41
+  ],
+  "teza": [
+    "Zgadnij, gdzie jest",
+    "najwięcej m² na osobę"
+  ],
+  "pytanie": "Zgadłeś? Napisz, co obstawiałeś.",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "W której gminie na jednego mieszkańca przypada najwięcej metrów kwadratowych mieszkania?"
+    },
+    {
+      "lektor": "W typowej gminie są to trzydzieści dwa metry na osobę.",
+      "napis": "W typowej gminie są to 32 m² na osobę."
+    },
+    {
+      "kamera": "3207013",
+      "zakresl": "3207013",
+      "liczba": {
+        "teryt": "3207013",
+        "podpis": "m² mieszkania na mieszkańca, gmina {nazwa}"
+      },
+      "lektor": "Rekordzista to Dziwnów nad morzem: dziewięćdziesiąt siedem metrów na osobę.",
+      "napis": "Rekordzista to Dziwnów nad morzem: 97 m² na osobę."
+    },
+    {
+      "kamera": "3209053",
+      "zakresl": "3209053",
+      "liczba": {
+        "teryt": "3209053",
+        "podpis": "m² mieszkania na mieszkańca, gmina {nazwa}"
+      },
+      "lektor": "Drugie jest Mielno, dziewięćdziesiąt sześć metrów.",
+      "napis": "Drugie jest Mielno, 96 m²."
+    },
+    {
+      "lektor": "Najpewniej to mieszkania wakacyjne: dużo lokali, a mało zameldowanych mieszkańców."
+    },
+    {
+      "lektor": "Zgadłeś? Napisz, co obstawiałeś."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

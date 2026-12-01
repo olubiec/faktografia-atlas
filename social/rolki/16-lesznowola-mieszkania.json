@@ -1,0 +1,84 @@
+{
+  "nr": "16",
+  "slug": "lesznowola-mieszkania",
+  "wskaznik": "dwellings-per-1000",
+  "poziom": "gmina",
+  "rok": 2002,
+  "tytul": "Nowe mieszkania w Lesznowoli.",
+  "podtytul": "Nowe mieszkania na 1000 mieszkańców, gminy, 2002",
+  "przedzialy": [
+    2,
+    4,
+    6,
+    10
+  ],
+  "zaokraglenie": 1,
+  "teza": [
+    "Tu buduje się",
+    "11 razy więcej"
+  ],
+  "pytanie": "Jak zmieniła się Twoja gmina?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "1418032",
+      "zakresl": "1418032",
+      "liczba": {
+        "teryt": "1418032",
+        "podpis": "nowych mieszkań na 1000 mieszkańców, {nazwa}, 2002"
+      },
+      "lektor": "W gminie Lesznowola pod Warszawą w dwa tysiące drugim roku oddano trzy nowe mieszkania na tysiąc mieszkańców.",
+      "napis": "W gminie Lesznowola pod Warszawą w 2002 roku oddano 3 nowe mieszkania na 1000 mieszkańców."
+    },
+    {
+      "rok": 2025,
+      "podtytul": "Nowe mieszkania na 1000 mieszkańców, gminy, 2025",
+      "liczba": {
+        "teryt": "1418032",
+        "podpis": "nowych mieszkań na 1000 mieszkańców, {nazwa}, 2025"
+      },
+      "lektor": "W dwa tysiące dwudziestym piątym roku już trzydzieści sześć.",
+      "napis": "W 2025 roku już 36."
+    },
+    {
+      "liczba": {
+        "iloraz": [
+          "1418032",
+          "1418032"
+        ],
+        "rok": [
+          2025,
+          2002
+        ],
+        "zaokraglenie": 0,
+        "podpis": "tyle razy więcej niż w 2002"
+      },
+      "lektor": "To prawie jedenaście razy więcej i najwięcej w całej Polsce.",
+      "napis": "To prawie 11 razy więcej i najwięcej w całej Polsce."
+    },
+    {
+      "kamera": "1465011",
+      "etykiety": [
+        "1465011",
+        "1418032"
+      ],
+      "liczba": {
+        "teryt": "1465011",
+        "podpis": "nowych mieszkań na 1000 mieszkańców w Warszawie"
+      },
+      "lektor": "W Warszawie buduje się na mieszkańca ponad trzy razy mniej.",
+      "napis": "W Warszawie buduje się na mieszkańca ponad 3 razy mniej."
+    },
+    {
+      "lektor": "Najpewniej to ludzie, którzy pracują w stolicy, a mieszkają tuż za jej granicą."
+    },
+    {
+      "lektor": "Jak zmieniła się Twoja gmina? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

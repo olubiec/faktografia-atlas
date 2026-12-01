@@ -1,0 +1,89 @@
+{
+  "nr": "13",
+  "slug": "krynica-morska-sprawdzam",
+  "wskaznik": "population",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Sprawdzam gminę Krynica Morska.",
+  "podtytul": "Ludność, gminy, 2025",
+  "przedzialy": [
+    3000,
+    5000,
+    10000,
+    20000
+  ],
+  "teza": [
+    "Tu mieszka",
+    "tylko 1127 osób"
+  ],
+  "pytanie": "Którą gminę sprawdzić następną?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "2210011",
+      "zakresl": "2210011",
+      "liczba": {
+        "teryt": "2210011",
+        "podpis": "mieszkańców, gmina {nazwa}"
+      },
+      "lektor": "Sprawdziłem gminę Krynica Morska na Mierzei Wiślanej: mieszka tu tylko tysiąc sto dwadzieścia siedem osób.",
+      "napis": "Sprawdziłem gminę Krynica Morska na Mierzei Wiślanej: mieszka tu tylko 1127 osób."
+    },
+    {
+      "lektor": "To najmniej ludna gmina w całej Polsce."
+    },
+    {
+      "wskaznik": "library-readers-per-1000",
+      "przedzialy": [
+        70,
+        100,
+        150,
+        250
+      ],
+      "podtytul": "Czytelnicy bibliotek na 1000 osób, gminy, 2025",
+      "liczba": {
+        "teryt": "2210011",
+        "podpis": "czytelników bibliotek na 1000 mieszkańców, {nazwa}"
+      },
+      "lektor": "A jednocześnie ma najwięcej czytelników bibliotek w kraju: pięćset sześćdziesiąt na tysiąc mieszkańców.",
+      "napis": "A jednocześnie ma najwięcej czytelników bibliotek w kraju: 560 na 1000 mieszkańców."
+    },
+    {
+      "wskaznik": "income-per-capita",
+      "przedzialy": [
+        8000,
+        9000,
+        10500,
+        13000
+      ],
+      "podtytul": "Dochody budżetu gminy na mieszkańca, zł, gminy, 2025",
+      "liczba": {
+        "teryt": "2210011",
+        "podpis": "zł dochodu budżetu gminy na mieszkańca, {nazwa}"
+      },
+      "lektor": "Dochody budżetu gminy to prawie dwadzieścia sześć tysięcy złotych na mieszkańca, drugi wynik w Polsce.",
+      "napis": "Dochody budżetu gminy to prawie 26 tys. zł na mieszkańca, drugi wynik w Polsce."
+    },
+    {
+      "lektor": "Najpewniej to zasługa turystów i letników."
+    },
+    {
+      "lektor": "Którą gminę sprawdzić następną? Napisz w komentarzu.",
+      "wskaznik": "population",
+      "poziom": "gmina",
+      "rok": 2025,
+      "podtytul": "Ludność, gminy, 2025",
+      "przedzialy": [
+        3000,
+        5000,
+        10000,
+        20000
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

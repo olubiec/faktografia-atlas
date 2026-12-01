@@ -1,0 +1,76 @@
+{
+  "nr": "08",
+  "slug": "rekord-seniorzy",
+  "wskaznik": "share-65plus",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Najstarsza gmina w Polsce.",
+  "podtytul": "Osoby 65+, % mieszkańców, gminy, 2025",
+  "przedzialy": [
+    16,
+    20,
+    24,
+    28
+  ],
+  "teza": [
+    "Tu 36% mieszkańców",
+    "to seniorzy"
+  ],
+  "pytanie": "Którą gminę sprawdzić następną?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "2005052",
+      "zakresl": "2005052",
+      "liczba": {
+        "teryt": "2005052",
+        "podpis": "% mieszkańców w wieku 65+, gmina {nazwa}"
+      },
+      "lektor": "W gminie Dubicze Cerkiewne na Podlasiu ponad trzydzieści sześć procent mieszkańców ma sześćdziesiąt pięć lat albo więcej.",
+      "napis": "W gminie Dubicze Cerkiewne na Podlasiu ponad 36% mieszkańców ma 65 lat albo więcej."
+    },
+    {
+      "lektor": "To najwięcej w Polsce, ponad co trzeci mieszkaniec."
+    },
+    {
+      "kamera": "2005042",
+      "etykiety": [
+        "2003062",
+        "2005073"
+      ],
+      "lektor": "Cztery z pięciu najstarszych gmin w kraju leżą w tym samym zakątku Podlasia.",
+      "napis": "Cztery z pięciu najstarszych gmin w kraju leżą w tym samym zakątku Podlasia."
+    },
+    {
+      "kamera": "3021062",
+      "zakresl": "3021062",
+      "etykiety": [],
+      "liczba": {
+        "teryt": "3021062",
+        "podpis": "% mieszkańców w wieku 65+, gmina {nazwa}"
+      },
+      "lektor": "Najmniej seniorów ma gmina Kleszczewo pod Poznaniem, niecałe dziesięć procent.",
+      "napis": "Najmniej seniorów ma gmina Kleszczewo pod Poznaniem, niecałe 10%."
+    },
+    {
+      "liczba": {
+        "iloraz": [
+          "2005052",
+          "3021062"
+        ],
+        "zaokraglenie": 1,
+        "podpis": "tyle razy więcej seniorów w Dubiczach Cerkiewnych"
+      },
+      "lektor": "To prawie cztery razy mniej niż w Dubiczach.",
+      "napis": "To prawie 4 razy mniej niż w Dubiczach."
+    },
+    {
+      "lektor": "Którą gminę sprawdzić następną? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

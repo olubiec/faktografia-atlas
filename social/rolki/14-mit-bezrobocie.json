@@ -1,0 +1,81 @@
+{
+  "nr": "14",
+  "slug": "mit-bezrobocie",
+  "wskaznik": "unemployment-rate",
+  "poziom": "powiat",
+  "rok": 2025,
+  "tytul": "Gdzie jest najmniej bezrobotnych.",
+  "podtytul": "Stopa bezrobocia, %, powiaty, 2025",
+  "przedzialy": [
+    4,
+    6,
+    8,
+    11
+  ],
+  "zaokraglenie": 1,
+  "teza": [
+    "Najmniej bezrobotnych",
+    "w Warszawie? Nie."
+  ],
+  "pytanie": "Jaki mit sprawdzić następny?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "3021",
+      "zakresl": "3021",
+      "liczba": {
+        "teryt": "3021",
+        "podpis": "% – stopa bezrobocia, {nazwa}"
+      },
+      "lektor": "Najniższe bezrobocie wśród powiatów ma powiat poznański: jeden przecinek dwa procent.",
+      "napis": "Najniższe bezrobocie wśród powiatów ma powiat poznański: 1,2%."
+    },
+    {
+      "etykiety": [
+        "3064"
+      ],
+      "lektor": "Tuż za nim jest sam Poznań, a dopiero potem Warszawa."
+    },
+    {
+      "kamera": "1465",
+      "zakresl": "1465",
+      "etykiety": [],
+      "liczba": {
+        "teryt": "1465",
+        "podpis": "% – stopa bezrobocia w Warszawie"
+      },
+      "lektor": "W stolicy bezrobocie wynosi półtora procent.",
+      "napis": "W stolicy bezrobocie wynosi 1,5%."
+    },
+    {
+      "kamera": "1430",
+      "zakresl": "1430",
+      "liczba": {
+        "teryt": "1430",
+        "podpis": "% – stopa bezrobocia, {nazwa}"
+      },
+      "lektor": "Najwyższe jest w powiecie szydłowieckim, też na Mazowszu: ponad dwadzieścia dwa procent.",
+      "napis": "Najwyższe jest w powiecie szydłowieckim, też na Mazowszu: ponad 22%."
+    },
+    {
+      "liczba": {
+        "iloraz": [
+          "1430",
+          "3021"
+        ],
+        "zaokraglenie": 0,
+        "podpis": "tyle razy wyższe bezrobocie niż w powiecie poznańskim"
+      },
+      "lektor": "To ponad osiemnaście razy więcej niż pod Poznaniem.",
+      "napis": "To ponad 18 razy więcej niż pod Poznaniem."
+    },
+    {
+      "lektor": "Jaki mit sprawdzić następny? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

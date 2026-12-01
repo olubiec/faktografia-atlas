@@ -7,22 +7,23 @@ Ten folder zastępuje wszystkie wcześniejsze wytyczne (stary format „mała an
 ## Pliki – w kolejności czytania
 | Plik | Po co | Kiedy otwierasz |
 |---|---|---|
+| `MARKETING.md` | **plan marketingowy na start i 3 miesiące**: obietnica, persony, pętla zaangażowania, playbooki 7 platform (TikTok, IG, Shorts, X, Facebook, LinkedIn, Wykop/Reddit), wzrost poza algorytmem, KPI z regułami decyzji, kto co robi, kryzysy, plan na styczeń | na start; co miesiąc przy decyzjach |
 | `STRATEGIA.md` | diagnoza, pozycjonowanie, ton, czego uczymy się od innych | raz; wracasz przy zmianie kierunku |
 | `ZASADY.md` | 10 zasad ciekawości, granice, formuły hooków, język liczb i nazw | przy każdej tezie |
 | `ROLKA.md` | szablon czasowy, **język lektora**, wygląd strony, ruch, głos, dźwięk, plik | przy każdym scenariuszu i renderze |
 | `TEMATY.md` | 5 filarów, proporcje, bank tematów **ze sprawdzonymi liczbami** | przy planowaniu tygodnia |
 | `PUBLIKACJA.md` | rytm, serie, opis, hashtagi, dystrybucja | przy planowaniu i publikacji |
 | `PLATFORMY.md` | TikTok i Instagram (rolki), X (wpisy) – co gdzie wpisać, dźwięk z trendów, planowanie, szablony tekstów | przy każdej publikacji |
-| `X.md` | bank wpisów na X ze sprawdzonymi liczbami, rytm na 2 tygodnie | codziennie (X) |
-| `SERIE.md` | 6 ram rolek (Rekord, Było–jest, Sprawdzam, Pojedynek, Zgadnij, Mit) i plan rolek na 1–21.12 ze sprawdzonymi liczbami | co tydzień |
+| `X.md` | bank wpisów na X ze sprawdzonymi liczbami: tygodnie 1–3 (1–21.12) i bank bez terminu | codziennie (X) |
+| `SERIE.md` | 6 ram rolek (Rekord, Było–jest, Sprawdzam, Pojedynek, Zgadnij, Mit) i plan rolek na 1–21.12 ze sprawdzonymi liczbami i kolumną „Gotowe” | co tydzień |
 | `SPOLECZNOSC.md` | odpowiedzi na komentarze, sprostowania, relacje IG, kamienie milowe | codziennie |
 | `PRODUKCJA.md` | narzędzia (generator `faktografia-rolki`, ElevenLabs, Canva), przebieg tygodnia, wejście generatora, limity | przy produkcji |
 | `PROMPTY.md` | gotowe polecenia dla Claude na każdy krok | zawsze, gdy zaczynasz sesję |
 | `WYNIKI.md` | metryki, testy, przegląd piątkowy, plan 30/60/90 | po publikacji i w piątek |
 | `BRIEF.md` | szablon jednej rolki + checklista przed publikacją | kopiujesz do `rolki/` dla każdej rolki |
 | `wyniki.csv` | arkusz wyników (wiersz na rolkę) | +48 h po publikacji |
-| `rolki/` | briefy rolek (`NN-krotka-nazwa.md`) i pliki dla generatora (`NN-krotka-nazwa.json`) | – |
-| `grafiki/` | pliki JSON grafik rankingów na X i karuzele (PNG robi generator) | – |
+| `rolki/` | briefy rolek (`NN-krotka-nazwa.md`) i pliki dla generatora (`NN-krotka-nazwa.json`); **gotowe 01–21** (cały plan 1–21.12). Rolki „Sprawdzam” 03, 06, 10, 13, 17, 20 to zapas na dzień bez komentarza | – |
+| `grafiki/` | pliki JSON grafik rankingów na X i karuzele (PNG robi generator), `x-01` … `x-06` | – |
 
 ## Jak zaplanować jedną rolkę (6 kroków)
 1. **Temat** – weź następny z cyklu w `PUBLIKACJA.md` §2 i tezę z banku w `TEMATY.md` (albo nową, sprawdzoną zasadami 1–2).

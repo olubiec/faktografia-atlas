@@ -1,0 +1,71 @@
+{
+  "nr": "05",
+  "slug": "zgadnij-las",
+  "wskaznik": "forest-cover",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Lesistość gmin.",
+  "podtytul": "Lesistość, % powierzchni, gminy, 2025",
+  "przedzialy": [
+    10,
+    20,
+    30,
+    50
+  ],
+  "zaokraglenie": 1,
+  "teza": [
+    "Zgadnij, gdzie jest",
+    "najwięcej lasu"
+  ],
+  "pytanie": "Zgadłeś? Napisz, co obstawiałeś.",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Która gmina w Polsce ma największą część powierzchni pod lasem?"
+    },
+    {
+      "kamera": "2005022",
+      "etykiety": [
+        "2005022"
+      ],
+      "liczba": {
+        "teryt": "2005022",
+        "podpis": "% powierzchni pod lasem, gmina {nazwa}"
+      },
+      "lektor": "Wiele osób obstawia Puszczę Białowieską i to dobry trop: gmina Białowieża ma prawie osiemdziesiąt osiem procent lasu.",
+      "napis": "Wiele osób obstawia Puszczę Białowieską i to dobry trop: gmina Białowieża ma prawie 88% lasu."
+    },
+    {
+      "kamera": "1821022",
+      "zakresl": "1821022",
+      "etykiety": [
+        "1821022"
+      ],
+      "liczba": {
+        "teryt": "1821022",
+        "podpis": "% powierzchni pod lasem, gmina {nazwa}"
+      },
+      "lektor": "Ale więcej ma gmina Cisna w Bieszczadach, ponad osiemdziesiąt osiem procent.",
+      "napis": "Ale więcej ma gmina Cisna w Bieszczadach, ponad 88%."
+    },
+    {
+      "lektor": "W typowej gminie las zajmuje dwadzieścia dwa procent, czyli cztery razy mniej.",
+      "napis": "W typowej gminie las zajmuje 22%, czyli 4 razy mniej."
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "lektor": "Na drugim końcu jest siedemnaście gmin bez lasu, prawie same miasta.",
+      "napis": "Na drugim końcu jest 17 gmin bez lasu, prawie same miasta."
+    },
+    {
+      "lektor": "Zgadłeś? Napisz, co obstawiałeś."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

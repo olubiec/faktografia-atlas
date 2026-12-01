@@ -1,0 +1,73 @@
+{
+  "nr": "07",
+  "slug": "mit-place",
+  "wskaznik": "avg-wage",
+  "poziom": "powiat",
+  "rok": 2025,
+  "tytul": "Gdzie zarabia się najwięcej.",
+  "podtytul": "Przeciętne wynagrodzenie brutto, zł, powiaty, 2025",
+  "przedzialy": [
+    7800,
+    8200,
+    8700,
+    10000
+  ],
+  "teza": [
+    "Najwięcej zarabia się",
+    "w Warszawie? Nie."
+  ],
+  "pytanie": "Jaki mit sprawdzić następny?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "0211",
+      "zakresl": "0211",
+      "liczba": {
+        "teryt": "0211",
+        "podpis": "zł brutto, przeciętna płaca, {nazwa}"
+      },
+      "lektor": "Najwyższą przeciętną płacę wśród powiatów ma powiat lubiński: prawie piętnaście tysięcy złotych brutto.",
+      "napis": "Najwyższą przeciętną płacę wśród powiatów ma powiat lubiński: prawie 15 tys. zł brutto."
+    },
+    {
+      "kamera": "1465",
+      "zakresl": "1465",
+      "liczba": {
+        "teryt": "1465",
+        "podpis": "zł brutto, przeciętna płaca w Warszawie"
+      },
+      "lektor": "W Warszawie to niecałe dwanaście tysięcy, a w typowym powiecie nieco ponad osiem.",
+      "napis": "W Warszawie to niecałe 12 tys., a w typowym powiecie nieco ponad 8 tys."
+    },
+    {
+      "kamera": "polska",
+      "zakresl": "2467",
+      "etykiety": [
+        "0211",
+        "2467",
+        "1465"
+      ],
+      "liczba": {
+        "teryt": "2467",
+        "podpis": "zł brutto, przeciętna płaca w Jastrzębiu-Zdroju"
+      },
+      "lektor": "Stolica jest dopiero trzecia, drugie jest Jastrzębie-Zdrój: prawie trzynaście tysięcy.",
+      "napis": "Stolica jest dopiero trzecia, drugie jest Jastrzębie-Zdrój: prawie 13 tys."
+    },
+    {
+      "lektor": "Najpewniej to zasługa kopalń: miedzi pod Lubinem i węgla w Jastrzębiu."
+    },
+    {
+      "lektor": "GUS liczy tu tylko firmy, w których pracuje więcej niż dziewięć osób.",
+      "napis": "GUS liczy tu tylko firmy, w których pracuje więcej niż 9 osób."
+    },
+    {
+      "lektor": "Jaki mit sprawdzić następny? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

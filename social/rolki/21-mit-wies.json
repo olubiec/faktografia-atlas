@@ -1,0 +1,77 @@
+{
+  "nr": "21",
+  "slug": "mit-wies",
+  "wskaznik": "population",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Gminy, które rosną.",
+  "podtytul": "Ludność, gminy, 2025",
+  "przedzialy": [
+    5000,
+    10000,
+    20000,
+    50000
+  ],
+  "teza": [
+    "Wieś się wyludnia?",
+    "Nie każda."
+  ],
+  "pytanie": "Jaki mit sprawdzić następny?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "3211012",
+      "zakresl": "3211012",
+      "liczba": {
+        "teryt": "3211012",
+        "rok": 2002,
+        "podpis": "mieszkańców gminy Dobra w 2002 roku"
+      },
+      "lektor": "Wiejska gmina Dobra pod Szczecinem w dwa tysiące drugim roku miała ponad dziewięć i pół tysiąca mieszkańców.",
+      "napis": "Wiejska gmina Dobra pod Szczecinem w 2002 roku miała ponad 9,5 tys. mieszkańców."
+    },
+    {
+      "liczba": {
+        "teryt": "3211012",
+        "podpis": "mieszkańców gminy Dobra dziś"
+      },
+      "lektor": "Dziś ponad trzydzieści jeden i pół tysiąca, ponad trzy razy więcej.",
+      "napis": "Dziś ponad 31,5 tys., ponad 3 razy więcej."
+    },
+    {
+      "kamera": "3021052",
+      "zakresl": "3021052",
+      "liczba": {
+        "iloraz": [
+          "3021052",
+          "3021052"
+        ],
+        "rok": [
+          2025,
+          2002
+        ],
+        "zaokraglenie": 1,
+        "podpis": "tyle razy więcej mieszkańców niż w 2002, gmina Dopiewo"
+      },
+      "lektor": "Podobnie jest w Dopiewie pod Poznaniem: z jedenastu do ponad trzydziestu siedmiu tysięcy.",
+      "napis": "Podobnie jest w Dopiewie pod Poznaniem: z 11 do ponad 37 tys."
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "lektor": "To najszybszy wzrost wśród gmin z danymi od dwa tysiące drugiego roku.",
+      "napis": "To najszybszy wzrost wśród gmin z danymi od 2002 roku."
+    },
+    {
+      "lektor": "Najpewniej to ludzie z miasta, którzy budują tu domy."
+    },
+    {
+      "lektor": "Jaki mit sprawdzić następny? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

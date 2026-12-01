@@ -27,26 +27,28 @@ Wszystkie typy kończą się co drugi raz pytaniem do czytelnika („A u Ciebie?
 ```
 
 ## Tydzień 1 (wt 1.12 – pn 7.12)
-| # | Dzień, godz. | Format | Wpis | Uwagi / źródło liczby |
+Wpisy idą za rolkami z `SERIE.md` (tydzień 1): wpis z liczbą rolki wychodzi rano w dniu rolki albo dzień wcześniej, żeby sprawdzić, czy teza budzi reakcje. Wpisy 1–3 (wtorek) zostają bez zmian. Poprawione 1.12: wcześniejsza wersja tygodnia 1 powstała przed planem rolek; wpisy, które z niej wypadły, są w „Banku” na dole pliku.
+
+| # | Dzień, godz. | Typ | Wpis | Uwagi / źródło liczby |
 |---|---|---|---|---|
-| 1 | wt 8:00 | jedno zdanie | W gminie Lutowiska w Bieszczadach na kilometr kwadratowy przypadają 4 osoby. Średnia dla Polski to 119. | `density` 1801052 = 4,0; średnia z danych gmin 118,9 |
+| 1 | wt 8:00 | skrajność | W gminie Lutowiska w Bieszczadach na kilometr kwadratowy przypadają 4 osoby. Średnia dla Polski to 119. | `density` 1801052 = 4,0; średnia z danych gmin 118,9 (rolka 01) |
 | 2 | wt 12:30 | ranking + grafika `x-01` | Najgęściej zaludnione gminy w Polsce: 1. Ząbki – 4158 osób na km², 2. Piastów – 3918, 3. Legionowo – 3831, 4. Warszawa – 3609, 5. Pruszków – 3436. Warszawa dopiero czwarta. | `density`, 2479 gmin |
 | 3 | wt 21:00 | pytanie | Którą gminę mam sprawdzić jutro? Odpowiem liczbami z GUS. | każda odpowiedź = kandydat (`SPOLECZNOSC.md` §2a) |
-| 4 | śr 8:00 | jedno zdanie | W Ciechocinku 32 proc. mieszkańców ma 65 lat albo więcej. W 2003 roku było to 17 proc. | `share-65plus` 0401021: 2003 = 17,4; 2025 = 32,1 |
-| 5 | śr 12:30 | ranking + grafika `x-02` | Gmina Kleszczów wydaje z budżetu 34 963 zł na mieszkańca. Typowa gmina w Polsce: 8868 zł. | `spending-per-capita`, mediana 2479 gmin = 8868; elektrownia Bełchatów tylko jako „najpewniej” w odpowiedzi, gdy ktoś zapyta |
+| 4 | śr 8:00 | było–jest | Bełchatów w 2003 roku: 5 proc. mieszkańców w wieku 65+. Dziś: 24 proc. | `share-65plus` 1001011: 5,4 → 24,3; wzrost 4,5 raza – najszybszy wśród gmin powyżej 5 tys. mieszkańców (liczony jako iloraz; w punktach procentowych o włos wyżej jest Ustka). Dzień rolki 02. Przeniesiony z tygodnia 2 (dawny nr 22) |
+| 5 | śr 12:30 | ranking + grafika `x-02` | Gmina Kleszczów wydaje z budżetu 34 963 zł na mieszkańca. Typowa gmina w Polsce: 8868 zł. | `spending-per-capita`, mediana 2479 gmin = 8868; elektrownia Bełchatów tylko jako „najpewniej” w odpowiedzi |
 | 6 | śr 21:00 | ankieta | Gdzie jest najniższe bezrobocie w Polsce? · powiat poznański · Warszawa · Katowice · Kraków | wynik w odpowiedzi rano: powiat poznański 1,2%, Warszawa 1,5%, Katowice 1,5% (`unemployment-rate`, powiaty) |
-| 7 | czw 8:00 | jedno zdanie | W powiecie poznańskim bezrobocie wynosi 1,2 proc. W powiecie szydłowieckim 22,1 proc. | `unemployment-rate` |
-| 8 | czw 12:30 | ranking + grafika `x-03` | Najwyższe bezrobocie wśród powiatów: szydłowiecki 22,1 proc., brzozowski 20,5, leski 19,7, przysuski 18,3, włodawski 17,8. | `unemployment-rate`, 380 powiatów |
-| 9 | czw 21:00 | zdanie + pytanie | W Lesznowoli pod Warszawą w 2025 roku oddano 36 nowych mieszkań na każdy tysiąc mieszkańców. To najwięcej w Polsce. A u Ciebie dużo się buduje? | `dwellings-per-1000` 1418032 = 36,1 |
-| 10 | pt 8:00 | jedno zdanie | Na tysiąc mieszkańców powiatu warszawskiego zachodniego przypada 1020 zarejestrowanych samochodów osobowych. Więcej aut niż ludzi. | `cars-per-1000` 1432; w odpowiedzi: najpewniej rejestracje firm i leasingu (artefakt rejestracji, `ZASADY.md` §2) |
-| 11 | pt 12:30 | rolka | rolka dnia (najlepsza z tygodnia) z `napisy.srt` | `PLATFORMY.md` §1 |
-| 12 | pt 21:00 | wątek | 5 liczb z tego tygodnia: wpisy 1, 2, 4, 5, 10 jako kolejne posty wątku | ostatni post wątku: „Którą gminę sprawdzić w przyszłym tygodniu?” |
-| 13 | sob 10:00 | jedno zdanie | W powiecie kołobrzeskim na jednego mieszkańca przypadają 82 noclegi turystów w roku. | `tourist-nights-per-1000` 3208 = 81 630 na 1000 |
-| 14 | sob 18:00 | zgadywanka | Zgadnij: w której gminie jest najwięcej firm na mieszkańca? Podpowiedź: nad morzem. | odpowiedź po kilku godzinach: **Rewal**, 4591 podmiotów REGON na 10 tys. mieszkańców, czyli prawie jeden na dwie osoby (Warszawa 3209). Poprawione 1.12: wcześniej były tu Międzyzdroje (3250), które są dopiero na 9. miejscu. Karpacz (9518) pomijamy – skok w rejestrze w 2013 r. |
-| 15 | nd 10:00 | jedno zdanie | W Suchej Beskidzkiej z biblioteki publicznej korzysta co drugi mieszkaniec. | `library-readers-per-1000` 1215021 = 507 |
-| 16 | nd 19:00 | zdanie + grafika (okładka rolki) | Najwyższe średnie wynagrodzenie w Polsce nie jest w Warszawie, tylko w powiecie lubińskim: 14 874 zł brutto. W Warszawie 11 678 zł. | `avg-wage`, powiaty; w odpowiedzi: GUS liczy płace w firmach powyżej 9 osób; miedź (KGHM) tylko jako „najpewniej” |
-| 17 | pn 8:00 | jedno zdanie | Gmina Cisna w Bieszczadach w 88 proc. jest pokryta lasem. | `forest-cover` = 88,4 – najwięcej wśród gmin |
-| 18 | pn 12:30 | pytanie | Jakie miasto ma według Ciebie najstarszych mieszkańców? Jutro odpowiem liczbami. | odpowiedź: wpis 4 w nowej wersji + ranking `share-65plus` (grafika do zrobienia z JSON-a jak `x-01`) |
+| 7 | czw 8:00 | skrajność | W powiecie poznańskim bezrobocie wynosi 1,2 proc. W powiecie szydłowieckim 22,1 proc. | `unemployment-rate` |
+| 8 | czw 12:30 | skrajność | Gmina Wieliczka oddała w 2025 roku 13 nowych mieszkań na tysiąc mieszkańców. Najwięcej w Małopolsce. Kraków – niecałe 10. | `dwellings-per-1000` 1219053 = 13,4 (1. z 183 gmin w woj.), Kraków 1261011 = 9,8. Dzień rolki 03 (zapas) |
+| 9 | czw 21:00 | pytanie | Którą gminę mam sprawdzić w niedzielę? Odpowiem liczbami z GUS. | odpowiedzi → kolejka „Sprawdzam” |
+| 10 | pt 8:00 | porównanie | Przeciętna płaca w Krakowie: 11 404 zł brutto. We Wrocławiu: 10 148 zł. | `avg-wage` 1261 i 0264 (miasta na prawach powiatu). Dzień pojedynku Kraków–Wrocław (rolka 04) |
+| 11 | pt 12:30 | rolka | rolka tygodnia z `napisy.srt` (najlepsza do tej pory według utrzymania) | `PLATFORMY.md` §1 |
+| 12 | pt 21:00 | wątek | 5 liczb z tego tygodnia: wpisy 1, 2, 4, 8, 10 jako kolejne posty wątku | ostatni post wątku: „Którą gminę sprawdzić w przyszłym tygodniu?” |
+| 13 | sob 10:00 | zgadywanka | Zgadnij, która gmina ma największą część powierzchni pod lasem. Podpowiedź: to nie Białowieża. | odpowiedź o 14:00: **Cisna** w Bieszczadach, 88,4%; Białowieża 87,9%. Dopisek: „Na drugim końcu: 17 gmin z lesistością 0 proc., 14 z nich to miasta.” (`forest-cover`). Dzień rolki 05 |
+| 14 | sob 18:00 | zgadywanka | Zgadnij: w której gminie jest najwięcej firm na mieszkańca? Podpowiedź: nad morzem. | odpowiedź w niedzielę rano: **Rewal**, 4591 podmiotów REGON na 10 tys. mieszkańców, czyli prawie jeden na dwie osoby (Warszawa 3209). Karpacz (9518) pomijamy – skok w rejestrze w 2013 r. Rolka 06 w niedzielę |
+| 15 | nd 10:00 | skrajność | W Suchej Beskidzkiej z biblioteki publicznej korzysta co drugi mieszkaniec. | `library-readers-per-1000` 1215021 = 507 (2. w Polsce po Krynicy Morskiej – 560) |
+| 16 | nd 19:00 | zdanie + grafika (okładka rolki 07) | Najwyższe średnie wynagrodzenie w Polsce nie jest w Warszawie, tylko w powiecie lubińskim: 14 874 zł brutto. W Warszawie 11 678 zł. | `avg-wage`, powiaty; Warszawa dopiero 3. (2. Jastrzębie-Zdrój 12 939); w odpowiedzi: GUS liczy płace w firmach powyżej 9 osób; miedź (KGHM) tylko jako „najpewniej”. Test tezy przed rolką 07 |
+| 17 | pn 8:00 | skrajność | Na tysiąc mieszkańców powiatu warszawskiego zachodniego przypada 1020 zarejestrowanych samochodów osobowych. Więcej aut niż ludzi. | `cars-per-1000` 1432; w odpowiedzi: najpewniej rejestracje firm i leasingu (`ZASADY.md` §2) |
+| 18 | pn 12:30 | pytanie | Jakie miasto ma według Ciebie najstarszych mieszkańców? Jutro odpowiem liczbami. | odpowiedź we wtorek: wpisy 19–20 (rolka 08 o seniorach) |
 
 ## Tydzień 2 (wt 8.12 – pn 14.12)
 | # | Dzień, godz. | Typ | Wpis | Uwagi / źródło liczby |
@@ -54,7 +56,7 @@ Wszystkie typy kończą się co drugi raz pytaniem do czytelnika („A u Ciebie?
 | 19 | wt 8:00 | skrajność | W Dubiczach Cerkiewnych 36 proc. mieszkańców ma 65 lat albo więcej. W Kleszczewie pod Poznaniem – niecałe 10. | `share-65plus` 2005052 = 36,2; 3021062 = 9,7 (dzień rolki o seniorach) |
 | 20 | wt 12:30 | ranking + grafika `x-04` | Najstarsze gminy w Polsce: 1. Dubicze Cerkiewne – 36,2 proc. mieszkańców ma 65+, 2. Orla – 35,0, 3. Czyże – 34,1, 4. Kleszczele – 34,0, 5. Ciechocinek – 32,1. Cztery z pięciu leżą na Podlasiu. | `share-65plus`, 2479 gmin |
 | 21 | wt 21:00 | Polska w skali | W 2003 roku tylko w 83 gminach co piąty mieszkaniec miał 65 lat albo więcej. W 2025 roku – w 1319. | `share-65plus` ≥ 20: 2003 = 83 z 2334 gmin, 2025 = 1319 z 2479 |
-| 22 | śr 8:00 | było–jest | Bełchatów w 2003 roku: 5 proc. mieszkańców w wieku 65+. Dziś: 24 proc. | `share-65plus` 1001011: 5,4 → 24,3; najszybszy wzrost wśród gmin powyżej 5 tys. mieszkańców |
+| 22 | śr 8:00 | było–jest | Bytom w 2002 roku miał 192 597 mieszkańców. Dziś ma 144 598. | `population` 2462011; −24,9%, największy spadek wśród miast, które w 2002 r. miały ponad 100 tys. mieszkańców (rolka 09). W odpowiedzi, gdy ktoś zapyta: część spadku to korekta po spisie 2021. Bez wyśmiewania. Zmienione 1.12: Bełchatów przeszedł do tygodnia 1 (wpis 4) |
 | 23 | śr 12:30 | porównanie | Gdańsk oddał w 2025 roku prawie 12 nowych mieszkań na tysiąc mieszkańców. Gdynia – niecałe 4. | `dwellings-per-1000` 2261011 = 11,8; 2262011 = 3,6 |
 | 24 | śr 21:00 | zgadywanka | Zgadnij, który powiat ma najwięcej noclegów turystów na mieszkańca. Podpowiedź: nie Tatry. | rano odpowiedź z grafiką `x-05`: kołobrzeski 81 630 na 1000 mieszkańców, tatrzański 63 739 |
 | 25 | czw 8:00 | Polska w skali | W 2010 roku w ponad co trzeciej gminie więcej ludzi umierało, niż się rodziło. W 2025 roku – w 93 na 100. | `natural-increase` < 0: 2010 = 905 z 2355 (38%), 2025 = 2307 z 2479 (93%) |
@@ -68,6 +70,38 @@ Wszystkie typy kończą się co drugi raz pytaniem do czytelnika („A u Ciebie?
 | 33 | nd 10:00 | było–jest | W gminie Lesznowola w 2002 roku oddano 3 nowe mieszkania na tysiąc mieszkańców. W 2025 roku – 36. | `dwellings-per-1000` 1418032: 3,3 → 36,1 |
 | 34 | nd 19:00 | porównanie | Bezrobocie w Poznaniu: 1,4 proc. W Łodzi: 5,5. | `unemployment-rate` 3064 i 1061 |
 | 35 | pn 8:00 | skrajność | W gminie Kleszczów dochody budżetu to 35 169 zł na mieszkańca. W typowej gminie – 8 962 zł. | `income-per-capita` 1001042; mediana 2479 gmin |
+
+## Tydzień 3 (wt 15.12 – pn 21.12)
+Za rolkami 15–21 z `SERIE.md`. Wpisy o Lesznowoli (33), Poznaniu i Łodzi (34), Kleszczowie (35) i Dobrej (26) są już w tygodniu 2 – tu inne liczby o tych samych miejscach.
+
+| # | Dzień, godz. | Typ | Wpis | Uwagi / źródło liczby |
+|---|---|---|---|---|
+| 36 | wt 8:00 | porównanie | Gmina Kleszczów: 35 169 zł dochodów budżetu na mieszkańca. Sąsiedni Bełchatów: 7 796 zł. | `income-per-capita` 1001042 i 1001011. Dzień rolki 15; elektrownia tylko jako „najpewniej” |
+| 37 | wt 12:30 | ranking + grafika `x-06` | Najwyższe dochody budżetu gminy na mieszkańca: 1. Kleszczów – 35 169 zł, 2. Krynica Morska – 25 667, 3. Rewal – 24 259, 4. Sulmierzyce – 22 982, 5. Lądek-Zdrój – 21 715. | `income-per-capita`, 2479 gmin; grafika `grafiki/x-06-dochody-gmin.json` (sprawdzona w generatorze 1.12) |
+| 38 | wt 21:00 | pytanie | Która gmina w Twojej okolicy ma według Ciebie najbogatszy budżet? Sprawdzę. | odpowiedzi → kolejka „Sprawdzam” |
+| 39 | śr 8:00 | Polska w skali | W 2002 roku tylko w 29 gminach oddano co najmniej 10 nowych mieszkań na tysiąc mieszkańców. W 2025 roku – w 133. | `dwellings-per-1000` ≥ 10: 2002 = 29 z 2332 gmin, 2025 = 133 z 2479 |
+| 40 | śr 12:30 | porównanie | Lesznowola pod Warszawą: 36 nowych mieszkań na tysiąc mieszkańców. Warszawa: niecałe 11. | `dwellings-per-1000` 1418032 = 36,1; 1465011 = 10,6. Dzień rolki 16 |
+| 41 | śr 21:00 | ankieta | Które miasto buduje najwięcej mieszkań na mieszkańca? · Rzeszów · Warszawa · Kraków · Wrocław | wynik rano: Rzeszów 15,6, Wrocław 11,4, Warszawa 10,6, Kraków 9,8 na 1000 (`dwellings-per-1000`, powiaty 1863, 0264, 1465, 1261) |
+| 42 | czw 8:00 | skrajność | Tylko w 9 z 380 powiatów w Polsce rodzi się więcej ludzi, niż umiera. Najwięcej – w kartuskim na Kaszubach. | `natural-increase` > 0: 9 z 380; kartuski 2,23 na 1000. Dzień „Sprawdzam” (zapas: Sierakowice, powiat kartuski) |
+| 43 | czw 12:30 | skrajność | W gminie Sierakowice na Kaszubach urodzeń jest o prawie 7 na tysiąc mieszkańców więcej niż zgonów. Najwięcej na Pomorzu. | `natural-increase` 2205042 = 6,82 (1. w pomorskim, 3. w Polsce) |
+| 44 | czw 21:00 | pytanie | Którą gminę mam sprawdzić w niedzielę? | odpowiedzi → kolejka „Sprawdzam” |
+| 45 | pt 8:00 | porównanie | Firmy na 10 tys. mieszkańców: Poznań – 2576. Łódź – 1703. | `regon-per-10k` 3064 i 1061. Dzień pojedynku Poznań–Łódź (rolka 18) |
+| 46 | pt 12:30 | rolka | rolka tygodnia z `napisy.srt` | `PLATFORMY.md` §1 |
+| 47 | pt 21:00 | wątek | 5 liczb tygodnia: wpisy 36, 39, 40, 42, 45 | ostatni wpis wątku: „Co sprawdzić w styczniu?” |
+| 48 | sob 10:00 | zgadywanka | Zgadnij, w której gminie na jednego mieszkańca przypada najwięcej metrów kwadratowych mieszkania. Podpowiedź: nad morzem. | odpowiedź o 14:00: **Dziwnów**, 97 m² na osobę (Mielno 96, typowa gmina 32). W odpowiedzi: najpewniej mieszkania wakacyjne (`dwelling-area-per-person`). Dzień rolki 19 |
+| 49 | sob 18:00 | skrajność | Najmniej metrów mieszkania na osobę mają Gardeja, Stary Targ i Kozłowo: po 23 m². W Dziwnowie – 97. | `dwelling-area-per-person`: 23,1 (trzy gminy ex aequo), Dziwnów 97,1 |
+| 50 | nd 10:00 | skrajność | W Podkowie Leśnej połowa mieszkańców ma 49 lat albo więcej. To najwyższa mediana wieku w Polsce. | `median-age` 1405021 = 49 (dane od 2023). Dzień „Sprawdzam” (zapas: Podkowa Leśna) |
+| 51 | nd 19:00 | Polska w skali | Od 2015 roku liczba mieszkańców wzrosła tylko w 54 z 380 powiatów. Najbardziej w powiecie wrocławskim: o 45 proc. | `population` powiaty 2015 → 2025: 54 z 380; 0223 = +45,0% |
+| 52 | pn 8:00 | było–jest | Gmina Dopiewo pod Poznaniem w 2002 roku miała 11 302 mieszkańców. Dziś ma 37 373. | `population` 3021052; ponad 3 razy więcej (rolka 21, po Dobrej – wpis 26) |
+| 53 | pn 12:30 | pytanie | Jaki mit o Polsce mam sprawdzić w styczniu? | odpowiedzi → rama „Mit” i plan styczniowy (`MARKETING.md` §13) |
+
+## Bank – wpisy gotowe, jeszcze bez terminu
+| Typ | Wpis | Uwagi / źródło liczby |
+|---|---|---|
+| ranking + grafika `x-03` | Najwyższe bezrobocie wśród powiatów: szydłowiecki 22,1 proc., brzozowski 20,5, leski 19,7, przysuski 18,3, włodawski 17,8. | `unemployment-rate`, 380 powiatów (dawny wpis 8 tygodnia 1) |
+| było–jest | W Ciechocinku 32 proc. mieszkańców ma 65 lat albo więcej. W 2003 roku było to 17 proc. | `share-65plus` 0401021: 17,4 → 32,1 (dawny wpis 4) |
+| skrajność | W powiecie kołobrzeskim na jednego mieszkańca przypadają 82 noclegi turystów w roku. | `tourist-nights-per-1000` 3208 = 81 630 na 1000; **nie przed 12.12** – to odpowiedź na zgadywankę 24 i rolkę 12 (dawny wpis 13) |
+| skrajność | Gmina Cisna w Bieszczadach w 88 proc. jest pokryta lasem. | `forest-cover` = 88,4 (dawny wpis 17; teraz w odpowiedzi na wpis 13) |
 
 ## Jak dopisywać kolejne wpisy
 1. Szukasz anomalii: `node src/gmina.js "<gmina>"` (repo generatora) pokazuje, w czym gmina jest w czołówce albo na końcu Polski. Gotowe listy skrajności: `public/data/facts-lists.json`. Uwaga: listy mają filtry strony. Liczby do wpisu zawsze z `public/data/values`.

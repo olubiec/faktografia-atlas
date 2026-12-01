@@ -1,0 +1,70 @@
+{
+  "nr": "10",
+  "slug": "sucha-beskidzka-sprawdzam",
+  "wskaznik": "library-readers-per-1000",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Sprawdzam gminę Sucha Beskidzka.",
+  "podtytul": "Czytelnicy bibliotek na 1000 osób, gminy, 2025",
+  "przedzialy": [
+    70,
+    100,
+    150,
+    250
+  ],
+  "teza": [
+    "Tu co drugi",
+    "czyta w bibliotece"
+  ],
+  "pytanie": "Wiecie, skąd tylu czytelników?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "1215021",
+      "zakresl": "1215021",
+      "liczba": {
+        "teryt": "1215021",
+        "podpis": "czytelników bibliotek na 1000 mieszkańców, {nazwa}"
+      },
+      "lektor": "Sprawdziłem gminę Sucha Beskidzka: na tysiąc mieszkańców przypada tu ponad pięćset czytelników bibliotek publicznych.",
+      "napis": "Sprawdziłem gminę Sucha Beskidzka: na 1000 mieszkańców przypada tu ponad 500 czytelników bibliotek publicznych."
+    },
+    {
+      "lektor": "To najwięcej w Małopolsce i drugi wynik w Polsce."
+    },
+    {
+      "liczba": {
+        "teryt": "1215021",
+        "rok": 2002,
+        "podpis": "czytelników na 1000 mieszkańców, Sucha Beskidzka, 2002"
+      },
+      "lektor": "W dwa tysiące drugim roku było ich tu nieco ponad trzystu na tysiąc osób.",
+      "napis": "W 2002 roku było ich tu nieco ponad 300 na 1000 osób."
+    },
+    {
+      "liczba": {
+        "teryt": "1215021",
+        "podpis": "czytelników na 1000 mieszkańców, Sucha Beskidzka, 2025"
+      },
+      "lektor": "W typowej gminie czytelników jest prawie pięć razy mniej.",
+      "napis": "W typowej gminie czytelników jest prawie 5 razy mniej."
+    },
+    {
+      "kamera": "2210011",
+      "zakresl": "2210011",
+      "liczba": {
+        "teryt": "2210011",
+        "podpis": "czytelników na 1000 mieszkańców, {nazwa}"
+      },
+      "lektor": "Więcej ma tylko Krynica Morska nad Zalewem Wiślanym."
+    },
+    {
+      "lektor": "Kto jest z Suchej: wiecie, skąd tylu czytelników? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}
