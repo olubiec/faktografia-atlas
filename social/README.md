@@ -26,6 +26,7 @@ Ten folder zastępuje wszystkie wcześniejsze wytyczne (stary format „mała an
 | `BRIEF.md` | szablon jednej rolki + checklista przed publikacją | kopiujesz do `rolki/` dla każdej rolki |
 | `wyniki.csv` | arkusz wyników (wiersz na rolkę) | +48 h po publikacji |
 | `rolki/` | briefy rolek (`NN-krotka-nazwa.md`) i pliki dla generatora (`NN-krotka-nazwa.json`); **gotowe 01–24** (cały plan 1–21.12). Rolki „Sprawdzam” 03, 06, 10, 13, 17, 20 to zapas na dzień bez komentarza; 09, 14, 15 – zapas bez terminu (ich dni zajęły 22–24). Spis niżej | – |
+| `tresci/` | **treści do publikacji po dniach**: tygodnie (`tydzien-…/dzien/`) i `zapas/`; w dniach: rolka, grafiki, story, karuzela, opisy, x (opis: `tresci/README.md`) | – |
 | `grafiki/` | pliki JSON grafik rankingów na X i karuzele (PNG robi generator), `x-01` … `x-06` | – |
 
 ## Spis rolek (`rolki/`)
