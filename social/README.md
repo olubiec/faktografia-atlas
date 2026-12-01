@@ -8,7 +8,7 @@ Wszystkie wytyczne dla sociali są w tym folderze (`social/`):
 4. **KOLEJKA.md** – lista gmin, o które proszą widzowie.
 5. **ROLKI.md** – jak wygląda rolka z generatora: wymiar, strefy, kolory, kroje, elementy (karty, mapa, **rankingi, wykresy, zależności**), źródło, ruch, dźwięk, szablony czasowe i lista kontrolna.
 6. **ANALIZY.md** – skąd brać drugi wskaźnik, jakie zestawienia, wykresy i rankingi składają się w „małą analizę” (nie tylko jedna mapa).
-7. **2026-11-30.md** – pierwszy tydzień publikacji. Każdy kolejny tydzień to kopia tego pliku z nową datą.
+7. **2026-11-30.md** – plan publikacji 30.11–6.12 (TikTok, Instagram, X). Każdy kolejny tydzień to kopia tego pliku z nową datą.
 8. **rolki/2026-11-30-mapa-gestosc.md** – **rolka wzorcowa**: kolejne rolki tego formatu robimy jako kopię jej wejścia (`.json`) z nowym skryptem. Opis wzorca: ROLKI.md §6.11.
 
 ## Jak to działa w 3 zdaniach
