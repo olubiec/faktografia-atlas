@@ -1,44 +1,40 @@
-# 04 – To czy to?: gdzie więcej nowych mieszkań – Kraków czy Wrocław
+# 04 – Pytanie z danych: gdzie najwięcej nowych mieszkań – Kraków, Łódź czy Wrocław
 
-Rolka-quiz: jedno pytanie, widz ma ok. 3 s na typ (sceny `zagadka`: mapa neutralna, wartości i legenda jako „?”, pasek odliczania pod tezą), potem odpowiedź i jedno zdanie kontekstu – w tej samej rolce. Bez zwycięzców i bez punktacji miast: pytanie wybrane dlatego, że odpowiedź zaskakuje.
+Rolka według `QUIZ.md` (wariant 1, „które z trzech miejsc”): jedno pytanie, trzy odpowiedzi A/B/C, 3 s odliczania, odpowiedź z liczbami i kontekst w tej samej rolce. Bez zwycięzców i bez zestawiania miast jako lepsze lub gorsze. Nazwa pliku jest robocza i nie pada na ekranie.
 
 | Pole | Treść |
 |---|---|
-| Seria (robocza) / filar | To czy to? / Kasa i mieszkania |
-| Formuła hooka | pytanie A czy B od pierwszej klatki |
-| Data publikacji | 2026-12-04 (piątek), 19:30 |
-| Wskaźnik i poziom | `dwellings-per-1000`, powiat (miasta na prawach powiatu: Kraków `1261`, Wrocław `0264`, Rzeszów `1863`), rok 2025 |
-| **Teza** | „Gdzie więcej mieszkań:” / „Kraków czy Wrocław?” (jednostka „nowe mieszkania na 1000 mieszkańców” w linijce pod legendą) |
+| Filar | Kasa i mieszkania |
+| Formuła hooka | pytanie z trzema odpowiedziami od pierwszej klatki |
+| Data publikacji | 2026-12-04 (piątek), **7:30** (test godziny, `PLAN-2-7-12.md`) |
+| Wskaźnik i poziom | `dwellings-per-1000`, powiat (miasta na prawach powiatu: Kraków `1261`, Łódź `1061`, Wrocław `0264`, Rzeszów `1863`), rok 2025 |
 | Progi kartogramu | 2 / 4 / 6 / 10 |
-| Liczby – sprawdzone w `public/data` | Wrocław 11,4 (8. z 380 powiatów), Kraków 9,8 (18.), Rzeszów 15,6 (1. z 380). BDL: **do potwierdzenia** przed nagraniem |
-| Odpowiedź | ok. 0:10 – Wrocław; kontekst: najwięcej buduje Rzeszów |
-| Dlaczego zaskakuje | Kraków kojarzy się z boomem budowlanym, a na mieszkańca więcej oddaje Wrocław; a obu wyprzedza Rzeszów |
-| Pytanie końcowe | „Trafiłeś? Jakie pytanie zadać następnym razem? Napisz w komentarzu.” |
+| Liczby – sprawdzone w `public/data` | Wrocław 11,4, Kraków 9,8, Łódź 9,0, Rzeszów 15,6 (1. z 380 powiatów) |
+| Odpowiedź | ok. 0:10 – Wrocław; kontekst: najwięcej w Polsce buduje Rzeszów |
+| Zamknięcie | „Sprawdź swój powiat na faktografia.eu.” (wskazanie danych, `QUIZ.md`) |
 | Lokalizacja posta (IG) | Wrocław |
-| Podgląd generatora | przechodzi kontrolę (1.12, `--podglad`, generator z trybem `zagadka`): 25,0 s szacunku; prawdziwy lektor przy tempie 1,08 wychodzi zwykle o ok. 10% krócej |
+| Wideo | wyrenderowane 1.12 (jedno odliczanie, bez dolnego bloku z adresem): `tresci/tydzien-2026-12-01/2026-12-04-pt/rolka/` |
 
-## Sceny i skrypt lektora (słowa: 56)
-| # | Lektor | Kamera | Zakreślenie | Liczba pod mapą | Mapa / tryb |
-|---|---|---|---|---|---|
-| 1 | Gdzie oddaje się więcej nowych mieszkań na tysiąc mieszkańców: w Krakowie czy we Wrocławiu? | Kraków + Wrocław |  | – |  **zagadka** (mapa i wartości jako „?”, pasek odliczania) |
-| 2 | Zatrzymaj film i wpisz swój typ w komentarzu. |  |  | – |  **zagadka** (mapa i wartości jako „?”, pasek odliczania) |
-| 3 | Więcej oddaje Wrocław: ponad jedenaście na tysiąc osób. W Krakowie prawie dziesięć. |  | Wrocław | nowych mieszkań na 1000 mieszkańców, Wrocław |  odsłona |
-| 4 | A najwięcej spośród wszystkich powiatów w Polsce buduje Rzeszów: ponad piętnaście na tysiąc. | Rzeszów | Rzeszów | nowych mieszkań na 1000 mieszkańców, Rzeszów |   |
-| 5 | Trafiłeś? Jakie pytanie zadać następnym razem? Napisz w komentarzu. | powrót do sceny 1 |  | – |   |
-
-Napisy (`napis`) są w JSON-ie – te same zdania z cyframi. Nazwa serii jest tylko roboczą etykietą: nie pada w lektorze i nie ma jej na ekranie.
+## Sceny i skrypt lektora
+| # | Lektor | Ekran |
+|---|---|---|
+| 1 | Gdzie oddaje się najwięcej nowych mieszkań na tysiąc mieszkańców: w Krakowie, w Łodzi czy we Wrocławiu? | mapa bez wartości, etykiety A/B/C |
+| 2 | Trzy sekundy na typ. | pasek odliczania (ok. 3 s ciszy) |
+| 3 | Najwięcej we Wrocławiu: ponad jedenaście na tysiąc osób. W Krakowie prawie dziesięć, w Łodzi dziewięć. | odsłona, Wrocław zakreślony |
+| 4 | Najwięcej spośród wszystkich powiatów w Polsce buduje Rzeszów: ponad piętnaście na tysiąc. | Rzeszów |
+| 5 | Sprawdź swój powiat na faktografia.eu. | powrót do Polski |
 
 ## Pakiet publikacji
 **TikTok / Instagram**
 ```
-Gdzie oddaje się więcej nowych mieszkań na mieszkańca: w Krakowie czy we Wrocławiu? Odpowiedź w filmie (ok. 0:10).
-Wpisz swój typ, zanim zobaczysz odpowiedź.
+Nowe mieszkania na 1000 mieszkańców: Kraków, Łódź i Wrocław. Odpowiedź w filmie.
+Najwięcej w Polsce buduje Rzeszów. Sprawdź swój powiat na faktografia.eu.
 Dane: GUS, Bank Danych Lokalnych, 2025.
 
-#polska #mieszkania #krakow #wroclaw #faktografia
+#polska #mieszkania #krakow #wroclaw #lodz #faktografia
 ```
-**Przypięty komentarz (TikTok, IG):** „Odpowiedź od 0:10. Wpisz swój typ, zanim obejrzesz – i napisz, jakie pytanie zadać następnym razem.”
+**Przypięty komentarz (TikTok, IG):** „Napisz w komentarzu, jak wypada Twój powiat – odpowiem liczbą z GUS.”
 
-**Relacja IG:** w dniu premiery rano naklejka-ankieta „Gdzie więcej nowych mieszkań na mieszkańca? Kraków / Wrocław”; wieczorem relacja z rolką i odpowiedzią (ten sam dzień).
+**Relacja IG i X:** `tresci/tydzien-2026-12-01/2026-12-04-pt/` (`story/`, `x/`).
 
 Plik dla generatora: `04-to-czy-to-krakow-wroclaw.json`.

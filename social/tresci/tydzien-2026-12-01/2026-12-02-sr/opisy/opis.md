@@ -1,0 +1,31 @@
+# śr 2.12 – opisy do rolki 02 (Bełchatów, seniorzy)
+
+**Godzina:** TikTok i Instagram 19:30. Plik: `../rolka/02-belchatow-seniorzy.mp4`, okładka: `../rolka/02-belchatow-seniorzy-okladka.png`.
+
+## Opis (TikTok i Instagram)
+```
+Bełchatów w 2003 roku był jednym z najmłodszych miast w Polsce. Dziś co czwarty mieszkaniec ma 65 lat albo więcej.
+Jak zmieniła się Twoja gmina?
+Dane: GUS, Bank Danych Lokalnych, 2025. Przyczyna to hipoteza.
+
+#polska #ciekawostki #demografia #bełchatów #faktografia
+```
+
+## Przypięty komentarz (TikTok i IG)
+```
+Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.
+```
+
+## Ustawienia w aplikacji
+- **Lokalizacja (IG):** Bełchatów
+- **Dźwięk:** instrumentalny z trendów, 5–10%; lektor 100%
+- **Napisy:** automatyczne albo `../rolka/02-belchatow-seniorzy-napisy.srt`; popraw „Bełchatów”
+- **Oznaczenie AI:** włączone
+
+## Odpowiedzi na komentarze
+- Gmina z komentarza → „[Gmina]: w 2003 roku [x]% mieszkańców miało 65+, dziś [y]%.” Liczby z `public/data/values/share-65plus.json`.
+- „Skąd wiadomo, że to kopalnia?” → „Nie wiadomo na pewno, dlatego w filmie jest »najpewniej«. Dane pokazują tylko zmianę udziału seniorów.”
+- Bez ocen miasta („starzeje się”, „umiera”).
+
+## Poza algorytmem
+1 wpis w lokalnej grupie FB z Bełchatowa (zgodnie z regulaminem grupy; tekst z `SPOLECZNOSC.md` §5).

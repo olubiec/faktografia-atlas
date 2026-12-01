@@ -1,6 +1,6 @@
 # Format: pytanie z danych (propozycja, 1.12)
 
-Status: propozycja do akceptacji. Do czasu decyzji nie nagrywamy lektora do rolek quizowych (04, 05, 11, 12, 18, 19).
+Status: przyjęte 1.12 (04 zrobione według tej struktury). Lektor do kolejnych rolek quizowych (05, 11, 12, 18, 19) tylko za zgodą na limit ElevenLabs.
 
 ## Co poszło nie tak w 04
 - „To czy to” z dwoma miastami wygląda na pojedynek, a tego zabraniają wytyczne (żadnego „miasto kontra miasto”).
@@ -55,14 +55,13 @@ Dlaczego jedno pytanie, a nie kilka:
 - Jeden napis z adresem (hasło nad mapą), nie dwa. Dolny blok „faktografia.eu / sprawdź swoją gminę na mapie” został usunięty z generatora 1.12.
 - Mapa przed odsłoną ma granice województw takie jak powiatów (patrz `ROLKA.md`).
 
-## Co trzeba zmienić w generatorze (osobne zadanie)
-- Etykiety A/B/C przed odsłoną. Dziś w trybie `zagadka` przy etykietach jest tylko „?”.
-- Pasek odliczania 3 s.
-- Większe etykiety z liczbami przy odsłonie (problem z małym „9,8” w 04).
-- `przyrostek` w liczbie, np. „%” (dodane 1.12 przy poprawce 02).
+## Generator (stan 1.12)
+- ✅ Etykiety A/B/C przed odsłoną, pasek odliczania (tylko w ostatniej scenie przed odsłoną), `przyrostek` w liczbie (np. „%”).
+- Po zdaniu „Trzy sekundy na typ.” w lektorze musi być ok. 3 s ciszy. Na razie wklejana ręcznie do `lektor.mp3` (04); do zrobienia: pole pauzy w JSON-ie sceny.
+- Do sprawdzenia przy kolejnej rolce: czytelność liczb przy etykietach po odsłonie.
 
 ## Wpływ na plan 2–7.12
-- **04 (Kraków–Wrocław):** do przerobienia na wariant 1 z trzema miejscami. Potrzebne nowe nagranie lektora, za zgodą na limit ElevenLabs.
+- **04:** ✅ przerobione 1.12 na wariant 1 (Kraków, Łódź, Wrocław).
 - **11 (Gdańsk–Gdynia), 18 (Poznań–Łódź):** ten sam problem pojedynku. Proponuję je przerobić na wariant 1 albo 3.
 - **05, 12, 19 („zgadnij”):** zmieniamy nazwę na „pytanie”, a scenariusze piszemy według tej struktury.
 - Nazwy plików zostają (robocze, nie trafiają na ekran).

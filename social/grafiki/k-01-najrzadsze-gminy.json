@@ -1,0 +1,15 @@
+{
+  "slug": "k-01-najrzadsze-gminy",
+  "typ": "ranking",
+  "wskaznik": "density",
+  "poziom": "gmina",
+  "rok": 2025,
+  "kierunek": "najnizsze",
+  "n": 5,
+  "przedzialy": [50, 100, 200, 500],
+  "tytul": "Gęstość zaludnienia.",
+  "podtytul": "Osoby na km², gminy, 2025",
+  "teza": ["Najrzadziej zaludnione gminy.", "Na czele Bieszczady"],
+  "podpis": "Średnia dla Polski: 119 osób na km².",
+  "zaznacz": 1
+}

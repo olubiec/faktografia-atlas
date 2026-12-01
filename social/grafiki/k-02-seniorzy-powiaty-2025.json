@@ -1,0 +1,15 @@
+{
+  "slug": "k-02-seniorzy-powiaty-2025",
+  "typ": "ranking",
+  "wskaznik": "share-65plus",
+  "poziom": "powiat",
+  "rok": 2025,
+  "kierunek": "najwyzsze",
+  "n": 5,
+  "przedzialy": [15, 18, 21, 24],
+  "zaokraglenie": 1,
+  "tytul": "Mieszkańcy w wieku 65+.",
+  "podtytul": "% mieszkańców, powiaty, 2025",
+  "teza": ["Najstarsze powiaty dziś."],
+  "zaznacz": 1
+}

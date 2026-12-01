@@ -1,0 +1,15 @@
+{
+  "slug": "k-02-seniorzy-powiaty-2003",
+  "typ": "ranking",
+  "wskaznik": "share-65plus",
+  "poziom": "powiat",
+  "rok": 2003,
+  "kierunek": "najwyzsze",
+  "n": 5,
+  "przedzialy": [15, 18, 21, 24],
+  "zaokraglenie": 1,
+  "tytul": "Mieszkańcy w wieku 65+.",
+  "podtytul": "% mieszkańców, powiaty, 2003",
+  "teza": ["Najstarsze powiaty", "przed ponad dwudziestu laty."],
+  "zaznacz": 1
+}

@@ -1,0 +1,15 @@
+{
+  "slug": "k-04-mieszkania-powiaty",
+  "typ": "ranking",
+  "wskaznik": "dwellings-per-1000",
+  "poziom": "powiat",
+  "rok": 2025,
+  "kierunek": "najwyzsze",
+  "n": 5,
+  "przedzialy": [2, 4, 6, 10],
+  "zaokraglenie": 1,
+  "tytul": "Nowe mieszkania.",
+  "podtytul": "Oddane na 1000 mieszkańców, powiaty, 2025",
+  "teza": ["Gdzie oddaje się najwięcej", "nowych mieszkań?"],
+  "zaznacz": 1
+}
