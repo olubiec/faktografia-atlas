@@ -112,7 +112,7 @@ Brief (`rolki/NN-nazwa.md`) jest dla ludzi, JSON dla generatora. Pełny wzorzec:
 | Gotowe polecenia dla Claude | ✅ | `PROMPTY.md` |
 
 ## 7. Limity i jak ich nie marnować
-**ElevenLabs Starter** (stan 30.11, wieczór): limit ok. 39 tys. znaków w miesiącu, zużyte ok. 10,5 tys. (lektor rolki 01: 413 + nowa wersja 386), odnowienie 27.12. Przy rolce codziennie i odpowiedziach „Sprawdzam” (ok. 300 znaków) wystarcza na ok. 60 rolek do odnowienia. Lektor `eleven_v3` liczy się od znaku tekstu.
+**ElevenLabs Starter** (stan 1.12): limit ok. 39 tys. znaków w miesiącu, zużyte ok. 11,3 tys. (lektor rolki 01: 413 + nowa wersja 386; 1.12: rolki 02 – 448, 04 – 382), odnowienie 27.12. Przy rolce codziennie i odpowiedziach „Sprawdzam” (ok. 300 znaków) wystarcza na ok. 60 rolek do odnowienia. Lektor `eleven_v3` liczy się od znaku tekstu.
 
 | Pozycja | Znaki |
 |---|---|

@@ -60,9 +60,9 @@ Interfejsy TikToka i Instagrama zasłaniają górę, dół i prawą krawędź. X
 | Strefa | y (px) | Co tam jest |
 |---|---|---|
 | Góra – zasłonięta | 0–210 | nic |
-| Logo | 220–278 | samo logo (58 px), bez tytułu wskaźnika: tytuł powtarzał tezę |
-| **Teza** | 298–465 | 80 px, 800, interlinia 1,02, tracking −0,02 em, maks. 2 linijki i 8 słów; na końcu zamienia się w pytanie (72 px) |
-| **Mapa** | 500–1290 | pas na całą szerokość, kamera w środku pasa (y 895); **bez ramki** (decyzja 1.12): mapa wygasa do tła ok. 40 px nad i pod pasem, jak otwarta mapa na stronie, a nie obrazek w okienku. Kółko korekty nie wygasa |
+| Logo | 212–292 | samo logo (80 px – decyzja 1.12: 58 px było nieczytelne na telefonie), bez tytułu wskaźnika: tytuł powtarzał tezę |
+| **Teza** | 322–490 | 80 px, 800, interlinia 1,02, tracking −0,02 em, maks. 2 linijki i 8 słów; na końcu zamienia się w pytanie (72 px) |
+| **Mapa** | 560–1290 | pas na całą szerokość, kamera w środku pasa (y 925); odstęp logo–teza 30 px, teza–mapa ok. 70 px (decyzja 1.12: wcześniej było ciasno); pasek odliczania / wynik quizu w y 500; **bez ramki** (decyzja 1.12): mapa wygasa do tła ok. 40 px nad i pod pasem, jak otwarta mapa na stronie, a nie obrazek w okienku. Kółko korekty nie wygasa |
 | Liczba pod mapą | 1300–1455 | liczba, pod nią podpis (wyśrodkowane); **w ostatnim zdaniu jej miejsce zajmuje adres** „faktografia.eu” (84 px, 800) z podpisem „sprawdź swoją gminę na mapie” |
 | Legenda | 1474 | 5 klas, krój Mono 24 px |
 | Jednostka i źródło | 1512 | jedna linijka 25 px `olowek`: „Osoby na km², gminy, 2025. Źródło: GUS BDL”; **źródło tylko w pierwszym i ostatnim zdaniu**, w środku sama jednostka (przenikanie 0,3 s) |
