@@ -48,7 +48,7 @@ Kolory z `config/tokens.json` (**tryb jasny**), krój Atkinson Hyperlegible Next
 
 - **Mapa to kartogram jak na stronie:** 5 klas z progów w JSON-ie (`przedzialy`), legenda pod mapą, szczeliny `arkusz`, kontur kraju `tusz`.
 - **Korekta tylko na jednym miejscu naraz:** czerwone jest tylko ręczne kółko (2 przebiegi, jak rough-notation na stronie, prawie okrągłe – bez „jajek”). Granica zakreślonej gminy – cienka linia `tusz` 3,5 px, nie druga czerwona adnotacja. Nowe kółko usuwa poprzednie.
-- **Układ wyśrodkowany** (decyzja 1.12): głowa, teza, liczba pod mapą (liczba nad podpisem), legenda i źródło na osi ekranu. Wyrównanie do lewej dawało wrażenie ucięcia ekranu i pustej prawej połowy.
+- **Układ wyśrodkowany** (decyzja 1.12): logo, teza, liczba pod mapą (liczba nad podpisem), legenda i źródło na osi ekranu. Wyrównanie do lewej dawało wrażenie ucięcia ekranu i pustej prawej połowy.
 - **Liczby na mapie** jako etykiety: nazwa (30 px, 700) i wartość (48 px, 800) z jasną obwódką `kalka`. Przy małym miejscu etykieta stoi obok kółka.
 - **Liczba pod mapą** (jak „119 średnia w Polsce” w pierwszej rolce): 112 px, 800, pod nią podpis 31 px `olowek` (do 2 linijek, 820 px). Zmienia się przenikaniem 0,3 s.
 - **Bez:** ciemnego tła, pudełek, cieni, gradientów, zaokrągleń, emoji, wyróżniania słowa w nagłówku kolorem, kropek między metadanymi (`STYL.md` §3), napisów karaoke w obrazie.
@@ -59,15 +59,16 @@ Interfejsy TikToka i Instagrama zasłaniają górę, dół i prawą krawędź. X
 
 | Strefa | y (px) | Co tam jest |
 |---|---|---|
-| Góra – zasłonięta | 0–220 | nic |
-| Głowa | 236–312 | logo (76 px) + tytuł wskaźnika (34 px, 800) i podtytuł (31 px, `olowek`), np. „Gęstość zaludnienia.” / „Osoby na km², gminy, 2025” |
-| **Teza** | 352–520 | 80 px, 800, interlinia 1,02, tracking −0,02 em, maks. 2 linijki i 8 słów; na końcu zamienia się w pytanie (72 px) |
-| **Mapa** | 560–1220 | pas na całą szerokość, kamera w środku pasu (y 890); **bez ramki** (decyzja 1.12): mapa wygasa do tła ok. 40 px nad i pod pasem, jak otwarta mapa na stronie, a nie obrazek w okienku. Kółko korekty nie wygasa |
-| Liczba pod mapą | 1240–1400 | liczba, pod nią podpis (wyśrodkowane) |
-| Legenda | 1420 | 5 klas, krój Mono 24 px |
-| Źródło | 1470 | „Źródło: GUS, Bank Danych Lokalnych, 2025” |
-| Adres | 1508 | „faktografia.eu” (700) |
+| Góra – zasłonięta | 0–210 | nic |
+| Logo | 220–278 | samo logo (58 px), bez tytułu wskaźnika: tytuł powtarzał tezę |
+| **Teza** | 298–465 | 80 px, 800, interlinia 1,02, tracking −0,02 em, maks. 2 linijki i 8 słów; na końcu zamienia się w pytanie (72 px) |
+| **Mapa** | 500–1290 | pas na całą szerokość, kamera w środku pasa (y 895); **bez ramki** (decyzja 1.12): mapa wygasa do tła ok. 40 px nad i pod pasem, jak otwarta mapa na stronie, a nie obrazek w okienku. Kółko korekty nie wygasa |
+| Liczba pod mapą | 1300–1455 | liczba, pod nią podpis (wyśrodkowane); **w ostatnim zdaniu jej miejsce zajmuje adres** „faktografia.eu” (84 px, 800) z podpisem „sprawdź swoją gminę na mapie” |
+| Legenda | 1474 | 5 klas, krój Mono 24 px |
+| Jednostka i źródło | 1512 | jedna linijka 25 px `olowek`: „Osoby na km², gminy, 2025. Źródło: GUS BDL”; **źródło tylko w pierwszym i ostatnim zdaniu**, w środku sama jednostka (przenikanie 0,3 s) |
 | Dół – zasłonięty | 1560–1920 | nic (opis i przyciski aplikacji) |
+
+**Mniej naraz (decyzja 1.12):** stałe są tylko logo, teza, mapa, liczba i legenda z jednostką. Adres strony nie wisi przez cały film: pojawia się w ostatnim zdaniu, razem z pytaniem, czyli wtedy, gdy zapraszamy na stronę (link jest też w bio i w opisie). Źródło stoi na okładce (zrzuty i pierwsze wrażenie) i na końcu. Ta sama liczba nie stoi dwa razy: gdy duża liczba pod mapą dotyczy zakreślonego miejsca, etykieta na mapie pokazuje samą nazwę.
 
 Wszystko poza mapą stoi na osi ekranu. Szerokość tekstu najwyżej 960 px (teza) i 820 px (podpis), więc prawa kolumna przycisków TikToka (x > 960) nie zasłania słów.
 
