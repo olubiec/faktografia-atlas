@@ -16,7 +16,7 @@
     "Gdzie śpi najwięcej",
     "turystów na mieszkańca?"
   ],
-  "pytanie": "Zgadłeś? Napisz, co obstawiałeś.",
+  "pytanie": "Jaki był Twój typ? Napisz w komentarzu.",
   "tempo": 1.08,
   "sceny": [
     {
@@ -59,7 +59,7 @@
       "lektor": "W typowym powiecie to niecały jeden nocleg na osobę."
     },
     {
-      "lektor": "Zgadłeś? Napisz, co obstawiałeś."
+      "lektor": "Jaki był Twój typ? Napisz w komentarzu."
     }
   ],
   "glos": {

@@ -35,13 +35,13 @@ Wpisy idą za rolkami z `SERIE.md` (tydzień 1): wpis z liczbą rolki wychodzi r
 |---|---|---|---|---|
 | 1 | wt 8:00 | skrajność | W gminie Lutowiska w Bieszczadach na kilometr kwadratowy przypadają 4 osoby. Średnia dla Polski to 119. | `density` 1801052 = 4,0; średnia z danych gmin 118,9 (rolka 01) |
 | 2 | wt 12:30 | ranking + grafika `x-01` | Najgęściej zaludnione gminy w Polsce: 1. Ząbki – 4158 osób na km², 2. Piastów – 3918, 3. Legionowo – 3831, 4. Warszawa – 3609, 5. Pruszków – 3436. Warszawa dopiero czwarta. | `density`, 2479 gmin |
-| 3 | wt 21:00 | pytanie | Którą gminę mam sprawdzić jutro? Odpowiem liczbami z GUS. | każda odpowiedź = kandydat (`SPOLECZNOSC.md` §2a) |
+| 3 | wt 21:00 | pytanie | Którą gminę mam sprawdzić? Odpowiem liczbami z GUS. | każda odpowiedź = kandydat (`SPOLECZNOSC.md` §2a) |
 | 4 | śr 8:00 | było–jest | Bełchatów w 2003 roku: 5 proc. mieszkańców w wieku 65+. Dziś: 24 proc. | `share-65plus` 1001011: 5,4 → 24,3; wzrost 4,5 raza – najszybszy wśród gmin powyżej 5 tys. mieszkańców (liczony jako iloraz; w punktach procentowych o włos wyżej jest Ustka). Dzień rolki 02. Przeniesiony z tygodnia 2 (dawny nr 22) |
 | 5 | śr 12:30 | ranking + grafika `x-02` | Gmina Kleszczów wydaje z budżetu 34 963 zł na mieszkańca. Typowa gmina w Polsce: 8868 zł. | `spending-per-capita`, mediana 2479 gmin = 8868; elektrownia Bełchatów tylko jako „najpewniej” w odpowiedzi |
 | 6 | śr 21:00 | ankieta | Gdzie jest najniższe bezrobocie w Polsce? · powiat poznański · Warszawa · Katowice · Kraków | ankieta na 2 h; wynik w odpowiedzi pod ankietą o 23:00 tego samego dnia: powiat poznański 1,2%, Warszawa 1,5%, Katowice 1,5% (`unemployment-rate`, powiaty) |
 | 7 | czw 8:00 | skrajność | W powiecie poznańskim bezrobocie wynosi 1,2 proc. W powiecie szydłowieckim 22,1 proc. | `unemployment-rate` |
 | 8 | czw 12:30 | skrajność | Gmina Wieliczka oddała w 2025 roku 13 nowych mieszkań na tysiąc mieszkańców. Najwięcej w Małopolsce. Kraków – niecałe 10. | `dwellings-per-1000` 1219053 = 13,4 (1. z 183 gmin w woj.), Kraków 1261011 = 9,8. Dzień rolki 03 (zapas) |
-| 9 | czw 21:00 | pytanie | Którą gminę mam sprawdzić w niedzielę? Odpowiem liczbami z GUS. | odpowiedzi → kolejka „Sprawdzam” |
+| 9 | czw 21:00 | pytanie | Którą gminę mam sprawdzić? Odpowiem liczbami z GUS. | odpowiedzi → kolejka „Sprawdzam” |
 | 10 | pt 8:00 | porównanie | Przeciętna płaca w Krakowie: 11 404 zł brutto. We Wrocławiu: 10 148 zł. | `avg-wage` 1261 i 0264 (miasta na prawach powiatu). Dzień quizu o mieszkaniach w Krakowie i Wrocławiu (rolka 04) – wpis nie zdradza odpowiedzi quizu |
 | 11 | pt 12:30 | rolka | rolka tygodnia z `napisy.srt` (najlepsza do tej pory według utrzymania) | `PLATFORMY.md` §1 |
 | 11a | pt 20:00 | ankieta-cytat | cytat wpisu z rolką 04 + ankieta: „Gdzie więcej nowych mieszkań na 1000 mieszkańców? · Kraków · Wrocław” (2 h) | o 22:00 odpowiedź w wątku pod ankietą: Wrocław 11,4, Kraków 9,8; najwięcej wśród powiatów Rzeszów 15,6 (`dwellings-per-1000`) |
@@ -87,7 +87,7 @@ Za rolkami 15–21 z `SERIE.md`. Wpisy o Lesznowoli (33), Kleszczowie (35) i Dob
 | 41 | śr 21:00 | ankieta | Które miasto buduje najwięcej mieszkań na mieszkańca? · Rzeszów · Warszawa · Kraków · Wrocław | ankieta na 2 h; wynik o 23:00 tego samego dnia w odpowiedzi pod ankietą: Rzeszów 15,6, Wrocław 11,4, Warszawa 10,6, Kraków 9,8 na 1000 (`dwellings-per-1000`, powiaty 1863, 0264, 1465, 1261) |
 | 42 | czw 8:00 | skrajność | Tylko w 9 z 380 powiatów w Polsce rodzi się więcej ludzi, niż umiera. Najwięcej – w kartuskim na Kaszubach. | `natural-increase` > 0: 9 z 380; kartuski 2,23 na 1000. Dzień „Sprawdzam” (zapas: Sierakowice, powiat kartuski) |
 | 43 | czw 12:30 | skrajność | W gminie Sierakowice na Kaszubach urodzeń jest o prawie 7 na tysiąc mieszkańców więcej niż zgonów. Najwięcej na Pomorzu. | `natural-increase` 2205042 = 6,82 (1. w pomorskim, 3. w Polsce) |
-| 44 | czw 21:00 | pytanie | Którą gminę mam sprawdzić w niedzielę? | odpowiedzi → kolejka „Sprawdzam” |
+| 44 | czw 21:00 | pytanie | Którą gminę mam sprawdzić? Odpowiem liczbami z GUS. | odpowiedzi → kolejka „Sprawdzam” |
 | 45 | pt 8:00 | porównanie | Firmy na 10 tys. mieszkańców: Poznań – 2576. Łódź – 1703. | `regon-per-10k` 3064 i 1061. Dzień quizu o bibliotekach w Poznaniu i Łodzi (rolka 18) – wpis nie zdradza odpowiedzi quizu |
 | 45a | pt 20:00 | ankieta-cytat | cytat wpisu z rolką 18 + ankieta: „Gdzie więcej czytelników bibliotek na 1000 mieszkańców? · Poznań · Łódź” (2 h) | o 22:00 odpowiedź w wątku: Łódź 210, Poznań 129; w 2002 r. Poznań 194, Łódź 183 (`library-readers-per-1000`) |
 | 46 | pt 12:30 | rolka | rolka tygodnia z `napisy.srt` | `PLATFORMY.md` §1 |

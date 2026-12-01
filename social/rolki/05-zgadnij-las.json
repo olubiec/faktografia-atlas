@@ -17,7 +17,7 @@
     "Gdzie w Polsce jest",
     "najwięcej lasu?"
   ],
-  "pytanie": "Zgadłeś? Napisz, co obstawiałeś.",
+  "pytanie": "Jaki był Twój typ? Napisz w komentarzu.",
   "tempo": 1.08,
   "sceny": [
     {
@@ -61,7 +61,7 @@
       "napis": "Na drugim końcu jest 17 gmin bez lasu, prawie same miasta."
     },
     {
-      "lektor": "Zgadłeś? Napisz, co obstawiałeś."
+      "lektor": "Jaki był Twój typ? Napisz w komentarzu."
     }
   ],
   "glos": {

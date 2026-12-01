@@ -17,7 +17,7 @@ Pierwsza rolka („Gęstość zaludnienia”): **średni czas oglądania 1 s**. 
 | Brak „ja” widza | Polska jako abstrakcja | Widz nie widzi w tym siebie, swojego miasta, swojej pensji. |
 | Za długo | 53 s | Przy tej skali konta tracimy widza po kilku sekundach, reszta nie ma znaczenia. |
 
-**Do zachowania:** pytanie „Którą gminę sprawdzić jutro?”. To zalążek serii „Sprawdzam Twoją gminę”.
+**Do zachowania:** pytanie „Którą gminę sprawdzić następną?” (bez „jutro” – decyzja 1.12). To zalążek serii „Sprawdzam Twoją gminę”.
 
 **Korekta diagnozy (30.11 wieczór, po porównaniu z wersją na ciemnym tle):** styl pierwszej rolki był dobry – wyglądała jak strona, a nie jak szablon z generatora AI, i jej lektor mówił naturalną polszczyzną. Zostają więc: **wygląd strony** (jasna kalka, kartogram, czerwona korekta), **sposób mówienia** lektora i **płynna kamera**. Poprawiamy to, co naprawdę zabiło pierwszą sekundę: brak tezy na ekranie, 53 s zamiast 20, brak jednego punktu skupienia (teraz kamera na jednym miejscu + kółko korekty) i brak „ja” widza (pytanie o jego gminę). Szczegóły: `ROLKA.md`.
 
@@ -43,7 +43,7 @@ Lektor: głos syntetyczny
 | Muzyka trendowa | Głos lektora (naturalna polszczyzna), dźwięk z trendów cicho w tle |
 | Ciekawostka w opisie | Ciekawostka w pierwszej klatce |
 | 53 s „małej analizy” | 18–30 s, jedna liczba |
-| „Którą gminę sprawdzić jutro?” w komentarzu | Seria „Sprawdzam Twoją gminę” jako silnik zaangażowania |
+| „Którą gminę sprawdzić następną?” (bez „jutro” – decyzja 1.12) w komentarzu | Seria „Sprawdzam Twoją gminę” jako silnik zaangażowania |
 
 ## 3. Ton
 Rzeczowy, z lekkim przymrużeniem oka. **Jak znajomy, który zna liczby i spokojnie mówi przy stole, jak jest naprawdę.** Nie jak spiker, nie jak influencer krzyczący „NIE UWIERZYSZ”.

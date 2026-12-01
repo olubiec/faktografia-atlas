@@ -16,7 +16,7 @@
     "Gdzie jest najwięcej",
     "m² na osobę?"
   ],
-  "pytanie": "Zgadłeś? Napisz, co obstawiałeś.",
+  "pytanie": "Jaki był Twój typ? Napisz w komentarzu.",
   "tempo": 1.08,
   "sceny": [
     {
@@ -52,7 +52,7 @@
       "lektor": "Najpewniej to mieszkania wakacyjne: dużo lokali, a mało zameldowanych mieszkańców."
     },
     {
-      "lektor": "Zgadłeś? Napisz, co obstawiałeś."
+      "lektor": "Jaki był Twój typ? Napisz w komentarzu."
     }
   ],
   "glos": {
