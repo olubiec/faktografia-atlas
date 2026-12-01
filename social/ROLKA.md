@@ -63,7 +63,7 @@ Interfejsy TikToka i Instagrama zasłaniają górę, dół i prawą krawędź. X
 | Logo | 212–292 | samo logo (80 px – decyzja 1.12: 58 px było nieczytelne na telefonie), bez tytułu wskaźnika: tytuł powtarzał tezę |
 | **Teza** | 322–490 | 80 px, 800, interlinia 1,02, tracking −0,02 em, maks. 2 linijki i 8 słów; na końcu zamienia się w pytanie (72 px) |
 | **Mapa** | 560–1220 | pas na całą szerokość, kamera w środku pasa (y 890); odstępy symetryczne (decyzja 1.12: wcześniej było ciasno): logo–teza 30 px, teza–mapa ok. 70 px, mapa–liczba 70 px, liczba–legenda ok. 35 px; pasek odliczania / wynik quizu w y 500; **bez ramki** (decyzja 1.12): mapa wygasa do tła ok. 40 px nad i pod pasem, jak otwarta mapa na stronie, a nie obrazek w okienku. Kółko korekty nie wygasa |
-| Liczba pod mapą | 1290–1445 | liczba, pod nią podpis (wyśrodkowane); **w ostatnim zdaniu jej miejsce zajmuje adres** „faktografia.eu” (84 px, 800) z podpisem „sprawdź swoją gminę na mapie” |
+| Liczba pod mapą | 1290–1445 | liczba, pod nią podpis (wyśrodkowane); **w ostatnim zdaniu liczba znika, a adres „faktografia.eu” jest tylko w haśle nad mapą** (adres nie występuje na ekranie dwa razy; wołanie brzmi „Sprawdź swój powiat/gminę/miasto/województwo na faktografia.eu”, jednostka jak poziom danych w rolce) |
 | Legenda | 1480 | 5 klas, krój Mono 24 px |
 | Jednostka i źródło | 1520 | jedna linijka 25 px `olowek`: „Osoby na km², gminy, 2025. Źródło: GUS BDL”; **źródło tylko w pierwszym i ostatnim zdaniu**, w środku sama jednostka (przenikanie 0,3 s) |
 | Dół – zasłonięty | 1560–1920 | nic (opis i przyciski aplikacji) |
@@ -146,3 +146,7 @@ Bez mapy i kółka (decyzja 1.12): znak F, „Polska w liczbach. Gmina po gminie
 - `story-zgadnij.png` – relacja z pytaniem: miejsce na ankietę/quiz, „zaznacz swój typ”; odpowiedź w kolejnej relacji tego samego dnia,
 - `story-twoja-gmina.png` – „Którą gminę sprawdzić?” z miejscem na pole pytań.
 Źródło: prywatne repo generatora, `npm run marka`.
+
+
+## Granice na mapie zagadki
+Przed odsłoną mapa jest bez kolorów (kalka), a granice województw wyglądają tak samo jak granice powiatów (cienka linia ołówkiem, bez grubszej szczeliny). Po odsłonie obowiązuje styl strony: szczelina 1–1,5 px w kolorze `arkusz`, kontur kraju `tusz`.

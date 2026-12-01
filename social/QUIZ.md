@@ -42,7 +42,7 @@ Dlaczego jedno pytanie, a nie kilka:
   - Nie: „Zgadniesz?”, „Mało kto wie”, „Nie uwierzysz”, „To czy to?”.
 - **Odpowiedź** to sama liczba i miejsce, bez „Brawo” i bez „Trafiłeś?”.
 - **Zamknięcie** wskazuje, co widz może zrobić z własnymi danymi. Zmieniamy je z rolki na rolkę, żeby kolejne filmy nie kończyły się tym samym zdaniem. Dwa typy, na zmianę:
-  1. **Wskazanie danych:** „Sprawdź swoje dane na faktografia.eu.” Warianty: „Dane dla Twojej gminy są na faktografia.eu.”, „Swój powiat znajdziesz na faktografia.eu.”
+  1. **Wskazanie danych:** „Sprawdź swój powiat na faktografia.eu.” (jednostka jak w rolce: powiat, gminę, miasto, województwo). Nie „sprawdź swoje dane”. Adres jest tylko w haśle nad mapą, bez drugiego napisu niżej.
   2. **Zaproszenie do komentarza z konkretem:** „Napisz w komentarzu, jak wypada Twoja gmina.” Jednostka dopasowana do rolki (miasto, powiat, gmina albo województwo), zgodnie z poziomem danych w rolce.
   - Nie: „Zgadniesz?”, „Trafiłeś?”, „Jakie pytanie następnym razem?”, „Napisz swoją odpowiedź”. Komentarz ma dotyczyć danych widza, a nie oceny odpowiedzi.
   - Co najwyżej co druga rolka z rzędu kończy się zaproszeniem do komentarza. Pozostałe kończą się wskazaniem danych albo faktem (np. średnia dla Polski).
@@ -50,6 +50,10 @@ Dlaczego jedno pytanie, a nie kilka:
 - **Formy** są bezosobowe albo w liczbie mnogiej. Bez rodzaju gramatycznego widza.
 - **Tytuł** w opisie posta to temat, a nie zagadka.
   - Przykład: „Lesistość gmin w Polsce: trzy przykłady”.
+
+## Ekran końcowy
+- Jeden napis z adresem (hasło nad mapą), nie dwa. Dolny blok „faktografia.eu / sprawdź swoją gminę na mapie” został usunięty z generatora 1.12.
+- Mapa przed odsłoną ma granice województw takie jak powiatów (patrz `ROLKA.md`).
 
 ## Co trzeba zmienić w generatorze (osobne zadanie)
 - Etykiety A/B/C przed odsłoną. Dziś w trybie `zagadka` przy etykietach jest tylko „?”.
