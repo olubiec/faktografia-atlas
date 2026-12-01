@@ -62,7 +62,7 @@ Interfejsy TikToka i Instagrama zasłaniają górę, dół i prawą krawędź. X
 | Góra – zasłonięta | 0–220 | nic |
 | Głowa | 236–312 | logo (76 px) + tytuł wskaźnika (34 px, 800) i podtytuł (31 px, `olowek`), np. „Gęstość zaludnienia.” / „Osoby na km², gminy, 2025” |
 | **Teza** | 352–520 | 80 px, 800, interlinia 1,02, tracking −0,02 em, maks. 2 linijki i 8 słów; na końcu zamienia się w pytanie (72 px) |
-| **Mapa** | 560–1220 | pas na całą szerokość, kamera w środku pasu (y 890) |
+| **Mapa** | 560–1220 | pas na całą szerokość, kamera w środku pasu (y 890); **bez ramki** (decyzja 1.12): mapa wygasa do tła ok. 40 px nad i pod pasem, jak otwarta mapa na stronie, a nie obrazek w okienku. Kółko korekty nie wygasa |
 | Liczba pod mapą | 1240–1400 | liczba, pod nią podpis (wyśrodkowane) |
 | Legenda | 1420 | 5 klas, krój Mono 24 px |
 | Źródło | 1470 | „Źródło: GUS, Bank Danych Lokalnych, 2025” |
