@@ -4,6 +4,8 @@
 
 Ten folder zastępuje wszystkie wcześniejsze wytyczne (stary format „mała analiza”, 53 s, „Mapa tygodnia”, „Gmina na życzenie”). **Wygląd i sposób mówienia pierwszej rolki zostają** (decyzja 30.11 wieczór, `ROLKA.md`): rolka wygląda jak strona. Stare pliki są tylko w historii git (do commita `c601543`). **Gdy coś poza tym folderem mówi inaczej, obowiązuje ten folder.**
 
+- `grafiki/marka/` – zdjęcie profilowe, baner X, 3 szablony relacji (opis: ROLKA.md)
+
 ## Pliki – w kolejności czytania
 | Plik | Po co | Kiedy otwierasz |
 |---|---|---|

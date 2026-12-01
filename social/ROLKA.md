@@ -120,3 +120,29 @@ Problem „zbyt lektorowo” w 80% bierze się ze skryptu i tempa, a nie z barwy
 - co najmniej 3 sceny, 40–75 słów lektora, bez cyfr w tekście lektora, najwyżej jeden znacznik emocji,
 - 4 rosnące progi kartogramu,
 - długość 18–30 s z prawdziwym lektorem.
+
+## Pola sceny w pliku rolki (generator, stan 1.12)
+Nazwy serii („To czy to?”, „Absurdy w danych”, „Sprawdzam”) i tytuły plików są **robocze**: nigdy na ekranie ani w lektorze. Na ekranie tylko teza albo pytanie.
+
+| Pole | Gdzie | Działanie |
+|---|---|---|
+| `zagadka: true` | scena | pytanie: mapa neutralna (kalka, ołówek), wartości i legenda jako „?”, pasek odliczania 3-2-1 pod tezą. Następna scena bez `zagadka` odsłania kolory i liczby (przejście ok. 0,45 s). Nie może być ostatnią sceną |
+| `kamera: [teryt, teryt]` | scena | kadr na dwa miejsca naraz (pytanie „A czy B?”); bliskie podpisy same się rozsuwają |
+| `etykiety: [teryt, …]` | scena | podpisy miejsc na mapie |
+| `zakresl: teryt` | scena | kółko korekty (jedyny czerwony element) |
+| `liczba: {teryt, podpis}` | scena | duża liczba pod mapą |
+| `wskaznik`, `poziom`, `rok`, `podtytul`, `przedzialy`, `zaokraglenie` | scena | zmiana wskaźnika od tej sceny; nowy `wskaznik` wymaga w tej samej scenie `przedzialy` i `podtytul` |
+| `pojedynek`, `wynik` | rolka / scena | **wycofane** (format pojedynków porzucony 1.12) – nie używamy |
+
+Kontrola: każda cyfra w tezie musi być liczbą z danych; rolka do 30 s. Podgląd: `node src/render.js <rolka.json> --podglad --wyjscie DIR --kadry 3,9,15` w prywatnym repo generatora.
+
+**Quiz (wzór):** scena 1 pytanie (`zagadka`), scena 2 „Zatrzymaj film i wpisz swój typ w komentarzu.” (`zagadka`), scena 3 odpowiedź (ok. 10 s), scena 4 jedno zdanie kontekstu, ostatnia: pytanie do widzów. Odpowiedź zawsze w tym samym filmie; przypięty komentarz podaje sekundę odpowiedzi. Bez zwycięzców i rankingów miast.
+
+## Grafiki marki (`social/grafiki/marka/`)
+Bez mapy i kółka (decyzja 1.12): znak F, „Polska w liczbach. Gmina po gminie.”, faktografia.eu, krótka czerwona kreska.
+- `profil-1080.png` – zdjęcie profilowe (czytelne przy 110 px),
+- `baner-x-1500x500.png` – baner X (lewa część wolna na awatar),
+- `story-nowa-rolka.png` – relacja „nowy film” (ramka na kadr),
+- `story-zgadnij.png` – relacja z pytaniem: miejsce na ankietę/quiz, „zaznacz swój typ”; odpowiedź w kolejnej relacji tego samego dnia,
+- `story-twoja-gmina.png` – „Którą gminę sprawdzić?” z miejscem na pole pytań.
+Źródło: prywatne repo generatora, `npm run marka`.
