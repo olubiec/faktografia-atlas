@@ -1,21 +1,12 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-11-30). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-01). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| 2026-11-30 | [Szybki szacunek wskaźnika cen towarów i usług konsumpcyjnych w listopadzie 2026 r.](/obszary-tematyczne/ceny-handel/wskazniki-cen/szybki-szacunek-wskaznika-cen-towarow-i-uslug-konsumpcyjnych-w-listopadzie-2026-r-,21,47.html) | pobierzemy: 5384 zmienne biblioteki |
-| 2026-11-30 | [Obrót nieruchomościami w 2025 r.](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/obrot-nieruchomosciami-w-2025-r-,4,23.html) | pobierzemy: 8442 zmienne biblioteki |
-| 2026-11-30 | [Produkcja wyrobów przemysłowych w latach 2021–2025](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-wyrobow-przemyslowych-w-latach-20212025,14,8.html) | pobierzemy: 36109 zmiennych biblioteki |
-| 2026-11-30 | [Nakłady inwestycyjne oraz środki trwałe w gospodarce narodowej w 2025 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/srodki-trwale/naklady-inwestycyjne-oraz-srodki-trwale-w-gospodarce-narodowej-w-2025-r-,2,9.html) | pobierzemy: 1 wskaźnik główny, 32654 zmienne biblioteki |
-| 2026-11-30 | [Wstępny szacunek produktu krajowego brutto w 3 kwartale 2026 r.](/obszary-tematyczne/rachunki-narodowe/kwartalne-rachunki-narodowe/wstepny-szacunek-produktu-krajowego-brutto-w-3-kwartale-2026-r-,3,97.html) | pobierzemy: 2709 zmiennych biblioteki |
-| 2026-11-30 | [Rachunki leśne w Polsce w 2024 r.](/obszary-tematyczne/rolnictwo-lesnictwo/lesnictwo/rachunki-lesne-w-polsce-w-2024-r-,2,9.html) | pobierzemy: 1 wskaźnik główny, 18816 zmiennych biblioteki |
-| 2026-11-30 | [Wylęgi drobiu w październiku 2026 r.](/obszary-tematyczne/rolnictwo-lesnictwo/produkcja-zwierzeca-zwierzeta-gospodarskie/wylegi-drobiu-w-pazdzierniku-2026-r-,12,33.html) | pobierzemy: 676 zmiennych biblioteki |
-| 2026-11-30 | [Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html) | pobierzemy: 2 wskaźniki główne, 38904 zmienne biblioteki |
-| 2026-11-30 | [Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html) | pobierzemy: 43262 zmienne biblioteki |
-| 2026-11-30 | [Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html) | pobierzemy: 8650 zmiennych biblioteki |
+| — | | |
 
 ## Czeka na BDL
 
