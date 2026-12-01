@@ -1,0 +1,70 @@
+{
+  "nr": "12",
+  "slug": "zgadnij-turysci",
+  "wskaznik": "tourist-nights-per-1000",
+  "poziom": "powiat",
+  "rok": 2025,
+  "tytul": "Noclegi turystów.",
+  "podtytul": "Noclegi turystów na 1000 mieszkańców, powiaty, 2025",
+  "przedzialy": [
+    500,
+    1000,
+    2000,
+    10000
+  ],
+  "teza": [
+    "Gdzie śpi najwięcej",
+    "turystów na mieszkańca?"
+  ],
+  "pytanie": "Zgadłeś? Napisz, co obstawiałeś.",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Który powiat ma najwięcej noclegów turystów w przeliczeniu na mieszkańca? Zatrzymaj i wpisz typ.",
+      "zagadka": true
+    },
+    {
+      "kamera": "1217",
+      "etykiety": [
+        "1217"
+      ],
+      "liczba": {
+        "teryt": "1217",
+        "podpis": "noclegów turystów na 1000 mieszkańców, {nazwa}"
+      },
+      "lektor": "Tatry to dobry trop, ale powiat tatrzański jest dopiero drugi: prawie sześćdziesiąt cztery tysiące na tysiąc mieszkańców.",
+      "napis": "Tatry to dobry trop, ale powiat tatrzański jest dopiero drugi: prawie 64 tys. na 1000 mieszkańców."
+    },
+    {
+      "kamera": "3208",
+      "zakresl": "3208",
+      "etykiety": [
+        "3208"
+      ],
+      "liczba": {
+        "teryt": "3208",
+        "podpis": "noclegów turystów na 1000 mieszkańców, {nazwa}"
+      },
+      "lektor": "Pierwszy jest powiat kołobrzeski nad morzem: ponad osiemdziesiąt jeden tysięcy.",
+      "napis": "Pierwszy jest powiat kołobrzeski nad morzem: ponad 81 tys."
+    },
+    {
+      "lektor": "Na każdego mieszkańca przypada tam prawie osiemdziesiąt dwa noclegi w roku.",
+      "napis": "Na każdego mieszkańca przypada tam prawie 82 noclegi w roku."
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "lektor": "W typowym powiecie to niecały jeden nocleg na osobę."
+    },
+    {
+      "lektor": "Zgadłeś? Napisz, co obstawiałeś."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

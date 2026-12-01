@@ -1,0 +1,14 @@
+{
+  "slug": "x-05-turysci-powiaty",
+  "typ": "ranking",
+  "wskaznik": "tourist-nights-per-1000",
+  "poziom": "powiat",
+  "rok": 2025,
+  "kierunek": "najwyzsze",
+  "n": 5,
+  "przedzialy": [500, 1500, 5000, 20000],
+  "tytul": "Noclegi turystów.",
+  "podtytul": "Na 1000 mieszkańców, powiaty, 2025",
+  "teza": ["Kołobrzeg przed Zakopanem.", "Najwięcej noclegów turystów"],
+  "zaznacz": 1
+}

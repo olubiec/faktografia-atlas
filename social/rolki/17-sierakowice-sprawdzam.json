@@ -1,0 +1,88 @@
+{
+  "nr": "17",
+  "slug": "sierakowice-sprawdzam",
+  "wskaznik": "natural-increase",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Gmina Sierakowice.",
+  "podtytul": "Przyrost naturalny na 1000 mieszkańców, gminy, 2025",
+  "przedzialy": [
+    -6,
+    -4,
+    -2,
+    0
+  ],
+  "zaokraglenie": 1,
+  "teza": [
+    "Najwyższy przyrost",
+    "naturalny na Pomorzu"
+  ],
+  "pytanie": "Wiecie, skąd tyle urodzeń?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "2205042",
+      "zakresl": "2205042",
+      "liczba": {
+        "teryt": "2205042",
+        "podpis": "urodzeń więcej niż zgonów na 1000 mieszkańców, {nazwa}"
+      },
+      "lektor": "Sprawdziłem gminę Sierakowice na Kaszubach: na tysiąc mieszkańców urodzeń jest tu prawie o siedem więcej niż zgonów.",
+      "napis": "Sprawdziłem gminę Sierakowice na Kaszubach: na 1000 mieszkańców urodzeń jest tu prawie o 7 więcej niż zgonów."
+    },
+    {
+      "lektor": "To najlepszy wynik na Pomorzu i trzeci w Polsce."
+    },
+    {
+      "kamera": "polska",
+      "lektor": "W dziewięćdziesięciu trzech gminach na sto jest odwrotnie: więcej ludzi umiera, niż się rodzi.",
+      "napis": "W 93 gminach na 100 jest odwrotnie: więcej ludzi umiera, niż się rodzi."
+    },
+    {
+      "kamera": "2205042",
+      "wskaznik": "population",
+      "przedzialy": [
+        5000,
+        10000,
+        20000,
+        50000
+      ],
+      "podtytul": "Ludność, gminy, 2025",
+      "zaokraglenie": 0,
+      "liczba": {
+        "teryt": "2205042",
+        "rok": 1995,
+        "podpis": "mieszkańców gminy Sierakowice w 1995 roku"
+      },
+      "lektor": "W tysiąc dziewięćset dziewięćdziesiątym piątym roku mieszkało tu niecałe piętnaście tysięcy osób.",
+      "napis": "W 1995 roku mieszkało tu niecałe 15 tys. osób."
+    },
+    {
+      "liczba": {
+        "teryt": "2205042",
+        "podpis": "mieszkańców gminy Sierakowice dziś"
+      },
+      "lektor": "Dziś ponad dwadzieścia jeden tysięcy.",
+      "napis": "Dziś ponad 21 tys."
+    },
+    {
+      "zaokraglenie": 1,
+      "lektor": "Kto jest stąd: wiecie, skąd tyle urodzeń?",
+      "wskaznik": "natural-increase",
+      "poziom": "gmina",
+      "rok": 2025,
+      "podtytul": "Przyrost naturalny na 1000 mieszkańców, gminy, 2025",
+      "przedzialy": [
+        -6,
+        -4,
+        -2,
+        0
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

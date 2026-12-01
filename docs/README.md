@@ -8,6 +8,7 @@
 - `data/` – pomocnicze dane robota (części wskaźników), czytane przez skrypty.
 - `config/` – ustawienia treści: lista wskaźników, kolory i kroje (`tokens.json`), tematy, SEO.
 - `docs/` – dokumenty opisane niżej.
+- `social/` – marketing w mediach społecznościowych: strategia, zasady rolek, bank tematów, plan publikacji, wyniki (start: `social/README.md`).
 - `tasks/` – zadania dla sesji Claude: `SZABLON.md` (wzór zadania) i `POMYSLY.md` (lista na później).
 - `.github/` – automaty GitHuba (testy, pobieranie danych, SEO) i szablon opisu PR.
 

@@ -1,0 +1,61 @@
+{
+  "nr": "09",
+  "slug": "bytom-ludnosc",
+  "wskaznik": "population",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Ludność Bytomia.",
+  "podtytul": "Ludność, gminy, 2025",
+  "przedzialy": [
+    5000,
+    10000,
+    20000,
+    50000
+  ],
+  "teza": [
+    "Ubył tu co czwarty",
+    "mieszkaniec"
+  ],
+  "pytanie": "Jak zmieniła się Twoja gmina?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "2462011",
+      "zakresl": "2462011",
+      "liczba": {
+        "teryt": "2462011",
+        "rok": 2002,
+        "podpis": "mieszkańców Bytomia w 2002 roku"
+      },
+      "lektor": "W dwa tysiące drugim roku Bytom miał ponad sto dziewięćdziesiąt dwa tysiące mieszkańców.",
+      "napis": "W 2002 roku Bytom miał ponad 192 tys. mieszkańców."
+    },
+    {
+      "liczba": {
+        "teryt": "2462011",
+        "podpis": "mieszkańców Bytomia dziś"
+      },
+      "lektor": "Dziś ma niecałe sto czterdzieści pięć tysięcy.",
+      "napis": "Dziś ma niecałe 145 tys."
+    },
+    {
+      "lektor": "Ubyło prawie czterdzieści osiem tysięcy osób, czyli co czwarty mieszkaniec.",
+      "napis": "Ubyło prawie 48 tys. osób, czyli co czwarty mieszkaniec."
+    },
+    {
+      "lektor": "To największy spadek wśród miast, które miały wtedy ponad sto tysięcy mieszkańców.",
+      "napis": "To największy spadek wśród miast, które miały wtedy ponad 100 tys. mieszkańców."
+    },
+    {
+      "lektor": "Część różnicy to poprawka po ostatnim spisie powszechnym, ale ludzi ubywa tu od lat."
+    },
+    {
+      "lektor": "Jak zmieniła się Twoja gmina? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "nr": "02",
+  "slug": "belchatow-seniorzy",
+  "wskaznik": "share-65plus",
+  "poziom": "gmina",
+  "rok": 2003,
+  "tytul": "Seniorzy w Bełchatowie.",
+  "podtytul": "Osoby 65+, % mieszkańców, gminy, 2003",
+  "przedzialy": [
+    15,
+    18,
+    21,
+    24
+  ],
+  "teza": [
+    "Tu seniorów było 5%,",
+    "dziś 24%"
+  ],
+  "pytanie": "Jak zmieniła się Twoja gmina?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "1001011",
+      "zakresl": "1001011",
+      "liczba": {
+        "teryt": "1001011",
+        "podpis": "% mieszkańców w wieku 65+ w Bełchatowie, 2003"
+      },
+      "lektor": "W Bełchatowie w dwa tysiące trzecim roku tylko pięć procent mieszkańców miało sześćdziesiąt pięć lat albo więcej.",
+      "napis": "W Bełchatowie w 2003 roku tylko 5% mieszkańców miało 65 lat albo więcej."
+    },
+    {
+      "rok": 2025,
+      "podtytul": "Osoby 65+, % mieszkańców, gminy, 2025",
+      "liczba": {
+        "teryt": "1001011",
+        "podpis": "% mieszkańców w wieku 65+ w Bełchatowie, 2025"
+      },
+      "lektor": "Dziś to ponad dwadzieścia cztery procent, prawie co czwarty.",
+      "napis": "Dziś to ponad 24%, prawie co czwarty."
+    },
+    {
+      "liczba": {
+        "iloraz": [
+          "1001011",
+          "1001011"
+        ],
+        "rok": [
+          2025,
+          2003
+        ],
+        "zaokraglenie": 1,
+        "podpis": "tyle razy większy udział seniorów niż w 2003"
+      },
+      "lektor": "Ich udział wzrósł cztery i pół raza, najszybciej wśród gmin powyżej pięciu tysięcy mieszkańców.",
+      "napis": "Ich udział wzrósł 4,5 raza, najszybciej wśród gmin powyżej 5 tys. mieszkańców."
+    },
+    {
+      "kamera": "polska",
+      "lektor": "Miasto wyrosło w latach siedemdziesiątych przy kopalni, do pracy przyjeżdżali młodzi.",
+      "napis": "Miasto wyrosło w latach 70. przy kopalni, do pracy przyjeżdżali młodzi."
+    },
+    {
+      "lektor": "Najpewniej to oni są dziś na emeryturze."
+    },
+    {
+      "lektor": "Jak zmieniła się Twoja gmina? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

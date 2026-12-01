@@ -1,0 +1,22 @@
+{
+  "slug": "x-02-wydatki-gmin",
+  "typ": "ranking",
+  "wskaznik": "spending-per-capita",
+  "poziom": "gmina",
+  "rok": 2025,
+  "kierunek": "najwyzsze",
+  "n": 5,
+  "przedzialy": [
+    8000,
+    9000,
+    10000,
+    13000
+  ],
+  "tytul": "Wydatki budżetu gminy.",
+  "podtytul": "Złote na mieszkańca, gminy, 2025",
+  "teza": [
+    "Kleszczów wydaje",
+    "34 963 zł na mieszkańca"
+  ],
+  "zaznacz": 1
+}

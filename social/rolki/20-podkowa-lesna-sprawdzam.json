@@ -1,0 +1,98 @@
+{
+  "nr": "20",
+  "slug": "podkowa-lesna-sprawdzam",
+  "wskaznik": "median-age",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Gmina Podkowa Leśna.",
+  "podtytul": "Mediana wieku, lata, gminy, 2025",
+  "przedzialy": [
+    41,
+    43,
+    44,
+    46
+  ],
+  "teza": [
+    "Tu mediana wieku",
+    "to 49 lat"
+  ],
+  "pytanie": "Którą gminę sprawdzić następną?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "1405021",
+      "zakresl": "1405021",
+      "liczba": {
+        "teryt": "1405021",
+        "podpis": "lat – mediana wieku, gmina {nazwa}"
+      },
+      "lektor": "Sprawdziłem gminę Podkowa Leśna pod Warszawą: połowa mieszkańców ma tu czterdzieści dziewięć lat albo więcej.",
+      "napis": "Sprawdziłem gminę Podkowa Leśna pod Warszawą: połowa mieszkańców ma tu 49 lat albo więcej."
+    },
+    {
+      "lektor": "To najwyższa mediana wieku w Polsce."
+    },
+    {
+      "wskaznik": "share-65plus",
+      "przedzialy": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "podtytul": "Osoby 65+, % mieszkańców, gminy, 2025",
+      "zaokraglenie": 1,
+      "liczba": {
+        "teryt": "1405021",
+        "rok": 2003,
+        "podpis": "% mieszkańców w wieku 65+, Podkowa Leśna, 2003"
+      },
+      "lektor": "W dwa tysiące trzecim roku seniorów było tu szesnaście procent.",
+      "napis": "W 2003 roku seniorów (65+) było tu 16%."
+    },
+    {
+      "liczba": {
+        "teryt": "1405021",
+        "podpis": "% mieszkańców w wieku 65+, Podkowa Leśna, 2025"
+      },
+      "lektor": "Dziś to prawie dwadzieścia dziewięć procent.",
+      "napis": "Dziś to prawie 29%."
+    },
+    {
+      "wskaznik": "forest-cover",
+      "przedzialy": [
+        10,
+        20,
+        30,
+        50
+      ],
+      "podtytul": "Lesistość, % powierzchni, gminy, 2025",
+      "zaokraglenie": 1,
+      "liczba": {
+        "teryt": "1405021",
+        "podpis": "% powierzchni pod lasem, gmina {nazwa}"
+      },
+      "lektor": "Za to las zajmuje tu ponad trzy czwarte powierzchni, najwięcej na Mazowszu.",
+      "napis": "Za to las zajmuje tu ponad 3/4 powierzchni (77%), najwięcej na Mazowszu."
+    },
+    {
+      "zaokraglenie": 0,
+      "lektor": "Którą gminę sprawdzić następną? Napisz w komentarzu.",
+      "wskaznik": "median-age",
+      "poziom": "gmina",
+      "rok": 2025,
+      "podtytul": "Mediana wieku, lata, gminy, 2025",
+      "przedzialy": [
+        41,
+        43,
+        44,
+        46
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

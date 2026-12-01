@@ -1,0 +1,97 @@
+{
+  "nr": "03",
+  "slug": "wieliczka-sprawdzam",
+  "wskaznik": "dwellings-per-1000",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Gmina Wieliczka.",
+  "podtytul": "Nowe mieszkania na 1000 mieszkańców, gminy, 2025",
+  "przedzialy": [
+    2,
+    4,
+    6,
+    10
+  ],
+  "zaokraglenie": 1,
+  "teza": [
+    "Wieliczka buduje",
+    "najwięcej w Małopolsce"
+  ],
+  "pytanie": "Wiecie, dlaczego tyle się buduje?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "1219053",
+      "zakresl": "1219053",
+      "liczba": {
+        "teryt": "1219053",
+        "podpis": "nowych mieszkań na 1000 mieszkańców, gmina {nazwa}"
+      },
+      "lektor": "Sprawdziłem gminę Wieliczka: w dwa tysiące dwudziestym piątym roku oddano tu ponad trzynaście nowych mieszkań na tysiąc mieszkańców.",
+      "napis": "Sprawdziłem gminę Wieliczka: w 2025 roku oddano tu ponad 13 nowych mieszkań na 1000 mieszkańców."
+    },
+    {
+      "lektor": "To najwięcej w całej Małopolsce."
+    },
+    {
+      "kamera": "1261011",
+      "etykiety": [
+        "1261011",
+        "1219053"
+      ],
+      "liczba": {
+        "teryt": "1261011",
+        "podpis": "nowych mieszkań na 1000 mieszkańców w Krakowie"
+      },
+      "lektor": "W sąsiednim Krakowie buduje się mniej, niecałe dziesięć mieszkań na tysiąc osób.",
+      "napis": "W sąsiednim Krakowie buduje się mniej, niecałe 10 mieszkań na 1000 osób."
+    },
+    {
+      "kamera": "1219053",
+      "etykiety": [],
+      "wskaznik": "population",
+      "przedzialy": [
+        5000,
+        10000,
+        20000,
+        50000
+      ],
+      "podtytul": "Ludność, gminy, 2025",
+      "zaokraglenie": 0,
+      "liczba": {
+        "teryt": "1219053",
+        "rok": 1995,
+        "podpis": "mieszkańców gminy Wieliczka w 1995 roku"
+      },
+      "lektor": "W tysiąc dziewięćset dziewięćdziesiątym piątym roku mieszkało tu prawie czterdzieści cztery tysiące osób.",
+      "napis": "W 1995 roku mieszkało tu prawie 44 tys. osób."
+    },
+    {
+      "liczba": {
+        "teryt": "1219053",
+        "podpis": "mieszkańców gminy Wieliczka dziś"
+      },
+      "lektor": "Dziś jest ich ponad siedemdziesiąt tysięcy.",
+      "napis": "Dziś jest ich ponad 70 tys."
+    },
+    {
+      "zaokraglenie": 1,
+      "lektor": "Kto jest z Wieliczki: wiecie, dlaczego tak się tu buduje? Napisz w komentarzu.",
+      "wskaznik": "dwellings-per-1000",
+      "poziom": "gmina",
+      "rok": 2025,
+      "podtytul": "Nowe mieszkania na 1000 mieszkańców, gminy, 2025",
+      "przedzialy": [
+        2,
+        4,
+        6,
+        10
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

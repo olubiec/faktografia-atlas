@@ -1,16 +1,18 @@
 # Stan – 30.11.2026
 
-## Stan na 30.11.2026 (social: pierwsza rolka gotowa, wzorzec formatu; sekcje niżej są starsze – tam, gdzie się różnią, obowiązuje ta)
-Aktualizacja na polecenie właściciela (30.11). Zmiany tylko w `social/`, `docs/STAN.md` i plikach rolki; kod strony bez zmian.
+## Stan na 30.11.2026 (social: nowy plan marketingowy; sekcje niżej są starsze – tam, gdzie się różnią, obowiązuje ta)
+Na polecenie właściciela (30.11): stare wytyczne social usunięte w całości (`social/` do commita `c601543` – tylko w historii git: ZASADY, ROLKI, GMINY, TYDZIEN, ANALIZY, KOLEJKA, tydzień 2026-11-30, rolka wzorcowa „mapa gęstości” z renderem). Zastępuje je dokument „Faktografia – nowy plan marketingowy i zasady ciekawości”, zebrany i poprawiony w `social/` (start: `social/README.md`). Kod strony bez zmian.
 
-| Co | Gdzie | Efekt |
-|---|---|---|
-| Rolka „gęstość zaludnienia” | PR #765 (czeka na scalenie) | 53,1 s, 9:16, 30 fps; mapa jako oś z najazdami, tabela i wykresy, finał: strona faktografia.eu ze scrollem; głos „Faktografia lektor v2” (eleven_v3) |
-| Wzorzec formatu | `social/ROLKI.md` §6.11, `social/rolki/2026-11-30-mapa-gestosc.*` | kolejne rolki to kopia wejścia z nowym skryptem |
-| Dwa pliki wyjściowe | `rolka.mp4`, `rolka-bez-podkladu.mp4` | bez podkładu na TikTok i IG (modny, cichy dźwięk dodany w aplikacji), z podkładem na X i jako zapas |
-| Wytyczne | `social/ZASADY.md`, `ROLKI.md`, `GMINY.md`, `2026-11-30.md` | źródło GUS bez „Dane: GUS.” w głosie; jednostka w głosie raz; mapa nie szarzeje; dźwięk z aplikacji zamiast „bez modnych utworów” |
+| Co | Gdzie |
+|---|---|
+| Koncept: odkrycia zamiast tematów, 1 teza = 1 liczba = 1 mapa, 18–30 s | `social/STRATEGIA.md`, `social/ROLKA.md` |
+| 10 zasad ciekawości, granice, formuły hooków | `social/ZASADY.md` |
+| Bank tematów sprawdzony na `public/data` (dane za 2025) | `social/TEMATY.md` |
+| Cykl 2 tyg. / 10 rolek, serie, dystrybucja | `social/PUBLIKACJA.md` |
+| Metryki, testy, plan 30/60/90 (start 1.12) | `social/WYNIKI.md`, `social/wyniki.csv` |
+| Pierwsza rolka: remake gęstości (test przed/po) | `social/rolki/01-gestosc-remake.md` |
 
-**Decyzje właściciela (30.11):** #765 scalony; wymowa odsłuchana, jest dobra; plan ElevenLabs (droższy) ma licencję komercyjną. **Od 1.12 obowiązuje plan na 1–6.12** (`social/2026-11-30.md`: TikTok, Instagram, X; wariant minimalny na czas przebudowy); wcześniejsza uwaga „brak planów marketingowych” jest nieaktualna. Po 2–3 filmach porównać zasięg z dźwiękiem z aplikacji i bez.
+Stała z poprzednich ustaleń: głos „Faktografia lektor v2” (ElevenLabs, eleven_v3), plan z licencją komercyjną. Generator rolek w osobnym, prywatnym repo – musi dostać nowy szablon (`social/ROLKA.md`); stary format 53 s jest wycofany.
 
 
 ## Stan na 28.11.2026 (SEO W35 S14–S17 scalone; sekcje niżej są starsze – tam, gdzie się różnią, obowiązuje ta)

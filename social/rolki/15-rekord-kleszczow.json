@@ -1,0 +1,65 @@
+{
+  "nr": "15",
+  "slug": "rekord-kleszczow",
+  "wskaznik": "income-per-capita",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Dochody budżetu gminy Kleszczów.",
+  "podtytul": "Dochody budżetu gminy na mieszkańca, zł, gminy, 2025",
+  "przedzialy": [
+    8000,
+    9000,
+    10500,
+    13000
+  ],
+  "teza": [
+    "Ta gmina ma",
+    "35 tys. zł na osobę"
+  ],
+  "pytanie": "Którą gminę sprawdzić następną?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": "1001042",
+      "zakresl": "1001042",
+      "liczba": {
+        "teryt": "1001042",
+        "podpis": "zł dochodu budżetu na mieszkańca, gmina {nazwa}"
+      },
+      "lektor": "Budżet gminy Kleszczów w łódzkim ma ponad trzydzieści pięć tysięcy złotych dochodu na mieszkańca.",
+      "napis": "Budżet gminy Kleszczów w łódzkim ma ponad 35 tys. zł dochodu na mieszkańca."
+    },
+    {
+      "lektor": "To najwięcej w Polsce."
+    },
+    {
+      "lektor": "Typowa gmina ma niecałe dziewięć tysięcy, czyli prawie cztery razy mniej.",
+      "napis": "Typowa gmina ma niecałe 9 tys., czyli prawie 4 razy mniej."
+    },
+    {
+      "lektor": "Najpewniej to podatki od kopalni i elektrowni Bełchatów, które leżą na terenie tej gminy."
+    },
+    {
+      "kamera": "1001011",
+      "zakresl": "1001011",
+      "etykiety": [
+        "1001042",
+        "1001011"
+      ],
+      "liczba": {
+        "teryt": "1001011",
+        "podpis": "zł dochodu budżetu na mieszkańca w Bełchatowie"
+      },
+      "lektor": "W sąsiednim Bełchatowie dochody gminy to niecałe osiem tysięcy na mieszkańca.",
+      "napis": "W sąsiednim Bełchatowie dochody gminy to niecałe 8 tys. zł na mieszkańca."
+    },
+    {
+      "lektor": "Którą gminę sprawdzić następną? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}

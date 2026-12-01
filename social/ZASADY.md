@@ -1,87 +1,56 @@
-# Zasady – ton, głos, muzyka, hashtagi, formaty
+# Zasady ciekawości
 
-**Zasada materiałów:** gotowe teksty, grafiki i filmy każdego dnia trafiają do `social/dni/RRRR-MM-DD/{tiktok,instagram,x}/` (opis w `social/dni/README.md`). Plan mówi co i kiedy, folder dnia zawiera wykonanie.
+## 1. Dziesięć zasad
+Każda rolka przechodzi wszystkie 10. **Nie przechodzi zasady 1 albo 2 → nie robimy jej wcale.** Pozostałe da się poprawić w scenariuszu.
 
-## 1. Ton: „spokojny przewodnik po liczbach”
-Mówimy jak dobry nauczyciel geografii albo reporter danych: konkretnie, życzliwie, bez napinki.
+| # | Zasada | Test (odpowiedź musi być „tak”) | Źle → dobrze |
+|---|---|---|---|
+| 1 | **Teza, nie temat.** Teza (na górze ekranu) to pełne zdanie z orzeczeniem i liczbą lub kontrastem. | Czy da się z nią nie zgodzić? | „Bezrobocie w powiatach” → „Najwyższe bezrobocie w Polsce? Na Mazowszu” |
+| 2 | **Test stołu.** | Czy ktoś przy obiedzie powie „serio?” (a nie „no tak, wiadomo”)? | „Na Śląsku jest gęsto” → „Najgęściej w Polsce nie jest w Warszawie” |
+| 3 | **Luka ciekawości.** Hook otwiera pytanie, odpowiedź pada po 5–15 s. Najpierw zaskoczenie, potem „dlaczego”. | Czy po 1. sekundzie widz ma pytanie? | Odpowiedź i wyjaśnienie w pierwszym zdaniu → odpowiedź w 5.–15. s |
+| 4 | **Jedna rolka = jedna liczba = jedna mapa.** Reszta do opisu albo do kolejnej rolki. Z jednego zestawu danych robimy 3–5 rolek. | Czy da się wskazać *tę jedną* liczbę? | 5 wskaźników w jednej rolce → 5 rolek |
+| 5 | **Anomalia, nie średnia.** Najbardziej, najmniej, jedyny, odwrotnie niż wszędzie. Średnia kraju to tylko punkt odniesienia. | Czy bohater rolki to miejsce, a nie „Polska średnio”? | „Średnio w Polsce…” → „Tylko w 9 powiatach…” |
+| 6 | **Ty, twoje miasto, twoja kasa.** Pieniądze, praca, mieszkanie, rodzina, miejsce pochodzenia – albo zaskakujące zestawienie: wschód–zachód, miasto–wieś, „A czy B?” (bez werdyktu, kto lepszy). | Czy widz może odnieść to do siebie? | „Wskaźnik feminizacji” → „W tym mieście na 100 mężczyzn przypada…” |
+| 7 | **Porównanie, które da się poczuć.** Liczba + coś, co widz zna: inne miejsce, średnia kraju, „razy więcej”, „co trzeci mieszkaniec”. Bez obrazków z anglojęzycznych rolek (boiska, słonie). | Czy liczba ma obok punkt odniesienia, który brzmi naturalnie po polsku? | „4 os./km² – tyle miejsca, co 35 boisk” → „4 osoby na km², średnia dla kraju to 119” |
+| 8 | **Ruch w pierwszej sekundzie.** Mapa już przybliżona na anomalię, kółko korekty, kamera powoli podjeżdża. | Czy klatka 0 s różni się od klatki 1 s? | Statyczny slajd → najazd już trwa |
+| 9 | **Twist na końcu.** Ostatnie 3–5 s: druga, mniejsza niespodzianka albo przyczyna (ze źródłem lub jako hipoteza). | Czy jest powód, by obejrzeć do końca i wysłać dalej? | Koniec na liczbie → „…a druga jest gmina obok” |
+| 10 | **Koniec pytaniem, które dzieli.** | Czy na pytanie da się odpowiedzieć jednym słowem w komentarzu? | „Co o tym myślicie?” → „Twoja gmina: powyżej czy poniżej?” |
 
-**Zawsze**
-- **Liczba w pierwszym zdaniu.** Potem kontekst (z czym porównać), potem „co z tego wynika”.
-- **Źródło i rok** na grafice i w opisie: „GUS, BDL, 2024”.
-- Porównania, które da się sobie wyobrazić: „co trzeci mieszkaniec”, „tyle, ile ludzi mieszka w Opolu”.
-- Na końcu zaproszenie na stronę: **„Sprawdź swoje miejsce lub swoją gminę na faktografia.eu”**. Zaproszenie do komentarza („Napisz swoją gminę – odpowiem filmem”) idzie do przypiętego komentarza i opisu na TikToku.
-- **Zawsze z punktem odniesienia:** każda liczba ma obok średnią kraju (albo województwa, albo sąsiada). Sama liczba nic nie mówi.
-- **Źródło widać:** „GUS” na ekranie **tylko raz**, na stałym pasku (nie dublujemy go w napisach ani na planszy końcowej), plus w opisie posta. W głosie nie powtarzamy (decyzja z 30.11).
-- Liczby tylko z naszego atlasu (`public/data`) lub bezpośrednio z GUS. Żadnych liczb „z pamięci”.
-- **Zaokrąglamy.** „345,5 osoby” brzmi źle. Mówimy „prawie trzysta pięćdziesiąt osób”, „ponad trzy tysiące”, „blisko osiemnaście”. Przecinki i „i pół” zostawiamy w danych, nie w głosie.
-- **Nazwy mówimy jak ludzie:** „Warszawa”, nie „powiat Warszawa”; miasto to miasto. Zwykły powiat to po prostu „powiat”: nie mówimy i nie piszemy „powiat ziemski” ani „na prawach powiatu” (widz tego nie zna; „ziemskie” to najczęstszy typ powiatu). Gdy trzeba rozróżnić: „powiaty” i „miasta”. „Powiat” przy nazwie tylko gdy konieczne, potem „tutaj”, „w Bieszczadach”.
-- **Słownik gęstości:** mówimy „najrzadziej zaludniony”, „najgęściej zaludniony”, „pusto”, „tłoczno”. Nie mówimy i nie piszemy „najluźniej” (brzmi dziwnie przy gęstości): zawsze „najrzadziej”.
-- **Porównujemy podobne z podobnym:** Warszawa i inne miasta na prawach powiatu to kontekst, nie „typowy powiat”. Rekordy i rankingi pokazujemy osobno dla powiatów i dla miast, a zestawiamy typowe gęste z typowymi rzadkimi i **zawsze wyjaśniamy, skąd różnica** (ANALIZY.md §3).
-- **Analiza, nie tylko liczba:** Mapa tygodnia zestawia temat z drugim wskaźnikiem z biblioteki (ANALIZY.md). Wniosek zawsze ostrożny: „tam, gdzie…, zwykle…”, bez „dlatego”.
-- **Cała biblioteka, nie tylko 20 wskaźników:** wskaźniki bierzemy z pełnej, rosnącej biblioteki GUS (ANALIZY.md §1) i za każdym razem sprawdzamy jej aktualny spis. Opcjonalnie jedna ciekawostka „obok” o miejscu, gdy ma sens i źródło.
-- **Wszystkie poziomy:** te same zasady (analiza, średnia kraju, podobne z podobnym, źródło) obowiązują dla kraju, województw, powiatów, gmin i miejscowości.
-- **Gdzie, nie tylko ile:** gdy mówimy „w 73 powiatach…”, dodajemy, gdzie one głównie leżą (województwa z danych).
+Porównania do zasady 7 – **każde przeliczamy z danych** (iloraz „razy więcej” liczy generator), zanim trafi do rolki. Porównanie z innym krajem czy znanym obiektem wymaga źródła w briefie.
 
-**Nigdy**
-- „SZOK”, „nie uwierzysz”, „musisz to zobaczyć”, „to cię zaskoczy”, „🔥😱”, CAPS LOCK.
-- Oceniania mieszkańców i miejsc („najgorszy powiat”, „wstyd”). Piszemy „najniższy wskaźnik”, nie „najgorszy”.
-- Polityki partyjnej i komentowania polityków. Pokazujemy dane, nie wyrok.
-- Obietnicy w nagłówku, której nie spełnia treść. Jeśli jest quiz, odpowiedź pada w tym samym materiale.
-- Więcej niż 1 emoji na wpis (najlepiej 0).
+## 2. Granice: ciekawie, ale bez clickbaitu
+- Hook jest **dosłownie prawdziwy** i rozstrzygnięty w filmie. Żadnej obietnicy bez dowodu.
+- **Zakazane:** „nie uwierzysz”, „szok”, „to cię zniszczy”, „musisz to zobaczyć”, wielkie litery dla emocji, emoji 😱🤯, wykrzykniki w tezie.
+- **Liczba w tezie = dokładnie ta z danych**, zaokrąglona uczciwie (17,7 → „18”, nie „ponad 20”; 3609 → „ponad 3,6 tys.”, nie „4 tysiące”).
+- **Źródło i rok danych widoczne przez cały film** („GUS, BDL · dane za 2025”).
+- **Korelacja to nie przyczyna.** „Dlaczego” podajemy tylko ze źródłem albo jako hipotezę („najpewniej”, „jedno z wyjaśnień”). „A powód to zabory” bez źródła jest zakazane.
+- **Artefakty danych mówimy wprost.** Gdy liczba wynika z rejestracji, a nie z życia (np. samochody zarejestrowane na firmy leasingowe, zameldowanie zamiast zamieszkania), to jest twist, a nie rzecz do ukrycia.
+- **Nie wyśmiewamy miejsc ani ludzi.** Ironia tak, pogarda nie. Biedniejsza gmina to temat, nie żart. Nazwy „najgorsza”, „dno”, „zadupie” – nigdy.
+- **Polityka:** pokazujemy liczby, nie komentujemy, za kim się opowiadamy. Bez wyników wyborów w rolkach przed i w trakcie kampanii.
+- **Nie piszemy „najwięcej w Polsce”, jeśli sprawdziliśmy jeden poziom.** Mówimy „wśród powiatów”, „wśród gmin” albo sprawdzamy wszystkie.
 
-| Źle | Dobrze |
-|---|---|
-| „SZOK! Zobacz, gdzie Polacy uciekają z miast 😱” | „W [X] powiatach liczba mieszkańców rośnie od 10 lat. Prawie wszystkie leżą wokół dużych miast.” |
-| „Ta gmina to dno” | „Gmina [Y] ma najniższy w województwie odsetek dzieci: [X]%.” |
+## 3. Formuły hooków
+Teza: **maks. 8 słów, 2 linijki** (ok. 20 znaków na linijkę przy 80 px). 1. linijka = zaczepka, 2. linijka = liczba. Działa też krótkie „Tu…” przy zakreślonym miejscu („Tu mieszkają / 4 osoby na km²”). Przykłady poniżej mają **liczby sprawdzone w `public/data` (dane za 2025)**; `[X]` = do sprawdzenia.
 
-## 2. Głos lektora (ElevenLabs)
-- **Jeden głos na zawsze:** „Faktografia lektor v2” (voice_id `sMFqNNk2AXwIgMKIdXwN`), model **eleven_v3**, polski, mężczyzna ok. 25–35 lat, niższa barwa, lekko chropowata, brzmi jak nagranie mikrofonem, nie ze studia. Spokojny, ale żywy; naturalny, nie idealny. Bez głosu „reklamowego”, bez szeptu ASMR i bez „rządowego” monotonu.
-- Czytamy **neutralnie, bez tagów emocji** (żadnego śmiechu ani „luźno”) i **całość jednym podejściem** (jedno nagranie na cały skrypt, zdania potem tnie się po czasach słów z transkrypcji). Tempo żwawe: zdania wchodzą jedno po drugim, przerwa 0,3 s (0,5 s przed zmianą sceny).
-- Poprzedni głos („Faktografia lektor”, `SzBP7LBg0gUXSg5RJkpO`, eleven_v4) wycofany: brzmiał zbyt lektorsko.
-- **Bez powtórzeń w skrypcie:** jednostkę („osób na kilometr kwadratowy”) mówimy raz, przy pierwszej liczbie; kolejne zdania to sama liczba (jednostka jest na ekranie). Nie zaczynamy dwóch zdań z rzędu tak samo.
-- **Liczby w skrypcie zapisuj słownie** („czterdzieści jeden powiatów”), bo cyframi lektor potrafi źle odmienić. Nazwy miejscowości odsłuchaj i w razie błędu zapisz fonetycznie.
-- Skrypt rolki (długość zależy od treści i bywa bardzo różna; liczba słów i sekund to tylko orientacja, nie limit): **hak z liczbą (1 zdanie)** → **kontekst ze średnią kraju (2 zdania)** → **gdzie leżą takie miejsca / zależność z drugim wskaźnikiem (1–2 zdania)** → **co z tego (1 zdanie)** → **„Sprawdź swoje miejsce na faktografia.eu.”** (bez „Dane: GUS.” w głosie, źródło jest na pasku i w opisie)
-- Bez pytań retorycznych na otwarcie („Czy wiesz, że…?”). Zaczynamy od faktu.
-- W bio na IG i TikToku dopisz: „Lektor: głos syntetyczny”. To uczciwe i chroni przed zarzutem ukrywania AI.
-
-## 3. Muzyka
-- **Własne podkłady z ElevenLabs Music** (spójne, bez ryzyka praw autorskich). Przed użyciem sprawdź, czy plan ElevenLabs obejmuje użytek komercyjny.
-- 3 podkłady na stałe. **Bez sygnału na starcie i na końcu**: krótkie „kliknięcia” i dzwonki brzmią jak zapowiedź na dworcu. Podkład wchodzi miękko (narastanie 0,5 s), na końcu wygasa 1 s.
-  - **Mapa** (Mapa tygodnia, Gmina na życzenie): „minimal ambient piano, 85 BPM, warm pads, calm, documentary, no vocals”.
-  - **Porównanie** (A kontra B, Kalendarium): „light pulsing electronic, 95 BPM, soft plucks, focused, no vocals”.
-  - **Quiz** (Zgadnij): „playful pizzicato strings and light percussion, 100 BPM, no vocals”.
-- Muzyka zawsze **cicho pod lektorem** (ok. −20 dB w pliku). Bez wokali.
-- **Decyzja z 30.11 (zmiana):** na TikToku i IG wrzucamy plik **bez podkładu** (`rolka-bez-podkladu.mp4`, sam lektor) i dodajemy w aplikacji **modny, ale instrumentalny dźwięk na 5–10%** (oryginał 100%). Powód: dźwięk z biblioteki może lekko pomóc w odkrywaniu filmu, a własny podkład był i tak prawie niesłyszalny. To założenie, nie sprawdzony fakt: po dwóch–trzech filmach porównaj zasięg i oglądanie do końca z filmem bez dźwięku i zostaw to, co działa. Gdy w bibliotece nie ma nic bez wokalu, nie dodajemy nic. Konto firmowe ma tylko bibliotekę komercyjną (bez modnych utworów).
-- Plik z własnym podkładem (`rolka.mp4`) zostaje na X i jako zapas; **nie dodajemy muzyki z aplikacji do pliku, który ma już podkład**.
-- **Bez muzyki:** X (wideo może mieć sam lektor), tematy trudne (zgony, bezrobocie po zwolnieniach, tragedie).
-
-## 4. Hashtagi
-**Stałe:** `#Faktografia` `#PolskaWLiczbach` · seria gmin na TikToku: dodatkowo `#GminaNaŻyczenie`
-
-**Tematyczne (dobierz 1–3):**
-- ludność: `#demografia` `#ludność`
-- gminy i powiaty: `#gmina` `#samorząd`
-- mapy: `#mapa` `#dataviz` `#geografia`
-- mieszkania i praca: `#mieszkania` `#rynekpracy`
-- region tematu: `#Śląsk` `#Mazowsze` `#Kraków` itd.
-- TikTok dodatkowo: `#ciekawostki` `#polska`
-
-| Platforma | Ile | Gdzie |
+| Formuła | Szablon | Przykład |
 |---|---|---|
-| X | 0–2 | na końcu wpisu, najczęściej tylko `#PolskaWLiczbach` |
-| IG karuzela / rolka | 3–5 | na końcu opisu (2 stałe + 1–3 tematyczne) |
-| IG story | 0 | zamiast hashtagów naklejka z linkiem, ankieta lub quiz |
-| TikTok | 3–5 | na końcu opisu (2 stałe + 1–3 tematyczne; przy gminach + `#GminaNaŻyczenie` i województwo) |
+| Obalenie mitu | „Myślisz, że A? Dane mówią B” | „Najgęściej w Polsce? Nie w Warszawie. W Ząbkach” |
+| Ekstremum | „Jedyne / najbardziej… w Polsce” | „Jedyny powiat, gdzie aut jest więcej niż ludzi” |
+| Kontrast dwóch miejsc | „Tu X, a obok Y” | „Tu 4 osoby na km². W Ząbkach ponad 4 tysiące” |
+| Ty w danych | „Jeśli mieszkasz w…, to…” | „Mieszkasz pod Wrocławiem? Masz 45% więcej sąsiadów niż 10 lat temu” |
+| Przeskalowanie | „Gdyby Polska była wsią na 100 osób…” | „Na 100 powiatów przez 10 lat urosło tylko 14” |
+| Dawniej vs dziś | „W [rok] X. Dziś Y” | „W [rok] [miasto] miało więcej mieszkańców niż [miasto]. Dziś [X]” |
+| Zgadnij | „Zgadnij, które…” (odpowiedź w ok. 3. s) | „Zgadnij, które miasto buduje najwięcej mieszkań na osobę” |
+| Niewidzialna granica | „Granicy nie ma od 100 lat. W danych ją widać” | „Granicę zaborów widać w [wskaźnik]” – tylko gdy mapa to naprawdę pokazuje |
 
-## 5. Formaty – co gdzie
-| Format | Wymiar | Opis | Muzyka | Uwagi |
-|---|---|---|---|---|
-| **X – grafika/mapa** | 4:5, 1080×1350 | 1–2 zdania, maks. 220 znaków, liczba na początku | – | tekst alternatywny (alt) zawsze; link do atlasu w **pierwszej odpowiedzi**, nie we wpisie |
-| **X – luźny wpis** | sam tekst | 1 liczba, 1 kontekst, czasem pytanie | – | bez grafiki, bez linku |
-| **X – wątek** (nd) | 3–4 wpisy | po jednej liczbie na wpis | – | ostatni wpis: link do atlasu |
-| **IG karuzela** | 4:5, 5–7 slajdów | 3–5 zdań, źródło, pytanie na końcu | – (opcjonalnie podkład „Mapa”) | slajd 1 = teza z liczbą; ostatni = źródło + „link w bio” |
-| **IG rolka** | 9:16, długość wg treści (bez sztywnego limitu) | 1–2 zdania | podkład + lektor | napisy wtopione w wideo; najważniejszy tekst w pierwszej sekundzie |
-| **IG story** | 9:16 | krótki tekst na ekranie | opcjonalnie | naklejka z linkiem, ankieta albo quiz |
-| **TikTok** | ten sam plik co rolka IG | 1 zdanie + hashtagi | podkład + lektor | wrzucaj plik bez znaku wodnego; okładka z liczbą |
+**Pierwsza klatka = teza + mapa przybliżona na miejsce, o którym mowa.** Lektor **nie czyta tezy** słowo w słowo: mówi to samo innymi słowami albo zaczyna od drugiego zdania – widz dostaje dwa bodźce naraz.
 
-**Wygląd:** kolory, kroje i logo tylko z identyfikacji Faktografii (`public/brand/`, `docs/STYL.md`). Na każdej grafice umieszczamy **wyraźne logo** (w rolce 128 px), źródło (GUS, BDL) i rok danych. Szczegóły rolek: ROLKI.md.
+## 4. Język liczb i nazw (głos, napisy, teza)
+- **Polska składnia, pełne zdania** – wzorce dobrego i złego zdania: `ROLKA.md` §2.
+- **Zaokrąglamy w głosie.** „Trzy i pół tysiąca”, „prawie osiemnaście”, „ponad czterdzieści pięć procent”. Przecinki zostają w danych. W tezie i liczbach na ekranie: jedna cyfra po przecinku najwyżej, spacja w tysiącach („14 874 zł”), skróty „tys.”, „mln”.
+- **Liczba z punktem odniesienia.** Główna liczba raz zestawiona ze średnią kraju albo z miejscem, które widz zna.
+- **Jednostkę mówimy raz.** Potem „tu”, „tam”, „w Bieszczadach”.
+- **Nazwy po ludzku.** „Warszawa”, „Kraków”, nie „powiat Warszawa”. Zwykły powiat to „powiat” – **nigdy „ziemski”** ani „na prawach powiatu”. Gdy trzeba odróżnić: „powiaty” i „miasta”. „Powiat bieszczadzki” przy pierwszym użyciu, potem „Bieszczady”.
+- **Gmina i miasto o tej samej nazwie:** gdy chodzi o gminę wiejską (np. Kraśnik, Chełm, Jasło jako gminy wiejskie) – mówimy „gmina wiejska Chełm” albo „gmina wokół Chełma”, żeby nikt nie pomylił z miastem.
+- **Rodzaj neutralny tam, gdzie się da:** „Urodzeni w…”, „Jeśli tu mieszkasz…” zamiast „urodziłeś się”.
+- **Wymowa:** nazwy miejscowości w skrypcie dla lektora sprawdzamy odsłuchem (akcent, odmiana: „w Ząbkach”, „w Lutowiskach”).

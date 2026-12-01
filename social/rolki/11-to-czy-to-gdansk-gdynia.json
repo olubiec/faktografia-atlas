@@ -1,0 +1,66 @@
+{
+  "nr": "11",
+  "slug": "to-czy-to-gdansk-gdynia",
+  "wskaznik": "share-65plus",
+  "poziom": "powiat",
+  "rok": 2025,
+  "tytul": "Seniorzy: Gdańsk i Gdynia.",
+  "podtytul": "Osoby w wieku 65 lat i więcej, % mieszkańców, powiaty, 2025",
+  "przedzialy": [
+    19,
+    21,
+    23,
+    26
+  ],
+  "zaokraglenie": 1,
+  "teza": [
+    "Gdzie więcej seniorów:",
+    "Gdańsk czy Gdynia?"
+  ],
+  "pytanie": "Trafiłeś? Jakie pytanie zadać następnym razem?",
+  "tempo": 1.08,
+  "sceny": [
+    {
+      "kamera": [
+        "2261",
+        "2262"
+      ],
+      "etykiety": [
+        "2261",
+        "2262"
+      ],
+      "zagadka": true,
+      "lektor": "Gdzie większa część mieszkańców ma sześćdziesiąt pięć lat albo więcej: w Gdańsku czy w Gdyni?"
+    },
+    {
+      "zagadka": true,
+      "lektor": "Zatrzymaj film i wpisz swój typ w komentarzu."
+    },
+    {
+      "zakresl": "2262",
+      "liczba": {
+        "teryt": "2262",
+        "podpis": "% mieszkańców w wieku 65+, {nazwa}"
+      },
+      "lektor": "W Gdyni: ponad dwadzieścia cztery procent. W Gdańsku prawie dwadzieścia jeden.",
+      "napis": "W Gdyni: ponad 24%. W Gdańsku prawie 21%."
+    },
+    {
+      "liczba": {
+        "teryt": "2262",
+        "rok": 2003,
+        "podpis": "% mieszkańców w wieku 65+ w 2003 roku, {nazwa}"
+      },
+      "lektor": "A w dwa tysiące trzecim roku oba miasta miały po czternaście procent seniorów.",
+      "napis": "A w 2003 roku oba miasta miały po 14% seniorów."
+    },
+    {
+      "lektor": "Trafiłeś? Jakie pytanie zadać następnym razem? Napisz w komentarzu."
+    }
+  ],
+  "glos": {
+    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
+    "model": "eleven_v3",
+    "stabilnosc": 0.5
+  }
+}
