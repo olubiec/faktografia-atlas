@@ -23,6 +23,7 @@
 - `INSPIRACJE.md` – cudze projekty, z których wolno brać pomysły (z licencją).
 - `SEO.md` – strategia widoczności w wyszukiwarkach; `SEO-AUTOMAT.md` – automaty SEO i codzienna rutyna.
 - `KONCEPT-ODKRYCIA.md`, `KONCEPT-ODKRYCIA-V2.md` – jak działają „Odkrycia” (fakty o miejscach); cytowane w kodzie.
+- `KONCEPT-WYROZNIKI.md` – „wyróżniki miejsca”: algorytm 4–8 najciekawszych faktów dla każdej gminy, powiatu i województwa (panel w profilu, treść i tytuły stron miejsc pod SEO).
 - `data-sources.md` – skąd są mapy i dane; `data-report.md` – raport kompletności danych (generuje skrypt); `data/bdl-mapping.md` – jak kody GUS przekładamy na TERYT.
 - `research/` – kilka raportów, na które powołują się kod, testy lub decyzje (magazyn biblioteki, pismo do GUS, przegląd faktów).
 

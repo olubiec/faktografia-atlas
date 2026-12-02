@@ -1,6 +1,7 @@
-# SEO – strategia, wdrożenie, utrzymanie (v1 · 22.11.2026)
+# SEO – strategia, wdrożenie, utrzymanie (v1.1 · 02.12.2026; v1: 22.11.2026)
 
 Dokument dla właściciela i dla sesji Claude. Zadania wdrożeniowe (W25-S…, W35-S…) są zrobione; nowe pomysły: `tasks/POMYSLY.md` (start fali = decyzja właściciela, `docs/FALE.md`).
+Zmiana v1.1: długi ogon „miejsce + wskaźnik” jako główny cel treści, wyróżniki miejsc na stronach (`docs/KONCEPT-WYROZNIKI.md`, zadania W36-H01…W38-H04), decyzja D10 i fala S-5. Rutyna automatu i agenta SEO: `docs/SEO-AUTOMAT.md` (§11).
 
 ## 1. Diagnoza (stan na 22.11.2026, z kodu)
 
@@ -20,7 +21,7 @@ Wniosek: dziś strona może pojawiać się w Google praktycznie tylko na zapytan
 - Google ma w Polsce ok. 95 % wyszukiwań. **Przegląd od AI** działa w Polsce od 26.03.2025, **Tryb AI** od jesieni 2025. Pytania typu „ile mieszkańców ma X” są w dużej części odpowiadane bez kliknięcia.
 - Na zapytania „[miasto] liczba ludności”, „[gmina] statystyki” wygrywają: Wikipedia, GUS (stat.gov.pl, BDL, „Polska w liczbach”), polskawliczbach.pl, strony urzędów, portale regionalne. Mają lata historii i tysiące linków. **Na te zapytania główne realnie nie wygramy w 2026–2027.**
 - Gdzie jest realna szansa (słabsza konkurencja, nasze dane są lepsze):
-  1. **Wskaźnik × miejsce, długi ogon:** „lesistość gmina Wieliczka”, „mediana wieku powiat krośnieński”, „saldo migracji gmina X 2025”, „ile mieszkań oddano w gminie X”. Tysiące małych zapytań, często bez dobrej odpowiedzi.
+  1. **Wskaźnik × miejsce, długi ogon:** „lesistość gmina Wieliczka”, „mediana wieku powiat krośnieński”, „saldo migracji gmina X 2025”, „ile mieszkań oddano w gminie X”. Tysiące małych zapytań, często bez dobrej odpowiedzi. **Najważniejszy kierunek od v1.1:** strona miejsca odpowiada na nie tytułem, opisem i nagłówkami z wyróżników – innym zdaniem z liczbą dla każdego miejsca (np. „Wieliczka: 4,8 razy więcej nowych mieszkań niż w typowej gminie”).
   2. **Zmiana w czasie:** „jak zmieniała się liczba ludności w gminie X” – mamy serie 1995–2025, konkurencja zwykle pokazuje jeden rok.
   3. **Rankingi:** „najbardziej zalesione gminy”, „powiaty z najniższym bezrobociem 2025”, „ranking gmin małopolska dochody na mieszkańca”.
   4. **Mapy (Grafika Google):** „mapa bezrobocia powiaty 2025”, „mapa gęstości zaludnienia Polski”.
@@ -42,6 +43,7 @@ Szacunek (orientacyjny, duża niepewność): po pełnym wdrożeniu i 6–12 mies
 | D7 | Kolejność | woj. + powiaty + rankingi (≈ 460 stron) → 4–6 tygodni obserwacji w Search Console → gminy (2479) | bezpieczne tempo, wczesne wykrycie problemów |
 | D8 | Tekst na stronach | wyłącznie stałe szablony zdań + liczby z `public/data`; **zero tekstu z AI** | zgodne z AGENTS.md i z polityką Google |
 | D9 | Stopka | 7. link „Miejsca” → `/miejsca` (spis województw, powiatów, rankingów); PRODUKT §3.1 mówi „ok. 6” | bez tego strony miejsc nie mają linków z całego serwisu |
+| D10 | Treść stron miejsc i gminy w indeksie | tytuł, opis, sekcja „Co wyróżnia…” i linki z wyróżników (`docs/KONCEPT-WYROZNIKI.md`); gminy do indeksu **partiami** po H04 i ≥ 4 tygodniach obserwacji: najpierw ≥ 10 tys. mieszkańców z ≥ 6 wyróżnikami (ok. 560 stron) – **do decyzji właściciela** | unikalna treść na każdej stronie to obrona przed karą za masową treść; D7 zostaje warunkiem (powiaty zaindeksowane) |
 
 ## 4. Plan wdrożenia (fale)
 
@@ -65,6 +67,8 @@ Szacunek (orientacyjny, duża niepewność): po pełnym wdrożeniu i 6–12 mies
 
 Gminy włączamy do mapy strony dopiero po sprawdzeniu fali S-2 na powiatach (D7) – przełącznik w generatorze, nie osobny kod.
 
+**Fala S-5 – wyróżniki miejsc (długi ogon, v1.1):** W36-H01 logika wyróżników (`src/core/highlights`) → W37-H02 robot `public/data/highlights/<WW>.json` + zdania + przegląd 50 miejsc przez właściciela → W38-H03 panel „Co wyróżnia…” w profilu na mapie i W38-H04 strony miejsc (tytuł, opis, sekcja, linki, `additionalProperty`, strażnicy audytu). Potem D10 (gminy partiami).
+
 ## 5. Automatyzacja – co tak, co nie
 
 Tak (nie szkodzi zasięgom):
@@ -76,6 +80,7 @@ Tak (nie szkodzi zasięgom):
 Nie (szkodzi albo nic nie daje):
 - Teksty pisane przez AI na tysiącach stron; „artykuły” generowane automatycznie.
 - Strony dla każdej miejscowości lub każdej pary „gmina A vs gmina B” (2479² kombinacji).
+- Osobne strony „miejsce × wskaźnik” (`/gmina/x/lesistosc`) – 20 razy więcej cienkich stron; długi ogon zbiera jedna strona miejsca.
 - Sztuczne odświeżanie dat, ręczne zgłaszanie adresów w Google co dzień, kupowanie linków, katalogi stron, wymiana linków.
 - `llms.txt` i podobne pliki „dla AI” – brak dowodów działania; pomijamy.
 
