@@ -14,6 +14,7 @@ import { ProfileCompare } from './ProfileCompare';
 import { ProfileBasicList } from './ProfileIndicatorList';
 import { CopyLinkButton } from '../layout/CopyLinkButton';
 import { ProfileChildren } from './ProfileChildren';
+import { HighlightsPanel } from '../highlights/HighlightsPanel';
 import { Tabs, TabsList, TabsTrigger, TabsContent } from '../../components/ui/tabs';
 import { formatSource } from '../../core/format/number';
 import { Xmark } from 'iconoir-react';
@@ -159,6 +160,14 @@ export function ProfileBody({
               onSelectUnit={onSelectUnit}
             />
           )}
+
+          {/* Co wyróżnia miejsce (H03): karty wyróżników z highlights/<WW>.json, „Pokaż na mapie” przez stan useMainView */}
+          <HighlightsPanel
+            teryt={profile.teryt}
+            name={profile.unit?.name ?? unitTitleText}
+            names={new Map(units.filter((u) => u.teryt === profile.teryt.slice(0, 2)).map((u) => [u.teryt, u.name]))}
+            onShowOnMap={view ? (id, year) => { view.setIndicator(id); view.setYear(year); } : undefined}
+          />
 
           {/* Lista pozostałych wskaźników lub komunikat o braku danych */}
           {otherIndicators.length === 0 && !view ? (
