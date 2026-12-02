@@ -230,9 +230,9 @@ _środa_
 **🤖 Nasze działania tego dnia:**
 
 - ✅ zrobione:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
 - 🕐 jeszcze nie było przebiegu:
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - 05:17 · Kontrola strony na produkcji
@@ -244,6 +244,7 @@ _środa_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46778621863)
+- ✅ Odświeżenie tego kalendarza · 1 przebieg · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46778694193)
 
 ### 2026-12-01
 
