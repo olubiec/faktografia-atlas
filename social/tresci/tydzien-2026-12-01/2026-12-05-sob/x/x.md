@@ -1,5 +1,7 @@
 # sob 5.12 – wpisy na X (temat rolki 05: las)
 
+**Wideo na X dziś:** `../../2026-12-04-pt/rolka/05-zgadnij-las.mp4` – wpis z tym plikiem o **10:00** (krótki tekst pod wideo, bez linku).
+
 Na X idzie rano temat rolki z poprzedniego wieczoru, a o 9:00 sama rolka (wideo z folderu dnia rolki, napisy z pliku `.srt`). Wszystko zaplanuj rano (x.com → ikona kalendarza).
 Sam wpis – bez odpowiedzi pod spodem i bez źródła. Źródło i wyjaśnienia podajemy, gdy ktoś zapyta (podpowiedzi pod wpisami, nie do publikacji). Ktoś napisze miejsce → odpowiadamy filmem (`../../../../SPOLECZNOSC.md` §2a).
 

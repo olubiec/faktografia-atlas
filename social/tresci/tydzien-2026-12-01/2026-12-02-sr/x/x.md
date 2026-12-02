@@ -1,5 +1,7 @@
 # śr 2.12 – wpisy na X (temat rolki 01: gęstość zaludnienia)
 
+**Wideo na X dziś:** `../../2026-12-01-wt/rolka/01-gestosc-remake.mp4` – wpis z tym plikiem o **9:00** (krótki tekst pod wideo, bez linku).
+
 Na X idzie rano temat rolki z poprzedniego wieczoru, a o 9:00 sama rolka (wideo z folderu dnia rolki, napisy z pliku `.srt`). Wszystko zaplanuj rano (x.com → ikona kalendarza).
 Sam wpis – bez odpowiedzi pod spodem i bez źródła. Źródło i wyjaśnienia podajemy, gdy ktoś zapyta (podpowiedzi pod wpisami, nie do publikacji). Ktoś napisze miejsce → odpowiadamy filmem (`../../../../SPOLECZNOSC.md` §2a).
 
