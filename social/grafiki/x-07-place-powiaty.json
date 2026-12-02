@@ -1,0 +1,15 @@
+{
+  "slug": "x-07-place-powiaty",
+  "typ": "ranking",
+  "wskaznik": "avg-wage",
+  "poziom": "powiat",
+  "rok": 2025,
+  "kierunek": "najwyzsze",
+  "n": 5,
+  "przedzialy": [7800, 8200, 8700, 10000],
+  "zaokraglenie": 0,
+  "tytul": "Przeciętne wynagrodzenie.",
+  "podtytul": "Przeciętna płaca brutto, zł, powiaty, 2025",
+  "teza": ["Gdzie przeciętna płaca", "jest najwyższa"],
+  "zaznacz": 1
+}

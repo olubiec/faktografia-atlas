@@ -13,8 +13,8 @@
     10000
   ],
   "teza": [
-    "Najwięcej zarabia się",
-    "w Warszawie? Nie."
+    "Najwyższe płace w Polsce",
+    "są w powiecie lubińskim"
   ],
   "tempo": 1.08,
   "sceny": [
@@ -25,8 +25,26 @@
         "teryt": "0211",
         "podpis": "zł brutto, przeciętna płaca, {nazwa}"
       },
-      "lektor": "Najwyższą przeciętną płacę wśród powiatów ma powiat lubiński: prawie piętnaście tysięcy złotych brutto.",
-      "napis": "Najwyższą przeciętną płacę wśród powiatów ma powiat lubiński: prawie 15 tys. zł brutto."
+      "lektor": "Najwyższą przeciętną płacę w Polsce ma powiat lubiński: prawie piętnaście tysięcy złotych brutto.",
+      "napis": "Najwyższą przeciętną płacę w Polsce ma powiat lubiński: prawie 15 tys. zł brutto.",
+      "wycinek": [
+        0,
+        5.33
+      ]
+    },
+    {
+      "kamera": "2467",
+      "zakresl": "2467",
+      "liczba": {
+        "teryt": "2467",
+        "podpis": "zł brutto, przeciętna płaca w Jastrzębiu-Zdroju"
+      },
+      "lektor": "Drugie jest Jastrzębie-Zdrój: prawie trzynaście tysięcy.",
+      "napis": "Drugie jest Jastrzębie-Zdrój: prawie 13 tys.",
+      "wycinek": [
+        5.46,
+        8.46
+      ]
     },
     {
       "kamera": "1465",
@@ -35,30 +53,30 @@
         "teryt": "1465",
         "podpis": "zł brutto, przeciętna płaca w Warszawie"
       },
-      "lektor": "W Warszawie to niecałe dwanaście tysięcy, a w typowym powiecie nieco ponad osiem.",
-      "napis": "W Warszawie to niecałe 12 tys., a w typowym powiecie nieco ponad 8 tys."
+      "lektor": "Warszawa jest trzecia: niecałe dwanaście tysięcy, a typowy powiat ma nieco ponad osiem.",
+      "napis": "Warszawa jest trzecia: niecałe 12 tys., a typowy powiat ma nieco ponad 8 tys.",
+      "wycinek": [
+        8.59,
+        13.68
+      ]
     },
     {
       "kamera": "polska",
-      "zakresl": "2467",
+      "zakresl": "0211",
       "etykiety": [
         "0211",
         "2467",
         "1465"
       ],
       "liczba": {
-        "teryt": "2467",
-        "podpis": "zł brutto, przeciętna płaca w Jastrzębiu-Zdroju"
+        "teryt": "0211",
+        "podpis": "zł brutto, przeciętna płaca, {nazwa}"
       },
-      "lektor": "Stolica jest dopiero trzecia, drugie jest Jastrzębie-Zdrój: prawie trzynaście tysięcy.",
-      "napis": "Stolica jest dopiero trzecia, drugie jest Jastrzębie-Zdrój: prawie 13 tys."
-    },
-    {
-      "lektor": "Najpewniej to zasługa kopalń: miedzi pod Lubinem i węgla w Jastrzębiu."
-    },
-    {
-      "lektor": "GUS liczy tu tylko firmy, w których pracuje więcej niż dziewięć osób.",
-      "napis": "GUS liczy tu tylko firmy, w których pracuje więcej niż 9 osób."
+      "lektor": "Najpewniej to zasługa kopalń: miedzi pod Lubinem i węgla w Jastrzębiu.",
+      "wycinek": [
+        13.79,
+        17.71
+      ]
     }
   ],
   "glos": {

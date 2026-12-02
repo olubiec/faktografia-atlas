@@ -17,7 +17,6 @@
     "Gdzie więcej mieszkań?",
     "Kraków, Łódź, Wrocław"
   ],
-  "pytanie": "Sprawdź swój powiat na faktografia.eu",
   "tempo": 1.08,
   "sceny": [
     {
@@ -93,7 +92,5 @@
     "voice_id": "sMFqNNk2AXwIgMKIdXwN",
     "model": "eleven_v3",
     "stabilnosc": 0.5
-  },
-  "koniec": 1.5,
-  "koniecKamera": "polska"
+  }
 }

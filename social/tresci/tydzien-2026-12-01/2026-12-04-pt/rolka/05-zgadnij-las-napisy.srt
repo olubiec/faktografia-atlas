@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:03,065
+W której gminie las zajmuje największą część powierzchni?
+
+2
+00:00:03,250 --> 00:00:04,250
+Trzy sekundy na typ.
+
+3
+00:00:06,150 --> 00:00:10,131
+Najwięcej lasu ma gmina Cisna w Bieszczadach: ponad 88%.
+
+4
+00:00:10,317 --> 00:00:14,687
+Druga jest Białowieża, a w typowej gminie las zajmuje 22%.
+
+5
+00:00:14,872 --> 00:00:19,104
+Siedemnaście gmin nie ma lasu wcale, to prawie same miasta, jak Inowrocław.

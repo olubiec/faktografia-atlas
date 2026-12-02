@@ -10,7 +10,7 @@ Plik źródłowy: `social/grafiki/k-04-mieszkania-powiaty.json`. Cztery z pięci
 
 ## Opis
 ```
-Gdzie w 2025 roku oddano najwięcej nowych mieszkań na 1000 mieszkańców? Na czele Rzeszów, tuż za nim powiat piaseczyński pod Warszawą.
+Najwięcej nowych mieszkań na tysiąc mieszkańców oddano w 2025 roku w Rzeszowie: 15,6. Tuż za nim powiat piaseczyński pod Warszawą: 15,3.
 
-#polska #mieszkania #budownictwo #faktografia
+#polska #mieszkania #rzeszow #faktografia
 ```

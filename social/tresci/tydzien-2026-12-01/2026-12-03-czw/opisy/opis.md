@@ -3,12 +3,11 @@
 **Godzina:** TikTok i Instagram **19:30–20:00** (przeniesiona z pt 4.12, bo rolka jest gotowa). Plik: `../rolka/04-to-czy-to-krakow-wroclaw.mp4`, okładka: `../rolka/04-to-czy-to-krakow-wroclaw-okladka.png`.
 
 ## Opis (TikTok i Instagram)
-Tytuł to temat, nie zagadka (`QUIZ.md`).
+Opis to temat, bez pytania i bez odpowiedzi quizu (Wrocław zostaje w filmie).
 ```
-Kraków, Łódź i Wrocław: ile nowych mieszkań oddano w 2025 roku na tysiąc mieszkańców?
-A najwięcej w całej Polsce – w Rzeszowie.
+Nowe mieszkania oddane w 2025 roku w Krakowie, Łodzi i Wrocławiu, w przeliczeniu na tysiąc mieszkańców. Rekord Polski należy do Rzeszowa: 15,6.
 
-#polska #mieszkania #krakow #wroclaw #lodz #faktografia
+#polska #mieszkania #krakow #wroclaw #faktografia
 ```
 
 ## Ustawienia w aplikacji

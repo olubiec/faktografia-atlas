@@ -13,13 +13,15 @@ _Gdy ktoś zapyta:_ Liczone są mieszkania oddane do użytku w danym roku, nie r
 ## 9:00 – rolka 04 (wideo) i cytat z ankietą
 Plik: `../../2026-12-03-czw/rolka/04-to-czy-to-krakow-wroclaw.mp4`, napisy: `04-to-czy-to-krakow-wroclaw-napisy.srt`.
 ```
-Kraków, Łódź i Wrocław: ile nowych mieszkań oddano w 2025 roku na tysiąc mieszkańców?
+Nowe mieszkania oddane w 2025 roku na tysiąc mieszkańców: Kraków, Łódź i Wrocław.
 ```
 Od razu zacytuj ten wpis z ankietą (2 h):
 ```
-Jak obstawiasz – gdzie najwięcej?
+Gdzie najwięcej?
 ```
 Opcje: `Kraków` · `Łódź` · `Wrocław`
+
+To jedyna ankieta tego dnia.
 
 **11:00 – odpowiedź pod ankietą:**
 ```

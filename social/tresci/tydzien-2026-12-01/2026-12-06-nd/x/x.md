@@ -6,11 +6,11 @@ Sam wpis – bez odpowiedzi pod spodem i bez źródła. Źródło i wyjaśnienia
 W niedzielę wszystko o godzinę później.
 
 ## 10:00 – rolka 06 (wideo)
-Plik: `../../2026-12-05-sob/rolka/06-rewal-sprawdzam.mp4` (po renderze).
+Plik: `../../2026-12-05-sob/rolka/06-rewal-sprawdzam.mp4`, napisy: `06-rewal-sprawdzam-napisy.srt`.
 ```
-W gminie Rewal nad morzem na 10 tys. mieszkańców przypada 4591 firm – prawie jedna na dwie osoby. W Warszawie: 3209.
+W gminie Rewal nad morzem na 10 tys. mieszkańców przypada 4591 firm, prawie jedna na dwie osoby. W 2002 roku było ich 2947.
 ```
-_Gdy ktoś zapyta:_ Liczone są wszystkie podmioty w rejestrze REGON, także jednoosobowe działalności. W Rewalu to najpewniej w dużej części pensjonaty i usługi dla turystów.
+_Gdy ktoś zapyta:_ Liczone są wszystkie podmioty w rejestrze REGON, także jednoosobowe działalności. W Rewalu to najpewniej w dużej części pensjonaty i usługi dla turystów. Wyżej w danych jest tylko Karpacz, ale tam liczba skoczyła w 2013 roku (zmiana w rejestrze), więc go nie porównujemy.
 
 ## 12:30 – skrajność
 ```

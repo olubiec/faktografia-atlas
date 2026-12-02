@@ -12,10 +12,11 @@ W 17 gminach w Polsce lesistość wynosi 0 proc. Czternaście z nich to miasta.
 _Gdy ktoś zapyta:_ Lesistość to część powierzchni gminy zajęta przez lasy.
 
 ## 10:00 – rolka 05 (wideo)
-Plik: `../../2026-12-04-pt/rolka/05-zgadnij-las.mp4` (po renderze), napisy: `05-zgadnij-las-napisy.srt`.
+Plik: `../../2026-12-04-pt/rolka/05-zgadnij-las.mp4`, napisy: `05-zgadnij-las-napisy.srt`.
 ```
-Najbardziej lesista gmina w Polsce to nie Białowieża, tylko Cisna w Bieszczadach: 88,4 proc. powierzchni pod lasem. Białowieża: 87,9.
+Najwięcej lasu ma gmina Cisna w Bieszczadach: 88,4 proc. powierzchni. Tuż za nią Białowieża: 87,9.
 ```
+_Gdy ktoś zapyta:_ W typowej gminie las zajmuje 22 proc. powierzchni.
 
 ## 11:00 – wątek „Pięć liczb z tego tygodnia”
 Jedyne miejsce w tygodniu z linkiem do strony – na końcu, bez nacisku.
@@ -48,4 +49,3 @@ Najbardziej lesista gmina to Cisna w Bieszczadach: 88,4 proc. powierzchni. Biał
 ```
 Napisz swoją gminę – na kilka odpowiem krótkim filmem. Mapa wszystkich gmin: faktografia.eu
 ```
-Gdy rolka 05 nie powstanie (brak lektora): o 10:00 bez wideo, a wpis 6 zastąp liczbą z rolki, która poszła w piątek.
