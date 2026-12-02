@@ -13,7 +13,7 @@ Pliki źródłowe: `social/grafiki/k-02-seniorzy-powiaty-2003.json` i `-2025.jso
 ```
 Najstarsze powiaty w Polsce: 2003 i dziś.
 W 2003 roku na czele był powiat hajnowski: 20,7% mieszkańców miało 65 lat albo więcej. Dziś piąty powiat w zestawieniu ma 27,8%.
-Dane: GUS, Bank Danych Lokalnych. Swój powiat sprawdzisz na faktografia.eu.
+Dane: GUS, Bank Danych Lokalnych.
 
 #polska #demografia #seniorzy #faktografia
 ```

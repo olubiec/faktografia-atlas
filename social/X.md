@@ -23,10 +23,49 @@ Wszystkie typy kończą się co drugi raz pytaniem do czytelnika („A u Ciebie?
 
 **Grafiki:** pliki JSON w `social/grafiki/`. Generator robi z nich PNG w kilka sekund (`node src/grafika.js ../faktografia-atlas/social/grafiki/<plik>.json` w repo `faktografia-rolki`). Ranking liczy się sam z danych.
 
-**Pierwsza odpowiedź pod wpisem z liczbą, o którą ktoś może dopytać** (wklejasz od razu po publikacji):
+**Pierwsza odpowiedź pod wpisem** (wklejasz od razu po publikacji): źródło i jedno zdanie, które coś dodaje – definicję, zastrzeżenie albo porównanie. Bez linku.
 ```
-Źródło: GUS, Bank Danych Lokalnych, 2025. Każdą gminę sprawdzisz na faktografia.eu
+Dane: GUS, Bank Danych Lokalnych, 2025. {jedno zdanie kontekstu, np. „Typowa gmina” to mediana z 2479 gmin.}
 ```
+
+## Link do strony i ton konta (decyzja 2.12)
+- **Prowadzimy konto o danych, a nie reklamę strony.** Wyniki robi jakość: wpis, który ktoś chce zacytować, i odpowiedź, która coś wyjaśnia. Wejścia na stronę mają przychodzić przy okazji.
+- **Adres `faktografia.eu` najwyżej raz w tygodniu** na X (ostatni wpis sobotniego wątku) i wtedy, gdy ktoś sam pyta, gdzie sprawdzić dane. Nie w pierwszych odpowiedziach, nie w przypiętych komentarzach i nie w opisach rolek (adres jest w bio).
+- **Bez przynęt:** żadnego „odpowiedź w filmie”, „nie uwierzysz”, „zobacz do końca”. Wpis podaje liczbę od razu, a ciekawość budzi sama liczba.
+- **Polszczyzna jak w gazecie, nie jak w tabeli:** „na kilometrze kwadratowym mieszkają 4 osoby”, a nie „na km² przypada 4 osoby”; zdanie nie zaczyna się od cyfry („Czternaście z nich…”); miasto na prawach powiatu nazywamy miastem, nie „powiatem Łódź”.
+
+## Odpowiadanie innym kontom (od 2.12)
+Na X więcej osób zobaczy dobrą odpowiedź pod cudzym wpisem niż nasz własny wpis. Cel: być kontem, które pod dyskusją o Polsce dorzuca rzetelną liczbę – spokojnie, ze źródłem, bez linku.
+
+**Kiedy odpowiadamy (3 rodzaje):**
+| Rodzaj | Kiedy | Wzór |
+|---|---|---|
+| **Kontekst** | ktoś podaje liczbę albo opinię, a my mamy liczbę, która ją uzupełnia | „Dla porównania: {miejsce} – {liczba}, średnio w Polsce {liczba}. GUS, BDL, {rok}.” |
+| **Wyjaśnienie** | liczba jest prawdziwa, ale łatwo ją źle odczytać (definicja, poziom, rejestracje) | „To się zgadza, ale GUS liczy tu {co}. Dlatego {miejsce} wychodzi {wyżej/niżej}.” |
+| **Sprostowanie** | ktoś podaje liczbę, która nie zgadza się z danymi GUS | „Według GUS (BDL, {rok}) {miejsce} ma {liczba}, nie {liczba z wpisu}. Możliwe, że chodzi o {inny rok / inny poziom / inną definicję}.” |
+
+**Zasady:**
+- Liczba tylko z `public/data` (szybko: `node src/gmina.js "<gmina>"` w repo generatora). Nie masz liczby w 2 minuty – nie odpowiadasz.
+- Zawsze rok i źródło w tej samej odpowiedzi. Bez linku, chyba że ktoś o niego prosi.
+- Przy sprostowaniu: rzeczowo, bez „nieprawda”, „fake”, „bzdura”. Zakładamy pomyłkę, nie złą wolę – często to inny rok albo inna definicja. Jedna odpowiedź; jeśli ktoś się kłóci, nie ciągniemy wątku.
+- Nie oceniamy polityków, partii ani rządów, nawet gdy dane pasują do czyjejś tezy. Podajemy liczbę, ocenę zostawiamy innym.
+- Nie wyśmiewamy miejsc i ich mieszkańców. Nie wchodzimy w „które miasto lepsze”.
+- Przyczyn nie podajemy jako faktu: „najpewniej”, „jedno z wyjaśnień”. Dane pokazują, co jest, a nie dlaczego.
+- Nie cytujemy cudzego wpisu, żeby się z nim spierać. Cytat tylko wtedy, gdy dodajemy coś ciekawego, a nie poprawiamy autora.
+- Gdy my się pomylimy – sprostowanie od razu i podziękowanie (`SPOLECZNOSC.md` §3).
+
+**Gdzie szukać (15 minut rano i 15 wieczorem, 3–5 odpowiedzi dziennie):**
+- Wyszukiwarka X, zakładka „Najnowsze”: `GUS`, `dane GUS`, `bezrobocie`, `demografia`, `starzenie`, `mieszkania oddane`, `średnia pensja`, `wyludnianie`, `gęstość zaludnienia`, a także nazwy miejsc z naszych wpisów z tego tygodnia.
+- Konta, które regularnie piszą o danych i mapach Polski, dziennikarze ekonomiczni i lokalne media. Zapisz je na liście X „Dane i Polska” – wtedy wystarczy ją przejrzeć.
+- Premiery GUS (`public/data/calendar.json`): w dniu publikacji pod wpisami o nowych danych dorzucamy liczbę dla gmin albo powiatów, której nikt inny nie ma.
+- Komentarze pod naszymi wpisami – tam odpowiadamy zawsze (`SPOLECZNOSC.md` §1).
+
+**Przykłady (liczby sprawdzone w `public/data`, 2025):**
+- Ktoś pisze, że „w Warszawie zarabia się najwięcej”: „Wśród powiatów najwyższa przeciętna płaca jest w lubińskim – 14 874 zł brutto, potem Jastrzębie-Zdrój – 12 939 zł, Warszawa – 11 678 zł. GUS liczy firmy zatrudniające ponad 9 osób.”
+- Ktoś dziwi się, że w powiecie jest więcej aut niż ludzi: „W powiecie warszawskim zachodnim jest 1020 aut na tysiąc mieszkańców. W statystyce są też samochody firm i leasingu zarejestrowane w powiecie, więc to nie znaczy, że każdy ma dwa.”
+- Ktoś podaje, że „bezrobocie w Polsce prawie nie istnieje”: „Zależy gdzie: powiat poznański – 1,2 proc., szydłowiecki – 22,1 proc. (GUS, BDL, stopa bezrobocia rejestrowanego).”
+
+Każdą odpowiedź, która zebrała reakcje, notujesz w `wyniki.csv` (platforma `x`, `uwagi`: „odpowiedź: kontekst / wyjaśnienie / sprostowanie”).
 
 ## Tydzień 1 (wt 1.12 – pn 7.12)
 Wpisy idą za rolkami z `SERIE.md` (tydzień 1): wpis z liczbą rolki wychodzi rano w dniu rolki albo dzień wcześniej, żeby sprawdzić, czy teza budzi reakcje. Wpisy 1–3 (wtorek) zostają bez zmian. Poprawione 1.12: wcześniejsza wersja tygodnia 1 powstała przed planem rolek; wpisy, które z niej wypadły, są w „Banku” na dole pliku.

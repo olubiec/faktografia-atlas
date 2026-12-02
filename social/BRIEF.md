@@ -40,7 +40,7 @@ Kopiuj do `rolki/NN-krotka-nazwa.md` (NN = kolejny numer). Wypełnione pola = go
 ## Pakiet publikacji (`PLATFORMY.md` §3)
 TikTok / Instagram:
     {opis 1} / {pytanie} / Dane: GUS, Bank Danych Lokalnych, {rok}. / #… #… #…
-X: post (teza z liczbą + kontekst) i pierwsza odpowiedź (źródło + faktografia.eu + pytanie)
+X: post (teza z liczbą + kontekst) i pierwsza odpowiedź (źródło + jedno zdanie kontekstu, bez linku)
 Przypięty komentarz (TikTok, IG): „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 ```
 

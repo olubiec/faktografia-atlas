@@ -30,14 +30,14 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi.
 ## Pakiet publikacji
 **TikTok / Instagram**
 ```
-Która gmina w Polsce ma największą część powierzchni pod lasem? Podpowiedź: to nie Białowieża. Odpowiedź w filmie.
-Jaki był Twój typ? Napisz w komentarzu.
+Która gmina w Polsce ma największą część powierzchni pod lasem? Podpowiedź: to nie Białowieża.
+Jaki był Twój typ?
 Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #ciekawostki #las #bieszczady #faktografia
 ```
-**X:** wpisy z tego dnia w `X.md` (tydzień 1); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
+**X:** rolka idzie na X następnego dnia o 9:00, wpisy w folderze dnia (`tresci/tydzien-2026-12-01/<dzień>/x/x.md`).
 
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
+**Przypięty komentarz (TikTok, IG):** „Ile lasu jest w Twojej gminie? Napisz jej nazwę – odpiszę, jaka część powierzchni to las.”
 
 Plik dla generatora: `05-zgadnij-las.json`.

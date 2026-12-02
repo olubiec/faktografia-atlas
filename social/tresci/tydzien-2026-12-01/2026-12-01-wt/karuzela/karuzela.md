@@ -13,7 +13,7 @@ Pliki źródłowe: `social/grafiki/x-01-najgestsze-gminy.json`, `social/grafiki/
 ```
 Gęstość zaludnienia gmin w Polsce: dwa końce skali.
 W Ząbkach na km² mieszka ponad 4 tysiące osób, w Lutowiskach – 4. Średnia dla Polski to 119.
-Dane: GUS, Bank Danych Lokalnych, 2025. Każdą gminę sprawdzisz na faktografia.eu.
+Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #demografia #mapa #faktografia
 ```

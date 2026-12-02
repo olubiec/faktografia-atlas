@@ -32,12 +32,12 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi.
 ```
 Najwyższa przeciętna płaca w Polsce jest w powiecie lubińskim: 14 874 zł brutto. Warszawa dopiero trzecia, za Jastrzębiem-Zdrojem.
 Co jeszcze sprawdzić w danych GUS?
-Dane: GUS, Bank Danych Lokalnych, 2025. Płace w firmach powyżej 9 osób; przyczyna to hipoteza.
+Dane: GUS, Bank Danych Lokalnych, 2025. Płace w firmach zatrudniających więcej niż 9 osób.
 
 #polska #zarobki #pensja #lubin #faktografia
 ```
-**X:** wpisy z tego dnia w `X.md` (tydzień 1); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
+**X:** rolka idzie na X następnego dnia o 9:00, wpisy w folderze dnia (`tresci/tydzien-2026-12-01/<dzień>/x/x.md`).
 
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
+**Przypięty komentarz (TikTok, IG):** „Napisz swój powiat – odpiszę, jaka jest tam przeciętna płaca według GUS i które to miejsce w Polsce.”
 
 Plik dla generatora: `07-mit-place.json`.

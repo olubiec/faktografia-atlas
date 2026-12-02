@@ -73,10 +73,10 @@ X czyta się jak nagłówki. Wpis ma być zdaniem, które ktoś chce przekleić 
 Zasady wpisów:
 - **Pierwsze słowa = miejsce albo liczba.** Bez wstępów typu „Ciekawostka:”, „Czy wiesz, że…”.
 - Jedno zdanie, najwyżej dwa. Zwykła polszczyzna (jak lektor, `ROLKA.md` §2), bez emoji i wykrzykników.
-- **Link nigdy w samym wpisie** (X ogranicza zasięg) – w pierwszej odpowiedzi: „Źródło: GUS, Bank Danych Lokalnych, 2025. Każda gmina: faktografia.eu”. Do jednozdaniowych wpisów odpowiedź ze źródłem dodajemy tylko przy wpisach z liczbą, która może budzić spór.
+- **Link do strony rzadko** (decyzja 2.12): nie we wpisach i nie w każdej pierwszej odpowiedzi. Pierwsza odpowiedź to źródło i jedno zdanie kontekstu („Dane: GUS, Bank Danych Lokalnych, 2025. …”). Adres `faktografia.eu` pada raz w tygodniu (koniec sobotniego wątku) albo gdy ktoś sam pyta, skąd wziąć dane. Prowadzimy konto, nie kampanię pod stronę.
 - **Zachęta do rozmowy co drugi wpis**: kończymy pytaniem, na które odpowiada się nazwą miejsca („A u Ciebie?”, „Która gmina jest następna?”). Każda gmina z odpowiedzi → kandydat do „Sprawdzam Twoją gminę” (`SPOLECZNOSC.md` §2a).
 - Hashtag najwyżej jeden i tylko, gdy jest popularny tego dnia. Tekst alternatywny przy każdej grafice: jedno zdanie z liczbą.
-- **Odpowiadamy pod wpisami innych** (dziennikarze, konta o danych i mapach) liczbą z danych, bez linku – to na X daje więcej niż własne wpisy.
+- **Odpowiadamy pod wpisami innych** (dziennikarze, konta o danych i mapach, lokalne media) liczbą z danych, bez linku – to na X daje więcej niż własne wpisy. Zasady i wzory: `X.md`, „Odpowiadanie innym kontom”.
 - **Społeczności (Communities):** ranking albo rolkę wrzucamy też do 1 społeczności tematycznej (mapy / dane / Polska), jeśli jest aktywna.
 - Bez Premium – nie jest potrzebne.
 

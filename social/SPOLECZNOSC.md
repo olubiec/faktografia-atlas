@@ -13,9 +13,9 @@ Algorytm daje pierwsze wyświetlenia. Obserwujący zostają, bo **czują, że kt
 ## 2. Gotowe odpowiedzi (do przerobienia, nie kopiowania 1:1)
 | Sytuacja | Odpowiedź |
 |---|---|
-| Przypięty komentarz (każda rolka) | „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.” |
+| Przypięty komentarz (każda rolka) | Pytanie związane z tematem rolki, na które odpowiada się nazwą miejsca, np. „Z jakiej jesteś gminy? Odpiszę, ile osób mieszka u Ciebie na km².” Za każdym razem inne słowa – ten sam komentarz pod każdą rolką wygląda jak automat. Bez linku. |
 | Ktoś podał swoją gminę | „{Gmina} – {liczba z danych}. To {więcej/mniej} niż średnia Polski. Pełny film wkrótce.” albo „Zapisane. Film w ciągu tygodnia.” |
-| „Skąd te dane?” | „GUS, Bank Danych Lokalnych, dane za {rok}. Każdą gminę sprawdzisz na faktografia.eu.” |
+| „Skąd te dane?” | „GUS, Bank Danych Lokalnych, dane za {rok}.” Adres strony dopiero, gdy ktoś chce sprawdzić sam: „Wszystkie gminy są na mapie na faktografia.eu.” |
 | „U mnie jest inaczej” | „Możliwe, że czujesz to inaczej – GUS liczy {jak liczy, np. zameldowanych}. Która gmina? Sprawdzę.” |
 | „To przez {przyczyna}” | „Bardzo możliwe. Dane pokazują {co}, ale przyczyny nie dowodzą – masz źródło? Chętnie dopiszę.” |
 | Wskazany błąd – **mamy rację** | „Sprawdziłem jeszcze raz: {liczba}, GUS BDL, {rok}. Różnica może wynikać z {poziom/rok/definicja}.” |

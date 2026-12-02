@@ -13,7 +13,7 @@ Dane: GUS, Bank Danych Lokalnych, 2025.
 
 ## Przypięty komentarz (TikTok i IG)
 ```
-Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.
+Z jakiej jesteś gminy? Odpiszę, ile osób mieszka u Ciebie na km². Kilka gmin z komentarzy sprawdzę dokładniej w osobnych filmach.
 ```
 
 ## Ustawienia w aplikacji

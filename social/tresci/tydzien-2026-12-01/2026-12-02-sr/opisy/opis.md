@@ -6,14 +6,14 @@
 ```
 Bełchatów w 2003 roku był jednym z najmłodszych miast w Polsce. Dziś co czwarty mieszkaniec ma 65 lat albo więcej.
 Jak zmieniła się Twoja gmina?
-Dane: GUS, Bank Danych Lokalnych, 2025. Przyczyna to hipoteza.
+Dane: GUS, Bank Danych Lokalnych, 2003 i 2025.
 
 #polska #ciekawostki #demografia #bełchatów #faktografia
 ```
 
 ## Przypięty komentarz (TikTok i IG)
 ```
-Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.
+A jak było u Ciebie? Napisz swoją gminę – odpiszę, jaki odsetek mieszkańców miał 65+ w 2003 roku, a jaki ma dziś.
 ```
 
 ## Ustawienia w aplikacji

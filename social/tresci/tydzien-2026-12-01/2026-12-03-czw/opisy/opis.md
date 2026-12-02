@@ -5,8 +5,8 @@
 ## Opis (TikTok i Instagram)
 Tytuł to temat, nie zagadka (`QUIZ.md`).
 ```
-Nowe mieszkania na 1000 mieszkańców: Kraków, Łódź i Wrocław. Odpowiedź w filmie.
-Najwięcej w Polsce buduje Rzeszów. Sprawdź swój powiat na faktografia.eu.
+Kraków, Łódź i Wrocław: ile nowych mieszkań oddano w 2025 roku na tysiąc mieszkańców?
+A najwięcej w całej Polsce – w Rzeszowie.
 Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #mieszkania #krakow #wroclaw #lodz #faktografia
@@ -14,7 +14,7 @@ Dane: GUS, Bank Danych Lokalnych, 2025.
 
 ## Przypięty komentarz (TikTok i IG)
 ```
-Napisz w komentarzu, jak wypada Twój powiat – odpowiem liczbą z GUS.
+Napisz swój powiat – odpiszę, ile nowych mieszkań na tysiąc mieszkańców oddano tam w 2025 roku.
 ```
 
 ## Ustawienia w aplikacji

@@ -1,57 +1,58 @@
 # sob 5.12 – wpisy na X (temat rolki 05: las)
 
-Zasada od 2.12: **na X idzie temat rolki z poprzedniego wieczoru**, rano. Rolka wychodzi wieczorem na TikToku i IG, a na X następnego dnia o 9:00 (wideo wgrane z folderu dnia rolki, bez dźwięku z trendów, napisy z pliku `.srt`).
-Zaplanuj wszystko rano (x.com → ikona kalendarza). Link nigdy we wpisie – tylko w pierwszej odpowiedzi.
+Na X idzie rano temat rolki z poprzedniego wieczoru, a o 9:00 sama rolka (wideo z folderu dnia rolki, napisy z pliku `.srt`). Wszystko zaplanuj rano (x.com → ikona kalendarza).
+Pierwsza odpowiedź pod wpisem to źródło i kontekst, **bez linku do strony**. Link dajemy raz w tygodniu (sobotni wątek) albo gdy ktoś sam zapyta. Między wpisami: 15 minut na odpowiedzi innym kontom (`../../../../X.md`, „Odpowiadanie innym kontom”).
 
-W sobotę o godzinę później.
+W sobotę wszystko o godzinę później.
 
 ## 9:00 – skrajność
 ```
-W 17 gminach w Polsce lesistość wynosi 0 proc. 14 z nich to miasta.
+W 17 gminach w Polsce lesistość wynosi 0 proc. Czternaście z nich to miasta.
 ```
 Pierwsza odpowiedź:
 ```
-Źródło: GUS, Bank Danych Lokalnych, 2025. Każdą gminę sprawdzisz na faktografia.eu
+Dane: GUS, Bank Danych Lokalnych, 2025. Lesistość to część powierzchni gminy zajęta przez lasy.
 ```
 
 ## 10:00 – rolka 05 (wideo)
 Plik: `../../2026-12-04-pt/rolka/05-zgadnij-las.mp4` (po renderze), napisy: `05-zgadnij-las-napisy.srt`.
 ```
-Która gmina w Polsce ma największą część powierzchni pod lasem? Odpowiedź w filmie.
+Najbardziej lesista gmina w Polsce to nie Białowieża, tylko Cisna w Bieszczadach: 88,4 proc. powierzchni pod lasem. Białowieża: 87,9.
 ```
 Pierwsza odpowiedź:
 ```
-Źródło: GUS, Bank Danych Lokalnych, 2025. Każdą gminę sprawdzisz na faktografia.eu
+Dane: GUS, Bank Danych Lokalnych, 2025.
 ```
 
-## 11:00 – wątek „5 liczb z tego tygodnia”
+## 11:00 – wątek „Pięć liczb z tego tygodnia”
+Jedyne miejsce w tygodniu z linkiem do strony – na końcu, bez nacisku.
+
 1.
 ```
-5 liczb z tego tygodnia. Dane GUS za 2025 rok 🧵
+Pięć liczb z tego tygodnia. Dane GUS za 2025 rok 🧵
 ```
 2.
 ```
-W gminie Lutowiska w Bieszczadach na kilometr kwadratowy przypadają 4 osoby. Średnia dla Polski to 119.
+W gminie Lutowiska w Bieszczadach na kilometrze kwadratowym mieszkają 4 osoby. Średnio w Polsce – 119.
 ```
 3.
 ```
-Najgęściej zaludniona gmina to Ząbki: 4158 osób na km². Warszawa dopiero czwarta.
+Najgęściej zaludniona gmina to Ząbki: 4158 osób na km². Warszawa jest dopiero czwarta.
 ```
 4.
 ```
-Bełchatów w 2003 roku: 5 proc. mieszkańców w wieku 65+. Dziś: 24 proc.
+W Bełchatowie w 2003 roku osoby w wieku 65+ stanowiły 5 proc. mieszkańców. Dziś – 24 proc.
 ```
 5.
 ```
-Najwięcej nowych mieszkań na 1000 mieszkańców: Rzeszów, 15,6.
+Najwięcej nowych mieszkań na mieszkańca oddano w Rzeszowie: 15,6 na tysiąc osób.
 ```
 6.
 ```
-Najwięcej lasu ma gmina Cisna w Bieszczadach: 88,4 proc. powierzchni. Białowieża: 87,9.
+Najbardziej lesista gmina to Cisna w Bieszczadach: 88,4 proc. powierzchni. Białowieża: 87,9.
 ```
 7.
 ```
-Którą gminę sprawdzić w przyszłym tygodniu? Każdą sprawdzisz też sam na faktografia.eu
+Którą gminę sprawdzić w przyszłym tygodniu? Dane wszystkich gmin zbieramy na mapie: faktografia.eu
 ```
-
-Gdy rolka 05 nie powstanie (brak lektora): 10:00 bez wideo, a wpis 6 wątku zastąp liczbą z rolki, która poszła w pt.
+Gdy rolka 05 nie powstanie (brak lektora): o 10:00 bez wideo, a wpis 6 zastąp liczbą z rolki, która poszła w piątek.

@@ -38,8 +38,8 @@ Dane: GUS, Bank Danych Lokalnych, 2025. Firmy = podmioty w rejestrze REGON.
 
 #polska #ciekawostki #morze #rewal #faktografia
 ```
-**X:** wpisy z tego dnia w `X.md` (tydzień 1); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
+**X:** rolka idzie na X następnego dnia o 9:00, wpisy w folderze dnia (`tresci/tydzien-2026-12-01/<dzień>/x/x.md`).
 
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
+**Przypięty komentarz (TikTok, IG):** „Kto zna Rewal – z czego Waszym zdaniem bierze się tyle firm? A jeśli chcesz, żebym sprawdził Twoją gminę, napisz jej nazwę.”
 
 Plik dla generatora: `06-rewal-sprawdzam.json`.
