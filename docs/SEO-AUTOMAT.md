@@ -1,6 +1,6 @@
 # SEO – plan automatu i rutyna (v1.1 · 02.12.2026; v1: 28.11.2026)
 
-Dla właściciela (czytane z telefonu) i dla sesji Claude („agent SEO”). Uzupełnia `docs/SEO.md` (strategia, decyzje D1–D10); tam, gdzie się różnią, obowiązuje ten plik. Zadania: W35-S14…S19 (zrobione), W36-H01…W38-H04 (wyróżniki miejsc, §11).
+Dla właściciela (czytane z telefonu) i dla sesji Claude („agent SEO”). Uzupełnia `docs/SEO.md` (strategia, decyzje D1–D10); tam, gdzie się różnią, obowiązuje ten plik. Zadania: W35-S14…S19 (zrobione), W36-H01…W38-H05 (wyróżniki miejsc, §11).
 Zmiana v1.1 (prośba właściciela 02.12): agent celuje w **długi ogon „miejsce + wskaźnik”** – każda strona miejsca dostaje unikalny tytuł, opis i treść z wyróżników (`docs/KONCEPT-WYROZNIKI.md`), a miesięczna sesja SEO stroi wagi wyróżników według zapytań z Search Console (§11).
 
 ## 1. Prawda w pięciu zdaniach
@@ -113,8 +113,8 @@ Nie zdążyłeś? Nic się nie dzieje: nieodhaczone adresy zostają niezrobione 
 
 **Rutyna agenta SEO (sesja Claude co miesiąc, dopisane do §5 „Co miesiąc”):**
 1. Z raportów „SEO – tydzień” wypisz zapytania z wyświetleniami w układzie „miejsce + temat” i policz, które wskaźniki (tematy) je dają.
-2. Porównaj z wagami emocji w `config/highlights.json`: temat z wyświetleniami, a rzadko fakt główny → propozycja +0,1; temat bez wyświetleń przez 2 miesiące → −0,1. Najwyżej 3 zmiany na miesiąc, w zwykłym PR z „Po ludzku” (decyduje właściciel; nic nie zmienia się samo).
+2. Porównaj z wagami kategorii, wpisami wskaźników głównych i `boost` w `config/highlights.json`: temat z wyświetleniami, a rzadko fakt główny → propozycja +0,1; temat bez wyświetleń przez 2 miesiące → −0,1. Najwyżej 3 zmiany na miesiąc, w zwykłym PR z „Po ludzku” (decyduje właściciel; nic nie zmienia się samo).
 3. Sprawdź strażników: ostrzeżenia audytu, odsetek stron z ≥ 4 wyróżnikami (cel ≥ 95%), najczęstszy fakt główny (cel ≤ 10% stron poziomu).
-4. Przy decyzji D10 (gminy do indeksu): stan „Wykryto, nie zindeksowano” dla powiatów < 50% i ≥ 4 tygodnie po H04 → zaproponuj pierwszą partię gmin (≥ 10 tys. mieszkańców, ≥ 6 wyróżników, ok. 560 stron; zadanie B4).
+4. Przy decyzji D10 (gminy do indeksu): stan „Wykryto, nie zindeksowano” dla powiatów < 50% i ≥ 4 tygodnie po H04 → zaproponuj pierwszą partię gmin (> 10 tys. mieszkańców, ≥ 6 wyróżników; zadanie B4; partiami przyjęte 02.12.2026).
 
 **Czego agent nie robi:** nie dopisuje tekstów spoza szablonów, nie tworzy stron „pod frazę”, nie zmienia wag sam (tylko proponuje w PR), nie rusza tytułów ręcznie dla pojedynczych miejsc.

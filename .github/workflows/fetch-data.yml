@@ -177,6 +177,13 @@ jobs:
         if: steps.checks.outcome == 'success'
         run: node scripts/data/build-facts.mjs
 
+      # (W37-H02) Wyróżniki miejsc (public/data/highlights/<WW>.json): 20 wskaźników głównych + cała biblioteka GUS
+      # (gałąź data/library pobrana wyżej), ten sam mechanizm dla strony startowej, profilu i stron miejsc.
+      - name: Zbuduj wyróżniki (public/data/highlights/)
+        id: highlights
+        if: steps.checks.outcome == 'success'
+        run: node scripts/data/build-highlights.mjs
+
       # (S20) Części miasto / obszar wiejski: fetch-values.mjs zapisał data/parts/<id>.json, tu składamy pliki na województwa.
       - name: Zbuduj pliki części miasto i wieś (public/data/parts/)
         id: parts
@@ -212,6 +219,7 @@ jobs:
           [ -f public/data/start.json ] && git add public/data/start.json
           [ -f public/data/calendar.json ] && git add public/data/calendar.json
           [ -d public/data/facts ] && git add public/data/facts/ public/data/facts-start.json
+          [ -d public/data/highlights ] && git add public/data/highlights/
           for d in data/parts public/data/parts; do [ -d "$d" ] && git add "$d"; done
           if git diff --staged --quiet; then
             echo "Brak zmian w danych."

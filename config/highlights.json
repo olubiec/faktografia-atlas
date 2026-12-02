@@ -1,0 +1,265 @@
+{
+  "$opis": "Wyróżniki miejsca (docs/KONCEPT-WYROZNIKI.md §3–§4): jeden mechanizm ciekawostek dla strony startowej, profilu na mapie i stron miejsc. Źródła: 20 wskaźników głównych (public/data/values) + cała biblioteka GUS po wspólnym sicie (gałąź data/library, ten sam wybór co panel „na tle Polski”). Wagi i progi zmieniasz tutaj bez kodu; potem uruchom node scripts/data/build-highlights.mjs. Kolejność kategorii ma znaczenie: pierwsza pasująca wygrywa.",
+  "levels": {
+    "gmi": {
+      "minUnits": 1500
+    },
+    "pow": {
+      "minUnits": 250
+    },
+    "woj": {
+      "minUnits": 14
+    }
+  },
+  "maxAgeYears": 4,
+  "bins": 20,
+  "changeYears": 10,
+  "typeWeights": {
+    "K": 1,
+    "R": 1,
+    "Z": 0.9,
+    "M": 0.8,
+    "S": 0.7,
+    "W": 0.6,
+    "T": 0.3,
+    "P": 0.3
+  },
+  "thresholds": {
+    "tail": 0.25,
+    "softTail": 0.5,
+    "changeTail": 0.1,
+    "minChangeBase": 0.2,
+    "ratio": 2,
+    "ratioCap": 5,
+    "ratioCapDown": 2,
+    "minNeighbours": 4,
+    "minWojUnits": 15,
+    "wojTop": 3,
+    "typicalBand": 5,
+    "rareMaxRank": 10,
+    "rareMinUnits": 50,
+    "minScore": 0.5,
+    "minCount": 4,
+    "maxCount": 8,
+    "perCategory": 2,
+    "perCategoryType": 1,
+    "perType": 3,
+    "correlation": 0.8,
+    "duplicate": 0.95,
+    "minCommonUnits": 30,
+    "fairnessShare": 0.5,
+    "commonShare": 0.1,
+    "commonFactor": 0.85,
+    "commonPasses": 5
+  },
+  "penalties": {
+    "smallPopulation": 5000,
+    "smallFactor": 0.6,
+    "jump": 0.5,
+    "jumpFactor": 0.4,
+    "stepShare": 0.8,
+    "stepFactor": 0.5,
+    "staleFactor": 0.7,
+    "boundaryJump": 0.03
+  },
+  "ratioExcluded": ["population", "density", "b60559"],
+  "categories": [
+    {
+      "id": "pieniadze",
+      "label": "Pieniądze",
+      "weight": 1,
+      "match": ["wynagrodz", "dochod", "dochód", "wydatk", "finanse publiczne", "budżet", "zadłuż", "świadczenia społeczne"]
+    },
+    {
+      "id": "praca",
+      "label": "Praca",
+      "weight": 1,
+      "match": ["bezrobo", "rynek pracy", "pracując", "zatrudn"]
+    },
+    {
+      "id": "bezpieczenstwo",
+      "label": "Bezpieczeństwo",
+      "weight": 0.9,
+      "match": ["wypadk", "ofiar", "pożar", "zdarzenia", "przestęp", "alarm"]
+    },
+    {
+      "id": "mieszkania",
+      "label": "Mieszkania",
+      "weight": 1,
+      "match": ["mieszkani", "mieszkań", "budynki mieszkalne", "budownictwo mieszkaniowe", "budyn", "rynek nieruchomości", "izb", "lokal"]
+    },
+    {
+      "id": "dzieci",
+      "label": "Dzieci i szkoła",
+      "weight": 0.95,
+      "match": ["przedszkol", "żłob", "klub dziecięc", "szkol", "uczni", "absolwen", "skolaryzac", "matur", "egzamin", "student", "uczelni"]
+    },
+    {
+      "id": "zdrowie",
+      "label": "Zdrowie i pomoc",
+      "weight": 0.9,
+      "match": ["ochrona zdrowia", "aptek", "przychodn", "lekarz", "opieka społeczna", "pomocy społecznej", "świadczeni", "rodzin"]
+    },
+    {
+      "id": "kultura",
+      "label": "Kultura, sport i turystyka",
+      "weight": 0.85,
+      "match": ["kultura", "bibliote", "czytelni", "muze", "kino", "teatr", "sport", "boisk", "turyst", "nocleg"]
+    },
+    {
+      "id": "firmy",
+      "label": "Firmy",
+      "weight": 0.8,
+      "match": ["podmiot", "regon", "spółk", "działalność gospodarcz", "otoczenia biznesu"]
+    },
+    {
+      "id": "srodowisko",
+      "label": "Środowisko",
+      "weight": 0.8,
+      "match": ["lesist", "leśn", "zieleni", "odpad", "środowisk", "sadzenie", "działk", "drzew", "parki"]
+    },
+    {
+      "id": "transport",
+      "label": "Transport",
+      "weight": 0.75,
+      "match": ["transport", "samochod", "drog", "rower", "pojazd"]
+    },
+    {
+      "id": "infrastruktura",
+      "label": "Woda, gaz, prąd",
+      "weight": 0.6,
+      "match": ["wodociąg", "kanalizac", "gaz", "energi", "ścieki", "ścieków", "wod", "ogrzewa", "kocioł", "instalac"]
+    },
+    {
+      "id": "rolnictwo",
+      "label": "Rolnictwo",
+      "weight": 0.6,
+      "match": ["rolni", "gospodarstw rolnych", "użytki rolne"]
+    },
+    {
+      "id": "ludnosc",
+      "label": "Ludność",
+      "weight": 1,
+      "match": ["ludność", "ludności", "urodzen", "zgon", "migrac", "przyrost naturalny", "małżeńst", "w wieku", "gęstość"]
+    },
+    {
+      "id": "inne",
+      "label": "Inne",
+      "weight": 0.6,
+      "match": []
+    }
+  ],
+  "indicators": {
+    "population": {
+      "category": "ludnosc",
+      "weight": 1,
+      "phrase": "mieszkańców"
+    },
+    "density": {
+      "category": "ludnosc",
+      "weight": 0.6,
+      "phrase": "mieszkańców na km²"
+    },
+    "natural-increase": {
+      "category": "ludnosc",
+      "weight": 0.9,
+      "phrase": "przyrostu naturalnego"
+    },
+    "migration-balance": {
+      "category": "ludnosc",
+      "weight": 0.9,
+      "phrase": "salda migracji"
+    },
+    "share-65plus": {
+      "category": "ludnosc",
+      "weight": 1,
+      "phrase": "seniorów"
+    },
+    "median-age": {
+      "category": "ludnosc",
+      "weight": 0.9,
+      "phrase": "lat mediany wieku"
+    },
+    "unemployment-rate": {
+      "category": "praca",
+      "weight": 1,
+      "phrase": "bezrobocia"
+    },
+    "unemployed-share-working-age": {
+      "category": "praca",
+      "weight": 0.9,
+      "phrase": "bezrobotnych"
+    },
+    "avg-wage": {
+      "category": "pieniadze",
+      "weight": 1,
+      "phrase": "wynagrodzenia"
+    },
+    "income-per-capita": {
+      "category": "pieniadze",
+      "weight": 1,
+      "phrase": "dochodów gminy"
+    },
+    "spending-per-capita": {
+      "category": "pieniadze",
+      "weight": 0.8,
+      "phrase": "wydatków gminy"
+    },
+    "regon-per-10k": {
+      "category": "firmy",
+      "weight": 0.7,
+      "phrase": "firm"
+    },
+    "dwellings-per-1000": {
+      "category": "mieszkania",
+      "weight": 1,
+      "phrase": "nowych mieszkań"
+    },
+    "dwelling-area-per-person": {
+      "category": "mieszkania",
+      "weight": 0.9,
+      "phrase": "metrów mieszkania na osobę"
+    },
+    "forest-cover": {
+      "category": "srodowisko",
+      "weight": 0.8,
+      "phrase": "lasu"
+    },
+    "sewerage-share": {
+      "category": "infrastruktura",
+      "weight": 0.6,
+      "phrase": "kanalizacji"
+    },
+    "preschool-3-6": {
+      "category": "dzieci",
+      "weight": 1,
+      "phrase": "przedszkolaków"
+    },
+    "library-readers-per-1000": {
+      "category": "kultura",
+      "weight": 0.7,
+      "phrase": "czytelników"
+    },
+    "tourist-nights-per-1000": {
+      "category": "kultura",
+      "weight": 0.8,
+      "phrase": "noclegów"
+    },
+    "cars-per-1000": {
+      "category": "transport",
+      "weight": 0.7,
+      "phrase": "samochodów"
+    }
+  },
+  "boost": {
+    "$opis": "Mnożniki wagi dla zmiennych biblioteki o wyraźnie „ludzkim” temacie (fragment nazwy → mnożnik); bez wpisu = 1.",
+    "przedszkol": 1.05,
+    "żłob": 1.05,
+    "zgon": 1.05,
+    "urodzen": 1.05,
+    "wypadk": 1.05,
+    "mieszkania oddane": 1.05,
+    "cena": 0.7,
+    "fałszyw": 0.7
+  }
+}

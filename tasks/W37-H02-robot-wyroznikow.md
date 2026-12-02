@@ -1,25 +1,26 @@
 # H02 – Robot wyróżników: plik danych na województwo i zdania po polsku
-Cel: po każdej aktualizacji danych robot zapisuje wyróżniki wszystkich jednostek do `public/data/highlights/<WW>.json`, a jeden moduł składa z nich poprawne po polsku zdania – te same w profilu i na stronach miejsc.
-Zmieniaj: scripts/data/build-highlights.mjs, src/core/highlights/codec.ts, src/core/highlights/sentences.ts, public/data/highlights/*, .github/workflows/fetch-data.yml, docs/research/H02-przeglad-wyroznikow.md, tests/fixtures/highlights/shard-12.json, tests/unit/w37-h02-highlights-shard.test.ts, tests/unit/w37-h02-highlight-sentences.test.ts
+Status: **wdrożone** 02.12.2026 na gałęzi `claude/cool-cori-nxespz` (razem z H01). Plik zostaje jako specyfikacja.
+Cel: po każdej aktualizacji danych robot zapisuje wyróżniki wszystkich jednostek do `public/data/highlights/<WW>.json` z 20 wskaźników głównych i całej biblioteki GUS, a jeden moduł składa z nich zdania – te same na stronie startowej, w profilu i na stronach miejsc.
+Zmieniaj: scripts/data/anomaly-sources.mjs, scripts/data/build-highlights.mjs, src/core/highlights/codec.ts, src/core/highlights/sentences.ts, src/core/highlights/cards.ts, src/core/highlights/report.ts, public/data/highlights/*, .github/workflows/fetch-data.yml, docs/research/H02-przeglad-wyroznikow.md, tests/fixtures/highlights/shard-12.json, tests/unit/w37-h02-highlights-shard.test.ts, tests/unit/w37-h02-highlight-sentences.test.ts
 Wymagane: tests/unit/w37-h02-highlights-shard.test.ts, tests/unit/w37-h02-highlight-sentences.test.ts
 Weryfikacja: pnpm lint && pnpm typecheck && pnpm test && pnpm build
-Przeczytaj najpierw: docs/KONCEPT-WYROZNIKI.md §5–§7, docs/KONCEPT-ODKRYCIA-V2.md §4–§5, docs/PRODUKT.md §7, scripts/data/build-facts.mjs (wzór: Vite `ssrLoadModule`, bez nowych pakietów), src/core/highlights/* (z H01), src/core/facts/codec.ts, src/core/facts/human-scale.ts (`plural`, `times`), src/core/facts/roles.ts (`subjectOf`), src/core/facts/tone-guard.ts
+Przeczytaj najpierw: docs/KONCEPT-WYROZNIKI.md §2, §6–§8, docs/PRODUKT.md §7, scripts/data/build-facts.mjs (wzór: Vite `ssrLoadModule`, gałąź `data/library` przez `git show`, bez API BDL i bez nowych pakietów), src/core/highlights/* (z H01), src/core/facts/anomaly-cards.ts (`fmtNumber`), src/core/facts/human-scale.ts (`times`), src/core/facts/tone-guard.ts
 
 Zadanie:
-1. `codec.ts`: zapis zwarty `HighlightsShard` z KONCEPT §5 (`v`, `woj`, `generatedAt`, `ind`, `dist` dla trzech poziomów, `near`, `u`) – `encodeShards(build, units, generatedAt)` i `decodeHighlights(shard, teryt): Highlight[]`. `generatedAt` = najnowsze `fetchedAt` z plików wartości (nie zegar).
-2. `scripts/data/build-highlights.mjs`: czyta `public/data/values/*`, `units.json`, `config/indicators.json`, `config/highlights.json`, `config/roles.json` (valence), pierścienie sąsiadów z `public/geo/admin.topo.json` przez `ringsFromTopology`; woła `buildHighlights` (H01); zapisuje 16 plików bez wcięć. Opcja `--report <plik>`: statystyki pokrycia (odsetek jednostek z ≥ 4 i ≥ 6 mocnymi wyróżnikami na poziom, najczęstsze fakty główne, typy) i 50 losowych miejsc (stałe ziarno) ze zdaniami → `docs/research/H02-przeglad-wyroznikow.md`.
-3. `.github/workflows/fetch-data.yml` (zmiana na prośbę w tym prompcie): jeden krok „Zbuduj wyróżniki (public/data/highlights/)” zaraz po kroku faktów, z tym samym warunkiem `if`. Nic więcej w workflow.
-4. `sentences.ts`: `highlightSentence(h, ctx)` i `highlightTemplate(h)` dla 9 typów według tabeli KONCEPT §6, z odmianą rodzaju jednostki (gmina / powiat / województwo; miasto na prawach powiatu = powiat), liczebnikami (`plural`), województwem w dopełniaczu i miejscowniku, formatem liczb `pl-PL`, „pkt proc.” dla %, „razy” (`times`). Do tego `highlightNumber(h)` (duża liczba na karcie) i `highlightSource(h)` („GUS BDL, {rok} · {jednostka}”). Bez wzmacniaczy i ocen.
-5. Uruchom robota lokalnie i dodaj wygenerowane `public/data/highlights/*.json` do PR; kopia `12.json` (małopolskie: Wieliczka, powiat tatrzański) jako `tests/fixtures/highlights/shard-12.json` – fixture dla H03 i H04.
+1. `scripts/data/anomaly-sources.mjs` – jeden loader biblioteki dla obu robotów: parametr `levels` (domyślnie same gminy – robot faktów i strona startowa bez zmian; pliki `facts/*` mają wyjść bajt w bajt takie same), wartości trzech poziomów na wspólnej osi lat, pola `path` i `bdlVarId`.
+2. `codec.ts`: `encodeShards(build, generatedAt)` i `decodeHighlights(shard, teryt)`; plik v2 z KONCEPT §6 (`ind` tylko użyte wskaźniki, `dist` tylko pary wskaźnik × poziom potrzebne do pasków). `generatedAt` = najnowsze `fetchedAt` z plików wartości.
+3. `scripts/data/build-highlights.mjs`: wskaźniki główne + biblioteka (trzy poziomy), pierścienie z `public/geo/admin.topo.json`, lata zmian granic z ludności i gęstości; zapis 16 plików bez wcięć; `--report <plik>`: liczba wskaźników na etapach, pokrycie, najczęstsze fakty główne, typy, 50 losowych miejsc (stałe ziarno) ze zdaniami → `docs/research/H02-przeglad-wyroznikow.md`.
+4. `.github/workflows/fetch-data.yml` (zgoda – KONCEPT §11.7): krok „Zbuduj wyróżniki (public/data/highlights/)” zaraz po kroku faktów, z tym samym `if`, i `git add public/data/highlights/` w kroku zapisu danych (inaczej pliki by nie trafiły do commita). Nic więcej.
+5. `sentences.ts` + `cards.ts`: `highlightSentence`, `highlightTemplate`, `highlightNumber`, `highlightSource`, `highlightCards(shard, teryt, names)` (etykieta typu, zdanie, liczba, źródło, kategoria); odmiana poziomów, województwo w dopełniaczu i miejscowniku, „pkt proc.” dla %, „razy/raza”; bez wzmacniaczy i ocen.
+6. Uruchom robota lokalnie i dodaj `public/data/highlights/*.json`; kopia `12.json` jako `tests/fixtures/highlights/shard-12.json` (fixture dla H03 i H04).
 
 Gotowe, gdy:
-- Test: `decodeHighlights(encode(...))` zwraca te same wyróżniki co `buildHighlights` dla fixture z H01 (zapis bez strat poza zaokrągleniem punktów do 0,01).
-- Test: każdy plik `public/data/highlights/*.json` ≤ 80 KB surowo i ≤ 20 KB po gzip (zlib w teście), bez wcięć, `v` = 1; wszystkie TERYT z danymi z `units.json` są w swoim pliku.
-- Test: w plikach ≥ 95% gmin i ≥ 99% powiatów ma ≥ 4 wyróżniki.
-- Test: zdania dla wszystkich wyróżników z pliku `12.json` przechodzą `findViolations` bez błędów i mają ≤ 180 znaków; zawierają liczbę i rok.
-- Test: odmiana – „1 gmina / 2 gminy / 5 gmin / 22 gminy”, „z 380 powiatów”, „z 16 województw”, „w typowym powiecie”, „każdej z 7 sąsiednich gmin”; dopełniacz i miejscownik wszystkich 16 województw („województwa małopolskiego”, „w małopolskim”).
-- Test: zdanie Wieliczki (fixture) = „Mieszkania oddane do użytku: 13,4 na 1000 mieszkańców – 4,8 razy więcej niż w typowej gminie (2,8).” (albo różnica opisana w PR, jeśli `subjectOf` daje inną nazwę).
-- Test: plik workflow ma krok `node scripts/data/build-highlights.mjs` po kroku `build-facts.mjs`.
-- `docs/research/H02-przeglad-wyroznikow.md` zawiera statystyki pokrycia i 50 miejsc do przeglądu przez właściciela.
+- Test: `decodeHighlights(encodeShards(...))` zwraca te same wyróżniki co `buildHighlights` dla fixture z H01 (bez strat poza zaokrągleniem).
+- Test: 16 plików, każdy ≤ 160 KB surowo i ≤ 50 KB po gzip, bez wcięć, `v` = 2; każda jednostka z `units.json` jest w swoim pliku.
+- Test: ≥ 95% gmin i ≥ 99% powiatów ma ≥ 4 wyróżniki; w plikach ≥ 200 różnych wskaźników, prawie wszystkie z biblioteki.
+- Test: wszystkie zdania pliku `12.json` przechodzą `findViolations`, mają ≤ 180 znaków, liczbę i rok.
+- Test: zdanie Wieliczki = „Mieszkania oddane do użytku: 13,4 na 1000 mieszkańców (2025) – 4,8 raza więcej niż w typowej gminie (2,8).”; odmiana poziomów i 16 województw; zmiana w pkt proc. i w %.
+- Test: workflow ma `node scripts/data/build-highlights.mjs` po `build-facts.mjs` i `git add` z `public/data/highlights`.
+- `docs/research/H02-przeglad-wyroznikow.md` ma statystyki i 50 miejsc do przeglądu przez właściciela.
 Nie ruszaj: `src/core/highlights/candidates.ts`, `select.ts`, `types.ts` (zmiana potrzebna → opisz w PR i zatrzymaj się), `scripts/data/build-facts.mjs`, `public/data/facts/*`, plików ekranu, innych kroków workflow.
-Tytuł PR zaczyna się od `[W37-H02]`; opis ma „Po ludzku”, tabelę pokrycia i prośbę do właściciela: przejrzyj 50 miejsc i zaznacz zdania nudne, nieuczciwe, krzykliwe albo obraźliwe.
+Tytuł PR zaczyna się od `[W37-H02]`; opis ma „Po ludzku”, tabelę pokrycia i prośbę: przejrzyj 50 miejsc i zaznacz zdania nudne, nieuczciwe, krzykliwe albo obraźliwe.

@@ -1,6 +1,9 @@
-// Źródła anomalii (config/anomalies.json): z biblioteki GUS (gałąź data/library) bierze wskaźniki gminne, które da się porównać,
-// i zwraca je w kształcie AnomalySource. Odczyt plików: readLibraryFile (git show), bez API BDL.
-export async function loadAnomalySources({ vite, readLibraryFile, units, population, log = console.log }) {
+// Źródła z biblioteki GUS (gałąź data/library) – wspólne dla panelu „na tle Polski” na stronie startowej (anomalie,
+// config/anomalies.json) i dla wyróżników miejsc (config/highlights.json, docs/KONCEPT-WYROZNIKI.md §1).
+// Bierze wskaźniki, które da się porównać, i zwraca je w kształcie AnomalySource. Odczyt plików: readLibraryFile (git show), bez API BDL.
+// levels: poziomy, dla których zbieramy wartości (domyślnie same gminy – strona startowa); wartości wszystkich poziomów
+// są w jednym słowniku po TERYT (2, 4 i 7 znaków), na wspólnej osi lat.
+export async function loadAnomalySources({ vite, readLibraryFile, units, population, levels = ["gmi"], popularOnly = true, log = console.log }) {
   const { isPopular } = await vite.ssrLoadModule('/src/core/catalog/curation.ts');
   const { valuesByTeryt } = await vite.ssrLoadModule('/src/core/library/load-library.ts');
   const { sourceKind, describeSource, perThousand, normalizeUnit, dedupeKey, PER_CAPITA_UNIT } = await vite.ssrLoadModule('/src/core/facts/anomaly-sources.ts');
@@ -8,9 +11,8 @@ export async function loadAnomalySources({ vite, readLibraryFile, units, populat
   if (!available?.variables) return [];
   const sources = [];
   const seen = new Set();
-  let tried = 0;
   for (const v of available.variables) {
-    if (!v.lv?.includes('gmi') || !isPopular(v)) continue;
+    if (!levels.some((l) => v.lv?.includes(l)) || (popularOnly && !isPopular(v))) continue;
     const kind = sourceKind(v);
     if (!kind) continue;
     const info = describeSource(v);
@@ -18,9 +20,8 @@ export async function loadAnomalySources({ vite, readLibraryFile, units, populat
     const key = `${dedupeKey(info.name)}|${kind === 'count' ? PER_CAPITA_UNIT : norm.unit}`;
     if (seen.has(key)) continue;
     const raw = readLibraryFile(`values/${v.id}.json`);
-    if (!raw?.l6) continue;
-    tried++;
-    const merged = valuesByTeryt(raw, 'gmi', units);
+    const merged = mergeLevels(raw, levels.filter((l) => v.lv?.includes(l)), units, valuesByTeryt);
+    if (!merged) continue;
     let values = merged.values;
     if (norm.factor !== 1 && kind === 'rate') {
       values = Object.fromEntries(Object.entries(values).map(([t, a]) => [t, a.map((x) => (typeof x === 'number' ? x * norm.factor : x))]));
@@ -35,8 +36,29 @@ export async function loadAnomalySources({ vite, readLibraryFile, units, populat
       }
     }
     seen.add(key);
-    sources.push({ id: `b${v.id}`, name: info.name, unit: kind === 'count' ? PER_CAPITA_UNIT : norm.unit, topic: info.topic, years: merged.years, values, derived: kind === 'count' || norm.changed });
+    sources.push({
+      id: `b${v.id}`, name: info.name, unit: kind === 'count' ? PER_CAPITA_UNIT : norm.unit, topic: info.topic,
+      years: merged.years, values, derived: kind === 'count' || norm.changed, path: v.c ?? '', bdlVarId: Number(v.id),
+    });
   }
-  log(`anomalie: ${sources.length} wskaźników z biblioteki (z ${available.variables.length} zmiennych)`);
+  log(`biblioteka: ${sources.length} wskaźników (${levels.join(', ')}; z ${available.variables.length} zmiennych)`);
   return sources;
+}
+
+// Wartości kilku poziomów na wspólnej osi lat. Gminy bez pliku poziomu (l6) = brak źródła, jak dotąd na stronie startowej.
+function mergeLevels(raw, levels, units, valuesByTeryt) {
+  const key = { woj: 'l3', pow: 'l5', gmi: 'l6' };
+  const parts = levels.filter((l) => raw?.[key[l]]).map((l) => valuesByTeryt(raw, l, units));
+  if (!parts.length) return null;
+  const years = [...new Set(parts.flatMap((p) => p.years))].sort((a, b) => a - b);
+  const values = {};
+  for (const p of parts) {
+    const idx = p.years.map((y) => years.indexOf(y));
+    for (const [t, row] of Object.entries(p.values)) {
+      const out = new Array(years.length).fill(null);
+      row.forEach((x, i) => { out[idx[i]] = x; });
+      values[t] = out;
+    }
+  }
+  return { years, values };
 }
