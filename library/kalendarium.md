@@ -1,6 +1,6 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-01). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-02). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
@@ -120,7 +120,7 @@ _i 672 więcej_
 | 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
 | 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
 
-_i 180 więcej_
+_i 179 więcej_
 
 ## Odrzucone
 
@@ -234,7 +234,7 @@ _i 642614 więcej_
 | [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
 | [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
 
-_i 180 więcej_
+_i 179 więcej_
 
 ## Odkrycia
 
