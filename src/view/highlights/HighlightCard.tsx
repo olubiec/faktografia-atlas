@@ -42,9 +42,15 @@ export interface HighlightCardProps {
   /** Strona startowa: adres mapy z tym wskaźnikiem, rokiem i miejscem. */
   mapHref?: (indicatorId: string, year: number) => string;
   onWarm?: () => void;
+  /** Napis linku do mapy na stronie startowej. */
+  mapLabel?: string;
+  /** Strona startowa: adres pełnego zestawienia wskaźnika (tylko wskaźniki z rankingiem, nie przeliczane). */
+  rankingLink?: string;
+  /** Nazwa miejsca karty w panelu (`data-slot`); strona startowa zostawia „role-card” panelu „na tle Polski”. */
+  slot?: 'highlight-card' | 'role-card';
 }
 
-export function HighlightCard({ card, name, unit, dist, main = false, korekta = false, folded = false, onShowOnMap, mapHref, onWarm }: HighlightCardProps) {
+export function HighlightCard({ card, name, unit, dist, main = false, korekta = false, folded = false, onShowOnMap, mapHref, onWarm, slot = 'highlight-card', rankingLink, mapLabel = 'Pokaż na mapie' }: HighlightCardProps) {
   const h = card.highlight;
   const id = h.indicatorId;
   const frame = korekta ? 'border-2 border-korekta' : 'border border-linia';
@@ -54,7 +60,8 @@ export function HighlightCard({ card, name, unit, dist, main = false, korekta = 
   const warm = { onPointerEnter: onWarm, onTouchStart: onWarm, onFocus: onWarm };
   return (
     <article
-      data-slot="highlight-card"
+      data-slot={slot}
+      data-card="highlight"
       data-type={h.type}
       data-indicator={id ?? ''}
       data-main={main ? 'true' : undefined}
@@ -71,7 +78,10 @@ export function HighlightCard({ card, name, unit, dist, main = false, korekta = 
         {big.unit && <span className="min-w-0 break-words text-sm font-medium text-olowek">{big.unit}</span>}
       </p>
       <p className="m-0 min-w-0 break-words text-sm leading-snug text-tusz" data-slot="highlight-sentence">{card.sentence}</p>
-      <HighlightContext highlight={h} unit={unit} name={name} dist={dist} />
+      {/* Mini-wykres w stałej skali: na szerokiej karcie głównej nie rośnie razem z kartą. */}
+      <div className="w-full max-w-sm">
+        <HighlightContext highlight={h} unit={unit} name={name} dist={dist} />
+      </div>
       <p className="m-0 min-w-0 break-words text-xs text-olowek" data-slot="highlight-source">{card.source}</p>
       {id !== null && onShowOnMap && (
         <Button variant="secondary" className="self-start" onClick={() => onShowOnMap(id, h.year)} data-link="map">
@@ -79,11 +89,20 @@ export function HighlightCard({ card, name, unit, dist, main = false, korekta = 
         </Button>
       )}
       {id !== null && !onShowOnMap && mapHref && (
-        <Button asChild variant="secondary" className="self-start">
-          <Link to={mapHref(id, h.year)} data-link="map" {...warm}>
-            Pokaż na mapie
-          </Link>
-        </Button>
+        <div className="flex flex-wrap items-center gap-3">
+          <Button asChild>
+            <Link to={mapHref(id, h.year)} data-link="map" {...warm}>
+              {mapLabel}
+            </Link>
+          </Button>
+          {rankingLink && (
+            <Button asChild variant="secondary">
+              <Link to={rankingLink} data-link="ranking" {...warm}>
+                Pełne zestawienie
+              </Link>
+            </Button>
+          )}
+        </div>
       )}
     </article>
   );

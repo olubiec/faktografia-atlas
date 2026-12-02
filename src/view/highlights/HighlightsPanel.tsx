@@ -23,9 +23,15 @@ export interface HighlightsPanelProps {
   shard?: HighlightsShard | null;
   /** Zakreślenie `korekta` na karcie głównej – tylko tam, gdzie to jedyne zakreślenie ekranu (strona startowa). */
   korekta?: boolean;
-  /** Poziom nagłówka: w profilu h3 (nazwa miejsca to h2), na stronie startowej h4. */
-  headingLevel?: 3 | 4;
+  /** Tytuł panelu: w profilu nagłówek h3 (nazwa miejsca to h2); na stronie startowej zwykły akapit pod nagłówkiem panelu miejsca. */
+  headingLevel?: 3 | 'p';
+  /** Napis linku do mapy (strona startowa: „Zobacz na mapie”, jak pozostałe karty startu). */
+  mapLabel?: string;
   onWarm?: () => void;
+  /** Strona startowa: adres pełnego zestawienia (karty wskaźników nieprzeliczanych z liczby mieszkańców). */
+  rankingHref?: (indicatorId: string, year: number) => string;
+  /** `data-slot` kart (strona startowa: „role-card”, jak dotychczasowe karty panelu). */
+  cardSlot?: 'highlight-card' | 'role-card';
 }
 
 export interface HighlightsListProps extends Omit<HighlightsPanelProps, 'shard'> {
@@ -56,9 +62,9 @@ const latestYear = (cards: readonly Card[]): number | null =>
   cards.reduce<number | null>((y, c) => (y === null || c.highlight.year > y ? c.highlight.year : y), null);
 
 /** Lista kart bez stanu (nagłówek, siatka, „Pokaż wszystkie”). */
-export function HighlightsList({ teryt, name, cards, shard, expanded, onExpand, onShowOnMap, mapHref, korekta = false, headingLevel = 3, onWarm }: HighlightsListProps) {
+export function HighlightsList({ teryt, name, cards, shard, expanded, onExpand, onShowOnMap, mapHref, korekta = false, headingLevel = 3, onWarm, cardSlot, rankingHref, mapLabel }: HighlightsListProps) {
   const year = latestYear(cards);
-  const Heading = headingLevel === 3 ? 'h3' : 'h4';
+  const Heading = headingLevel === 3 ? 'h3' : 'p';
   const folding = !expanded && cards.length > FOLDED_COUNT;
   return (
     <>
@@ -67,21 +73,28 @@ export function HighlightsList({ teryt, name, cards, shard, expanded, onExpand, 
         {year !== null && <p className="m-0 text-sm text-olowek">{`Najciekawsze fakty z danych GUS za ${year} rok.`}</p>}
       </div>
       <div className="grid min-w-0 grid-cols-1 gap-3 @xl:grid-cols-2" data-slot="highlight-grid">
-        {cards.map((c, i) => (
-          <HighlightCard
-            key={`${c.highlight.type}-${c.highlight.indicatorId ?? 'p'}-${i}`}
-            card={c}
-            name={name}
-            unit={indicatorOf(shard, c.highlight.indicatorId)?.[2] ?? ''}
-            dist={distOf(shard, c)}
-            main={i === 0}
-            korekta={korekta && i === 0}
-            folded={folding && i >= FOLDED_COUNT}
-            onShowOnMap={onShowOnMap}
-            mapHref={mapHref}
-            onWarm={onWarm}
-          />
-        ))}
+        {cards.map((c, i) => {
+          const ind = indicatorOf(shard, c.highlight.indicatorId);
+          const ranking = ind && ind[5] === 0 && rankingHref ? rankingHref(ind[0], c.highlight.year) : undefined;
+          return (
+            <HighlightCard
+              key={`${c.highlight.type}-${c.highlight.indicatorId ?? 'p'}-${i}`}
+              card={c}
+              name={name}
+              unit={ind?.[2] ?? ''}
+              dist={distOf(shard, c)}
+              main={i === 0}
+              korekta={korekta && i === 0}
+              folded={folding && i >= FOLDED_COUNT}
+              onShowOnMap={onShowOnMap}
+              mapHref={mapHref}
+              onWarm={onWarm}
+              slot={cardSlot}
+              rankingLink={ranking}
+              mapLabel={mapLabel}
+            />
+          );
+        })}
       </div>
       {folding && (
         <Button variant="secondary" className="self-start @xl:hidden" onClick={onExpand} data-slot="highlights-more">
@@ -96,7 +109,7 @@ type Loaded = { teryt: string; shard: HighlightsShard | null };
 
 export function HighlightsPanel(props: HighlightsPanelProps) {
   const { teryt, name, names, shard: given, headingLevel = 3 } = props;
-  const Heading = headingLevel === 3 ? 'h3' : 'h4';
+  const Heading = headingLevel === 3 ? 'h3' : 'p';
   const ref = useRef<HTMLElement>(null);
   const near = useNearViewport(ref);
   const [loaded, setLoaded] = useState<Loaded | null>(null);
