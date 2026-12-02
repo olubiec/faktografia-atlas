@@ -5,6 +5,7 @@ import { formatValue } from '../format/number';
 import type { Indicator } from '../profile/profile';
 import { isCityCounty } from '../units/label';
 import { extremes, factLead, mergeLead, type PageFacts, type TwinLink } from './fact-lead';
+import { highlightsSection, type HighlightsContext, type HighlightsSection } from './highlight-page';
 import type { UnitPaths, SlugUnit } from './slug';
 import {
   changeSince,
@@ -39,6 +40,8 @@ export interface UnitPageContext {
   indicators: readonly PageIndicator[];
   /** Plik faktów województwa (W26-F03); brak = `lead` tylko ze zdań S06. */
   facts?: PageFacts;
+  /** Wyróżniki województwa (H04); brak = model jak przed H04. */
+  highlights?: HighlightsContext;
 }
 
 export interface PageRow {
@@ -67,6 +70,8 @@ export interface UnitPage {
   links: { parents: PageLink[]; children: PageLink[]; neighbours: PageLink[]; around?: PageLink[]; twin?: TwinLink | null };
   /** Szablony zdań faktów w `lead` (audyt S08). */
   templates?: string[];
+  /** H04: sekcja „Co wyróżnia…” z linkami „Podobne pod względem…” (tylko z `ctx.highlights`). */
+  highlights?: HighlightsSection & { similarLinks: PageLink[] };
   indexable: boolean;
   lastmod: string;
 }
@@ -194,17 +199,20 @@ export function buildUnitPage(unitIn: SlugUnit, profile: PageProfile, ctx: UnitP
     return i.value !== null && i.year !== null && latest !== null && i.year >= latest - 1;
   }).length;
 
+  const hl = ctx.highlights ? highlightsSection(unit.teryt, heading, { pathByTeryt: ctx.paths.pathByTeryt, ...ctx.highlights }) : null;
+  const similarLinks = (hl?.similar ?? []).flatMap((x) => (byTeryt.has(x.teryt) ? [{ teryt: x.teryt, name: unitHeading(byTeryt.get(x.teryt)!, ctx.units), path: x.path }] : []));
   return {
     teryt: unit.teryt,
     path: ctx.paths.pathByTeryt.get(unit.teryt) ?? '',
-    title: pageTitle(heading, year),
-    description: pageDescription(heading, year, parts),
+    title: hl?.title ?? pageTitle(heading, year),
+    description: hl?.description ?? pageDescription(heading, year, parts),
     h1: heading,
     kind,
     lead,
     rows: buildRows(profile, items, ctx),
     links: { ...pageLinks(unit, profile, ctx), ...(fl ? { around: fl.around, twin: fl.twin } : {}) },
-    ...(fl ? { templates: fl.templates } : {}),
+    ...(hl ? { templates: [...(fl?.templates ?? []), ...hl.templates] } : fl ? { templates: fl.templates } : {}),
+    ...(hl ? { highlights: { ...hl, similarLinks } } : {}),
     indexable: fresh >= MIN_FRESH_INDICATORS,
     lastmod: profile.generatedAt,
   };

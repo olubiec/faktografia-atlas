@@ -133,6 +133,35 @@ try {
   const auditList = [];
   let maxGmina = { bytes: 0, path: '' };
 
+  // Rankingi liczymy przed stronami miejsc: karty wyróżników linkują tylko do istniejących stron rankingów (H04).
+  const ranking = await vite.ssrLoadModule('/src/core/seo/ranking-template.ts');
+  const { rankingPath } = await vite.ssrLoadModule('/src/core/seo/ranking-page.ts');
+  // Rankingi wskaźników (S10): 380 stron + spis /ranking, własna mapa strony dopisana do indeksu.
+  const explanations = await readJson(path.join(dataDir, 'explanations.json'));
+  const values = {};
+  for (const ind of indicators) values[ind.id] = await readJson(path.join(dataDir, 'values', `${ind.id}.json`));
+  const rankingCtx = { units, paths, headings: ranking.rankingHeadings(units), indicators, explanations: explanations.items, indexGminy: config.indexGminy };
+  // Statyczne mapy rankingów: granice z public/geo (to samo źródło co mapa na /mapa).
+  const topo = await readJson(path.join(root, 'public/geo/admin.topo.json'));
+  const geo = Object.fromEntries(['woj', 'pow', 'gmi'].map((l) => [l, feature(topo, topo.objects[l]).features]));
+  const rankingPages = ranking.buildRankingSite(values, rankingCtx, { css }, geo);
+  const rankingPaths = new Set(rankingPages.map((p) => p.path));
+  const indicatorById = new Map(indicators.map((i) => [i.id, i]));
+  const rankingOf = (id, level) => {
+    const ind = indicatorById.get(id);
+    const p = ind ? rankingPath(ind, level) : null;
+    return p && rankingPaths.has(p) ? p : null;
+  };
+  // H04: wyróżniki (public/data/highlights/<WW>.json) z krótkimi nazwami; indeks faktów głównych do „Podobne pod względem…”.
+  const { withShortNames } = await vite.ssrLoadModule('/src/core/data/load-highlights.ts');
+  const { buildMainIndex } = await vite.ssrLoadModule('/src/core/seo/highlight-page.ts');
+  const highlightFiles = (await readdir(path.join(dataDir, 'highlights')).catch(() => [])).filter((f) => /^\d{2}\.json$/.test(f));
+  const highlightShards = new Map();
+  for (const f of highlightFiles) highlightShards.set(f.slice(0, 2), withShortNames(await readJson(path.join(dataDir, 'highlights', f))));
+  const mainIndex = buildMainIndex([...highlightShards.values()]);
+  const unitNames = new Map(units.map((u) => [u.teryt, u.name]));
+  const usedTitles = new Set();
+
   const profileFiles = (await readdir(path.join(dataDir, 'profiles'))).filter((f) => /^\d{2}\.json$/.test(f)).sort();
   for (const file of profileFiles) {
     const profile = await readJson(path.join(dataDir, 'profiles', file));
@@ -143,7 +172,9 @@ try {
     for (const [urlPath, teryt] of paths.terytByPath) {
       if (teryt.slice(0, 2) !== woj) continue;
       const unit = byTeryt.get(teryt);
-      const page = buildUnitPage(unit, profile, { ...ctx, facts });
+      const shard = highlightShards.get(woj);
+      const highlights = shard ? { shard, names: unitNames, index: mainIndex, rankingPath: rankingOf, usedTitles } : undefined;
+      const page = buildUnitPage(unit, profile, { ...ctx, facts, highlights });
       const indexable = isIndexed({ level: unit.level, indexable: page.indexable }, config);
       const html = renderUnitPage(
         {
@@ -163,14 +194,14 @@ try {
       const dir = path.join(dist, urlPath);
       await mkdir(dir, { recursive: true });
       await writeFile(path.join(dir, 'index.html'), html);
-      auditList.push(readPage(urlPath, html, page.templates));
+      const hl = page.highlights ? { level: unit.level, mainFact: page.highlights.mainFact, count: page.highlights.cards.length } : undefined;
+      auditList.push(readPage(urlPath, html, page.templates, hl));
       sitemapPages.push({ path: urlPath, level: unit.level, indexable, lastmod: page.lastmod });
     }
   }
 
   // S09 (D9): spis miejsc `/miejsca` – 16 województw z powiatami i miastami; link w stopce każdej strony aplikacji.
   // S10 + F04: pod spisem rankingi wskaźników i tematy; /miejsca też przechodzi audyt (linki do nowych stron).
-  const ranking = await vite.ssrLoadModule('/src/core/seo/ranking-template.ts');
   const discover = await vite.ssrLoadModule('/src/core/seo/discover-site.ts');
   const { topicsSection } = await vite.ssrLoadModule('/src/core/seo/discover-template.ts');
   const { topicsOf } = await vite.ssrLoadModule('/src/core/seo/topics.ts');
@@ -183,15 +214,6 @@ try {
 
   const sitemaps = buildSitemaps(sitemapPages, staticPaths, config);
 
-  // Rankingi wskaźników (S10): 380 stron + spis /ranking, własna mapa strony dopisana do indeksu.
-  const explanations = await readJson(path.join(dataDir, 'explanations.json'));
-  const values = {};
-  for (const ind of indicators) values[ind.id] = await readJson(path.join(dataDir, 'values', `${ind.id}.json`));
-  const rankingCtx = { units, paths, headings: ranking.rankingHeadings(units), indicators, explanations: explanations.items, indexGminy: config.indexGminy };
-  // Statyczne mapy rankingów: granice z public/geo (to samo źródło co mapa na /mapa).
-  const topo = await readJson(path.join(root, 'public/geo/admin.topo.json'));
-  const geo = Object.fromEntries(['woj', 'pow', 'gmi'].map((l) => [l, feature(topo, topo.objects[l]).features]));
-  const rankingPages = ranking.buildRankingSite(values, rankingCtx, { css }, geo);
   const rankingMap = await vite.ssrLoadModule('/src/core/seo/ranking-map.ts');
   let maxRanking = { bytes: 0, path: '' };
   let maxMap = { bytes: 0, path: '', count: 0 };

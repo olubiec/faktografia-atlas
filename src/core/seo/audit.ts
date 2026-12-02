@@ -17,7 +17,11 @@ export interface AuditPage {
   badText: string | null;
   /** Identyfikatory szablonów zdań faktów na stronie (docs/KONCEPT-ODKRYCIA.md §8). */
   templates?: readonly string[];
+  /** H04: poziom strony miejsca, fakt główny („wskaźnik|typ”) i liczba wyróżników. */
+  highlights?: PageHighlights;
 }
+
+export type PageHighlights = { level: string; mainFact: string | null; count: number };
 
 export type AuditCode =
   | 'duplicate-title'
@@ -31,7 +35,9 @@ export type AuditCode =
   | 'sitemap-missing'
   | 'no-incoming-link'
   | 'bad-text'
-  | 'template-share';
+  | 'template-share'
+  | 'main-fact-share'
+  | 'few-highlights';
 
 export interface AuditIssue {
   level: 'error' | 'warning';
@@ -46,6 +52,8 @@ export interface AuditOptions {
   knownPaths?: Iterable<string>;
   /** Próg udziału stron indeksowanych z tym samym szablonem zdania (domyślnie 30%). */
   templateShare?: number;
+  /** Próg udziału stron poziomu z tym samym faktem głównym (domyślnie 15%). */
+  mainFactShare?: number;
 }
 
 /** Strony z nagłówka i stopki każdej strony statycznej (page-chrome.ts): istnieją w aplikacji lub w generatorze, więc nie są martwymi linkami. */
@@ -55,6 +63,8 @@ export const TITLE_MAX = 65;
 export const DESCRIPTION_MIN = 70;
 export const DESCRIPTION_MAX = 160;
 export const TEMPLATE_SHARE = 0.3;
+export const MAIN_FACT_SHARE = 0.15;
+export const MIN_HIGHLIGHTS = 4;
 
 const ENTITIES: Record<string, string> = { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'", nbsp: ' ' };
 
@@ -89,7 +99,7 @@ const metaTag = (html: string, name: string) =>
   html.match(new RegExp(`<meta\\s[^>]*name="${name}"[^>]*>`, 'i'))?.[0];
 
 /** Wyciąga z dokumentu HTML to, co sprawdza audyt. */
-export function readPage(path: string, html: string, templates?: readonly string[]): AuditPage {
+export function readPage(path: string, html: string, templates?: readonly string[], highlights?: PageHighlights): AuditPage {
   const title = html.match(/<title>([\s\S]*?)<\/title>/i)?.[1];
   const canonicalTag = html.match(/<link\s[^>]*rel="canonical"[^>]*>/i)?.[0];
   const links = [...html.matchAll(/<a\s[^>]*href="([^"]*)"/gi)]
@@ -106,6 +116,7 @@ export function readPage(path: string, html: string, templates?: readonly string
     links: [...new Set(links)],
     badText: bad ? bad[0].trim() : null,
     ...(templates ? { templates } : {}),
+    ...(highlights ? { highlights } : {}),
   };
 }
 
@@ -177,7 +188,23 @@ export function auditPages(
       add('warning', 'template-share', template, `Szablon zdania „${template}” jest na ${pct}% stron indeksowanych (próg ${Math.round(share * 100)}%).`);
     }
   }
+  auditHighlights(pages, indexable, options.mainFactShare ?? MAIN_FACT_SHARE, add);
   return issues;
+}
+
+/** H04: ten sam fakt główny na zbyt wielu stronach poziomu; strona indeksowana z mniej niż 4 wyróżnikami. */
+function auditHighlights(pages: readonly AuditPage[], indexable: readonly AuditPage[], share: number, add: (l: AuditIssue['level'], c: AuditCode, p: string, m: string) => void) {
+  const count = (m: Map<string, number>, k: string) => m.set(k, (m.get(k) ?? 0) + 1);
+  const perLevel = new Map<string, number>();
+  const usage = new Map<string, number>();
+  for (const { highlights: h } of pages) if (h) count(perLevel, h.level);
+  for (const { highlights: h } of pages) if (h?.mainFact) count(usage, `${h.level} ${h.mainFact}`);
+  for (const [key, n] of usage) {
+    const [level, fact] = key.split(' ');
+    const pct = n / (perLevel.get(level) ?? n);
+    if (pct > share) add('warning', 'main-fact-share', fact, `Fakt główny „${fact}” jest na ${Math.round(pct * 100)}% stron poziomu ${level} (próg ${Math.round(share * 100)}%).`);
+  }
+  for (const p of indexable) if (p.highlights && p.highlights.count < MIN_HIGHLIGHTS) add('warning', 'few-highlights', p.path, `Strona indeksowana ma ${p.highlights.count} wyróżników (minimum ${MIN_HIGHLIGHTS}).`);
 }
 
 /** Podsumowanie do logu: liczba ostrzeżeń według rodzaju, np. „no-incoming-link: 3”. */

@@ -7,6 +7,7 @@ import { absoluteUrl, OG_IMAGE_HEIGHT, OG_IMAGE_PATH, OG_IMAGE_WIDTH } from './s
 import type { SlugUnit } from './slug';
 import { twinIntro } from './fact-lead';
 import { footer, HEADER } from './page-chrome';
+import { highlightsHtml } from './highlight-page';
 import type { PageLink, PageRow, UnitPage } from './unit-page';
 
 /** Model strony z S06 uzupełniony o to, czego potrzebuje dokument. */
@@ -68,6 +69,7 @@ function placeLd(model: RenderModel): LdObject {
     const [longitude, latitude] = model.centroid;
     ld.geo = { '@type': 'GeoCoordinates', latitude, longitude };
   }
+  if (model.highlights?.properties.length) ld.additionalProperty = model.highlights.properties;
   return ld;
 }
 
@@ -202,7 +204,7 @@ export function renderUnitPage(model: RenderModel, assets: PageAssets): string {
 <h1 class="mt-6 text-3xl md:text-4xl font-extrabold leading-tight break-words">${text(model.h1)}</h1>
 ${model.lead.map((s) => `<p class="mt-4 max-w-prose">${text(s)}</p>`).join('\n')}
 ${mapButton(mapLink(model.teryt, model.level), 'Otwórz na mapie')}
-${table(model.rows, model.h1)}
+${model.highlights ? `${highlightsHtml(model.highlights, model.h1, valid(model.highlights.similarLinks))}\n` : ''}${table(model.rows, model.h1)}
 ${localitiesSection(model.localities)}
 ${linkSection('podrzedne', model.level === 'woj' ? 'Powiaty i miasta' : 'Gminy', model.links.children)}
 ${linkSection('okolica', AROUND_TITLE[model.level], model.links.around ?? [])}
