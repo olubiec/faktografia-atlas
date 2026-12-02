@@ -6,7 +6,7 @@
 |---|---|
 | Rama / filar | Sprawdzam Twoją gminę / Sprawdzam / Kasa |
 | Formuła hooka | Ekstremum w województwie |
-| Data publikacji | 2026-12-03 (czwartek), 7:30 (test godziny) |
+| Data publikacji | zapas (zdjęta z 3.12); kandydatka na pn 7.12, 19:30 |
 | Wskaźnik i poziom | `dwellings-per-1000`, gmina (rok 2025) – wskaźnik zmienia się od sceny |
 | **Teza** | „Wieliczka buduje” / „najwięcej w Małopolsce” → na końcu „Wiecie, dlaczego tyle się buduje?” |
 | Progi kartogramu | 2 / 4 / 6 / 10 |

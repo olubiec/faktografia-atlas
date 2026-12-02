@@ -4,7 +4,7 @@
 |---|---|
 | Rama / filar | Mit / Mit / Kasa |
 | Formuła hooka | Obalenie mitu |
-| Data publikacji | 2026-12-07 (poniedziałek), 19:30 |
+| Data publikacji | 2026-12-06 (niedziela), 19:30 |
 | Wskaźnik i poziom | `avg-wage`, powiat (rok 2025) |
 | **Teza** | „Najwięcej zarabia się” / „w Warszawie? Nie.” → na końcu „Co jeszcze sprawdzić?” |
 | Progi kartogramu | 7800 / 8200 / 8700 / 10000 |

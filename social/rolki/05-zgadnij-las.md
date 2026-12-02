@@ -4,7 +4,7 @@
 |---|---|
 | Rama / filar | Zgadnij / Rekordy |
 | Formuła hooka | Zgadnij |
-| Data publikacji | 2026-12-05 (sobota), 19:30 |
+| Data publikacji | 2026-12-04 (piątek), 19:30 |
 | Wskaźnik i poziom | `forest-cover`, gmina (rok 2025) |
 | **Teza** | „Gdzie w Polsce jest” / „najwięcej lasu?” → na końcu „Jaki był Twój typ? Napisz w komentarzu.” |
 | Progi kartogramu | 10 / 20 / 30 / 50 |

@@ -1,6 +1,6 @@
-# pt 4.12 – opisy do rolki 04 (nowe mieszkania: Kraków, Łódź, Wrocław)
+# czw 3.12 – opisy do rolki 04 (nowe mieszkania: Kraków, Łódź, Wrocław)
 
-**Godzina:** TikTok i Instagram **7:30** (test godziny; porównanie z 19:30 po 7.12). Plik: `../rolka/04-to-czy-to-krakow-wroclaw.mp4`, okładka: `../rolka/04-to-czy-to-krakow-wroclaw-okladka.png`.
+**Godzina:** TikTok i Instagram **19:30–20:00** (przeniesiona z pt 4.12, bo rolka jest gotowa). Plik: `../rolka/04-to-czy-to-krakow-wroclaw.mp4`, okładka: `../rolka/04-to-czy-to-krakow-wroclaw-okladka.png`.
 
 ## Opis (TikTok i Instagram)
 Tytuł to temat, nie zagadka (`QUIZ.md`).
@@ -28,4 +28,4 @@ Napisz w komentarzu, jak wypada Twój powiat – odpowiem liczbą z GUS.
 - Bez „brawo”, „trafiłeś” i bez oceniania miast.
 
 ## Wieczorem – przegląd
-`wyniki.csv`: wyświetlenia, średni czas oglądania, % do końca, komentarze dla rolek 01–03 (po 48 h) + nazwa dźwięku.
+`wyniki.csv`: wyświetlenia, średni czas oglądania, % do końca, komentarze dla rolek 01 i 02 (01 po 48 h) + nazwa dźwięku.

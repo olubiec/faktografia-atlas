@@ -1,13 +1,10 @@
-# śr 2.12 – Bełchatów (seniorzy)
+# śr 2.12 – Bełchatów, seniorzy (rolka 02)
 
-Rolka: `rolka/` (brief `.md` z pakietem publikacji i plik `.json` dla generatora; źródło w `social/rolki/`).
+| Co | Kiedy |
+|---|---|
+| Rolka | 19:30–20:00 TikTok + IG, gotowa |
+| X | rano temat rolki 01 + wideo 01 o 9:00 |
+| Relacje IG | `story/story.md` (gdy jest) |
 
-Podfoldery:
-- `rolka/` – brief, JSON, gotowy plik wideo i napisy (wideo nie w git, patrz `tresci/README.md`)
-- `grafiki/` – grafiki na X, okładki, zdjęcia do posta
-- `story/` – relacje IG (szablony z `grafiki/marka/`, teksty ankiet i odpowiedzi)
-- `karuzela/` – slajdy i opis karuzeli
-- `opisy/` – opisy TikTok / IG, przypięty komentarz, lokalizacja, napisy
-- `x/` – wpisy na X z godzinami, pierwsza odpowiedź, wątki
-
-Plan dnia (godziny, platformy): `social/PLAN-2-7-12.md`.
+Podfoldery: `rolka/` (brief, JSON, wideo i napisy – wideo nie w git) · `grafiki/` · `story/` · `karuzela/` · `opisy/` · `x/`.
+Na X tego dnia idzie temat rolki z **poprzedniego** wieczoru (`x/x.md`). Plan całego tygodnia: `social/PLAN-2-7-12.md`.

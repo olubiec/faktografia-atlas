@@ -1,6 +1,6 @@
-# pt 4.12 – post IG z grafiką (opcjonalnie)
+# czw 3.12 – post IG z grafiką (opcjonalnie)
 
-Jeden slajd: gdzie oddaje się najwięcej nowych mieszkań. Publikacja po rolce, np. 12:30, albo w zapasie.
+Jeden slajd: gdzie oddaje się najwięcej nowych mieszkań. Publikacja następnego dnia (pt 4.12) ok. 12:30 albo w zapasie; na X ta grafika idzie w pt o 8:00.
 
 | Slajd | Plik | Treść (nowe mieszkania na 1000 mieszkańców, 2025) |
 |---|---|---|

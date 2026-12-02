@@ -6,7 +6,7 @@
 |---|---|
 | Rama / filar | Sprawdzam Twoją gminę / Sprawdzam / Kasa |
 | Formuła hooka | Kontrast (prawie jedna firma na dwie osoby) |
-| Data publikacji | 2026-12-06 (niedziela), 7:30 (test godziny) |
+| Data publikacji | 2026-12-05 (sobota), 19:30 |
 | Wskaźnik i poziom | `regon-per-10k`, gmina (rok 2025) – wskaźnik zmienia się od sceny |
 | **Teza** | „Tu na dwie osoby” / „prawie jedna firma” → na końcu „Którą gminę sprawdzić następną?” |
 | Progi kartogramu | 800 / 1000 / 1300 / 2000 |

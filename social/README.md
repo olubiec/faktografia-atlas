@@ -5,7 +5,7 @@
 Ten folder zastępuje wszystkie wcześniejsze wytyczne (stary format „mała analiza”, 53 s, „Mapa tygodnia”, „Gmina na życzenie”). **Wygląd i sposób mówienia pierwszej rolki zostają** (decyzja 30.11 wieczór, `ROLKA.md`): rolka wygląda jak strona. Stare pliki są tylko w historii git (do commita `c601543`). **Gdy coś poza tym folderem mówi inaczej, obowiązuje ten folder.**
 
 - `grafiki/marka/` – zdjęcie profilowe, baner X, 3 szablony relacji (opis: ROLKA.md)
-- **`PLAN-2-7-12.md` – plan dzień po dniu na 2–7.12: każda platforma, godziny, wpisy, relacje, produkcja** (zacznij tutaj)
+- **`PLAN-2-7-12.md` – plan dzień po dniu na 2–7.12 (od 2.12: rolka wieczorem, wpisy na X rano dzień później, rolka na X następnego dnia o 9:00)** (zacznij tutaj)
 
 ## Pliki – w kolejności czytania
 | Plik | Po co | Kiedy otwierasz |
@@ -36,11 +36,11 @@ Nazwy ram w nazwach plików są robocze – nie pojawiają się na ekranie ani w
 |---|---|---|---|---|
 | 01 | wt 1.12 | Rekord | „Tu mieszkają 4 osoby na km²” | `01-gestosc-remake` |
 | 02 | śr 2.12 | Było–jest | „Tu seniorów było 5%, dziś 24%” | `02-belchatow-seniorzy` |
-| 03 | czw 3.12 (zapas) | Sprawdzam | „Wieliczka buduje najwięcej w Małopolsce” | `03-wieliczka-sprawdzam` |
-| 04 | pt 4.12 | To czy to? | „Gdzie więcej mieszkań: Kraków czy Wrocław?” | `04-to-czy-to-krakow-wroclaw` |
-| 05 | sob 5.12 | Zgadnij | „Gdzie w Polsce jest najwięcej lasu?” | `05-zgadnij-las` |
-| 06 | nd 6.12 (zapas) | Sprawdzam | „Tu na dwie osoby prawie jedna firma” | `06-rewal-sprawdzam` |
-| 07 | pn 7.12 | Mit | „Najwięcej zarabia się w Warszawie? Nie.” | `07-mit-place` |
+| 03 | zapas (pn 7.12?) | Sprawdzam | „Wieliczka buduje najwięcej w Małopolsce” | `03-wieliczka-sprawdzam` |
+| 04 | czw 3.12 | To czy to? | „Gdzie więcej mieszkań: Kraków czy Wrocław?” | `04-to-czy-to-krakow-wroclaw` |
+| 05 | pt 4.12 | Zgadnij | „Gdzie w Polsce jest najwięcej lasu?” | `05-zgadnij-las` |
+| 06 | sob 5.12 | Sprawdzam | „Tu na dwie osoby prawie jedna firma” | `06-rewal-sprawdzam` |
+| 07 | nd 6.12 | Mit | „Najwięcej zarabia się w Warszawie? Nie.” | `07-mit-place` |
 | 08 | wt 8.12 | Rekord | „Tu 36% mieszkańców to seniorzy” | `08-rekord-seniorzy` |
 | 22 | śr 9.12 | Absurdy w danych | „Tu jest więcej aut niż mieszkańców” | `22-absurd-auta` |
 | 10 | czw 10.12 (zapas) | Sprawdzam | „Tu co drugi czyta w bibliotece” | `10-sucha-beskidzka-sprawdzam` |

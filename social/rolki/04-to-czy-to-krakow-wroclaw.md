@@ -6,7 +6,7 @@ Rolka według `QUIZ.md` (wariant 1, „które z trzech miejsc”): jedno pytanie
 |---|---|
 | Filar | Kasa i mieszkania |
 | Formuła hooka | pytanie z trzema odpowiedziami od pierwszej klatki |
-| Data publikacji | 2026-12-04 (piątek), **7:30** (test godziny, `PLAN-2-7-12.md`) |
+| Data publikacji | 2026-12-03 (czwartek), 19:30 (przeniesiona z pt 4.12, `PLAN-2-7-12.md`) |
 | Wskaźnik i poziom | `dwellings-per-1000`, powiat (miasta na prawach powiatu: Kraków `1261`, Łódź `1061`, Wrocław `0264`, Rzeszów `1863`), rok 2025 |
 | Progi kartogramu | 2 / 4 / 6 / 10 |
 | Liczby – sprawdzone w `public/data` | Wrocław 11,4, Kraków 9,8, Łódź 9,0, Rzeszów 15,6 (1. z 380 powiatów) |
