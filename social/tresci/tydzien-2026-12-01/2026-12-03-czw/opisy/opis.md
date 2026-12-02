@@ -3,18 +3,11 @@
 **Godzina:** TikTok i Instagram **19:30–20:00** (przeniesiona z pt 4.12, bo rolka jest gotowa). Plik: `../rolka/04-to-czy-to-krakow-wroclaw.mp4`, okładka: `../rolka/04-to-czy-to-krakow-wroclaw-okladka.png`.
 
 ## Opis (TikTok i Instagram)
-Tytuł to temat, nie zagadka (`QUIZ.md`).
+Opis to temat, bez pytania i bez odpowiedzi quizu (Wrocław zostaje w filmie).
 ```
-Nowe mieszkania na 1000 mieszkańców: Kraków, Łódź i Wrocław. Odpowiedź w filmie.
-Najwięcej w Polsce buduje Rzeszów. Sprawdź swój powiat na faktografia.eu.
-Dane: GUS, Bank Danych Lokalnych, 2025.
+Nowe mieszkania oddane w 2025 roku w Krakowie, Łodzi i Wrocławiu, w przeliczeniu na tysiąc mieszkańców. Rekord Polski należy do Rzeszowa: 15,6.
 
-#polska #mieszkania #krakow #wroclaw #lodz #faktografia
-```
-
-## Przypięty komentarz (TikTok i IG)
-```
-Napisz w komentarzu, jak wypada Twój powiat – odpowiem liczbą z GUS.
+#polska #mieszkania #krakow #wroclaw #faktografia
 ```
 
 ## Ustawienia w aplikacji
@@ -23,9 +16,9 @@ Napisz w komentarzu, jak wypada Twój powiat – odpowiem liczbą z GUS.
 - **Napisy:** automatyczne albo `../rolka/04-to-czy-to-krakow-wroclaw-napisy.srt`
 - **Oznaczenie AI:** włączone
 
-## Odpowiedzi na komentarze
-- Powiat z komentarza → „[Powiat]: [x] nowych mieszkań na 1000 mieszkańców w 2025 roku. Najwięcej w Polsce: Rzeszów, 15,6.” Liczby z `public/data/values/dwellings-per-1000.json`.
-- Bez „brawo”, „trafiłeś” i bez oceniania miast.
+## Komentarze
+- Ktoś napisze miejsce → odpowiadamy filmem o tym miejscu (`../../../../SPOLECZNOSC.md` §2a). Tekstem bez liczb, najwyżej „Zrobię o tym film”.
+- Źródło tylko, gdy ktoś zapyta: „GUS, Bank Danych Lokalnych, 2025.”
 
 ## Wieczorem – przegląd
 `wyniki.csv`: wyświetlenia, średni czas oglądania, % do końca, komentarze dla rolek 01 i 02 (01 po 48 h) + nazwa dźwięku.

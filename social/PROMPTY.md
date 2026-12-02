@@ -29,7 +29,7 @@ Popraw tylko to. Jeśli zmienia się tekst lektora – nagraj tylko zmienione zd
 
 ## 4. Opisy na platformy (gdy brief jest gotowy)
 ```
-Dla rolki social/rolki/{NN-nazwa}.md przygotuj teksty do wklejenia wg PLATFORMY.md §3 i §4: TikTok, Instagram, wpis na X + pierwsza odpowiedź, przypięty komentarz. Każdy w osobnym bloku kodu.
+Dla rolki social/rolki/{NN-nazwa}.md przygotuj teksty do wklejenia wg PLATFORMY.md §3 i §4: TikTok, Instagram (jedno zdanie + hashtagi) i wpis na X. Bez pytań, bez źródła, bez przypiętego komentarza. Każdy w osobnym bloku kodu.
 ```
 
 ## 5. Wyniki po 48 h
@@ -39,7 +39,7 @@ Statystyki rolki {NN} w załączniku (zrzuty z TikTok/IG/X). Dopisz wiersze do s
 
 ## 6. Komentarze
 ```
-Komentarze pod rolką {NN}: {wklejone}. Zaproponuj odpowiedzi wg SPOLECZNOSC.md §1–§2, sprawdzając każdą liczbę w public/data. Miejsca z komentarzy dopisz jako kandydatów do „Sprawdzam Twoją gminę” w briefie następnego tygodnia.
+Komentarze pod rolką {NN}: {wklejone}. Zaproponuj krótkie odpowiedzi wg SPOLECZNOSC.md §1–§2 (bez liczb w tekście). Miejsca z komentarzy wypisz w kolejności zgłoszeń – to kolejka odpowiedzi filmem (§2a).
 ```
 
 ## 7. Zmiana wyglądu generatora (rzadko)
@@ -47,16 +47,16 @@ Komentarze pod rolką {NN}: {wklejone}. Zaproponuj odpowiedzi wg SPOLECZNOSC.md 
 W repo faktografia-rolki zmień {co, np. „napisy o 10% większe”}. Zmień też social/ROLKA.md §3–§5, żeby opis i kod się zgadzały. Pokaż kadry 0 s, środek i koniec rolki 01 (--podglad) przed i po.
 ```
 
-## 9. „Sprawdzam Twoją gminę” – odpowiedź na komentarz
+## 9. Odpowiedź filmem – ktoś napisał miejsce
 ```
-Widz {nick} na {platforma} prosi o gminę {nazwa}. Zrób rolkę-odpowiedź wg SPOLECZNOSC.md §2a:
+Widz {nick} na {platforma} napisał miejsce {nazwa}. Zrób film-odpowiedź wg SPOLECZNOSC.md §2a (niezależny od rolki, pod którą padła nazwa):
 uruchom node src/gmina.js "{nazwa}" w repo faktografia-rolki, wybierz tezę (pokaż mi 2–3 propozycje z liczbami), zrób JSON w social/rolki/, podgląd, lektor (jedno nagranie), render.
-Daj mi też tekst odpowiedzi pod komentarzem i wpis na X.
+Daj mi jedno zdanie do opisu (miejsce + najciekawsza liczba) – to samo pod filmem na TikToku, IG i X.
 ```
 
 ## 10. Wpisy na X na kolejne dni
 ```
-Przeczytaj social/PLATFORMY.md §4 i social/X.md. Dopisz do X.md wpisy na {N} dni (3 dziennie, wszystkie formaty), każdą liczbę sprawdź w public/data i wpisz źródło liczby. Dla rankingów zrób pliki social/grafiki/*.json i wyrenderuj PNG (src/grafika.js). Pokaż mi grafiki.
+Przeczytaj social/PLATFORMY.md §4 i social/X.md. Dopisz do X.md wpisy na {N} dni (3 dziennie, wszystkie formaty), każdą liczbę sprawdź w public/data (źródło zapisz w pliku jako podpowiedź „Gdy ktoś zapyta”, nie do publikacji). Dla rankingów zrób pliki social/grafiki/*.json i wyrenderuj PNG (src/grafika.js). Pokaż mi grafiki.
 ```
 
 ## 8. Jednorazowo – biblioteka

@@ -32,12 +32,9 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi. Nazwa serii jest ty
 **TikTok / Instagram**
 ```
 W którym mieście więcej osób korzysta z bibliotek publicznych: w Poznaniu czy w Łodzi? Odpowiedź w filmie (ok. 0:10).
-Wpisz swój typ, zanim zobaczysz odpowiedź.
-Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #biblioteki #lodz #poznan #faktografia
 ```
-**Przypięty komentarz (TikTok, IG):** „Odpowiedź od 0:10. Wpisz swój typ, zanim obejrzesz.”
 
 **Relacja IG:** rano ankieta „Gdzie więcej czytelników bibliotek? Poznań / Łódź”; wieczorem odpowiedź z rolką.
 

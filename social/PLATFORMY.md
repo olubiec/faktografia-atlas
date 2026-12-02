@@ -25,7 +25,7 @@ Na najbliższe 2 tygodnie: **TikTok + IG = rolki, X = wpisy.** X służy też ja
 
 **Typ konta (ważne dla dźwięków):** konto **twórcy / osobiste**, nie firmowe. Konta firmowe na TikToku i Instagramie mają tylko bibliotekę „komercyjną” – bez popularnych utworów, czyli bez korzyści z trendów.
 
-**Rolka na X** (2–3 razy w tygodniu): plik bez dodanego dźwięku, w oknie posta „Napisy” → wgraj `napisy.srt`. Tekst posta jak w §4 (teza z liczbą), link w pierwszej odpowiedzi.
+**Rolka na X** (2–3 razy w tygodniu): plik bez dodanego dźwięku, w oknie posta „Napisy” → wgraj `napisy.srt`. Tekst posta jak w §4 (teza z liczbą), bez linku i bez odpowiedzi pod spodem.
 
 ## 2. Dźwięk w aplikacji – zasady
 - Wybór: instrumentalny (bez słów – nie gryzie się z lektorem), spokojny lub „ciekawski”, popularny **w tym tygodniu** (TikTok: „Dźwięki” → zakładka trendów; IG: strzałka ↗ przy utworze).
@@ -36,22 +36,11 @@ Na najbliższe 2 tygodnie: **TikTok + IG = rolki, X = wpisy.** X służy też ja
 - Dźwięk zablokowany / wyciszony przez platformę → opublikuj z samym lektorem (plik i tak jest kompletny).
 
 ## 3. Szablony opisów rolek
-Wstaw pola z briefu. Myślnik zamiast emoji. Bez „link w bio”.
+Prosto (decyzja 2.12): jedno zdanie z miejscem i liczbą, potem hashtagi. Bez pytania na końcu, bez „Dane: GUS”, bez linku i bez przypiętego komentarza. Źródło podajemy w komentarzu, gdy ktoś zapyta.
 
-**TikTok** (1. linijka = słowa, których ktoś szuka: miejsce + zjawisko)
+**TikTok i Instagram** (pierwsze słowa = to, czego ktoś szuka: miejsce + zjawisko)
 ```
-{opis_1 – z nazwą miejsca i zjawiska, np. „gęstość zaludnienia”}
-{pytanie końcowe}
-Dane: GUS, Bank Danych Lokalnych, {rok}.
-
-#polska #ciekawostki #{temat} #{miejsce} #faktografia
-```
-
-**Instagram**
-```
-{opis_1}
-{pytanie końcowe}
-Dane: GUS, Bank Danych Lokalnych, {rok}.{ zastrzeżenie, jeśli jest}
+{jedno zdanie – miejsce, zjawisko, liczba}
 
 #polska #ciekawostki #{temat} #{miejsce} #faktografia
 ```
@@ -73,10 +62,10 @@ X czyta się jak nagłówki. Wpis ma być zdaniem, które ktoś chce przekleić 
 Zasady wpisów:
 - **Pierwsze słowa = miejsce albo liczba.** Bez wstępów typu „Ciekawostka:”, „Czy wiesz, że…”.
 - Jedno zdanie, najwyżej dwa. Zwykła polszczyzna (jak lektor, `ROLKA.md` §2), bez emoji i wykrzykników.
-- **Link nigdy w samym wpisie** (X ogranicza zasięg) – w pierwszej odpowiedzi: „Źródło: GUS, Bank Danych Lokalnych, 2025. Każda gmina: faktografia.eu”. Do jednozdaniowych wpisów odpowiedź ze źródłem dodajemy tylko przy wpisach z liczbą, która może budzić spór.
-- **Zachęta do rozmowy co drugi wpis**: kończymy pytaniem, na które odpowiada się nazwą miejsca („A u Ciebie?”, „Która gmina jest następna?”). Każda gmina z odpowiedzi → kandydat do „Sprawdzam Twoją gminę” (`SPOLECZNOSC.md` §2a).
+- **Sam wpis** (decyzja 2.12): bez odpowiedzi pod spodem, bez źródła, bez pytania na końcu. Źródło, gdy ktoś zapyta.
+- **Link do strony raz w tygodniu** – ostatni wpis sobotniego wątku – albo gdy ktoś sam pyta. Prowadzimy konto, nie kampanię pod stronę.
+- **Ktoś pisze miejsce → odpowiadamy filmem o tym miejscu**, nie liczbą w tekście (`SPOLECZNOSC.md` §2a, `X.md`).
 - Hashtag najwyżej jeden i tylko, gdy jest popularny tego dnia. Tekst alternatywny przy każdej grafice: jedno zdanie z liczbą.
-- **Odpowiadamy pod wpisami innych** (dziennikarze, konta o danych i mapach) liczbą z danych, bez linku – to na X daje więcej niż własne wpisy.
 - **Społeczności (Communities):** ranking albo rolkę wrzucamy też do 1 społeczności tematycznej (mapy / dane / Polska), jeśli jest aktywna.
 - Bez Premium – nie jest potrzebne.
 

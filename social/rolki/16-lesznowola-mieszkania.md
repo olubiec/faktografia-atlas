@@ -31,13 +31,9 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi.
 **TikTok / Instagram**
 ```
 W Lesznowoli pod Warszawą buduje się najwięcej w Polsce: 36 nowych mieszkań na 1000 mieszkańców, prawie 11 razy więcej niż w 2002 roku.
-Jak zmieniła się Twoja gmina?
-Dane: GUS, Bank Danych Lokalnych, 2025. Przyczyna to hipoteza.
 
 #polska #mieszkania #nieruchomości #lesznowola #faktografia
 ```
 **X:** wpisy z tego dnia w `X.md` (tydzień 3); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
-
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `16-lesznowola-mieszkania.json`.

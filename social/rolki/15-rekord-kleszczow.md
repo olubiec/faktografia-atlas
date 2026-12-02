@@ -31,13 +31,9 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi.
 **TikTok / Instagram**
 ```
 Najwyższe dochody budżetu gminy na mieszkańca w Polsce ma Kleszczów: ponad 35 tys. zł. Sąsiedni Bełchatów – niecałe 8 tys.
-Którą gminę sprawdzić następną?
-Dane: GUS, Bank Danych Lokalnych, 2025. Przyczyna to hipoteza.
 
 #polska #pieniądze #gmina #kleszczów #faktografia
 ```
 **X:** wpisy z tego dnia w `X.md` (tydzień 3); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
-
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `15-rekord-kleszczow.json`.

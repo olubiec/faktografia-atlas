@@ -6,38 +6,31 @@
 | Formuła hooka | Obalenie mitu |
 | Data publikacji | 2026-12-06 (niedziela), 19:30 |
 | Wskaźnik i poziom | `avg-wage`, powiat (rok 2025) |
-| **Teza** | „Najwięcej zarabia się” / „w Warszawie? Nie.” → na końcu „Co jeszcze sprawdzić?” |
+| **Teza** | „Najwyższe płace w Polsce” / „są w powiecie lubińskim” (bez pytania w tezie – bez przynęty) |
 | Progi kartogramu | 7800 / 8200 / 8700 / 10000 |
 | Liczby – sprawdzone w `public/data` | `avg-wage` (powiaty): lubiński 14 874,22 zł, Jastrzębie-Zdrój 12 938,72 zł, Warszawa 11 677,57 zł (3.), mediana 380 powiatów 8 099,35 zł. BDL: **do potwierdzenia** przed nagraniem |
 | Twist / „dlaczego” | drugie miejsce też górnicze (Jastrzębie-Zdrój); kopalnie jako „najpewniej”; GUS liczy firmy powyżej 9 osób |
-| Uwaga do mapy i tezy | Kartogram powiatów; scena 3 – cała Polska z trzema etykietami. |
-| Pytanie końcowe | „Co jeszcze sprawdzić? Napisz w komentarzu.” |
+| Uwaga do mapy i tezy | Kartogram powiatów: Lubin → Jastrzębie-Zdrój → Warszawa → cała Polska z trzema etykietami, kółko wraca na Lubin. Przypis GUS (firmy powyżej 9 osób) tylko w odpowiedziach, nie w lektorze. |
 | Lokalizacja posta (IG) | Lubin |
-| Podgląd generatora | przechodzi kontrolę (1.12, `--podglad`): 29,0 s szacunku; prawdziwy lektor przy tempie 1,08 wychodzi zwykle o ok. 10% krócej |
+| Render | 2.12: lektor ElevenLabs (jedno nagranie, 313 znaków), tempo 1,08, rolka 17,6 s |
 
-## Sceny i skrypt lektora (słowa: 66)
-| # | Lektor | Kamera | Zakreślenie / etykiety | Liczba pod mapą | Mapa |
-|---|---|---|---|---|---|
-| 1 | Najwyższą przeciętną płacę wśród powiatów ma powiat lubiński: prawie piętnaście tysięcy złotych brutto. | powiat lubiński | powiat lubiński | 14 874 zł brutto, przeciętna płaca, powiat lubiński | avg-wage |
-| 2 | W Warszawie to niecałe dwanaście tysięcy, a w typowym powiecie nieco ponad osiem. | Warszawa | Warszawa | 11 678 zł brutto, przeciętna płaca w Warszawie | avg-wage |
-| 3 | Stolica jest dopiero trzecia, drugie jest Jastrzębie-Zdrój: prawie trzynaście tysięcy. | Polska | Jastrzębie-Zdrój / powiat lubiński 14 874, Jastrzębie-Zdrój 12 939, Warszawa 11 678 | 12 939 zł brutto, przeciętna płaca w Jastrzębiu-Zdroju | avg-wage |
-| 4 | Najpewniej to zasługa kopalń: miedzi pod Lubinem i węgla w Jastrzębiu. | – | Jastrzębie-Zdrój / powiat lubiński 14 874, Jastrzębie-Zdrój 12 939, Warszawa 11 678 | 12 939 zł brutto, przeciętna płaca w Jastrzębiu-Zdroju | avg-wage |
-| 5 | GUS liczy tu tylko firmy, w których pracuje więcej niż dziewięć osób. | – | Jastrzębie-Zdrój / powiat lubiński 14 874, Jastrzębie-Zdrój 12 939, Warszawa 11 678 | 12 939 zł brutto, przeciętna płaca w Jastrzębiu-Zdroju | avg-wage |
-| 6 | Co jeszcze sprawdzić? Napisz w komentarzu. | powrót do sceny 1 | powiat lubiński | faktografia.eu (adres zamiast liczby) | avg-wage |
+## Sceny i skrypt lektora (słowa: 43; nagranie 2.12, rolka 17,6 s, bez pytania na końcu – decyzja 2.12)
+| # | Lektor | Kamera | Zakreślenie / etykiety | Liczba pod mapą | Mapa / tryb | Wycinek z lektor.mp3 (s) |
+|---|---|---|---|---|---|---|
+| 1 | Najwyższą przeciętną płacę w Polsce ma powiat lubiński: prawie piętnaście tysięcy złotych brutto. | powiat lubiński | powiat lubiński | zł brutto, przeciętna płaca, powiat lubiński |   | 0–5.33 |
+| 2 | Drugie jest Jastrzębie-Zdrój: prawie trzynaście tysięcy. | Jastrzębie-Zdrój | Jastrzębie-Zdrój | zł brutto, przeciętna płaca w Jastrzębiu-Zdroju |   | 5.46–8.46 |
+| 3 | Warszawa jest trzecia: niecałe dwanaście tysięcy, a typowy powiat ma nieco ponad osiem. | Warszawa | Warszawa | zł brutto, przeciętna płaca w Warszawie |   | 8.59–13.68 |
+| 4 | Najpewniej to zasługa kopalń: miedzi pod Lubinem i węgla w Jastrzębiu. | Polska | powiat lubiński / powiat lubiński, Jastrzębie-Zdrój, Warszawa | zł brutto, przeciętna płaca, powiat lubiński |   | 13.79–17.71 |
 
 Napisy (`napis`) są w JSON-ie – te same zdania z cyframi.
 
 ## Pakiet publikacji
 **TikTok / Instagram**
 ```
-Najwyższa przeciętna płaca w Polsce jest w powiecie lubińskim: 14 874 zł brutto. Warszawa dopiero trzecia, za Jastrzębiem-Zdrojem.
-Co jeszcze sprawdzić w danych GUS?
-Dane: GUS, Bank Danych Lokalnych, 2025. Płace w firmach powyżej 9 osób; przyczyna to hipoteza.
+Najwyższa przeciętna płaca w Polsce jest w powiecie lubińskim: 14 874 zł brutto.
 
 #polska #zarobki #pensja #lubin #faktografia
 ```
-**X:** wpisy z tego dnia w `X.md` (tydzień 1); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
-
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
+**X:** rolka idzie na X następnego dnia o 9:00, wpisy w folderze dnia (`tresci/tydzien-2026-12-01/<dzień>/x/x.md`).
 
 Plik dla generatora: `07-mit-place.json`.

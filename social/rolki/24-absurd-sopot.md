@@ -31,11 +31,8 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi. Nazwa serii jest ty
 **TikTok / Instagram**
 ```
 Najwięcej seniorów wśród 380 powiatów w Polsce nie ma wiejski powiat na Podlasiu, tylko Sopot: ponad 30% mieszkańców ma 65 lat albo więcej.
-Ilu seniorów jest u Ciebie? Jak myślisz?
-Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #sopot #seniorzy #ciekawostki #faktografia
 ```
-**Przypięty komentarz (TikTok, IG):** „Napisz swój powiat – podam, jaka część mieszkańców ma 65+.”
 
 Plik dla generatora: `24-absurd-sopot.json`.

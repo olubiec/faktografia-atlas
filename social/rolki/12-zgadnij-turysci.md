@@ -30,14 +30,10 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi.
 ## Pakiet publikacji
 **TikTok / Instagram**
 ```
-Który powiat ma najwięcej noclegów turystów na mieszkańca? Podpowiedź: to nie Tatry. Odpowiedź w filmie.
-Jaki był Twój typ? Napisz w komentarzu.
-Dane: GUS, Bank Danych Lokalnych, 2025.
+Który powiat ma najwięcej noclegów turystów na mieszkańca? Podpowiedź: to nie Tatry.
 
 #polska #ciekawostki #turystyka #kołobrzeg #faktografia
 ```
 **X:** wpisy z tego dnia w `X.md` (tydzień 2); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
-
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `12-zgadnij-turysci.json`.

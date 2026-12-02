@@ -20,7 +20,6 @@ Kopiuj do `rolki/NN-krotka-nazwa.md` (NN = kolejny numer). Wypełnione pola = go
 | Porównanie „do poczucia” | … (inne miejsce, średnia, „razy więcej” – `ROLKA.md` §2) |
 | Odpowiedź na hook pada w | ok. N s |
 | Twist / „dlaczego” | … (źródło: … / hipoteza) |
-| Pytanie końcowe | … |
 | Sceny | zdanie → kamera, zakreślenie, etykiety, liczba pod mapą (tabela poniżej) |
 | Zakreślone na czerwono | jedno miejsce na scenę |
 | Opis – linijka 1 / 2 / 3 | … |
@@ -35,13 +34,13 @@ Kopiuj do `rolki/NN-krotka-nazwa.md` (NN = kolejny numer). Wypełnione pola = go
 |---|---|---|---|---|
 | 1 | … | miejsce z tezy | … | … |
 | … | | | | |
-| ost. | „Którą gminę sprawdzić następną? Napisz w komentarzu.” | powrót do sceny 1 | | |
+| ost. | bez pytania – koniec na mapie z nazwą miejsca | powrót do sceny 1 | | |
 
 ## Pakiet publikacji (`PLATFORMY.md` §3)
 TikTok / Instagram:
-    {opis 1} / {pytanie} / Dane: GUS, Bank Danych Lokalnych, {rok}. / #… #… #…
-X: post (teza z liczbą + kontekst) i pierwsza odpowiedź (źródło + faktografia.eu + pytanie)
-Przypięty komentarz (TikTok, IG): „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
+    {jedno zdanie z miejscem i liczbą} / #… #… #…
+X: sam wpis (miejsce + liczba), bez odpowiedzi pod spodem.
+Bez przypiętego komentarza. Źródło, gdy ktoś zapyta.
 ```
 
 Plik dla generatora: `rolki/NN-nazwa.json` (`PRODUKCJA.md` §4) – Claude robi go z briefu.
@@ -69,9 +68,9 @@ Rolka idzie na profil dopiero, gdy wszystko jest odhaczone.
 - [ ] Długość 18–30 s; ostatnia klatka zbliżona do pierwszej.
 
 **Publikacja**
-- [ ] Pytanie do widza na końcu rolki i w 2. linijce opisu.
-- [ ] TikTok / IG: 3–5 hashtagów, przypięty komentarz; IG: lokalizacja = miejsce z rolki.
-- [ ] X: post bez linku, link w pierwszej odpowiedzi.
+- [ ] Opis: jedno zdanie z miejscem i liczbą, bez pytania i bez źródła.
+- [ ] TikTok / IG: 3–5 hashtagów, bez przypiętego komentarza; IG: lokalizacja = miejsce z rolki.
+- [ ] X: sam wpis, bez linku i bez odpowiedzi pod spodem.
 - [ ] Oznaczenie treści AI (głos) – TikTok zawsze, IG gdy pyta (`PLATFORMY.md` §1).
 - [ ] Zaplanowane: IG w aplikacji, X na x.com, TikTok w aplikacji (albo wersja robocza z godziną w kalendarzu).
 - [ ] Wiersz w `wyniki.csv` zaplanowany na +48 h.

@@ -17,28 +17,28 @@
     "Gdzie w Polsce jest",
     "najwięcej lasu?"
   ],
-  "pytanie": "Jaki był Twój typ? Napisz w komentarzu.",
   "tempo": 1.08,
   "sceny": [
     {
       "kamera": "polska",
-      "lektor": "Która gmina w Polsce ma największą część powierzchni pod lasem? Zatrzymaj i wpisz typ.",
-      "zagadka": true
+      "zagadka": true,
+      "lektor": "W której gminie las zajmuje największą część powierzchni?",
+      "wycinek": [
+        0,
+        3.31
+      ]
     },
     {
-      "kamera": "2005022",
-      "etykiety": [
-        "2005022"
+      "zagadka": true,
+      "lektor": "Trzy sekundy na typ.",
+      "wycinek": [
+        3.46,
+        4.54
       ],
-      "liczba": {
-        "teryt": "2005022",
-        "podpis": "% powierzchni pod lasem, gmina {nazwa}"
-      },
-      "lektor": "Wiele osób obstawia Puszczę Białowieską i to dobry trop: gmina Białowieża ma prawie osiemdziesiąt osiem procent lasu.",
-      "napis": "Wiele osób obstawia Puszczę Białowieską i to dobry trop: gmina Białowieża ma prawie 88% lasu."
+      "pauza": 1.9
     },
     {
-      "kamera": "1821022",
+      "kamera": "polska",
       "zakresl": "1821022",
       "etykiety": [
         "1821022"
@@ -47,21 +47,50 @@
         "teryt": "1821022",
         "podpis": "% powierzchni pod lasem, gmina {nazwa}"
       },
-      "lektor": "Ale więcej ma gmina Cisna w Bieszczadach, ponad osiemdziesiąt osiem procent.",
-      "napis": "Ale więcej ma gmina Cisna w Bieszczadach, ponad 88%."
+      "lektor": "Najwięcej lasu ma gmina Cisna w Bieszczadach: ponad osiemdziesiąt osiem procent.",
+      "napis": "Najwięcej lasu ma gmina Cisna w Bieszczadach: ponad 88%.",
+      "wycinek": [
+        4.99,
+        9.29
+      ]
     },
     {
-      "lektor": "W typowej gminie las zajmuje dwadzieścia dwa procent.",
-      "napis": "W typowej gminie las zajmuje 22%."
+      "kamera": [
+        "1821022",
+        "2005022"
+      ],
+      "zakresl": "2005022",
+      "etykiety": [
+        "1821022",
+        "2005022"
+      ],
+      "liczba": {
+        "teryt": "2005022",
+        "podpis": "% powierzchni pod lasem, gmina {nazwa}"
+      },
+      "lektor": "Druga jest Białowieża, a w typowej gminie las zajmuje dwadzieścia dwa procent.",
+      "napis": "Druga jest Białowieża, a w typowej gminie las zajmuje 22%.",
+      "wycinek": [
+        9.44,
+        14.16
+      ]
     },
     {
-      "kamera": "polska",
-      "zakresl": null,
-      "lektor": "Na drugim końcu jest siedemnaście gmin bez lasu, prawie same miasta.",
-      "napis": "Na drugim końcu jest 17 gmin bez lasu, prawie same miasta."
-    },
-    {
-      "lektor": "Jaki był Twój typ? Napisz w komentarzu."
+      "kamera": "0407011",
+      "zakresl": "0407011",
+      "etykiety": [
+        "0407011"
+      ],
+      "liczba": {
+        "teryt": "0407011",
+        "podpis": "% powierzchni pod lasem, gmina {nazwa}"
+      },
+      "lektor": "Siedemnaście gmin nie ma lasu wcale, to prawie same miasta, jak Inowrocław.",
+      "napis": "Siedemnaście gmin nie ma lasu wcale, to prawie same miasta, jak Inowrocław.",
+      "wycinek": [
+        14.34,
+        18.91
+      ]
     }
   ],
   "glos": {

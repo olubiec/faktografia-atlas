@@ -32,11 +32,8 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi. Nazwa serii jest ty
 **TikTok / Instagram**
 ```
 Wysokie Mazowieckie to dwie gminy: w mieście do przedszkoli chodzi 173 dzieci na każde 100 mieszkających, w gminie wiejskiej obok 20. Najpewniej dzieci ze wsi chodzą do przedszkoli w mieście.
-Jak jest w Twojej gminie?
-Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #przedszkole #podlasie #ciekawostki #faktografia
 ```
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – sprawdzę, ile dzieci chodzi tam do przedszkola.”
 
 Plik dla generatora: `23-absurd-przedszkola.json`.

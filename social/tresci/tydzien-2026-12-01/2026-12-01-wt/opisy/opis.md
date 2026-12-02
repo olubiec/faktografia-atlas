@@ -5,15 +5,8 @@
 ## Opis (TikTok i Instagram)
 ```
 Najrzadziej zaludniona gmina w Polsce to Lutowiska w Bieszczadach, najgęściej zaludniona – Ząbki pod Warszawą.
-Którą gminę sprawdzić następną? Napisz w komentarzu.
-Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #ciekawostki #demografia #bieszczady #faktografia
-```
-
-## Przypięty komentarz (TikTok i IG)
-```
-Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.
 ```
 
 ## Ustawienia w aplikacji
@@ -23,7 +16,6 @@ Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w oso
 - **Oznaczenie AI:** włączone (lektor z syntezy mowy)
 - **Okładka:** kadr z pliku okładki
 
-## Odpowiedzi na komentarze (2 h po publikacji)
-- Ktoś podaje gminę → „Sprawdzam: [gmina] ma [liczba] osób na km². Średnia dla Polski to 119.” Liczba z `public/data/values/density.json` (rok 2025). Gmina trafia na listę kandydatów do „Sprawdzam” (`SPOLECZNOSC.md` §2a).
-- „Dlaczego Ząbki, a nie Warszawa?” → „Ząbki to mała gmina, prawie cała zabudowana. Warszawa ma w granicach dużo lasów, parków i terenów nad Wisłą, więc na km² wypada mniej osób.”
-- Po premierze: rolkę z 30.11 archiwizujesz (`PUBLIKACJA.md` §7).
+## Komentarze
+- Ktoś napisze miejsce → odpowiadamy filmem o tym miejscu (`../../../../SPOLECZNOSC.md` §2a). Tekstem bez liczb, najwyżej „Zrobię o tym film”.
+- Źródło tylko, gdy ktoś zapyta: „GUS, Bank Danych Lokalnych, 2025.”

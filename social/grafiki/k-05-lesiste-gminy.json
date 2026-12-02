@@ -1,0 +1,15 @@
+{
+  "slug": "k-05-lesiste-gminy",
+  "typ": "ranking",
+  "wskaznik": "forest-cover",
+  "poziom": "gmina",
+  "rok": 2025,
+  "kierunek": "najwyzsze",
+  "n": 5,
+  "przedzialy": [10, 20, 30, 50],
+  "zaokraglenie": 1,
+  "tytul": "Lesistość gmin.",
+  "podtytul": "Lasy, % powierzchni gminy, 2025",
+  "teza": ["Gminy, w których", "jest najwięcej lasu"],
+  "zaznacz": 1
+}

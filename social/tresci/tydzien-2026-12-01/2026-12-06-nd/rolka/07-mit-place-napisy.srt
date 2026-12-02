@@ -1,0 +1,15 @@
+1
+00:00:00,000 --> 00:00:04,935
+Najwyższą przeciętną płacę w Polsce ma powiat lubiński: prawie 15 tys. zł brutto.
+
+2
+00:00:05,120 --> 00:00:07,898
+Drugie jest Jastrzębie-Zdrój: prawie 13 tys.
+
+3
+00:00:08,083 --> 00:00:12,796
+Warszawa jest trzecia: niecałe 12 tys., a typowy powiat ma nieco ponad 8 tys.
+
+4
+00:00:12,981 --> 00:00:16,611
+Najpewniej to zasługa kopalń: miedzi pod Lubinem i węgla w Jastrzębiu.

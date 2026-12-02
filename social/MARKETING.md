@@ -173,7 +173,7 @@ Pełne zasady: `PLATFORMY.md` §4, bank wpisów: `X.md` (tygodnie 1–3 gotowe).
 | Godziny | 8:00, 12:30, 21:00 (+17:00 przy temacie dnia); planowanie rano na x.com |
 | Hashtag | najwyżej jeden i tylko popularny tego dnia |
 | Pierwsze słowa | miejsce albo liczba |
-| CTA | co drugi wpis kończy się pytaniem („A u Ciebie?”); link tylko w pierwszej odpowiedzi |
+| CTA | bez pytań pod każdym wpisem; link raz w tygodniu (decyzja 2.12, `X.md`) |
 | Pętla | odpowiedzi z nazwą gminy → kolejka „Sprawdzam”; **odpowiadamy pod wpisami dziennikarzy i kont o danych** liczbą bez linku – to daje więcej niż własne wpisy |
 | Rola w planie | wpis dzień przed rolką sprawdza tezę: wpis z dużą liczbą odpowiedzi → rolka idzie wyżej w kolejce |
 
@@ -271,7 +271,7 @@ Przebieg produkcji: `PRODUKCJA.md` §3. Gotowe polecenia dla Claude: `PROMPTY.md
 | **Piątek** (30 min) | wkleja zrzuty statystyk, zatwierdza plan | przegląd (`WYNIKI.md` §3), plan rolek i wpisów na tydzień, briefy + JSON-y, liczby sprawdzone w danych, kolejka „Sprawdzam” |
 | **Sobota–niedziela** (15 min) | test stołu tez na osobie spoza projektu | – |
 | **Poniedziałek** (1 h) | odsłuch i akceptacja rolek na telefonie; planowanie IG, X, TikTok (wersje robocze), od stycznia Shorts | podgląd, nagranie lektora, render, wysyłka na Dysk; teksty do grup FB, mail do mediów, wpis LinkedIn |
-| **Codziennie** (15–20 min) | publikacja TikTok o 19:30 (jeśli nie zaplanowane); odpowiedzi w pierwszych 2 h; pierwsza odpowiedź ze źródłem na X; zapis gmin z komentarzy | na prośbę: odpowiedzi na komentarze z liczbami (`PROMPTY.md` §6), rolka „Sprawdzam” w 24–48 h (`PROMPTY.md` §9) |
+| **Codziennie** (15–20 min) | publikacja TikTok o 19:30 (jeśli nie zaplanowane); odpowiedzi w pierwszych 2 h; zapis miejsc z komentarzy | odpowiedź filmem o miejscu z komentarza w 24–48 h (`SPOLECZNOSC.md` §2a, `PROMPTY.md` §9) |
 | **+48 h po rolce** (5 min) | zrzuty statystyk | wiersz w `wyniki.csv` (`PROMPTY.md` §5) |
 | **Raz w miesiącu** (30 min) | decyzje z §10 | raport miesiąca: KPI vs cele, co podwajamy, co tniemy; poprawka tego pliku |
 

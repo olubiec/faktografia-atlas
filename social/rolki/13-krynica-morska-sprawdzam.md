@@ -33,13 +33,9 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi.
 **TikTok / Instagram**
 ```
 Sprawdziłem gminę Krynica Morska: najmniej mieszkańców w Polsce, a najwięcej czytelników bibliotek i drugi najwyższy budżet na mieszkańca.
-Którą gminę sprawdzić następną?
-Dane: GUS, Bank Danych Lokalnych, 2025. Przyczyna to hipoteza.
 
 #polska #ciekawostki #mierzejawiślana #krynicamorska #faktografia
 ```
 **X:** wpisy z tego dnia w `X.md` (tydzień 2); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
-
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `13-krynica-morska-sprawdzam.json`.

@@ -36,7 +36,7 @@ Każda rolka to tylko JSON. Zmiana wyglądu = zmiana w generatorze **i** w `ROLK
 | Poniedziałek | Claude (`PROMPTY.md` §2) | 5 plików JSON, lektor (1 dubel na rolkę), render, zrzuty kadrów | 5 folderów z plikami |
 | Poniedziałek, 30 min | Ty | obejrzenie 5 rolek na telefonie, ewentualna 1 poprawka na rolkę | zaakceptowane rolki |
 | Poniedziałek wieczór, 40 min | Ty | Instagram: 5 rolek z dźwiękiem z trendów, „Zaplanuj”; X: 5 postów zaplanowanych na x.com; TikTok: zaplanuj w aplikacji albo 5 wersji roboczych (`PLATFORMY.md`) | cały tydzień w kolejce |
-| Codziennie, 15–20 min | Ty | TikTok: publikacja wersji roboczej o godzinie (jeśli nie dało się zaplanować); odpowiedzi na komentarze w pierwszych 2 h (`SPOLECZNOSC.md`); na X pierwsza odpowiedź z linkiem | relacja z widzami |
+| Codziennie, 15–20 min | Ty | TikTok: publikacja wersji roboczej o godzinie (jeśli nie dało się zaplanować); odpowiedzi na komentarze w pierwszych 2 h (`SPOLECZNOSC.md`); miejsca z komentarzy → odpowiedź filmem (`SPOLECZNOSC.md` §2a) | relacja z widzami |
 | +48 h po każdej rolce, 5 min | Ty (albo Claude ze zrzutów statystyk) | wiersz w `wyniki.csv` | dane do piątku |
 
 **Wyjątek:** rolki „Sprawdzam Twoją gminę” jako odpowiedź filmem na komentarz publikujesz ręcznie z aplikacji TikTok (tej funkcji nie da się zaplanować).
@@ -112,7 +112,7 @@ Brief (`rolki/NN-nazwa.md`) jest dla ludzi, JSON dla generatora. Pełny wzorzec:
 | Gotowe polecenia dla Claude | ✅ | `PROMPTY.md` |
 
 ## 7. Limity i jak ich nie marnować
-**ElevenLabs Starter** (stan 1.12): limit ok. 39 tys. znaków w miesiącu, zużyte ok. 11,3 tys. (lektor rolki 01: 413 + nowa wersja 386; 1.12: rolki 02 – 448, 04 – 382), odnowienie 27.12. Przy rolce codziennie i odpowiedziach „Sprawdzam” (ok. 300 znaków) wystarcza na ok. 60 rolek do odnowienia. Lektor `eleven_v3` liczy się od znaku tekstu.
+**ElevenLabs Starter** (stan 2.12): limit ok. 39 tys. znaków w miesiącu, zużyte ok. 14,8 tys. (lektor rolki 01: 413 + nowa wersja 386; 1.12: rolki 02 – 448, 04 – 382; 2.12: 05 – 314, 06 – 341, 07 – 313, 03 – 373, po jednym nagraniu), odnowienie 27.12. Przy rolce codziennie i odpowiedziach „Sprawdzam” (ok. 300 znaków) wystarcza na ok. 60 rolek do odnowienia. Lektor `eleven_v3` liczy się od znaku tekstu.
 
 | Pozycja | Znaki |
 |---|---|

@@ -23,10 +23,22 @@ Wszystkie typy kończą się co drugi raz pytaniem do czytelnika („A u Ciebie?
 
 **Grafiki:** pliki JSON w `social/grafiki/`. Generator robi z nich PNG w kilka sekund (`node src/grafika.js ../faktografia-atlas/social/grafiki/<plik>.json` w repo `faktografia-rolki`). Ranking liczy się sam z danych.
 
-**Pierwsza odpowiedź pod wpisem z liczbą, o którą ktoś może dopytać** (wklejasz od razu po publikacji):
-```
-Źródło: GUS, Bank Danych Lokalnych, 2025. Każdą gminę sprawdzisz na faktografia.eu
-```
+**Pod wpisem nic nie dopisujemy** – ani źródła, ani pierwszej odpowiedzi. Źródło podajemy, gdy ktoś zapyta.
+
+## Prosto (decyzja 2.12)
+- **Wpis to sam wpis:** miejsce i liczba, jedno albo dwa zdania. Bez pytań na końcu, bez „Dane: GUS”, bez linku.
+- **Pytamy rzadko:** ankieta albo zgadywanka najwyżej raz dziennie, zaproszenie „napisz swoją gminę” raz w tygodniu (koniec sobotniego wątku).
+- **Adres `faktografia.eu`** raz w tygodniu (ten sam ostatni wpis wątku) i wtedy, gdy ktoś sam pyta. Adres jest w bio.
+- **Bez przynęt:** żadnego „odpowiedź w filmie”, „nie uwierzysz”, „zobacz do końca”.
+- **Polszczyzna jak w gazecie:** „na kilometrze kwadratowym mieszkają 4 osoby”, a nie „na km² przypada 4 osoby”; zdanie nie zaczyna się od cyfry; miasto na prawach powiatu nazywamy miastem, nie „powiatem Łódź”.
+
+## Odpowiadamy filmem, nie liczbą (decyzja 2.12)
+Nie odpisujemy innym kontom tekstem z danymi. Gdy ktoś – pod naszym wpisem albo w rozmowie, w której nas oznaczy – napisze nazwę miejsca, odpowiadamy **krótkim filmem o tym miejscu**. Film jest osobny, niezależny od wpisu czy rolki, pod którą padła nazwa: pokazuje to, co w danym miejscu najciekawsze (`SPOLECZNOSC.md` §2a).
+
+- Na X: odpowiedź pod komentarzem z plikiem wideo i jednym zdaniem, np. „Gmina Rewal: prawie jedna firma na dwóch mieszkańców.” Bez źródła i bez linku.
+- Ten sam film idzie na TikToku jako „Odpowiedz filmem” i jako zwykła rolka na IG.
+- Zanim film jest gotowy, nie odpisujemy liczbą. Najwyżej polubienie albo „Zrobię o tym film”.
+- Ktoś pyta o źródło → „GUS, Bank Danych Lokalnych, 2025.” Ktoś wskazuje błąd → `SPOLECZNOSC.md` §3.
 
 ## Tydzień 1 (wt 1.12 – pn 7.12)
 Wpisy idą za rolkami z `SERIE.md` (tydzień 1): wpis z liczbą rolki wychodzi rano w dniu rolki albo dzień wcześniej, żeby sprawdzić, czy teza budzi reakcje. Wpisy 1–3 (wtorek) zostają bez zmian. Poprawione 1.12: wcześniejsza wersja tygodnia 1 powstała przed planem rolek; wpisy, które z niej wypadły, są w „Banku” na dole pliku.
