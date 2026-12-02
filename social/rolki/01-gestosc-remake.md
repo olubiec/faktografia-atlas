@@ -46,13 +46,9 @@ Wymowa „w gminie Lutowiska”, „Ząbki” – odsłuchać.
 **TikTok / Instagram**
 ```
 Najrzadziej zaludniona gmina w Polsce to Lutowiska w Bieszczadach, najgęściej zaludniona – Ząbki pod Warszawą.
-Którą gminę sprawdzić następną? Napisz w komentarzu.
-Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #ciekawostki #demografia #bieszczady #faktografia
 ```
 **X:** wpisy nr 1 i 2 z `X.md` (12:30 ranking z grafiką `x-01`).
-
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `01-gestosc-remake.json`.

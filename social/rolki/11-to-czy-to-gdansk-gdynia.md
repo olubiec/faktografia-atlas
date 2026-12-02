@@ -33,12 +33,9 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi. Nazwa serii jest ty
 **TikTok / Instagram**
 ```
 Gdzie większa część mieszkańców ma 65 lat albo więcej: w Gdańsku czy w Gdyni? Odpowiedź w filmie (ok. 0:10).
-Wpisz swój typ, zanim zobaczysz odpowiedź.
-Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #gdansk #gdynia #ciekawostki #faktografia
 ```
-**Przypięty komentarz (TikTok, IG):** „Odpowiedź od 0:10. Wpisz swój typ, zanim obejrzesz.”
 
 **Relacja IG:** rano ankieta „Gdzie więcej seniorów? Gdańsk / Gdynia”; wieczorem odpowiedź z rolką.
 

@@ -31,13 +31,9 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi; `napisy.srt` ma 3 z
 **TikTok / Instagram**
 ```
 Bełchatów w 2003 roku był jednym z najmłodszych miast w Polsce. Dziś co czwarty mieszkaniec ma 65 lat albo więcej.
-Jak zmieniła się Twoja gmina?
-Dane: GUS, Bank Danych Lokalnych, 2025. Przyczyna to hipoteza.
 
 #polska #ciekawostki #demografia #bełchatów #faktografia
 ```
 **X:** wpisy z tego dnia w `X.md` (tydzień 1); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
-
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `02-belchatow-seniorzy.json`.

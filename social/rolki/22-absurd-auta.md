@@ -32,11 +32,8 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi. Nazwa serii jest ty
 **TikTok / Instagram**
 ```
 W powiecie warszawskim zachodnim jest więcej zarejestrowanych samochodów osobowych niż mieszkańców: 1020 na 1000 osób.
-Ile aut jest w Twoim powiecie? Jak myślisz?
-Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #samochody #ciekawostki #mazowsze #faktografia
 ```
-**Przypięty komentarz (TikTok, IG):** „Napisz swój powiat – podam liczbę aut na 1000 mieszkańców.”
 
 Plik dla generatora: `22-absurd-auta.json`.

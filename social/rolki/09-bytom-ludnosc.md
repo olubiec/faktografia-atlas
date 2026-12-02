@@ -31,13 +31,9 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi.
 **TikTok / Instagram**
 ```
 Bytom stracił od 2002 roku prawie 48 tysięcy mieszkańców – co czwartego. To największy spadek wśród miast, które miały wtedy ponad 100 tysięcy ludzi.
-Jak zmieniła się Twoja gmina?
-Dane: GUS, Bank Danych Lokalnych, 2025. Część spadku to korekta po spisie powszechnym 2021.
 
 #polska #ciekawostki #demografia #bytom #faktografia
 ```
 **X:** wpisy z tego dnia w `X.md` (tydzień 2); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
-
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `09-bytom-ludnosc.json`.

@@ -36,7 +36,7 @@ Każda rolka to tylko JSON. Zmiana wyglądu = zmiana w generatorze **i** w `ROLK
 | Poniedziałek | Claude (`PROMPTY.md` §2) | 5 plików JSON, lektor (1 dubel na rolkę), render, zrzuty kadrów | 5 folderów z plikami |
 | Poniedziałek, 30 min | Ty | obejrzenie 5 rolek na telefonie, ewentualna 1 poprawka na rolkę | zaakceptowane rolki |
 | Poniedziałek wieczór, 40 min | Ty | Instagram: 5 rolek z dźwiękiem z trendów, „Zaplanuj”; X: 5 postów zaplanowanych na x.com; TikTok: zaplanuj w aplikacji albo 5 wersji roboczych (`PLATFORMY.md`) | cały tydzień w kolejce |
-| Codziennie, 15–20 min | Ty | TikTok: publikacja wersji roboczej o godzinie (jeśli nie dało się zaplanować); odpowiedzi na komentarze w pierwszych 2 h (`SPOLECZNOSC.md`); na X pierwsza odpowiedź z linkiem | relacja z widzami |
+| Codziennie, 15–20 min | Ty | TikTok: publikacja wersji roboczej o godzinie (jeśli nie dało się zaplanować); odpowiedzi na komentarze w pierwszych 2 h (`SPOLECZNOSC.md`); miejsca z komentarzy → odpowiedź filmem (`SPOLECZNOSC.md` §2a) | relacja z widzami |
 | +48 h po każdej rolce, 5 min | Ty (albo Claude ze zrzutów statystyk) | wiersz w `wyniki.csv` | dane do piątku |
 
 **Wyjątek:** rolki „Sprawdzam Twoją gminę” jako odpowiedź filmem na komentarz publikujesz ręcznie z aplikacji TikTok (tej funkcji nie da się zaplanować).

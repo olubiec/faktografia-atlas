@@ -31,13 +31,9 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi.
 **TikTok / Instagram**
 ```
 Najniższe bezrobocie w Polsce nie jest w Warszawie, tylko w powiecie poznańskim: 1,2%. Najwyższe – w szydłowieckim na Mazowszu.
-Co jeszcze sprawdzić w danych GUS?
-Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #praca #bezrobocie #poznań #faktografia
 ```
 **X:** wpisy z tego dnia w `X.md` (tydzień 2); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
-
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `14-mit-bezrobocie.json`.

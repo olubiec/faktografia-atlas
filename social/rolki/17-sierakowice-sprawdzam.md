@@ -33,13 +33,9 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi.
 **TikTok / Instagram**
 ```
 Sprawdziłem gminę Sierakowice na Kaszubach: najwyższy przyrost naturalny na Pomorzu, a w 93 gminach na 100 w Polsce więcej ludzi umiera, niż się rodzi.
-Wiecie, skąd tyle urodzeń?
-Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #kaszuby #demografia #sierakowice #faktografia
 ```
 **X:** wpisy z tego dnia w `X.md` (tydzień 3); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
-
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `17-sierakowice-sprawdzam.json`.

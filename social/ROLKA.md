@@ -7,7 +7,7 @@ Dane: TikTok 1.12, rolka 01 (22 s) – po 1 s zostaje 76% widzów, po 3 s ok. 50
 1. **Długość 12–15 s** (rolka z pytaniem i odliczaniem najwyżej ok. 17 s; odliczanie jedno, 3 s).
 2. **Ruch i lektor od pierwszej klatki** – zero ciszy i statycznej klatki na starcie (generator: lektor od 0 s, wyraźniejszy najazd kamery od pierwszej klatki).
 3. **Kluczowa liczba i jej sens w pierwszych 5 s**; kontekst najwyżej jedno zdanie.
-4. **Zakończenie:** lektor nie czyta osobno „Sprawdź swój powiat na faktografia.eu” – zostaje tylko napis nad mapą na ostatnie ok. 1,5 s (pole `koniec: 1.5` w JSON-ie, opcjonalnie `koniecKamera: "polska"`). W 02 tak samo potraktowane pytanie końcowe.
+4. **Zakończenie (decyzja 2.12):** bez pytania do widza i bez adresu strony. Rolka kończy się ostatnią liczbą na mapie, a teza zostaje. Pytanie jest tylko w quizie, bo tam samo pytanie jest tematem. Starsze rolki z napisem końcowym (`koniec`) zostają, jak są.
 
 Skracanie gotowej rolki bez nowego lektora (bez kosztów ElevenLabs): w scenach pole `wycinek: [od, do]` (sekundy w `lektor.mp3`), opcjonalnie `pauza` (s ciszy po scenie, np. odliczanie). Tak skrócone 1.12 wieczorem rolki 02 (14,8 s) i 04 (16,3 s).
 
@@ -20,9 +20,9 @@ Długość **18–30 s**, 5–7 zdań lektora, **jedno zdanie = jedna scena**. S
 | 2 | to samo ujęcie | dlaczego to dziwne: rekord, „najmniej w Polsce” | otworzyć lukę |
 | 3 | odjazd na Polskę, liczba pod mapą = punkt odniesienia (średnia kraju) | średnia albo znane miejsce | dać skalę |
 | 4–5 | najazd na drugie miejsce (twist), etykiety z nazwą i liczbą na mapie | twist: „wcale nie Warszawa, tylko…”, porównanie | powód, by wysłać dalej |
-| ostatnia | teza zmienia się w pytanie, kamera wraca do kadru z 0 s | pytanie + zaproszenie do komentarza | komentarze, zapętlenie |
+| ostatnia | kamera wraca do kadru z 0 s, teza zostaje | ostatnia liczba albo porównanie, bez pytania (decyzja 2.12) | zapętlenie |
 
-**Skrypt:** 40–75 słów (generator pilnuje), ok. 2,5 słowa/s. Ostatnie zdanie: pytanie, na które da się odpowiedzieć w komentarzu nazwą gminy albo jednym słowem („Którą gminę sprawdzić następną? Napisz w komentarzu.”). Nie „obserwuj”, nie „link w bio”.
+**Skrypt:** 40–75 słów (generator pilnuje), ok. 2,5 słowa/s. Ostatnie zdanie: liczba albo porównanie, nie pytanie do widza (decyzja 2.12). Nie „obserwuj”, nie „link w bio”.
 
 **Zapętlenie:** ostatnia scena bez własnej kamery wraca do wyglądu sceny 1 – przy autopowtórce cięcie jest prawie niewidoczne.
 
@@ -145,7 +145,7 @@ Nazwy serii („To czy to?”, „Absurdy w danych”, „Sprawdzam”) i tytuł
 
 Kontrola: każda cyfra w tezie musi być liczbą z danych; rolka do 30 s. Podgląd: `node src/render.js <rolka.json> --podglad --wyjscie DIR --kadry 3,9,15` w prywatnym repo generatora.
 
-**Quiz (wzór):** scena 1 pytanie (`zagadka`), scena 2 „Zatrzymaj film i wpisz swój typ w komentarzu.” (`zagadka`), scena 3 odpowiedź (ok. 10 s), scena 4 jedno zdanie kontekstu, ostatnia: pytanie do widzów. Odpowiedź zawsze w tym samym filmie; przypięty komentarz podaje sekundę odpowiedzi. Bez zwycięzców i rankingów miast.
+**Quiz (wzór):** scena 1 pytanie (`zagadka`), scena 2 „Zatrzymaj film i wpisz swój typ w komentarzu.” (`zagadka`), scena 3 odpowiedź (ok. 10 s), scena 4 jedno zdanie kontekstu, bez pytania na końcu. Odpowiedź zawsze w tym samym filmie. Bez zwycięzców i rankingów miast.
 
 ## Grafiki marki (`social/grafiki/marka/`)
 Bez mapy i kółka (decyzja 1.12): znak F, „Polska w liczbach. Gmina po gminie.”, faktografia.eu, krótka czerwona kreska.

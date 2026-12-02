@@ -16,7 +16,6 @@
     "Tu na dwie osoby",
     "prawie jedna firma"
   ],
-  "pytanie": "Którą gminę sprawdzić następną?",
   "tempo": 1.08,
   "sceny": [
     {
@@ -63,19 +62,6 @@
     },
     {
       "lektor": "Najpewniej to zasługa turystów i pensjonatów."
-    },
-    {
-      "lektor": "Którą gminę sprawdzić następną? Napisz w komentarzu.",
-      "wskaznik": "regon-per-10k",
-      "poziom": "gmina",
-      "rok": 2025,
-      "podtytul": "Firmy (REGON) na 10 tys. mieszkańców, gminy, 2025",
-      "przedzialy": [
-        800,
-        1000,
-        1300,
-        2000
-      ]
     }
   ],
   "glos": {

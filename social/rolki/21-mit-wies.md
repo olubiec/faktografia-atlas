@@ -31,13 +31,9 @@ Napisy (`napis`) są w JSON-ie – te same zdania z cyframi.
 **TikTok / Instagram**
 ```
 Nie każda wieś się wyludnia: wiejska gmina Dobra pod Szczecinem ma dziś ponad 3 razy więcej mieszkańców niż w 2002 roku.
-Co jeszcze sprawdzić w danych GUS?
-Dane: GUS, Bank Danych Lokalnych, 2025. Przyczyna to hipoteza.
 
 #polska #wieś #demografia #szczecin #faktografia
 ```
 **X:** wpisy z tego dnia w `X.md` (tydzień 3); rolka na X tylko, jeśli to najlepsza rolka tygodnia.
-
-**Przypięty komentarz (TikTok, IG):** „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
 
 Plik dla generatora: `21-mit-wies.json`.

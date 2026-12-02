@@ -31,11 +31,9 @@ Rolka według `QUIZ.md` (wariant 1, „które z trzech miejsc”): jedno pytanie
 ```
 Kraków, Łódź i Wrocław: ile nowych mieszkań oddano w 2025 roku na tysiąc mieszkańców?
 A najwięcej w całej Polsce – w Rzeszowie.
-Dane: GUS, Bank Danych Lokalnych, 2025.
 
 #polska #mieszkania #krakow #wroclaw #lodz #faktografia
 ```
-**Przypięty komentarz (TikTok, IG):** „Napisz w komentarzu, jak wypada Twój powiat – odpowiem liczbą z GUS.”
 
 **Relacja IG i X:** `tresci/tydzien-2026-12-01/2026-12-04-pt/` (`story/`, `x/`).
 
