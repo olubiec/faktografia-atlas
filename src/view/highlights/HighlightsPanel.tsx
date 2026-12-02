@@ -1,12 +1,11 @@
 // Panel „Co wyróżnia {miejsce}” (H03, KONCEPT-WYROZNIKI §9): karty wyróżników z jednego pliku highlights/<WW>.json.
-// Ten sam komponent w profilu na mapie i na stronie startowej (H05). Plik pobieramy, gdy sekcja zbliża się do ekranu.
-import { useEffect, useMemo, useRef, useState } from 'react';
+// Ten sam komponent w profilu na mapie i na stronie startowej (H05). Plik pobieramy przy otwarciu profilu (jeden na województwo).
+import { useEffect, useMemo, useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { loadHighlightsShard } from '@/core/data/load-highlights';
 import { highlightCards, type HighlightCard as Card } from '@/core/highlights/cards';
 import { indicatorOf, type HighlightsShard } from '@/core/highlights/codec';
 import type { DistTuple } from '@/core/highlights/types';
-import { useNearViewport } from '@/view/start/useNearViewport';
 import { HighlightCard } from './HighlightCard';
 
 /** Na wąskim polu (telefon, arkusz profilu) tyle kart, reszta pod „Pokaż wszystkie”. */
@@ -110,13 +109,13 @@ type Loaded = { teryt: string; shard: HighlightsShard | null };
 export function HighlightsPanel(props: HighlightsPanelProps) {
   const { teryt, name, names, shard: given, headingLevel = 3 } = props;
   const Heading = headingLevel === 3 ? 'h3' : 'p';
-  const ref = useRef<HTMLElement>(null);
-  const near = useNearViewport(ref);
   const [loaded, setLoaded] = useState<Loaded | null>(null);
   const [expandedFor, setExpandedFor] = useState<string | null>(null);
 
   useEffect(() => {
-    if (given !== undefined || !near) return;
+    // Plik pobieramy razem z otwarciem profilu (jedno żądanie, potem z pamięci): akcje w profilu, np. „Pobierz i udostępnij”,
+    // nie mogą wywoływać nowych żądań danych (test S19), więc nie czekamy na przewinięcie do sekcji.
+    if (given !== undefined) return;
     let cancelled = false;
     loadHighlightsShard(teryt).then((shard) => {
       if (!cancelled) setLoaded({ teryt, shard });
@@ -124,7 +123,7 @@ export function HighlightsPanel(props: HighlightsPanelProps) {
     return () => {
       cancelled = true;
     };
-  }, [given, near, teryt]);
+  }, [given, teryt]);
 
   // undefined = jeszcze nie wiemy (ładowanie), null = brak pliku albo błąd.
   const shard = given !== undefined ? given : loaded?.teryt === teryt ? loaded.shard : undefined;
@@ -133,13 +132,13 @@ export function HighlightsPanel(props: HighlightsPanelProps) {
   // Plik jest, ale miejsce nie ma wyróżników – panel znika (lista wskaźników zostaje).
   if (shard && cards.length === 0) return null;
   return (
-    <section ref={ref} aria-labelledby={`wyrozniki-${teryt}`} className="@container flex min-w-0 flex-col gap-3" data-slot="highlights-panel" data-teryt={teryt}>
+    <section aria-labelledby={`wyrozniki-${teryt}`} className="@container flex min-w-0 flex-col gap-3" data-slot="highlights-panel" data-teryt={teryt}>
       {shard ? (
         <HighlightsList {...props} shard={shard} cards={cards} expanded={expandedFor === teryt} onExpand={() => setExpandedFor(teryt)} />
       ) : (
         <>
           <Heading id={`wyrozniki-${teryt}`} className="m-0 text-lg font-bold leading-tight text-tusz break-words">{`Co wyróżnia ${placeAccusative(teryt, name)}`}</Heading>
-          <p className="m-0 text-sm text-olowek" role="status">
+          <p className="m-0 text-sm text-olowek" aria-live="polite">
             {shard === null ? 'Nie udało się wczytać ciekawostek. Sprawdź połączenie i odśwież stronę.' : 'Wczytujemy ciekawostki z danych GUS…'}
           </p>
         </>

@@ -1,5 +1,5 @@
 # H03 – Panel „Co wyróżnia {miejsce}” w profilu na mapie (wspólny komponent z danych wyróżników)
-Status: **wdrożone** 02.12.2026 na gałęzi `claude/cool-cori-nxespz`. Plik zostaje jako specyfikacja. Poza listą „Zmieniaj” (na polecenie właściciela): mapa krótkich nazw wskaźników `shortNames` w `config/highlights.json`.
+Status: **wdrożone** 02.12.2026 na gałęzi `claude/cool-cori-nxespz`. Plik zostaje jako specyfikacja. Poza listą „Zmieniaj” (na polecenie właściciela): mapa krótkich nazw wskaźników `shortNames` w `config/highlights.json`. Plik wyróżników profil pobiera od razu przy otwarciu (nie przy przewinięciu): istniejący test S19 wymaga zera nowych żądań przy „Pobierz i udostępnij”.
 Cel: profil gminy, powiatu i województwa na `/mapa` pokazuje 4–8 kart wyróżników z całej biblioteki (duża liczba, zdanie, mini-kontekst, „Pokaż na mapie”) – ten sam komponent, który potem dostaje strona startowa (H05), z tego samego pliku `highlights/<WW>.json`.
 Zmieniaj: src/view/highlights/HighlightsPanel.tsx, src/view/highlights/HighlightCard.tsx, src/view/highlights/HighlightContext.tsx, src/core/data/load-highlights.ts, src/view/profile/ProfileSheet.tsx, docs/PRODUKT.md, tests/unit/w38-h03-highlights-panel.test.tsx, tests/e2e/w38-h03-wyrozniki.spec.ts
 Wymagane: tests/unit/w38-h03-highlights-panel.test.tsx, tests/e2e/w38-h03-wyrozniki.spec.ts
