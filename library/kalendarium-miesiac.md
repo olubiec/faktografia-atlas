@@ -12,14 +12,14 @@ _Odświeża robot (2026-12-02). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
 | 16 | 17 | [**18**](#2026-11-18)<br>⚠️ | [**19**](#2026-11-19)<br>⚠️ | [**20**](#2026-11-20)<br>⚠️ | [**21**](#2026-11-21)<br>⚠️ | [**22**](#2026-11-22)<br>⚠️ |
-| [**23**](#2026-11-23)<br>⚠️ | [**24**](#2026-11-24)<br>⏳✅⚠️ | [**25**](#2026-11-25)<br>⏳✅📣⚠️ | [**26**](#2026-11-26)<br>✅⏳📣⚠️ | [**27**](#2026-11-27)<br>✅⏳⚠️ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
+| [**23**](#2026-11-23)<br>⚠️ | [**24**](#2026-11-24)<br>⏳✅⚠️ | [**25**](#2026-11-25)<br>⏳✅⚠️ | [**26**](#2026-11-26)<br>✅⏳📣⚠️ | [**27**](#2026-11-27)<br>✅⏳⚠️ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
 | [**30**](#2026-11-30)<br>⏳📣⚠️ |   |   |   |   |   |   |
 
 ### grudzień 2026
 
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|   | [**1**](#2026-12-01)<br>⚠️ | [**2**](#2026-12-02)<br>🤖 | 3 | 4 | 5 | 6 |
+|   | [**1**](#2026-12-01)<br>⏳📣⚠️ | [**2**](#2026-12-02)<br>⏳📅📣🤖 | 3 | 4 | 5 | 6 |
 | [**7**](#2026-12-07)<br>🤖 | 8 | 9 | 10 | 11 | 12 | 13 |
 | [**14**](#2026-12-14)<br>🤖 | 15 | 16 | 17 | 18 | 19 | 20 |
 | [**21**](#2026-12-21)<br>🤖 | 22 | 23 | 24 | 25 | 26 | 27 |
@@ -227,6 +227,54 @@ _poniedziałek_
 
 _środa_
 
+**GUS publikuje:** [Rozkład wynagrodzeń w gospodarce narodowej w czerwcu 2026 r.](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/pracujacy-zatrudnieni-wynagrodzenia-koszty-pracy/rozklad-wynagrodzen-w-gospodarce-narodowej-w-czerwcu-2026-r-,32,30.html)
+
+<details><summary>⏳ 50 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ 0 - 9 (2026-12-02)
+- ⏳ 10 - 49 (2026-12-02)
+- ⏳ 1000 i więcej (2026-12-02)
+- ⏳ 250 - 999 (2026-12-02)
+- ⏳ 50 - 249 (2026-12-02)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców (2026-12-02)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców (2026-12-02)
+- ⏳ instytucje otoczenia biznesu na 10 tys. podmiotów gospodarki narodowej (2026-12-02)
+- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności (2026-12-02)
+- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 1000 ludności (2026-12-02)
+- ⏳ jednostki wykreślone z rejestru REGON na 10 tys. ludności (2026-12-02)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 10 tys. mieszkańców (2026-12-02)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 1000 mieszkańców (2026-12-02)
+- ⏳ nowo zarejestrowane podmioty gospodarki narodowej w sektorze prywatnym na 10 tys. mieszkańców (2026-12-02)
+- ⏳ ogółem (2026-12-02)
+- ⏳ ogółem (2026-12-02)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 10 tys. mieszkańców (2026-12-02)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym (2026-12-02)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym (2026-12-02)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 1000 ludności (2026-12-02)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON (2026-12-02)
+- ⏳ podmioty gospodarcze w sekcjach J-N na 1000 mieszkańców (2026-12-02)
+- ⏳ podmioty gospodarcze w usługach wyższego rzędu (sekcje J-R) na 1000 ludności (2026-12-02)
+- ⏳ podmioty gospodarki narodowej działające w sektorze rolno-spożywczym (2026-12-02)
+- ⏳ podmioty gospodarki narodowej o liczbie pracujących powyżej 49 osób na 10 tys. mieszkańców (2026-12-02)
+- ⏳ podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców (2026-12-02)
+- ⏳ podmioty na 1000 mieszkańców w wieku produkcyjnym (2026-12-02)
+- ⏳ podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym (2026-12-02)
+- ⏳ podmioty wpisane do rejestru na 1000 ludności (2026-12-02)
+- ⏳ podmioty wpisane do rejestru REGON na 10 tys. ludności (2026-12-02)
+- ⏳ przeciętna liczba izb w 1 mieszkaniu (2026-12-02)
+- ⏳ przeciętna liczba osób na 1 izbę (2026-12-02)
+- ⏳ przeciętna liczba osób na 1 mieszkanie (2026-12-02)
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 lipca 2019 do 31 grudnia 2019 (2026-12-02)
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-02)
+- ⏳ przeciętna miesięczna liczba dzieci, na które wypłacono świadczenia (2026-12-02)
+- ⏳ przeciętna miesięczna liczba rodzin otrzymujących świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-02)
+- ⏳ przeciętna miesięczna liczba rodzin pobierających świadczenie (2026-12-02)
+- ⏳ przeciętna powierzchnia użytkowa 1 mieszkania (2026-12-02)
+- ⏳ przeciętna powierzchnia użytkowa mieszkania na 1 osobę (2026-12-02)
+- … i 12 kolejnych
+
+</details>
+
 **🤖 Nasze działania tego dnia:**
 
 - ✅ zrobione:
@@ -244,13 +292,176 @@ _środa_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46778621863)
-- ✅ Odświeżenie tego kalendarza · 2 przebiegi · harmonogram, po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46778694193)
-- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46839652872)
+- ✅ Odświeżenie tego kalendarza · 3 przebiegi · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46778694193)
+- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46839652872)
 - ❌ Testy (CI) · 1 przebieg · push · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46832689354)
+
+**📣 Pomysły na media w dniu premiery:**
+
+- Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **14 874 zł** ([mapa](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211)) · GUS, BDL, 2025
+- Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **9 518,0 na 10 tys.** ([mapa](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011)) · GUS, BDL, 2025
 
 ### 2026-12-01
 
 _wtorek_
+
+**GUS publikuje:** [Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](https://stat.gov.pl/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)
+
+<details><summary>⏳ 62 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-01)
+- ⏳ budynki mieszkalne ogółem (PKOB 11) (2026-12-01)
+- ⏳ budynki mieszkalne wielorodzinne (PKOB 1122) (2026-12-01)
+- ⏳ budynki niemieszkalne ogółem (PKOB 12) (2026-12-01)
+- ⏳ indywidualne – mieszkania (2026-12-01)
+- ⏳ indywidualne – powierzchnia użytkowa mieszkań (2026-12-01)
+- ⏳ komunalne – mieszkania (2026-12-01)
+- ⏳ komunalne – powierzchnia użytkowa mieszkań (2026-12-01)
+- ⏳ liczba nowych budynków biurowych oddanych do użytkowania na 1000 ludności (2026-12-01)
+- ⏳ liczba nowych budynków handlowo-usługowych oddanych do użytkowania na 1000 ludności (2026-12-01)
+- ⏳ liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-01)
+- ⏳ liczba nowych budynków niemieszkalnych oddanych do użytkowania na 1000 ludności (2026-12-01)
+- ⏳ liczba nowych budynków oddanych do użytkowania na 1000 ludności (2026-12-01)
+- ⏳ liczba nowych budynków przemysłowych i magazynowych oddanych do użytkowania na 1000 ludności (2026-12-01)
+- ⏳ liczba nowych budynków transportu i łączności oddanych do użytkowania na 1000 ludności (2026-12-01)
+- ⏳ liczba nowych hoteli i budynków zakwaterowania turystycznego oddanych do użytkowania na 1000 ludności (2026-12-01)
+- ⏳ liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności (2026-12-01)
+- ⏳ mieszkania oddane do użytkowania na 10 tys. ludności (2026-12-01)
+- ⏳ mieszkania oddane do użytkowania na 1000 ludności (2026-12-01)
+- ⏳ mieszkania oddane do użytkowania na 1000 zawartych małżeństw (2026-12-01)
+- ⏳ nowe budynki mieszkalne na 1000 ludności (2026-12-01)
+- ⏳ ogółem – centralne ogrzewanie (2026-12-01)
+- ⏳ ogółem – centralne ogrzewanie z sieci (2026-12-01)
+- ⏳ ogółem – ciepła woda dostarczana z elektrociepłowni, ciepłowni lub kotłowni osiedlowej (2026-12-01)
+- ⏳ ogółem – gaz z sieci (2026-12-01)
+- ⏳ ogółem – inny rodzaj ogrzewania (indywidualnego) (2026-12-01)
+- ⏳ ogółem – kanalizacja (2026-12-01)
+- ⏳ ogółem – kanalizacja lokalna (2026-12-01)
+- ⏳ ogółem – kanalizacja z sieci (2026-12-01)
+- ⏳ ogółem – kocioł/piec dwu- lub więcej paliwowy (2026-12-01)
+- ⏳ ogółem – kocioł/piec na biopaliwa (2026-12-01)
+- ⏳ ogółem – kocioł/piec na energię elektryczną (2026-12-01)
+- ⏳ ogółem – kocioł/piec na paliwo ciekłe (2026-12-01)
+- ⏳ ogółem – kocioł/piec na paliwo gazowe (2026-12-01)
+- ⏳ ogółem – kocioł/piec na paliwo stałe (2026-12-01)
+- ⏳ ogółem – mieszkania (2026-12-01)
+- ⏳ ogółem – powierzchnia użytkowa mieszkań (2026-12-01)
+- ⏳ ogółem – wodociąg (2026-12-01)
+- ⏳ ogółem – wodociąg lokalny (2026-12-01)
+- ⏳ ogółem – wodociąg z sieci (2026-12-01)
+- … i 22 kolejnych
+
+</details>
+
+**GUS publikuje:** [Charakterystyka ustawicznego szkolenia zawodowego w przedsiębiorstwach w Polsce w 2025 r. (wyniki wstępne)](https://stat.gov.pl/obszary-tematyczne/edukacja/edukacja/charakterystyka-ustawicznego-szkolenia-zawodowego-w-przedsiebiorstwach-w-polsce-w-2025-r-wyniki-wstepne,19,2.html)
+
+<details><summary>⏳ 22 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ absolwenci zasadniczych szkół zawodowych oraz techników w ogólnej liczbie absolwentów szkół ponadgimnazjalnych i ponadpodstawowych (2026-12-01)
+- ⏳ absolwenci zasadniczych szkół zawodowych w ogólnej liczbie absolwentów szkół ponadgimnazjalnych (2026-12-01)
+- ⏳ dzieci (2026-12-01)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-5 lat (2026-12-01)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-6 lat (2026-12-01)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 6 lat (2026-12-01)
+- ⏳ dzieci w wieku 3-5 lat przypadająca na jedną placówkę wychowania przedszkolnego (2026-12-01)
+- ⏳ dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego (2026-12-01)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-12-01)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-12-01)
+- ⏳ miejsca (2026-12-01)
+- ⏳ miejsca w przedszkolach na 1000 dzieci w grupie wieku 3-6 lat (2026-12-01)
+- ⏳ odsetek dzieci objętych wychowaniem przedszkolnym – ogółem – dzieci w wieku 3 - 6 lat (2026-12-01)
+- ⏳ ogółem (2026-12-01)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 10 tys. mieszkańców (2026-12-01)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym (2026-12-01)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym (2026-12-01)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 1000 ludności (2026-12-01)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON (2026-12-01)
+- ⏳ szkoły ponadgimnazjalne zawodowe (2026-12-01)
+- ⏳ udział osób fizycznych prowadzących działalność gospodarczą w liczbie podmiotów gospodarki narodowej ogółem (2026-12-01)
+- ⏳ udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym (2026-12-01)
+
+</details>
+
+**GUS publikuje:** [Rocznik Statystyczny Leśnictwa ​2026](https://stat.gov.pl/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)
+
+<details><summary>⏳ 107 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ alarmy fałszywe na 1000 ludności (2026-12-01)
+- ⏳ beneficjenci środowiskowej pomocy społecznej na 10 tys. ludności (2026-12-01)
+- ⏳ biodegradowalne (2026-12-01)
+- ⏳ dzieci przebywające w ciągu roku w oddziałach żłobkowych (2026-12-01)
+- ⏳ dzieci w oddziałach żłobkowych stan w dniu 31 grudnia (2026-12-01)
+- ⏳ dzieci w wieku 0 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-01)
+- ⏳ dzieci w wieku 1 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-01)
+- ⏳ dzieci w wieku 2 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-01)
+- ⏳ dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-01)
+- ⏳ dzieci w wieku 4 lat i więcej (łącznie z oddziałami i klubami dziecięcymi) (2026-12-01)
+- ⏳ dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-01)
+- ⏳ dzikie wysypiska na 100 km2 powierzchni ogółem (2026-12-01)
+- ⏳ gminy łącznie z miastami na prawach powiatu (2026-12-01)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych (2026-12-01)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych (2026-12-01)
+- ⏳ gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem (2026-12-01)
+- ⏳ istniejące - stan w dniu 31 grudnia (2026-12-01)
+- ⏳ koszty gospodarki odpadami (2026-12-01)
+- ⏳ lesistość w % (2026-12-01)
+- ⏳ liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności (2026-12-01)
+- ⏳ liczba osób, którym przyznano zasiłek rodzinny (średniomiesięczna) (2026-12-01)
+- ⏳ liczba średniomiesięcznie wypłaconych świadczeń opiekuńczych (2026-12-01)
+- ⏳ liczba średniomiesięcznie wypłaconych świadczeń pielęgnacyjnych (2026-12-01)
+- ⏳ ludność w wieku produkcyjnym (stan na 30 czerwca) (2026-12-01)
+- ⏳ ludność w wieku uprawniającym do zasiłku rodzinnego (wiek: 0-23 lat - stan na 30 czerwca) (2026-12-01)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-12-01)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-12-01)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-12-01)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-12-01)
+- ⏳ miasta na prawach powiatu (2026-12-01)
+- ⏳ miejsca w oddziałach żłobkowych (2026-12-01)
+- ⏳ miejsca w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-01)
+- ⏳ miejscowe zagrożenia na 1000 ludności (2026-12-01)
+- ⏳ mieszkania na 1000 mieszkańców (2026-12-01)
+- ⏳ niepubliczne (2026-12-01)
+- ⏳ nowo zarejestrowane podmioty gospodarki narodowej w sektorze prywatnym na 10 tys. mieszkańców (2026-12-01)
+- ⏳ odpady komunalne wytworzone przez jednego mieszkańca (2026-12-01)
+- ⏳ odpady komunalne zebrane podczas likwidacji dzikich wysypisk - w ciągu roku (2026-12-01)
+- ⏳ ogólnodostępne obiekty kulturalne, budynki o charakterze edukacyjnym, budynki szpitali i zakładów opieki medycznej oraz budynki kultury fizycznej (PKOB 126) (2026-12-01)
+- ⏳ ogółem (2026-12-01)
+- … i 67 kolejnych
+
+</details>
+
+**GUS publikuje:** [Rolnictwo w 2025 r.](https://stat.gov.pl/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)
+
+<details><summary>⏳ 19 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ 0 - 9 (2026-12-01)
+- ⏳ 10 - 49 (2026-12-01)
+- ⏳ 1000 i więcej (2026-12-01)
+- ⏳ 250 - 999 (2026-12-01)
+- ⏳ 50 - 249 (2026-12-01)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-12-01)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-12-01)
+- ⏳ ogółem (2026-12-01)
+- ⏳ ogółem (2026-12-01)
+- ⏳ ogółem – woda z wodociągów – na 1 korzystającego (2026-12-01)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym (2026-12-01)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym (2026-12-01)
+- ⏳ podmioty na 1000 mieszkańców w wieku produkcyjnym (2026-12-01)
+- ⏳ podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym (2026-12-01)
+- ⏳ spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności (2026-12-01)
+- ⏳ udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym (2026-12-01)
+- ⏳ w wieku poprodukcyjnym (2026-12-01)
+- ⏳ w wieku produkcyjnym (2026-12-01)
+- ⏳ w wieku przedprodukcyjnym (2026-12-01)
+
+</details>
+
+**GUS publikuje:** [Wysokości progów statystycznych na 2027 r. w systemie INTRASTAT](https://stat.gov.pl/aktualnosci/wysokosci-progow-statystycznych-na-2027-r-w-systemie-intrastat,698,1.html)
+
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
+
+
+</details>
 
 **🤖 Nasze działania tego dnia:**
 
@@ -275,6 +486,12 @@ _wtorek_
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46702111825)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46538806406)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46762506375)
+
+**📣 Pomysły na media w dniu premiery:**
+
+- Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **211,3 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021)) · GUS, BDL, 2025
+- Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **97,1 m²** ([mapa](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013)) · GUS, BDL, 2025
+- Mieszkania oddane do użytku na 1000 ludności: średnio 0,0 na 1000 w latach 2023–2025 – najniższa wartość z 2 461 gmin w Polsce. — **0,0 na 1000** ([mapa](https://faktografia.eu/mapa?i=dwellings-per-1000&y=2025&u=1429032)) · GUS, BDL, 2025
 
 ### 2026-11-30
 
@@ -621,7 +838,6 @@ _poniedziałek_
 
 **📣 Pomysły na media w dniu premiery:**
 
-- Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **9 518,0 na 10 tys.** ([mapa](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011)) · GUS, BDL, 2025
 - Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **16,6 %** ([mapa](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022)) · GUS, BDL, 2025
 - Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **22,1 %** ([mapa](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430)) · GUS, BDL, 2025
 
@@ -1019,8 +1235,6 @@ _czwartek_
 **📣 Pomysły na media w dniu premiery:**
 
 - Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **36,2 %** ([mapa](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052)) · GUS, BDL, 2025
-- Gęstość zaludnienia: 4 157,9 os./km² w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **4 157,9 os./km²** ([mapa](https://faktografia.eu/mapa?i=density&y=2025&u=1434031)) · GUS, BDL, 2025
-- Ludność korzystająca z kanalizacji: 100,0 % w 2025 r. – najwyższa wartość (ex aequo) z 2 479 gmin w Polsce. — **100,0 %** ([mapa](https://faktografia.eu/mapa?i=sewerage-share&y=2025&u=0201062)) · GUS, BDL, 2025
 
 ### 2026-11-25
 
@@ -1237,11 +1451,6 @@ _środa_
 - ✅ Biblioteka zmiennych BDL: kolejne pobrania · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/45522842731)
 - ❌ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/45588879773)
 - ❌ Testy (CI) · 12 przebiegów · pull request, push · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/45554267863)
-
-**📣 Pomysły na media w dniu premiery:**
-
-- Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **14 874 zł** ([mapa](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211)) · GUS, BDL, 2025
-- Mediana wieku: 39,0 lat w 2026 r. – najniższa wartość z 2 473 gmin w Polsce. — **39,0 lat** ([mapa](https://faktografia.eu/mapa?i=median-age&y=2026&u=2205042)) · GUS, BDL, 2026
 
 ### 2026-11-24
 
