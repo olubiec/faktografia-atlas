@@ -13,13 +13,13 @@ _Odświeża robot (2026-12-03). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
 | 16 | 17 | 18 | [**19**](#2026-11-19)<br>⚠️ | [**20**](#2026-11-20)<br>⚠️ | [**21**](#2026-11-21)<br>⚠️ | [**22**](#2026-11-22)<br>⚠️ |
 | [**23**](#2026-11-23)<br>⚠️ | [**24**](#2026-11-24)<br>⏳✅⚠️ | [**25**](#2026-11-25)<br>⏳✅⚠️ | [**26**](#2026-11-26)<br>✅⏳📣⚠️ | [**27**](#2026-11-27)<br>✅⏳⚠️ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
-| [**30**](#2026-11-30)<br>⏳📣⚠️ |   |   |   |   |   |   |
+| [**30**](#2026-11-30)<br>⏳⚠️ |   |   |   |   |   |   |
 
 ### grudzień 2026
 
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|   | [**1**](#2026-12-01)<br>⏳📣⚠️ | [**2**](#2026-12-02)<br>⏳📣⚠️ | [**3**](#2026-12-03)<br>🤖 | 4 | 5 | 6 |
+|   | [**1**](#2026-12-01)<br>⏳📣⚠️ | [**2**](#2026-12-02)<br>⏳📣⚠️ | [**3**](#2026-12-03)<br>⏳📅📣🤖 | 4 | 5 | 6 |
 | [**7**](#2026-12-07)<br>🤖 | 8 | 9 | 10 | 11 | 12 | 13 |
 | [**14**](#2026-12-14)<br>🤖 | 15 | 16 | 17 | 18 | 19 | 20 |
 | [**21**](#2026-12-21)<br>🤖 | 22 | 23 | 24 | 25 | 26 | 27 |
@@ -227,6 +227,246 @@ _poniedziałek_
 
 _czwartek_
 
+**GUS publikuje:** [Baza organizacji i instytucji polskich i polonijnych za granicą](https://stat.gov.pl/obszary-tematyczne/ludnosc/polonia-i-polacy-w-swiecie/baza-organizacji-i-instytucji-polskich-i-polonijnych-za-granica,2,10.html)
+
+<details><summary>⏳ 157 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳  farmaceuci (2026-12-03)
+- ⏳ 0 - 9 (2026-12-03)
+- ⏳ 10 - 49 (2026-12-03)
+- ⏳ 1000 i więcej (2026-12-03)
+- ⏳ 250 - 999 (2026-12-03)
+- ⏳ 50 - 249 (2026-12-03)
+- ⏳ alarmy fałszywe na 1000 ludności (2026-12-03)
+- ⏳ apteki (2026-12-03)
+- ⏳ beneficjenci środowiskowej pomocy społecznej na 10 tys. ludności (2026-12-03)
+- ⏳ boiska do gier małych na 10 tys. ludności (2026-12-03)
+- ⏳ boiska do gier wielkich na 10 tys. ludności (2026-12-03)
+- ⏳ boiska uniwersalne (wielozadaniowe) na 10 tys. ludności (2026-12-03)
+- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-03)
+- ⏳ dzieci objęte opieką w żłobkach – ogółem (2026-12-03)
+- ⏳ dzieci przebywające w ciągu roku w klubach dziecięcych (2026-12-03)
+- ⏳ dzieci przebywające w ciągu roku w oddziałach żłobkowych (2026-12-03)
+- ⏳ dzieci przebywające w ciągu roku w żłobkach (2026-12-03)
+- ⏳ dzieci w klubach dziecięcych stan w dniu 31 grudnia (2026-12-03)
+- ⏳ dzieci w oddziałach żłobkowych stan w dniu 31 grudnia (2026-12-03)
+- ⏳ dzieci w wieku 0 lat (łącznie z klubami dziecięcymi) (2026-12-03)
+- ⏳ dzieci w wieku 0 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-03)
+- ⏳ dzieci w wieku 1 lat (łącznie z klubami dziecięcymi) (2026-12-03)
+- ⏳ dzieci w wieku 1 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-03)
+- ⏳ dzieci w wieku 2 lat (łącznie z klubami dziecięcymi) (2026-12-03)
+- ⏳ dzieci w wieku 2 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-03)
+- ⏳ dzieci w wieku 3 lat (łącznie z klubami dziecięcymi) (2026-12-03)
+- ⏳ dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-03)
+- ⏳ dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego (2026-12-03)
+- ⏳ dzieci w wieku 4 lat i więcej (łącznie z klubami dziecięcymi) (2026-12-03)
+- ⏳ dzieci w wieku 4 lat i więcej (łącznie z oddziałami i klubami dziecięcymi) (2026-12-03)
+- ⏳ dzieci w żłobkach stan w dniu 31 grudnia (2026-12-03)
+- ⏳ dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-03)
+- ⏳ farmaceuci (pracujący w aptekach) (2026-12-03)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców (2026-12-03)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców (2026-12-03)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych (2026-12-03)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych (2026-12-03)
+- ⏳ gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem (2026-12-03)
+- ⏳ hale i sale sportowe na 10 tys. ludności (2026-12-03)
+- ⏳ instytucje otoczenia biznesu na 10 tys. podmiotów gospodarki narodowej (2026-12-03)
+- … i 118 kolejnych
+
+</details>
+
+**GUS publikuje:** [Przedsiębiorstwa niefinansowe powstałe w 2025 r.](https://stat.gov.pl/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/przedsiebiorstwa-niefinansowe-powstale-w-2025-r-,25,9.html)
+
+<details><summary>⏳ 90 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ 0 - 9 (2026-12-03)
+- ⏳ 10 - 49 (2026-12-03)
+- ⏳ 1000 i więcej (2026-12-03)
+- ⏳ 250 - 999 (2026-12-03)
+- ⏳ 50 - 249 (2026-12-03)
+- ⏳ alarmy fałszywe na 1000 ludności (2026-12-03)
+- ⏳ boiska do gier małych na 10 tys. ludności (2026-12-03)
+- ⏳ boiska do gier wielkich na 10 tys. ludności (2026-12-03)
+- ⏳ boiska uniwersalne (wielozadaniowe) na 10 tys. ludności (2026-12-03)
+- ⏳ budynki handlowo-usługowe (PKOB 123) (2026-12-03)
+- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-03)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-5 lat (2026-12-03)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-6 lat (2026-12-03)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 6 lat (2026-12-03)
+- ⏳ dzieci w wieku 3-5 lat przypadająca na jedną placówkę wychowania przedszkolnego (2026-12-03)
+- ⏳ dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego (2026-12-03)
+- ⏳ dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-03)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców (2026-12-03)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców (2026-12-03)
+- ⏳ gminy łącznie z miastami na prawach powiatu (2026-12-03)
+- ⏳ hale i sale sportowe na 10 tys. ludności (2026-12-03)
+- ⏳ instytucje otoczenia biznesu na 10 tys. podmiotów gospodarki narodowej (2026-12-03)
+- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności (2026-12-03)
+- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 1000 ludności (2026-12-03)
+- ⏳ jednostki wykreślone z rejestru REGON na 10 tys. ludności (2026-12-03)
+- ⏳ korty tenisowe otwarte i kryte na 10 tys. ludności (2026-12-03)
+- ⏳ liczba nowych budynków handlowo-usługowych oddanych do użytkowania na 1000 ludności (2026-12-03)
+- ⏳ lodowiska sztucznie mrożone niezadaszone oraz kryte na 10 tys. ludności (2026-12-03)
+- ⏳ ludność na 1 placówkę biblioteczną (łącznie z punktami bibliotecznymi ujętymi zgodnie z siedzibą jednostki macierzystej) (2026-12-03)
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym (2026-12-03)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-12-03)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-12-03)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-12-03)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-12-03)
+- ⏳ miasta na prawach powiatu (2026-12-03)
+- ⏳ miejsca w przedszkolach na 1000 dzieci w grupie wieku 3-6 lat (2026-12-03)
+- ⏳ miejsca w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-03)
+- ⏳ miejscowe zagrożenia na 1000 ludności (2026-12-03)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 10 tys. mieszkańców (2026-12-03)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 1000 mieszkańców (2026-12-03)
+- … i 51 kolejnych
+
+</details>
+
+**GUS publikuje:** [Wskaźniki cen producentów usług związanych z obsługą działalności gospodarczej w 3 kwartale 2026 r.](https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-producentow-uslug-zwiazanych-z-obsluga-dzialalnosci-gospodarczej-w-3-kwartale-2026-r-,17,27.html)
+
+<details><summary>⏳ 97 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ 0 - 9 (2026-12-03)
+- ⏳ 10 - 49 (2026-12-03)
+- ⏳ 1000 i więcej (2026-12-03)
+- ⏳ 250 - 999 (2026-12-03)
+- ⏳ 50 - 249 (2026-12-03)
+- ⏳ alarmy fałszywe na 1000 ludności (2026-12-03)
+- ⏳ boiska do gier małych na 10 tys. ludności (2026-12-03)
+- ⏳ boiska do gier wielkich na 10 tys. ludności (2026-12-03)
+- ⏳ boiska uniwersalne (wielozadaniowe) na 10 tys. ludności (2026-12-03)
+- ⏳ budynki handlowo-usługowe (PKOB 123) (2026-12-03)
+- ⏳ dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-03)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców (2026-12-03)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców (2026-12-03)
+- ⏳ gminy łącznie z miastami na prawach powiatu (2026-12-03)
+- ⏳ hale i sale sportowe na 10 tys. ludności (2026-12-03)
+- ⏳ instytucje otoczenia biznesu na 10 tys. podmiotów gospodarki narodowej (2026-12-03)
+- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności (2026-12-03)
+- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 1000 ludności (2026-12-03)
+- ⏳ jednostki wykreślone z rejestru REGON na 10 tys. ludności (2026-12-03)
+- ⏳ kobiety (2026-12-03)
+- ⏳ korty tenisowe otwarte i kryte na 10 tys. ludności (2026-12-03)
+- ⏳ koszty gospodarki odpadami (2026-12-03)
+- ⏳ liczba nowych budynków handlowo-usługowych oddanych do użytkowania na 1000 ludności (2026-12-03)
+- ⏳ lodowiska sztucznie mrożone niezadaszone oraz kryte na 10 tys. ludności (2026-12-03)
+- ⏳ ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym (2026-12-03)
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku produkcyjnym (2026-12-03)
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym (2026-12-03)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-12-03)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-12-03)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-12-03)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-12-03)
+- ⏳ mężczyźni (2026-12-03)
+- ⏳ miasta na prawach powiatu (2026-12-03)
+- ⏳ miejsca w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-03)
+- ⏳ miejscowe zagrożenia na 1000 ludności (2026-12-03)
+- ⏳ mieszkania na 1000 mieszkańców (2026-12-03)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 10 tys. mieszkańców (2026-12-03)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 1000 mieszkańców (2026-12-03)
+- ⏳ nowo zarejestrowane podmioty gospodarki narodowej w sektorze prywatnym na 10 tys. mieszkańców (2026-12-03)
+- ⏳ obiekty sportowe ogółem przypadające na 10 tys. ludności (2026-12-03)
+- … i 58 kolejnych
+
+</details>
+
+**GUS publikuje:** [Wskaźniki zielonej gospodarki w Polsce 2026](https://stat.gov.pl/obszary-tematyczne/srodowisko-energia/srodowisko/wskazniki-zielonej-gospodarki-w-polsce-2026,10,5.html)
+
+<details><summary>⏳ 60 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ 0 - 9 (2026-12-03)
+- ⏳ 10 - 49 (2026-12-03)
+- ⏳ 1000 i więcej (2026-12-03)
+- ⏳ 250 - 999 (2026-12-03)
+- ⏳ 50 - 249 (2026-12-03)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców (2026-12-03)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców (2026-12-03)
+- ⏳ instytucje otoczenia biznesu na 10 tys. podmiotów gospodarki narodowej (2026-12-03)
+- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności (2026-12-03)
+- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 1000 ludności (2026-12-03)
+- ⏳ jednostki wykreślone z rejestru REGON na 10 tys. ludności (2026-12-03)
+- ⏳ koszty gospodarki odpadami (2026-12-03)
+- ⏳ ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym (2026-12-03)
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku produkcyjnym (2026-12-03)
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym (2026-12-03)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-12-03)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-12-03)
+- ⏳ mieszkania na 1000 mieszkańców (2026-12-03)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 10 tys. mieszkańców (2026-12-03)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 1000 mieszkańców (2026-12-03)
+- ⏳ nowo zarejestrowane podmioty gospodarki narodowej w sektorze prywatnym na 10 tys. mieszkańców (2026-12-03)
+- ⏳ ogółem (2026-12-03)
+- ⏳ ogółem (2026-12-03)
+- ⏳ ogółem – centralne ogrzewanie (2026-12-03)
+- ⏳ ogółem – gaz sieciowy (2026-12-03)
+- ⏳ ogółem – łazienka (2026-12-03)
+- ⏳ ogółem – mieszkania (2026-12-03)
+- ⏳ ogółem – wodociąg (2026-12-03)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 10 tys. mieszkańców (2026-12-03)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym (2026-12-03)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym (2026-12-03)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 1000 ludności (2026-12-03)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON (2026-12-03)
+- ⏳ podmioty gospodarcze w sekcjach J-N na 1000 mieszkańców (2026-12-03)
+- ⏳ podmioty gospodarcze w usługach wyższego rzędu (sekcje J-R) na 1000 ludności (2026-12-03)
+- ⏳ podmioty gospodarki narodowej działające w sektorze rolno-spożywczym (2026-12-03)
+- ⏳ podmioty gospodarki narodowej o liczbie pracujących powyżej 49 osób na 10 tys. mieszkańców (2026-12-03)
+- ⏳ podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców (2026-12-03)
+- ⏳ podmioty na 1000 mieszkańców w wieku produkcyjnym (2026-12-03)
+- ⏳ podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym (2026-12-03)
+- … i 20 kolejnych
+
+</details>
+
+**GUS publikuje:** [Wyniki finansowe przedsiębiorstw za 3 kwartały 2026 r. (wyniki ostateczne)](https://stat.gov.pl/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/wyniki-finansowe-przedsiebiorstw-za-3-kwartaly-2026-r-wyniki-ostateczne,43,3.html)
+
+<details><summary>⏳ 124 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ 0 - 9 (2026-12-03)
+- ⏳ 10 - 49 (2026-12-03)
+- ⏳ 1000 i więcej (2026-12-03)
+- ⏳ 250 - 999 (2026-12-03)
+- ⏳ 50 - 249 (2026-12-03)
+- ⏳ alarmy fałszywe na 1000 ludności (2026-12-03)
+- ⏳ boiska do gier małych na 10 tys. ludności (2026-12-03)
+- ⏳ boiska do gier wielkich na 10 tys. ludności (2026-12-03)
+- ⏳ boiska uniwersalne (wielozadaniowe) na 10 tys. ludności (2026-12-03)
+- ⏳ członkowie (2026-12-03)
+- ⏳ ćwiczący do lat 18 chłopcy (2026-12-03)
+- ⏳ ćwiczący do lat 18 dziewczęta (2026-12-03)
+- ⏳ ćwiczący do lat 18 ogółem (2026-12-03)
+- ⏳ ćwiczący kobiety (2026-12-03)
+- ⏳ ćwiczący mężczyźni (2026-12-03)
+- ⏳ ćwiczący ogółem (2026-12-03)
+- ⏳ dzieci w wieku 0 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-03)
+- ⏳ dzieci w wieku 1 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-03)
+- ⏳ dzieci w wieku 2 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-03)
+- ⏳ dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-03)
+- ⏳ dzieci w wieku 4 lat i więcej (łącznie z oddziałami i klubami dziecięcymi) (2026-12-03)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców (2026-12-03)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców (2026-12-03)
+- ⏳ gminy łącznie z miastami na prawach powiatu (2026-12-03)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne (2026-12-03)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - dochody podatkowe ustalone i pobierane na podstawie odrębnych ustaw (2026-12-03)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych (2026-12-03)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych (2026-12-03)
+- ⏳ gminy łącznie z miastami na prawach powiatu – ogółem (2026-12-03)
+- ⏳ gminy łącznie z miastami na prawach powiatu – ogółem (2026-12-03)
+- ⏳ gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem (2026-12-03)
+- ⏳ hale i sale sportowe na 10 tys. ludności (2026-12-03)
+- ⏳ inne osoby prowadzące zajęcia sportowe (2026-12-03)
+- ⏳ instruktorzy sportowi (2026-12-03)
+- ⏳ instytucje otoczenia biznesu na 10 tys. podmiotów gospodarki narodowej (2026-12-03)
+- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności (2026-12-03)
+- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 1000 ludności (2026-12-03)
+- ⏳ jednostki wykreślone z rejestru REGON na 10 tys. ludności (2026-12-03)
+- ⏳ kluby (2026-12-03)
+- ⏳ kluby sportowe na 10 tys. ludności (2026-12-03)
+- … i 85 kolejnych
+
+</details>
+
 **🤖 Nasze działania tego dnia:**
 
 - ✅ zrobione:
@@ -246,9 +486,15 @@ _czwartek_
 
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47030503504)
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47043989021)
-- ✅ Odświeżenie tego kalendarza · 4 przebiegi · harmonogram, po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47030695181)
-- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47110011162)
+- ✅ Odświeżenie tego kalendarza · 5 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47030695181)
+- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47110011162)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47031013831)
+
+**📣 Pomysły na media w dniu premiery:**
+
+- Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **16,6 %** ([mapa](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022)) · GUS, BDL, 2025
+- Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **22,1 %** ([mapa](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430)) · GUS, BDL, 2025
+- Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **9 518,0 na 10 tys.** ([mapa](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011)) · GUS, BDL, 2025
 
 ### 2026-12-02
 
@@ -329,7 +575,6 @@ _środa_
 **📣 Pomysły na media w dniu premiery:**
 
 - Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **14 874 zł** ([mapa](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211)) · GUS, BDL, 2025
-- Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **9 518,0 na 10 tys.** ([mapa](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011)) · GUS, BDL, 2025
 
 ### 2026-12-01
 
@@ -865,11 +1110,6 @@ _poniedziałek_
 - ❌ Raport tygodniowy SEO (Search Console) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46468078176)
 - ❌ Testy (CI) · 2 przebiegi · push, pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46502828499)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46451341521)
-
-**📣 Pomysły na media w dniu premiery:**
-
-- Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **16,6 %** ([mapa](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022)) · GUS, BDL, 2025
-- Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **22,1 %** ([mapa](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430)) · GUS, BDL, 2025
 
 ### 2026-11-29
 
