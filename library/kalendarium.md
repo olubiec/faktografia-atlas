@@ -1,12 +1,12 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-02). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-03). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| 2026-12-02 | [Rozkład wynagrodzeń w gospodarce narodowej w czerwcu 2026 r.](/obszary-tematyczne/rynek-pracy/pracujacy-zatrudnieni-wynagrodzenia-koszty-pracy/rozklad-wynagrodzen-w-gospodarce-narodowej-w-czerwcu-2026-r-,32,30.html) | pobierzemy: 2 wskaźniki główne, 23967 zmiennych biblioteki |
+| — | | |
 
 ## Czeka na BDL
 
