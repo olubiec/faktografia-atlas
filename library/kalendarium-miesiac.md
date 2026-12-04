@@ -19,7 +19,7 @@ _Odświeża robot (2026-12-04). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|   | [**1**](#2026-12-01)<br>⏳📣⚠️ | [**2**](#2026-12-02)<br>⏳📣⚠️ | [**3**](#2026-12-03)<br>⏳📣⚠️ | [**4**](#2026-12-04)<br>📣🤖 | 5 | 6 |
+|   | [**1**](#2026-12-01)<br>⏳📣⚠️ | [**2**](#2026-12-02)<br>⏳📣⚠️ | [**3**](#2026-12-03)<br>⏳📣⚠️ | [**4**](#2026-12-04)<br>⏳📅📣🤖 | 5 | 6 |
 | [**7**](#2026-12-07)<br>🤖 | 8 | 9 | 10 | 11 | 12 | 13 |
 | [**14**](#2026-12-14)<br>🤖 | 15 | 16 | 17 | 18 | 19 | 20 |
 | [**21**](#2026-12-21)<br>🤖 | 22 | 23 | 24 | 25 | 26 | 27 |
@@ -227,6 +227,54 @@ _poniedziałek_
 
 _piątek_
 
+**GUS publikuje:** [Ochrona zdrowia psychicznego dzieci i młodzieży w 2025 r.](https://stat.gov.pl/obszary-tematyczne/zdrowie/zdrowie/ochrona-zdrowia-psychicznego-dzieci-i-mlodziezy-w-2025-r-,32,1.html)
+
+<details><summary>⏳ 83 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳  farmaceuci (2026-12-04)
+- ⏳ apteki (2026-12-04)
+- ⏳ beneficjenci środowiskowej pomocy społecznej na 10 tys. ludności (2026-12-04)
+- ⏳ dzieci objęte opieką w żłobkach – ogółem (2026-12-04)
+- ⏳ dzieci przebywające w ciągu roku w klubach dziecięcych (2026-12-04)
+- ⏳ dzieci przebywające w ciągu roku w oddziałach żłobkowych (2026-12-04)
+- ⏳ dzieci przebywające w ciągu roku w żłobkach (2026-12-04)
+- ⏳ dzieci w klubach dziecięcych stan w dniu 31 grudnia (2026-12-04)
+- ⏳ dzieci w oddziałach żłobkowych stan w dniu 31 grudnia (2026-12-04)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-5 lat (2026-12-04)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-6 lat (2026-12-04)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 6 lat (2026-12-04)
+- ⏳ dzieci w wieku 0 lat (łącznie z klubami dziecięcymi) (2026-12-04)
+- ⏳ dzieci w wieku 0 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-04)
+- ⏳ dzieci w wieku 1 lat (łącznie z klubami dziecięcymi) (2026-12-04)
+- ⏳ dzieci w wieku 1 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-04)
+- ⏳ dzieci w wieku 2 lat (łącznie z klubami dziecięcymi) (2026-12-04)
+- ⏳ dzieci w wieku 2 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-04)
+- ⏳ dzieci w wieku 3 lat (łącznie z klubami dziecięcymi) (2026-12-04)
+- ⏳ dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-04)
+- ⏳ dzieci w wieku 3-5 lat przypadająca na jedną placówkę wychowania przedszkolnego (2026-12-04)
+- ⏳ dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego (2026-12-04)
+- ⏳ dzieci w wieku 4 lat i więcej (łącznie z klubami dziecięcymi) (2026-12-04)
+- ⏳ dzieci w wieku 4 lat i więcej (łącznie z oddziałami i klubami dziecięcymi) (2026-12-04)
+- ⏳ dzieci w żłobkach stan w dniu 31 grudnia (2026-12-04)
+- ⏳ dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-04)
+- ⏳ farmaceuci (pracujący w aptekach) (2026-12-04)
+- ⏳ kluby dziecięce (2026-12-04)
+- ⏳ kwoty świadczeń Dobry Start wypłacone w roku (2026-12-04)
+- ⏳ liczba dzieci (i osób uczących się), na które wypłacono świadczenia Dobry Start w roku (2026-12-04)
+- ⏳ liczba dzieci, na które rodziny otrzymują świadczenie (2026-12-04)
+- ⏳ liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności (2026-12-04)
+- ⏳ liczba osób pobierających świadczenie z funduszu alimentacyjnego (średniomiesięczna) (2026-12-04)
+- ⏳ liczba osób, którym przyznano zasiłek rodzinny (średniomiesięczna) (2026-12-04)
+- ⏳ liczba średniomiesięcznie wypłaconych świadczeń opiekuńczych (2026-12-04)
+- ⏳ liczba średniomiesięcznie wypłaconych świadczeń pielęgnacyjnych (2026-12-04)
+- ⏳ ludność na aptekę ogólnodostępną (2026-12-04)
+- ⏳ ludność w wieku produkcyjnym (stan na 30 czerwca) (2026-12-04)
+- ⏳ ludność w wieku uprawniającym do zasiłku rodzinnego (wiek: 0-23 lat - stan na 30 czerwca) (2026-12-04)
+- ⏳ miejsca w klubach dziecięcych (2026-12-04)
+- … i 45 kolejnych
+
+</details>
+
 **🤖 Nasze działania tego dnia:**
 
 - ✅ zrobione:
@@ -234,24 +282,26 @@ _piątek_
   - 02:10 · Pobranie danych GUS do mapy
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - 05:17 · Kontrola strony na produkcji
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
 - 🕐 jeszcze nie było przebiegu:
-  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-03 (tam się nie wykonały):
   - Pobranie danych GUS do mapy
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
+- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47348720774)
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47272156661)
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47280754253)
-- ✅ Odświeżenie tego kalendarza · 4 przebiegi · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47248058306)
+- ✅ Odświeżenie tego kalendarza · 5 przebiegów · harmonogram, po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47248058306)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47247882332)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47272567028)
 
 **📣 Pomysły na media w dniu premiery:**
 
-- Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479 gmin w Polsce. — **20,1 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102)) · GUS, BDL, 2025
+- Mediana wieku: 39,0 lat w 2026 r. – najniższa wartość z 2 473 gmin w Polsce. — **39,0 lat** ([mapa](https://faktografia.eu/mapa?i=median-age&y=2026&u=2205042)) · GUS, BDL, 2026
+- Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **211,3 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021)) · GUS, BDL, 2025
 
 ### 2026-12-03
 
@@ -795,7 +845,6 @@ _wtorek_
 
 **📣 Pomysły na media w dniu premiery:**
 
-- Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **211,3 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021)) · GUS, BDL, 2025
 - Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **97,1 m²** ([mapa](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013)) · GUS, BDL, 2025
 - Mieszkania oddane do użytku na 1000 ludności: średnio 0,0 na 1000 w latach 2023–2025 – najniższa wartość z 2 461 gmin w Polsce. — **0,0 na 1000** ([mapa](https://faktografia.eu/mapa?i=dwellings-per-1000&y=2025&u=1429032)) · GUS, BDL, 2025
 

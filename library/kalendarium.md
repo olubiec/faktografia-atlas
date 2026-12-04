@@ -6,7 +6,7 @@ _Odświeża robot (2026-12-04). Treść jest podmieniana automatycznie; nie edyt
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| — | | |
+| 2026-12-04 | [Ochrona zdrowia psychicznego dzieci i młodzieży w 2025 r.](/obszary-tematyczne/zdrowie/zdrowie/ochrona-zdrowia-psychicznego-dzieci-i-mlodziezy-w-2025-r-,32,1.html) | pobierzemy: 2 wskaźniki główne, 7178 zmiennych biblioteki |
 
 ## Czeka na BDL
 
@@ -63,7 +63,7 @@ _Odświeża robot (2026-12-04). Treść jest podmieniana automatycznie; nie edyt
 | od 2026-11-24 | udział wydatków inwestycyjnych gmin (łącznie z miastami na prawach powiatu) w wydatkach ogółem ([Wyniki finansowe przedsiębiorstw niefinansowych za 3 kwartały 2026 r. (wyniki wstępne)](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/wyniki-finansowe-przedsiebiorstw-niefinansowych-za-3-kwartaly-2026-r-wyniki-wstepne,12,65.html)) |
 | od 2026-11-25 | porady lekarzy podstawowej opieki zdrowotnej – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
 
-_i 1460 więcej_
+_i 1543 więcej_
 
 ## Pobrane
 
@@ -126,58 +126,58 @@ _i 179 więcej_
 
 | Data | Zmienna | Powód |
 | --- | --- | --- |
-| 2026-12-03 | ogółem | poza wytycznymi biblioteki |
-| 2026-12-03 | ogółem | poza wytycznymi biblioteki |
-| 2026-12-03 | mężczyźni | poza wytycznymi biblioteki |
-| 2026-12-03 | kobiety | poza wytycznymi biblioteki |
-| 2026-12-03 | ogółem – 24 lata i mniej | poza wytycznymi biblioteki |
-| 2026-12-03 | ogółem – 25-29 | poza wytycznymi biblioteki |
-| 2026-12-03 | ogółem – 30-39 | poza wytycznymi biblioteki |
-| 2026-12-03 | ogółem – 40-59 | poza wytycznymi biblioteki |
-| 2026-12-03 | ogółem – 60 lat i więcej | poza wytycznymi biblioteki |
-| 2026-12-03 | przedstawiciele organów władzy państwowej i samorządowej, wyżsi urzędnicy i kierownicy przedsiębiorstw | poza wytycznymi biblioteki |
-| 2026-12-03 | specjaliści | poza wytycznymi biblioteki |
-| 2026-12-03 | technicy i inny średni personel | poza wytycznymi biblioteki |
-| 2026-12-03 | pracownicy biurowi | poza wytycznymi biblioteki |
-| 2026-12-03 | pracownicy usług i sprzedawcy | poza wytycznymi biblioteki |
-| 2026-12-03 | pracownicy usług i sprzedawcy | poza wytycznymi biblioteki |
-| 2026-12-03 | rolnicy, ogrodnicy, leśnicy i rybacy | poza wytycznymi biblioteki |
-| 2026-12-03 | robotnicy wykwalifikowani | poza wytycznymi biblioteki |
-| 2026-12-03 | operatorzy i monterzy maszyn i urządzeń | poza wytycznymi biblioteki |
-| 2026-12-03 | pracownicy wykonujący prace proste | poza wytycznymi biblioteki |
-| 2026-12-03 | siły zbrojne | poza wytycznymi biblioteki |
-| 2026-12-03 | ogółem | poza wytycznymi biblioteki |
-| 2026-12-03 | radni | poza wytycznymi biblioteki |
-| 2026-12-03 | przewodniczący | poza wytycznymi biblioteki |
-| 2026-12-03 | z-ca/y przewodniczącego | poza wytycznymi biblioteki |
-| 2026-12-03 | pozostali członkowie | poza wytycznymi biblioteki |
-| 2026-12-03 | powierzchnia użytków rolnych – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-03 | grunty orne – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-03 | sady – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-03 | łąki – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-03 | pastwiska – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-03 | gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-03 | gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-03 | ogółem | poza wytycznymi biblioteki |
-| 2026-12-03 | o nawierzchni twardej | poza wytycznymi biblioteki |
-| 2026-12-03 | o nawierzchni twardej ulepszonej | poza wytycznymi biblioteki |
-| 2026-12-03 | remonty dróg | poza wytycznymi biblioteki |
-| 2026-12-03 | ogółem | poza wytycznymi biblioteki |
-| 2026-12-03 | o nawierzchni twardej | poza wytycznymi biblioteki |
-| 2026-12-03 | o nawierzchni twardej ulepszonej | poza wytycznymi biblioteki |
-| 2026-12-03 | remonty dróg | poza wytycznymi biblioteki |
-| 2026-12-03 | ścieki wymagające oczyszczenia ogółem | poza wytycznymi biblioteki |
-| 2026-12-03 | ścieki wymagające oczyszczenia ogółem | poza wytycznymi biblioteki |
-| 2026-12-03 | ścieki oczyszczane razem | poza wytycznymi biblioteki |
-| 2026-12-03 | ścieki oczyszczane mechanicznie | poza wytycznymi biblioteki |
-| 2026-12-03 | ścieki oczyszczane biologicznie | poza wytycznymi biblioteki |
-| 2026-12-03 | ścieki nieoczyszczane | poza wytycznymi biblioteki |
-| 2026-12-03 | zasoby gminne (komunalne) – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-03 | zasoby gminne (komunalne) – izby | poza wytycznymi biblioteki |
-| 2026-12-03 | zasoby gminne (komunalne) – powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
-| 2026-12-03 | budynki | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – ogółem – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – ogółem – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – ogółem – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – ogółem – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – pomieszczenia szkolne – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – pomieszczenia szkolne – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – pomieszczenia szkolne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – pomieszczenia szkolne – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – oddziały w szkołach – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – oddziały w szkołach – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – oddziały w szkołach – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – oddziały w szkołach – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – nauczyciele pełnozatrudnieni – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – nauczyciele pełnozatrudnieni – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – nauczyciele pełnozatrudnieni – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – nauczyciele pełnozatrudnieni – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – uczniowie – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – uczniowie – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – uczniowie – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – uczniowie – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – absolwenci – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – absolwenci – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – ogółem – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – ogółem – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – ogółem – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – ogółem – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – pomieszczenia szkolne – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – pomieszczenia szkolne – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – pomieszczenia szkolne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – pomieszczenia szkolne – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – nauczyciele pełnozatrudnieni – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – nauczyciele pełnozatrudnieni – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – nauczyciele pełnozatrudnieni – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – nauczyciele pełnozatrudnieni – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – uczniowie – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – uczniowie – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – uczniowie – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – uczniowie – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – absolwenci – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – absolwenci – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dorosłych – ogółem – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dorosłych – oddziały w szkołach – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dorosłych – nauczyciele pełnozatrudnieni – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dorosłych – uczniowie – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły podstawowe dla dorosłych – absolwenci – ogółem | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły zasadnicze dla młodzieży bez specjalnych – oddziały | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły zasadnicze dla młodzieży specjalne – oddziały | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły policealne dzienne bez specjalnych – oddziały | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły policealne (stacjonarne i zaoczne) – oddziały | poza wytycznymi biblioteki |
+| 2026-12-04 | szkoły zasadnicze dla dorosłych (stacjonarne i zaoczne) – oddziały | poza wytycznymi biblioteki |
 
-_i 945115 więcej_
+_i 952210 więcej_
 
 ## Wdrożone (na stronie)
 
@@ -256,11 +256,11 @@ _i 179 więcej_
 
 | # | Rodzaj | Zdanie | Liczba | Źródło i mapa |
 | --- | --- | --- | --- | --- |
-| 1 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
-| 2 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
-| 3 | premiera GUS | Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2… | 9 518,0 na 10 tys. | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011) |
-| 4 | premiera GUS | Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów… | 14 874 zł | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211) |
-| 5 | premiera GUS | Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479… | 211,3 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021) |
-| 6 | premiera GUS | Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2… | 97,1 m² | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013) |
-| 7 | premiera GUS | Mieszkania oddane do użytku na 1000 ludności: średnio 0,0 na 1000 w latach 2023–2025 –… | 0,0 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwellings-per-1000&y=2025&u=1429032) |
-| 8 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479… | 20,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102) |
+| 1 | premiera GUS | Mediana wieku: 39,0 lat w 2026 r. – najniższa wartość z 2 473 gmin w Polsce. | 39,0 lat | [GUS, BDL, 2026](https://faktografia.eu/mapa?i=median-age&y=2026&u=2205042) |
+| 2 | premiera GUS | Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479… | 211,3 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021) |
+| 3 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
+| 4 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
+| 5 | premiera GUS | Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2… | 9 518,0 na 10 tys. | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011) |
+| 6 | premiera GUS | Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów… | 14 874 zł | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211) |
+| 7 | premiera GUS | Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2… | 97,1 m² | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013) |
+| 8 | premiera GUS | Mieszkania oddane do użytku na 1000 ludności: średnio 0,0 na 1000 w latach 2023–2025 –… | 0,0 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwellings-per-1000&y=2025&u=1429032) |
