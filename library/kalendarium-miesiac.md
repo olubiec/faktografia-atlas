@@ -1,6 +1,6 @@
 # Kalendarium: miesiąc po miesiącu
 
-_Odświeża robot (2026-12-03). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
+_Odświeża robot (2026-12-04). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
 
 ✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media · 🤖 nasze działania (zrobione / tygodniowe) · ⚠️ coś się nie wykonało
 
@@ -11,15 +11,15 @@ _Odświeża robot (2026-12-03). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 |   |   |   |   |   |   | 1 |
 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
-| 16 | 17 | 18 | [**19**](#2026-11-19)<br>⚠️ | [**20**](#2026-11-20)<br>⚠️ | [**21**](#2026-11-21)<br>⚠️ | [**22**](#2026-11-22)<br>⚠️ |
-| [**23**](#2026-11-23)<br>⚠️ | [**24**](#2026-11-24)<br>⏳✅⚠️ | [**25**](#2026-11-25)<br>⏳✅⚠️ | [**26**](#2026-11-26)<br>✅⏳📣⚠️ | [**27**](#2026-11-27)<br>✅⏳⚠️ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
+| 16 | 17 | 18 | 19 | [**20**](#2026-11-20)<br>⚠️ | [**21**](#2026-11-21)<br>⚠️ | [**22**](#2026-11-22)<br>⚠️ |
+| [**23**](#2026-11-23)<br>⚠️ | [**24**](#2026-11-24)<br>⏳✅⚠️ | [**25**](#2026-11-25)<br>⏳✅⚠️ | [**26**](#2026-11-26)<br>✅⏳⚠️ | [**27**](#2026-11-27)<br>✅⏳⚠️ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
 | [**30**](#2026-11-30)<br>⏳⚠️ |   |   |   |   |   |   |
 
 ### grudzień 2026
 
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|   | [**1**](#2026-12-01)<br>⏳📣⚠️ | [**2**](#2026-12-02)<br>⏳📣⚠️ | [**3**](#2026-12-03)<br>⏳📅📣🤖 | 4 | 5 | 6 |
+|   | [**1**](#2026-12-01)<br>⏳📣⚠️ | [**2**](#2026-12-02)<br>⏳📣⚠️ | [**3**](#2026-12-03)<br>⏳📣⚠️ | [**4**](#2026-12-04)<br>📣🤖 | 5 | 6 |
 | [**7**](#2026-12-07)<br>🤖 | 8 | 9 | 10 | 11 | 12 | 13 |
 | [**14**](#2026-12-14)<br>🤖 | 15 | 16 | 17 | 18 | 19 | 20 |
 | [**21**](#2026-12-21)<br>🤖 | 22 | 23 | 24 | 25 | 26 | 27 |
@@ -223,13 +223,39 @@ _poniedziałek_
 - 06:17 · Raport tygodniowy SEO (Search Console)
 - 06:47 · Mnożniki tematów z Search Console
 
+### 2026-12-04
+
+_piątek_
+
+**🤖 Nasze działania tego dnia:**
+
+- ✅ zrobione:
+  - 02:10 · Pobranie danych GUS do mapy
+- 🕐 jeszcze nie było przebiegu:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - 05:17 · Kontrola strony na produkcji
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ↪ przeniesione z 2026-12-03 (tam się nie wykonały):
+  - Pobranie danych GUS do mapy
+
+**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
+
+- ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47247882332)
+
+**📣 Pomysły na media w dniu premiery:**
+
+- Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479 gmin w Polsce. — **20,1 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102)) · GUS, BDL, 2025
+
 ### 2026-12-03
 
 _czwartek_
 
 **GUS publikuje:** [Baza organizacji i instytucji polskich i polonijnych za granicą](https://stat.gov.pl/obszary-tematyczne/ludnosc/polonia-i-polacy-w-swiecie/baza-organizacji-i-instytucji-polskich-i-polonijnych-za-granica,2,10.html)
 
-<details><summary>⏳ 157 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 157 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳  farmaceuci (2026-12-03)
 - ⏳ 0 - 9 (2026-12-03)
@@ -271,13 +297,13 @@ _czwartek_
 - ⏳ gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem (2026-12-03)
 - ⏳ hale i sale sportowe na 10 tys. ludności (2026-12-03)
 - ⏳ instytucje otoczenia biznesu na 10 tys. podmiotów gospodarki narodowej (2026-12-03)
-- … i 118 kolejnych
+- … i 117 kolejnych
 
 </details>
 
 **GUS publikuje:** [Przedsiębiorstwa niefinansowe powstałe w 2025 r.](https://stat.gov.pl/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/przedsiebiorstwa-niefinansowe-powstale-w-2025-r-,25,9.html)
 
-<details><summary>⏳ 90 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 90 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ 0 - 9 (2026-12-03)
 - ⏳ 10 - 49 (2026-12-03)
@@ -319,13 +345,13 @@ _czwartek_
 - ⏳ miejscowe zagrożenia na 1000 ludności (2026-12-03)
 - ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 10 tys. mieszkańców (2026-12-03)
 - ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 1000 mieszkańców (2026-12-03)
-- … i 51 kolejnych
+- … i 50 kolejnych
 
 </details>
 
 **GUS publikuje:** [Wskaźniki cen producentów usług związanych z obsługą działalności gospodarczej w 3 kwartale 2026 r.](https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-producentow-uslug-zwiazanych-z-obsluga-dzialalnosci-gospodarczej-w-3-kwartale-2026-r-,17,27.html)
 
-<details><summary>⏳ 97 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 97 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ 0 - 9 (2026-12-03)
 - ⏳ 10 - 49 (2026-12-03)
@@ -367,7 +393,7 @@ _czwartek_
 - ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 1000 mieszkańców (2026-12-03)
 - ⏳ nowo zarejestrowane podmioty gospodarki narodowej w sektorze prywatnym na 10 tys. mieszkańców (2026-12-03)
 - ⏳ obiekty sportowe ogółem przypadające na 10 tys. ludności (2026-12-03)
-- … i 58 kolejnych
+- … i 57 kolejnych
 
 </details>
 
@@ -421,7 +447,7 @@ _czwartek_
 
 **GUS publikuje:** [Wyniki finansowe przedsiębiorstw za 3 kwartały 2026 r. (wyniki ostateczne)](https://stat.gov.pl/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/wyniki-finansowe-przedsiebiorstw-za-3-kwartaly-2026-r-wyniki-ostateczne,43,3.html)
 
-<details><summary>⏳ 124 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 124 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ 0 - 9 (2026-12-03)
 - ⏳ 10 - 49 (2026-12-03)
@@ -463,7 +489,7 @@ _czwartek_
 - ⏳ jednostki wykreślone z rejestru REGON na 10 tys. ludności (2026-12-03)
 - ⏳ kluby (2026-12-03)
 - ⏳ kluby sportowe na 10 tys. ludności (2026-12-03)
-- … i 85 kolejnych
+- … i 84 kolejnych
 
 </details>
 
@@ -476,7 +502,7 @@ _czwartek_
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-- 🕐 jeszcze nie było przebiegu:
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
   - 02:10 · Pobranie danych GUS do mapy
 - ↪ przeniesione z 2026-12-02 (tam się nie wykonały):
   - Zgłoszenie adresów do wyszukiwarek (IndexNow)
@@ -487,7 +513,7 @@ _czwartek_
 - ✅ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47173935599)
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47030503504)
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47043989021)
-- ✅ Odświeżenie tego kalendarza · 6 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47030695181)
+- ✅ Odświeżenie tego kalendarza · 7 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47030695181)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47110011162)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47031013831)
 
@@ -1503,10 +1529,6 @@ _czwartek_
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 3 przebiegi · harmonogram, ręcznie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/45824474412)
 - ❌ Testy (CI) · 29 przebiegów · push, pull request, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/45756548248)
 
-**📣 Pomysły na media w dniu premiery:**
-
-- Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **36,2 %** ([mapa](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052)) · GUS, BDL, 2025
-
 ### 2026-11-25
 
 _środa_
@@ -1997,37 +2019,9 @@ _piątek_
   - 05:17 · Kontrola strony na produkcji
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-- ↪ przeniesione z 2026-11-19 (tam się nie wykonały):
-  - Odświeżenie tego kalendarza
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-  - Premiery GUS z dnia: sprawdzenie i pobranie
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 3 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44635719333)
+- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44745332329)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44703000889)
 - ⚠️ Testy (CI) · 55 przebiegów (✅ 15, ❌ 40) · pull request, push · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44684207410)
-
-### 2026-11-19
-
-_czwartek_
-
-**🤖 Nasze działania tego dnia:**
-
-- ✅ zrobione:
-  - 02:10 · Pobranie danych GUS do mapy
-  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-
-**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
-
-- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44537600224)
-- ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44490144831)
-- ⚠️ Testy (CI) · 84 przebiegi (✅ 58, ❌ 26) · push, pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44463168786)

@@ -1,16 +1,12 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-03). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-04). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| 2026-12-03 | [Wskaźniki cen producentów usług związanych z obsługą działalności gospodarczej w 3 kwartale 2026 r.](/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-producentow-uslug-zwiazanych-z-obsluga-dzialalnosci-gospodarczej-w-3-kwartale-2026-r-,17,27.html) | pobierzemy: 1 wskaźnik główny, 21834 zmienne biblioteki |
-| 2026-12-03 | [Baza organizacji i instytucji polskich i polonijnych za granicą](/obszary-tematyczne/ludnosc/polonia-i-polacy-w-swiecie/baza-organizacji-i-instytucji-polskich-i-polonijnych-za-granica,2,10.html) | pobierzemy: 1 wskaźnik główny, 33997 zmiennych biblioteki |
-| 2026-12-03 | [Przedsiębiorstwa niefinansowe powstałe w 2025 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/przedsiebiorstwa-niefinansowe-powstale-w-2025-r-,25,9.html) | pobierzemy: 1 wskaźnik główny, 26835 zmiennych biblioteki |
-| 2026-12-03 | [Wyniki finansowe przedsiębiorstw za 3 kwartały 2026 r. (wyniki ostateczne)](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/wyniki-finansowe-przedsiebiorstw-za-3-kwartaly-2026-r-wyniki-ostateczne,43,3.html) | pobierzemy: 1 wskaźnik główny, 89876 zmiennych biblioteki |
-| 2026-12-03 | [Wskaźniki zielonej gospodarki w Polsce 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/wskazniki-zielonej-gospodarki-w-polsce-2026,10,5.html) | pobierzemy: 6108 zmiennych biblioteki |
+| — | | |
 
 ## Czeka na BDL
 
@@ -267,4 +263,4 @@ _i 179 więcej_
 | 5 | premiera GUS | Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479… | 211,3 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021) |
 | 6 | premiera GUS | Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2… | 97,1 m² | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013) |
 | 7 | premiera GUS | Mieszkania oddane do użytku na 1000 ludności: średnio 0,0 na 1000 w latach 2023–2025 –… | 0,0 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwellings-per-1000&y=2025&u=1429032) |
-| 8 | premiera GUS | Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 36,2 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052) |
+| 8 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479… | 20,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102) |
