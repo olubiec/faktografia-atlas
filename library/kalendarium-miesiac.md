@@ -1,6 +1,6 @@
 # Kalendarium: miesiąc po miesiącu
 
-_Odświeża robot (2026-12-04). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
+_Odświeża robot (2026-12-05). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
 
 ✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media · 🤖 nasze działania (zrobione / tygodniowe) · ⚠️ coś się nie wykonało
 
@@ -11,7 +11,7 @@ _Odświeża robot (2026-12-04). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 |   |   |   |   |   |   | 1 |
 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
-| 16 | 17 | 18 | 19 | [**20**](#2026-11-20)<br>⚠️ | [**21**](#2026-11-21)<br>⚠️ | [**22**](#2026-11-22)<br>⚠️ |
+| 16 | 17 | 18 | 19 | 20 | [**21**](#2026-11-21)<br>⚠️ | [**22**](#2026-11-22)<br>⚠️ |
 | [**23**](#2026-11-23)<br>⚠️ | [**24**](#2026-11-24)<br>⏳✅⚠️ | [**25**](#2026-11-25)<br>⏳✅⚠️ | [**26**](#2026-11-26)<br>✅⏳⚠️ | [**27**](#2026-11-27)<br>✅⏳⚠️ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
 | [**30**](#2026-11-30)<br>⏳⚠️ |   |   |   |   |   |   |
 
@@ -19,7 +19,7 @@ _Odświeża robot (2026-12-04). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|   | [**1**](#2026-12-01)<br>⏳📣⚠️ | [**2**](#2026-12-02)<br>⏳📣⚠️ | [**3**](#2026-12-03)<br>⏳📣⚠️ | [**4**](#2026-12-04)<br>⏳📅📣🤖 | 5 | 6 |
+|   | [**1**](#2026-12-01)<br>⏳📣⚠️ | [**2**](#2026-12-02)<br>⏳📣⚠️ | [**3**](#2026-12-03)<br>⏳📣⚠️ | [**4**](#2026-12-04)<br>⏳📣🤖 | [**5**](#2026-12-05)<br>🤖 | 6 |
 | [**7**](#2026-12-07)<br>🤖 | 8 | 9 | 10 | 11 | 12 | 13 |
 | [**14**](#2026-12-14)<br>🤖 | 15 | 16 | 17 | 18 | 19 | 20 |
 | [**21**](#2026-12-21)<br>🤖 | 22 | 23 | 24 | 25 | 26 | 27 |
@@ -223,13 +223,34 @@ _poniedziałek_
 - 06:17 · Raport tygodniowy SEO (Search Console)
 - 06:47 · Mnożniki tematów z Search Console
 
+### 2026-12-05
+
+_sobota_
+
+**🤖 Nasze działania tego dnia:**
+
+- ✅ zrobione:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+- 🕐 jeszcze nie było przebiegu:
+  - 02:10 · Pobranie danych GUS do mapy
+  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - 05:17 · Kontrola strony na produkcji
+  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+
+**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
+
+- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47447223563)
+- ✅ Odświeżenie tego kalendarza · 1 przebieg · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47447666600)
+
 ### 2026-12-04
 
 _piątek_
 
 **GUS publikuje:** [Ochrona zdrowia psychicznego dzieci i młodzieży w 2025 r.](https://stat.gov.pl/obszary-tematyczne/zdrowie/zdrowie/ochrona-zdrowia-psychicznego-dzieci-i-mlodziezy-w-2025-r-,32,1.html)
 
-<details><summary>⏳ 83 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 83 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳  farmaceuci (2026-12-04)
 - ⏳ apteki (2026-12-04)
@@ -271,7 +292,7 @@ _piątek_
 - ⏳ ludność w wieku produkcyjnym (stan na 30 czerwca) (2026-12-04)
 - ⏳ ludność w wieku uprawniającym do zasiłku rodzinnego (wiek: 0-23 lat - stan na 30 czerwca) (2026-12-04)
 - ⏳ miejsca w klubach dziecięcych (2026-12-04)
-- … i 45 kolejnych
+- … i 43 kolejnych
 
 </details>
 
@@ -2040,12 +2061,6 @@ _sobota_
   - 05:17 · Kontrola strony na produkcji
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-- ↪ przeniesione z 2026-11-20 (tam się nie wykonały):
-  - Odświeżenie tego kalendarza
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-  - Premiery GUS z dnia: sprawdzenie i pobranie
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
@@ -2055,26 +2070,4 @@ _sobota_
 - ✅ npm_and_yarn in /. - Update #1720572033 · 1 przebieg · dynamic · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44914437136)
 - ⚠️ Odświeżenie wzorców zrzutów · 4 przebiegi (✅ 3, ❌ 1) · ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44879219447)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44883970620)
-- ❌ Testy (CI) · 93 przebiegi · push, pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44833992125)
-
-### 2026-11-20
-
-_piątek_
-
-**🤖 Nasze działania tego dnia:**
-
-- ✅ zrobione:
-  - 02:10 · Pobranie danych GUS do mapy
-  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-
-**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
-
-- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44745332329)
-- ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44703000889)
-- ⚠️ Testy (CI) · 55 przebiegów (✅ 15, ❌ 40) · pull request, push · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44684207410)
+- ❌ Testy (CI) · 78 przebiegów · push, pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/44841182631)

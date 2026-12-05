@@ -1,12 +1,12 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-04). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-05). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| 2026-12-04 | [Ochrona zdrowia psychicznego dzieci i młodzieży w 2025 r.](/obszary-tematyczne/zdrowie/zdrowie/ochrona-zdrowia-psychicznego-dzieci-i-mlodziezy-w-2025-r-,32,1.html) | pobierzemy: 2 wskaźniki główne, 7178 zmiennych biblioteki |
+| — | | |
 
 ## Czeka na BDL
 
