@@ -6,7 +6,7 @@ _Odświeża robot (2026-12-07). Treść jest podmieniana automatycznie; nie edyt
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| — | | |
+| 2026-12-07 | [Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html) | pobierzemy: 38531 zmiennych biblioteki |
 
 ## Czeka na BDL
 
@@ -63,7 +63,7 @@ _Odświeża robot (2026-12-07). Treść jest podmieniana automatycznie; nie edyt
 | od 2026-11-24 | udział wydatków inwestycyjnych gmin (łącznie z miastami na prawach powiatu) w wydatkach ogółem ([Wyniki finansowe przedsiębiorstw niefinansowych za 3 kwartały 2026 r. (wyniki wstępne)](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/wyniki-finansowe-przedsiebiorstw-niefinansowych-za-3-kwartaly-2026-r-wyniki-wstepne,12,65.html)) |
 | od 2026-11-25 | porady lekarzy podstawowej opieki zdrowotnej – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
 
-_i 1543 więcej_
+_i 1658 więcej_
 
 ## Pobrane
 
@@ -126,58 +126,58 @@ _i 179 więcej_
 
 | Data | Zmienna | Powód |
 | --- | --- | --- |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – ogółem – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – ogółem – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – ogółem – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – ogółem – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – pomieszczenia szkolne – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – pomieszczenia szkolne – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – pomieszczenia szkolne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – pomieszczenia szkolne – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – oddziały w szkołach – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – oddziały w szkołach – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – oddziały w szkołach – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – oddziały w szkołach – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – nauczyciele pełnozatrudnieni – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – nauczyciele pełnozatrudnieni – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – nauczyciele pełnozatrudnieni – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – nauczyciele pełnozatrudnieni – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – uczniowie – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – uczniowie – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – uczniowie – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – uczniowie – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – absolwenci – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – absolwenci – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – ogółem – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – ogółem – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – ogółem – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – ogółem – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – pomieszczenia szkolne – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – pomieszczenia szkolne – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – pomieszczenia szkolne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – pomieszczenia szkolne – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – nauczyciele pełnozatrudnieni – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – nauczyciele pełnozatrudnieni – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – nauczyciele pełnozatrudnieni – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – nauczyciele pełnozatrudnieni – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – uczniowie – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – uczniowie – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – uczniowie – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – uczniowie – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – absolwenci – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe specjalne dla dzieci i młodzieży – absolwenci – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dorosłych – ogółem – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dorosłych – oddziały w szkołach – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dorosłych – nauczyciele pełnozatrudnieni – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dorosłych – uczniowie – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły podstawowe dla dorosłych – absolwenci – ogółem | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły zasadnicze dla młodzieży bez specjalnych – oddziały | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły zasadnicze dla młodzieży specjalne – oddziały | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły policealne dzienne bez specjalnych – oddziały | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły policealne (stacjonarne i zaoczne) – oddziały | poza wytycznymi biblioteki |
-| 2026-12-04 | szkoły zasadnicze dla dorosłych (stacjonarne i zaoczne) – oddziały | poza wytycznymi biblioteki |
+| 2026-12-07 | pracownicy usług i sprzedawcy | poza wytycznymi biblioteki |
+| 2026-12-07 | ścieki wymagające oczyszczenia ogółem | poza wytycznymi biblioteki |
+| 2026-12-07 | ścieki oczyszczane razem | poza wytycznymi biblioteki |
+| 2026-12-07 | ścieki oczyszczane mechanicznie | poza wytycznymi biblioteki |
+| 2026-12-07 | ścieki oczyszczane biologicznie | poza wytycznymi biblioteki |
+| 2026-12-07 | ścieki nieoczyszczane | poza wytycznymi biblioteki |
+| 2026-12-07 | oczyszczalnie – mechaniczne | poza wytycznymi biblioteki |
+| 2026-12-07 | oczyszczalnie – chemiczne | poza wytycznymi biblioteki |
+| 2026-12-07 | oczyszczalnie – biologiczne | poza wytycznymi biblioteki |
+| 2026-12-07 | przepustowość projektowa oczyszczalni – mechaniczne | poza wytycznymi biblioteki |
+| 2026-12-07 | przepustowość projektowa oczyszczalni – chemiczne | poza wytycznymi biblioteki |
+| 2026-12-07 | przepustowość projektowa oczyszczalni – biologiczne | poza wytycznymi biblioteki |
+| 2026-12-07 | budynki | poza wytycznymi biblioteki |
+| 2026-12-07 | mieszkania | poza wytycznymi biblioteki |
+| 2026-12-07 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
+| 2026-12-07 | ogółem – mieszkania | poza wytycznymi biblioteki |
+| 2026-12-07 | ogółem – izby | poza wytycznymi biblioteki |
+| 2026-12-07 | ogółem – powierzchnia użytkowa | poza wytycznymi biblioteki |
+| 2026-12-07 | spółdzielcze – mieszkania | poza wytycznymi biblioteki |
+| 2026-12-07 | spółdzielcze – izby | poza wytycznymi biblioteki |
+| 2026-12-07 | spółdzielcze – powierzchnia użytkowa | poza wytycznymi biblioteki |
+| 2026-12-07 | zakładowe – mieszkania | poza wytycznymi biblioteki |
+| 2026-12-07 | zakładowe – izby | poza wytycznymi biblioteki |
+| 2026-12-07 | zakładowe – powierzchnia użytkowa | poza wytycznymi biblioteki |
+| 2026-12-07 | komunalne – mieszkania | poza wytycznymi biblioteki |
+| 2026-12-07 | komunalne – izby | poza wytycznymi biblioteki |
+| 2026-12-07 | komunalne – powierzchnia użytkowa | poza wytycznymi biblioteki |
+| 2026-12-07 | indywidualne – mieszkania | poza wytycznymi biblioteki |
+| 2026-12-07 | indywidualne – izby | poza wytycznymi biblioteki |
+| 2026-12-07 | indywidualne – powierzchnia użytkowa | poza wytycznymi biblioteki |
+| 2026-12-07 | mieszkania uzyskane do dyspozycji | poza wytycznymi biblioteki |
+| 2026-12-07 | mieszkania rozdysponowane ogółem | poza wytycznymi biblioteki |
+| 2026-12-07 | mieszkania rozdysponowane na inne cele niż mieszkalne | poza wytycznymi biblioteki |
+| 2026-12-07 | stałe punkty sprzedaży drobnodetalicznej ogółem | poza wytycznymi biblioteki |
+| 2026-12-07 | stałe punkty sprzedaży drobnodetalicznej na targowiskach czynnych codziennie | poza wytycznymi biblioteki |
+| 2026-12-07 | targowiska lub miejsca na ulicach i placach do prowadzenia sprzedaży sezonowej | poza wytycznymi biblioteki |
+| 2026-12-07 | roczne wpływy z opłaty targowej na targowiskach stałych i sezonowych ogółem | poza wytycznymi biblioteki |
+| 2026-12-07 | przedszkola bez specjalnych – oddziały – ogółem | poza wytycznymi biblioteki |
+| 2026-12-07 | przedszkola bez specjalnych – oddziały – prowadzone przez organy samorządu terytorialnego | poza wytycznymi biblioteki |
+| 2026-12-07 | przedszkola specjalne – oddziały – ogółem | poza wytycznymi biblioteki |
+| 2026-12-07 | przedszkola specjalne – oddziały – prowadzone przez organy samorządu terytorialnego | poza wytycznymi biblioteki |
+| 2026-12-07 | pracownicy bibliotek (działalności podstawowej) | poza wytycznymi biblioteki |
+| 2026-12-07 | w sekcji A – sektor publiczny | poza wytycznymi biblioteki |
+| 2026-12-07 | zmienna 1263 | poza wytycznymi biblioteki |
+| 2026-12-07 | zmienna 1266 | poza wytycznymi biblioteki |
+| 2026-12-07 | zmienna 1269 | poza wytycznymi biblioteki |
+| 2026-12-07 | zmienna 1272 | poza wytycznymi biblioteki |
+| 2026-12-07 | zmienna 1275 | poza wytycznymi biblioteki |
+| 2026-12-07 | zmienna 1278 | poza wytycznymi biblioteki |
+| 2026-12-07 | zmienna 1281 | poza wytycznymi biblioteki |
 
-_i 952210 więcej_
+_i 990626 więcej_
 
 ## Wdrożone (na stronie)
 

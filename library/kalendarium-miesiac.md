@@ -20,7 +20,7 @@ _Odświeża robot (2026-12-07). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |   | [**1**](#2026-12-01)<br>⏳📣⚠️ | [**2**](#2026-12-02)<br>⏳📣⚠️ | [**3**](#2026-12-03)<br>⏳📣⚠️ | [**4**](#2026-12-04)<br>⏳📣🤖 | [**5**](#2026-12-05)<br>🤖 | [**6**](#2026-12-06)<br>🤖 |
-| [**7**](#2026-12-07)<br>🤖 | 8 | 9 | 10 | 11 | 12 | 13 |
+| [**7**](#2026-12-07)<br>⏳🤖 | 8 | 9 | 10 | 11 | 12 | 13 |
 | [**14**](#2026-12-14)<br>🤖 | 15 | 16 | 17 | 18 | 19 | 20 |
 | [**21**](#2026-12-21)<br>🤖 | 22 | 23 | 24 | 25 | 26 | 27 |
 | [**28**](#2026-12-28)<br>🤖 | 29 | 30 | 31 |   |   |   |
@@ -218,6 +218,54 @@ _poniedziałek_
 
 _poniedziałek_
 
+**GUS publikuje:** [Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](https://stat.gov.pl/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)
+
+<details><summary>⏳ 115 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ boiska do gier małych na 10 tys. ludności (2026-12-07)
+- ⏳ boiska do gier wielkich na 10 tys. ludności (2026-12-07)
+- ⏳ boiska uniwersalne (wielozadaniowe) na 10 tys. ludności (2026-12-07)
+- ⏳ budynki biurowe (PKOB 122) (2026-12-07)
+- ⏳ budynki handlowo-usługowe (PKOB 123) (2026-12-07)
+- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-07)
+- ⏳ budynki mieszkalne ogółem (PKOB 11) (2026-12-07)
+- ⏳ budynki mieszkalne wielorodzinne (PKOB 1122) (2026-12-07)
+- ⏳ budynki niemieszkalne ogółem (PKOB 12) (2026-12-07)
+- ⏳ budynki przemysłowe i magazynowe (PKOB 125) (2026-12-07)
+- ⏳ budynki transportu i łączności (PKOB 124) (2026-12-07)
+- ⏳ gminy łącznie z miastami na prawach powiatu (2026-12-07)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych (2026-12-07)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych (2026-12-07)
+- ⏳ gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem (2026-12-07)
+- ⏳ hale i sale sportowe na 10 tys. ludności (2026-12-07)
+- ⏳ hotele i budynki zakwaterowania turystycznego (PKOB 121) (2026-12-07)
+- ⏳ indywidualne – mieszkania (2026-12-07)
+- ⏳ indywidualne – powierzchnia użytkowa mieszkań (2026-12-07)
+- ⏳ komunalne – mieszkania (2026-12-07)
+- ⏳ komunalne – powierzchnia użytkowa mieszkań (2026-12-07)
+- ⏳ korty tenisowe otwarte i kryte na 10 tys. ludności (2026-12-07)
+- ⏳ liczba mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności (2026-12-07)
+- ⏳ liczba nowych budynków biurowych oddanych do użytkowania na 1000 ludności (2026-12-07)
+- ⏳ liczba nowych budynków handlowo-usługowych oddanych do użytkowania na 1000 ludności (2026-12-07)
+- ⏳ liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-07)
+- ⏳ liczba nowych budynków niemieszkalnych oddanych do użytkowania na 1000 ludności (2026-12-07)
+- ⏳ liczba nowych budynków oddanych do użytkowania na 1000 ludności (2026-12-07)
+- ⏳ liczba nowych budynków przemysłowych i magazynowych oddanych do użytkowania na 1000 ludności (2026-12-07)
+- ⏳ liczba nowych budynków transportu i łączności oddanych do użytkowania na 1000 ludności (2026-12-07)
+- ⏳ liczba nowych hoteli i budynków zakwaterowania turystycznego oddanych do użytkowania na 1000 ludności (2026-12-07)
+- ⏳ liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności (2026-12-07)
+- ⏳ lodowiska sztucznie mrożone niezadaszone oraz kryte na 10 tys. ludności (2026-12-07)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-12-07)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-12-07)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-12-07)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-12-07)
+- ⏳ miasta na prawach powiatu (2026-12-07)
+- ⏳ mieszkania oddane do użytkowania na 10 tys. ludności (2026-12-07)
+- ⏳ mieszkania oddane do użytkowania na 1000 ludności (2026-12-07)
+- … i 75 kolejnych
+
+</details>
+
 **🤖 Nasze działania tego dnia:**
 
 - ✅ zrobione:
@@ -225,8 +273,8 @@ _poniedziałek_
   - 02:10 · Pobranie danych GUS do mapy
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - 05:17 · Kontrola strony na produkcji
-- 🕐 jeszcze nie było przebiegu:
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+- 🕐 jeszcze nie było przebiegu:
   - 06:17 · Raport tygodniowy SEO (Search Console)
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 06:47 · Mnożniki tematów z Search Console
@@ -234,8 +282,9 @@ _poniedziałek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
+- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47863356125)
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47852601160)
-- ✅ Odświeżenie tego kalendarza · 4 przebiegi · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47713532533)
+- ✅ Odświeżenie tego kalendarza · 5 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47713532533)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47793396674)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47854499644)
 
