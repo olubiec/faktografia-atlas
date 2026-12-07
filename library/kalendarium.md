@@ -1,6 +1,6 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-06). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-07). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
