@@ -96,11 +96,11 @@
         "teryt": "1434031",
         "podpis": "% mieszkańców 65+, {nazwa} · typowa gmina: 20%"
       },
-      "lektor": "To młoda gmina. Osoby po sześćdziesiątce piątce to tu jedenaście procent mieszkańców. W typowej gminie dwadzieścia.",
+      "lektor": "To młoda gmina. Osoby po sześćdziesiątym piątym roku życia to tu jedenaście procent mieszkańców. W typowej gminie dwadzieścia.",
       "napis": "To młoda gmina. Osoby 65+ to tu 11% mieszkańców. W typowej gminie 20%.",
       "wycinek": [
         20.92,
-        28.92
+        29.05
       ]
     },
     {
@@ -119,8 +119,8 @@
       },
       "lektor": "Rodzi się tu więcej ludzi, niż umiera. W większości gmin w Polsce jest odwrotnie.",
       "wycinek": [
-        28.92,
-        33.48
+        29.05,
+        33.61
       ]
     },
     {
@@ -140,8 +140,8 @@
       "lektor": "I coś, czego się nie spodziewałem: gmina ma do wydania mniej na mieszkańca niż typowa. Siedem tysięcy trzysta złotych wobec prawie dziewięciu.",
       "napis": "I coś, czego się nie spodziewałem: gmina ma do wydania mniej na mieszkańca niż typowa. 7300 zł wobec prawie 9 tys.",
       "wycinek": [
-        33.48,
-        42.26
+        33.61,
+        42.39
       ]
     },
     {
@@ -158,8 +158,8 @@
       ],
       "lektor": "Możliwe, że to dlatego, że w Ząbkach głównie się mieszka, a duże firmy, które płacą gminom podatki, są gdzie indziej. Liczby tego nie rozstrzygają.",
       "wycinek": [
-        42.26,
-        50.76
+        42.39,
+        50.89
       ]
     },
     {
@@ -183,8 +183,8 @@
         "podpis": "os./km², {nazwa} · Polska: 119"
       },
       "wycinek": [
-        50.76,
-        54.48
+        50.89,
+        54.61
       ]
     }
   ],
