@@ -25,7 +25,6 @@ const FOOTER_LINKS: readonly (readonly [string, string])[] = [
   ['/o-projekcie', 'O projekcie'],
   ['/zrodla', 'Skąd są dane'],
   ['/prywatnosc', 'Prywatność i zgoda'],
-  ['https://github.com/olubiec/faktografia-atlas', 'GitHub'],
   ['https://creativecommons.org/licenses/by/4.0/deed.pl', 'CC BY 4.0'],
 ];
 

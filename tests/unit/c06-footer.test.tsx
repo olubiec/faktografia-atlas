@@ -12,14 +12,13 @@ const hrefs = [...html.matchAll(/<a [^>]*href="([^"]+)"/g)].map((m) => m[1]);
 
 describe('C06: stopka na LinkList', () => {
   // S09 (D9, zgoda właściciela): 7. link „Miejsca” → /miejsca.
-  it('ma dokładnie 11 linków: 7 podstawowych + X, Instagram, TikTok, e-mail', () => {
+  it('ma dokładnie 10 linków: 6 podstawowych + X, Instagram, TikTok, e-mail', () => {
     expect(hrefs).toEqual([
       '/mapa',
       '/miejsca',
       '/o-projekcie',
       '/zrodla',
       '/prywatnosc',
-      'https://github.com/olubiec/faktografia-atlas',
       'https://creativecommons.org/licenses/by/4.0/deed.pl',
       'https://x.com/faktografia_eu',
       'https://www.instagram.com/faktografia.eu',
@@ -36,7 +35,7 @@ describe('C06: stopka na LinkList', () => {
   });
   it('linki mają pole dotykowe min. 44 px i nie mają cieni ani kolorów na sztywno', () => {
     const links = html.match(/<a [^>]+>/g) ?? [];
-    expect(links.length).toBe(11);
+    expect(links.length).toBe(10);
     for (const l of links) {
       expect(l).toContain('min-h-[44px]');
       expect(l).not.toContain('shadow-');
