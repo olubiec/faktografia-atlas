@@ -1,6 +1,6 @@
 # 05 – Zgadnij (robocza nazwa): gdzie jest najwięcej lasu
 
-> **Wersja 2 (8.12):** nowy tekst i scenariusz pod nowy format i głos Mikail są w `PLAN-9-15-12.md` (§3–4). Poniżej wersja 1 nagrana 2.12; JSON zmieniamy po nowym nagraniu.
+> **Wersja 2 (8.12) – aktualna:** tekst i scenariusz w `PLAN-9-15-12.md` (R05), nagrana Mikailem A 8.12, JSON już w wersji 2 (51 s). Poniżej archiwalna wersja 1 z 2.12.
 
 | Pole | Treść |
 |---|---|

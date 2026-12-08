@@ -17,85 +17,112 @@
     "Gdzie w Polsce jest",
     "najwięcej lasu?"
   ],
-  "tempo": 1.08,
+  "dlugosc": [
+    25,
+    55
+  ],
   "sceny": [
     {
-      "kamera": "polska",
+      "kamera": [
+        "1821022",
+        "2005022",
+        "0201052"
+      ],
       "zagadka": true,
-      "lektor": "W której gminie las zajmuje największą część powierzchni?",
+      "etykiety": [
+        "1821022",
+        "2005022",
+        "0201052"
+      ],
+      "lektor": "Zgadnij, w której gminie w Polsce las zajmuje największą część powierzchni. Cisna, Białowieża czy Osiecznica?",
+      "pauza": 3,
       "wycinek": [
         0,
-        3.31
+        8.02
       ]
     },
     {
-      "zagadka": true,
-      "lektor": "Trzy sekundy na typ.",
-      "wycinek": [
-        3.46,
-        4.54
-      ],
-      "pauza": 1.9
-    },
-    {
-      "kamera": "polska",
       "zakresl": "1821022",
-      "etykiety": [
-        "1821022"
-      ],
       "liczba": {
         "teryt": "1821022",
         "podpis": "% powierzchni pod lasem, gmina {nazwa}"
       },
-      "lektor": "Najwięcej lasu ma gmina Cisna w Bieszczadach: ponad osiemdziesiąt osiem procent.",
-      "napis": "Najwięcej lasu ma gmina Cisna w Bieszczadach: ponad 88%.",
+      "lektor": "Cisna w Bieszczadach. Las to tam ponad osiemdziesiąt osiem procent gminy. Białowieża przegrywa o włos: prawie osiemdziesiąt osiem.",
+      "napis": "Cisna w Bieszczadach. Las to tam ponad 88% gminy. Białowieża przegrywa o włos: prawie 88.",
       "wycinek": [
-        4.99,
-        9.29
+        8.02,
+        16.68
+      ]
+    },
+    {
+      "liczba": {
+        "teryt": "1821022",
+        "podpis": "% pod lasem, {nazwa} · typowa gmina: 22%"
+      },
+      "lektor": "A w typowej gminie las zajmuje dwadzieścia dwa procent.",
+      "napis": "A w typowej gminie las zajmuje 22%.",
+      "wycinek": [
+        16.68,
+        20.18
       ]
     },
     {
       "kamera": [
-        "1821022",
-        "2005022"
+        "2209011",
+        "1421011",
+        "2804032",
+        "1204032"
       ],
-      "zakresl": "2005022",
       "etykiety": [
-        "1821022",
-        "2005022"
+        "2209011",
+        "1421011",
+        "2804032",
+        "1204032"
       ],
+      "zakresl": "2209011",
       "liczba": {
-        "teryt": "2005022",
-        "podpis": "% powierzchni pod lasem, gmina {nazwa}"
+        "teryt": "2209011",
+        "podpis": "% pod lasem, {nazwa} · las = min. 10 arów"
       },
-      "lektor": "Druga jest Białowieża, a w typowej gminie las zajmuje dwadzieścia dwa procent.",
-      "napis": "Druga jest Białowieża, a w typowej gminie las zajmuje 22%.",
+      "teza": [
+        "Tu las to",
+        "okrągłe zero"
+      ],
+      "lektor": "A drugi koniec? W siedemnastu gminach las w statystyce to okrągłe zero. Nie znaczy to, że nie ma tam ani jednego drzewa. Lasem jest dopiero zwarty teren od dziesięciu arów, więc park czy drzewa przy drodze się nie liczą.",
+      "napis": "A drugi koniec? W 17 gminach las w statystyce to okrągłe zero. Nie znaczy to, że nie ma tam ani jednego drzewa. Lasem jest dopiero zwarty teren od 10 arów, więc park czy drzewa przy drodze się nie liczą.",
       "wycinek": [
-        9.44,
-        14.16
+        20.18,
+        33.5
       ]
     },
     {
-      "kamera": "0407011",
-      "zakresl": "0407011",
-      "etykiety": [
-        "0407011"
+      "kamera": [
+        "2804032",
+        "1204032"
       ],
+      "etykiety": [
+        "2804032",
+        "1204032"
+      ],
+      "zakresl": "2804032",
       "liczba": {
-        "teryt": "0407011",
-        "podpis": "% powierzchni pod lasem, gmina {nazwa}"
+        "teryt": "2804032",
+        "podpis": "% pod lasem, gmina {nazwa}"
       },
-      "lektor": "Siedemnaście gmin nie ma lasu wcale, to prawie same miasta, jak Inowrocław.",
-      "napis": "Siedemnaście gmin nie ma lasu wcale, to prawie same miasta, jak Inowrocław.",
+      "teza": [
+        "Ile lasu jest",
+        "u ciebie?"
+      ],
+      "lektor": "Takie zero mają głównie miasta, jak Malbork czy Piastów. Ale też wsie: Gronowo Elbląskie na Żuławach i Gręboszów nad Wisłą. Tam od wieków są pola uprawne. A ile lasu jest u ciebie? Napisz gminę.",
       "wycinek": [
-        14.34,
-        18.91
+        33.5,
+        46.32
       ]
     }
   ],
   "glos": {
-    "voice_id": "sMFqNNk2AXwIgMKIdXwN",
-    "model": "eleven_v3",
-    "stabilnosc": 0.5
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
   }
 }

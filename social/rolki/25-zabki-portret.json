@@ -1,0 +1,196 @@
+{
+  "nr": "25",
+  "slug": "zabki-portret",
+  "wskaznik": "density",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Ząbki w liczbach.",
+  "podtytul": "Gęstość zaludnienia, os./km², gminy, 2025",
+  "przedzialy": [
+    50,
+    100,
+    300,
+    1000
+  ],
+  "teza": [
+    "Ząbki w liczbach"
+  ],
+  "dlugosc": [
+    35,
+    65
+  ],
+  "sceny": [
+    {
+      "kamera": "1434031",
+      "zakresl": "1434031",
+      "lektor": "Ząbki pod Warszawą to najgęściej zaludniona gmina w Polsce. Sprawdziłem, co jeszcze mówią o niej liczby.",
+      "wycinek": [
+        0,
+        6.4
+      ]
+    },
+    {
+      "liczba": {
+        "teryt": "1434031",
+        "podpis": "os./km², {nazwa} · Polska: 119"
+      },
+      "lektor": "Na kilometrze kwadratowym mieszka tu ponad cztery tysiące osób. Średnia dla Polski to sto dziewiętnaście.",
+      "napis": "Na kilometrze kwadratowym mieszka tu ponad 4 tys. osób. Średnia dla Polski to 119.",
+      "wycinek": [
+        6.4,
+        13.04
+      ]
+    },
+    {
+      "wskaznik": "population",
+      "przedzialy": [
+        5000,
+        10000,
+        20000,
+        50000
+      ],
+      "podtytul": "Ludność, gminy, 2003",
+      "liczba": {
+        "teryt": "1434031",
+        "rok": 2003,
+        "podpis": "mieszkańców, {nazwa}, 2003"
+      },
+      "lektor": "W dwa tysiące trzecim mieszkało tu dwadzieścia dwa i pół tysiąca ludzi.",
+      "napis": "W 2003 mieszkało tu 22,5 tys. ludzi.",
+      "wycinek": [
+        13.04,
+        17.28
+      ]
+    },
+    {
+      "podtytul": "Ludność, gminy, 2025",
+      "przedzialy": [
+        5000,
+        10000,
+        20000,
+        50000
+      ],
+      "wskaznik": "population",
+      "liczba": {
+        "teryt": "1434031",
+        "podpis": "mieszkańców, {nazwa}, 2025"
+      },
+      "lektor": "Dziś ponad czterdzieści pięć. Dwa razy więcej.",
+      "napis": "Dziś ponad 45 tys. Dwa razy więcej.",
+      "wycinek": [
+        17.28,
+        20.92
+      ]
+    },
+    {
+      "wskaznik": "share-65plus",
+      "przedzialy": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "podtytul": "Osoby 65+, % mieszkańców, gminy, 2025",
+      "zaokraglenie": 0,
+      "liczba": {
+        "teryt": "1434031",
+        "podpis": "% mieszkańców 65+, {nazwa} · typowa gmina: 20%"
+      },
+      "lektor": "To młoda gmina. Osoby po sześćdziesiątce piątce to tu jedenaście procent mieszkańców. W typowej gminie dwadzieścia.",
+      "napis": "To młoda gmina. Osoby 65+ to tu 11% mieszkańców. W typowej gminie 20%.",
+      "wycinek": [
+        20.92,
+        28.92
+      ]
+    },
+    {
+      "wskaznik": "natural-increase",
+      "przedzialy": [
+        -6,
+        -3,
+        0,
+        3
+      ],
+      "podtytul": "Przyrost naturalny na 1000 mieszkańców, gminy, 2025",
+      "zaokraglenie": 1,
+      "liczba": {
+        "teryt": "1434031",
+        "podpis": "przyrost naturalny na 1000 osób, {nazwa} · typowa gmina: −5,2"
+      },
+      "lektor": "Rodzi się tu więcej ludzi, niż umiera. W większości gmin w Polsce jest odwrotnie.",
+      "wycinek": [
+        28.92,
+        33.48
+      ]
+    },
+    {
+      "wskaznik": "income-per-capita",
+      "przedzialy": [
+        7000,
+        8000,
+        9000,
+        11000
+      ],
+      "podtytul": "Dochody gminy na mieszkańca, zł, gminy, 2025",
+      "zaokraglenie": 0,
+      "liczba": {
+        "teryt": "1434031",
+        "podpis": "zł dochodów gminy na mieszkańca, {nazwa} · typowa gmina: 8 962 zł"
+      },
+      "lektor": "I coś, czego się nie spodziewałem: gmina ma do wydania mniej na mieszkańca niż typowa. Siedem tysięcy trzysta złotych wobec prawie dziewięciu.",
+      "napis": "I coś, czego się nie spodziewałem: gmina ma do wydania mniej na mieszkańca niż typowa. 7300 zł wobec prawie 9 tys.",
+      "wycinek": [
+        33.48,
+        42.26
+      ]
+    },
+    {
+      "kamera": [
+        "1434031",
+        "1465011"
+      ],
+      "etykiety": [
+        "1434031",
+        "1465011"
+      ],
+      "teza": [
+        "Dlaczego?"
+      ],
+      "lektor": "Możliwe, że to dlatego, że w Ząbkach głównie się mieszka, a duże firmy, które płacą gminom podatki, są gdzie indziej. Liczby tego nie rozstrzygają.",
+      "wycinek": [
+        42.26,
+        50.76
+      ]
+    },
+    {
+      "kamera": "1434031",
+      "etykiety": [],
+      "teza": [
+        "Sprawdzę twoją gminę"
+      ],
+      "lektor": "Mieszkasz pod dużym miastem? Napisz gminę, sprawdzę twoją.",
+      "wskaznik": "density",
+      "przedzialy": [
+        50,
+        100,
+        300,
+        1000
+      ],
+      "podtytul": "Gęstość zaludnienia, os./km², gminy, 2025",
+      "zaokraglenie": 0,
+      "liczba": {
+        "teryt": "1434031",
+        "podpis": "os./km², {nazwa} · Polska: 119"
+      },
+      "wycinek": [
+        50.76,
+        54.48
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

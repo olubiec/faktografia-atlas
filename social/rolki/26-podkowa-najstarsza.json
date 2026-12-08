@@ -1,0 +1,163 @@
+{
+  "nr": "26",
+  "slug": "podkowa-najstarsza",
+  "wskaznik": "median-age",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Najstarsza gmina w Polsce.",
+  "podtytul": "Mediana wieku, lata, gminy, 2025",
+  "przedzialy": [
+    41,
+    43,
+    44,
+    46
+  ],
+  "teza": [
+    "Najstarsza gmina",
+    "w Polsce"
+  ],
+  "dlugosc": [
+    30,
+    60
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Najstarsza gmina w Polsce wcale nie leży na wschodzie przy granicy. Jest pod Warszawą.",
+      "wycinek": [
+        0,
+        5.28
+      ]
+    },
+    {
+      "kamera": "1405021",
+      "zakresl": "1405021",
+      "liczba": {
+        "teryt": "1405021",
+        "podpis": "lat – mediana wieku, {nazwa} · typowa gmina: 43"
+      },
+      "lektor": "Podkowa Leśna. Połowa mieszkańców ma tu ponad czterdzieści dziewięć lat. W typowej gminie czterdzieści trzy.",
+      "napis": "Podkowa Leśna. Połowa mieszkańców ma tu ponad 49 lat. W typowej gminie 43.",
+      "wycinek": [
+        5.28,
+        12.22
+      ]
+    },
+    {
+      "kamera": [
+        "3207013",
+        "2211011",
+        "2210011"
+      ],
+      "etykiety": [
+        "3207013",
+        "2211011",
+        "2210011"
+      ],
+      "zakresl": null,
+      "liczba": {
+        "teryt": "3207013",
+        "podpis": "lat – mediana wieku, Dziwnów, Hel, Krynica Morska"
+      },
+      "lektor": "Za nią są gminy nad morzem: Dziwnów, Hel i Krynica Morska. Po czterdzieści siedem lat.",
+      "napis": "Za nią są gminy nad morzem: Dziwnów, Hel i Krynica Morska. Po 47 lat.",
+      "wycinek": [
+        12.22,
+        18.14
+      ]
+    },
+    {
+      "kamera": [
+        "2205042",
+        "2215062",
+        "2213072",
+        "2201012"
+      ],
+      "etykiety": [
+        "2205042",
+        "2215062",
+        "2213072",
+        "2201012"
+      ],
+      "zakresl": "2205042",
+      "liczba": {
+        "teryt": "2205042",
+        "podpis": "lat – mediana wieku, {nazwa} i trzy inne gminy"
+      },
+      "teza": [
+        "A najmłodsze?"
+      ],
+      "lektor": "A najmłodsze? Cztery gminy na Pomorzu, między innymi Sierakowice na Kaszubach. Trzydzieści dziewięć lat.",
+      "napis": "A najmłodsze? Cztery gminy na Pomorzu, między innymi Sierakowice na Kaszubach. 39 lat.",
+      "wycinek": [
+        18.14,
+        24.52
+      ]
+    },
+    {
+      "kamera": "1405021",
+      "zakresl": "1405021",
+      "etykiety": [],
+      "teza": [
+        "Podkowa: miasto-ogród"
+      ],
+      "wskaznik": "dwelling-area-per-person",
+      "przedzialy": [
+        28,
+        32,
+        36,
+        45
+      ],
+      "podtytul": "Powierzchnia mieszkań, m² na osobę, gminy, 2025",
+      "liczba": {
+        "teryt": "1405021",
+        "podpis": "m² mieszkania na osobę, {nazwa} · typowa gmina: 32 m²"
+      },
+      "lektor": "Podkowa to miasto-ogród z dużymi domami. Na mieszkańca przypada tu ponad sześćdziesiąt metrów kwadratowych mieszkania, prawie dwa razy więcej niż w typowej gminie.",
+      "napis": "Podkowa to miasto-ogród z dużymi domami. Na mieszkańca przypada tu ponad 60 m² mieszkania, prawie 2 razy więcej niż w typowej gminie.",
+      "wycinek": [
+        24.52,
+        34.24
+      ]
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "lektor": "Jedno z wyjaśnień: taki dom kupuje się na całe życie, a dorosłe dzieci wyprowadzają się tam, gdzie taniej.",
+      "wycinek": [
+        34.24,
+        40.92
+      ]
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "teza": [
+        "A jak jest u ciebie?"
+      ],
+      "lektor": "A jaki średni wiek jest u ciebie? Napisz gminę.",
+      "wskaznik": "median-age",
+      "przedzialy": [
+        41,
+        43,
+        44,
+        46
+      ],
+      "podtytul": "Mediana wieku, lata, gminy, 2025",
+      "liczba": {
+        "teryt": "1405021",
+        "podpis": "lat – mediana wieku, {nazwa} · typowa gmina: 43"
+      },
+      "wycinek": [
+        40.92,
+        44.0
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}
