@@ -2,6 +2,8 @@
 
 **Obowiązuje od 9.12 i zastępuje `PLAN-2-7-12.md`.** Gdy inny plik w `social/` mówi inaczej (jedna rolka dziennie, „jedna zmienna naraz”, 12–15 s, zakaz drugiej rolki, X codziennie), wygrywa ten plik.
 
+**Forma filmów (co się zmienia, ramy stałe, formaty F1–F9, długość, schemat filmu, rytm dnia, tygodnia i miesiąca, publikacja): `FORMAT.md`.**
+
 ## 0. Decyzje z 8.12 (po pierwszej wersji planu)
 - **ElevenLabs:** jeśli zabraknie znaków – dokupujemy. Filmy z głosem zostają w planie.
 - **Liczby z komunikatów GUS wolno brać do filmów**, a robot ma je pobierać na stronę tego samego dnia (zadanie `GUS-M01` w `tasks/POMYSLY.md`; do czasu robota liczba w filmie = liczba z komunikatu GUS, z datą i linkiem w notatkach dnia).

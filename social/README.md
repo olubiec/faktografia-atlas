@@ -5,6 +5,7 @@
 Ten folder zastępuje wszystkie wcześniejsze wytyczne (stary format „mała analiza”, 53 s, „Mapa tygodnia”, „Gmina na życzenie”). **Wygląd i sposób mówienia pierwszej rolki zostają** (decyzja 30.11 wieczór, `ROLKA.md`): rolka wygląda jak strona. Stare pliki są tylko w historii git (do commita `c601543`). **Gdy coś poza tym folderem mówi inaczej, obowiązuje ten folder.**
 
 - `grafiki/marka/` – zdjęcie profilowe, baner X, 3 szablony relacji (opis: ROLKA.md)
+- **`FORMAT.md` – od 9.12: jak wyglądają filmy (zamiast krótkich ciekawostek: pytanie, kontekst, wyjaśnienie), formaty, długości, schemat filmu, rytm dnia/tygodnia/miesiąca, publikacja. Zdanie „jedna teza, jedna liczba” powyżej już nie obowiązuje.**
 - **`PLAN-TIKTOK.md` – od 9.12: TikTok + ten sam plik na IG, 2–3 filmy dziennie, eksperymenty, „Twoja miejscowość”, polityka na faktach, nowy głos (zacznij tutaj; zastępuje `PLAN-2-7-12.md`)**
 - `PLAN-2-7-12.md` – archiwum planu 2–7.12
 
