@@ -136,7 +136,7 @@ Wspólne dla wszystkich: plik 1080 × 1920, 18–30 s, bez znaku wodnego innej p
 | Format | rolka 9:16, 18–30 s, dźwięk z trendów 5–10% pod lektorem (`PLATFORMY.md` §2) |
 | Godzina, częstotliwość | 19:30 codziennie; co trzecia 7:30 (test, `PUBLIKACJA.md` §4); odpowiedzi filmem – ponad plan |
 | Opis | 1. linijka = słowa, które ktoś wpisze w wyszukiwarkę (miejsce + zjawisko: „bezrobocie powiat poznański”), 2. = pytanie, 3. = źródło (`PLATFORMY.md` §3) |
-| Hashtagi | 3–5: `#polska #ciekawostki` + temat + miejsce + `#faktografia` |
+| Hashtagi | maks. 5: temat + miejsce + `#ciekawostki #polska #mapa` |
 | Pierwsze 3 s | §4; tekst tezy w obrazie wystarcza – nie dodawaj tekstu TikToka na wierzch |
 | CTA | jedno: pytanie o gminę (w głosie, na ekranie i w opisie) |
 | Pętla | przypięty komentarz; „Odpowiedz filmem” na komentarz z gminą; Duet/Stitch włączone; playlisty ram od 3 rolek |

@@ -223,7 +223,7 @@ W pliku `social/rolki/NN-nazwa.md` obok JSON-a:
 - **Długość docelowa i koszyk:** do 20 / 20–40 / 45–90 / 90+.
 - **Głos:** głos 1 / głos 2 / stary lektor / bez lektora.
 - **Hak:** typ z §6 + dosłowne pierwsze zdanie.
-- **Opis:** pierwsza linijka z nazwą miejsca jako pytanie, bez odpowiedzi; 3–4 hashtagi z miejscem i tematem + stały blok `#ciekawostki #polska #mapa #faktografia`.
+- **Opis:** pierwsza linijka z nazwą miejsca jako pytanie, bez odpowiedzi; maks. 5 hashtagów: 2 z miejsca i tematu + stały blok `#ciekawostki #polska #mapa`.
 - **Lokalizacja posta.**
 - **Test sensowności (§3):** 8 × „tak”.
 
@@ -240,7 +240,7 @@ W pliku `social/rolki/NN-nazwa.md` obok JSON-a:
 4. **Opis:**
    - pierwsza linijka to pytanie filmu z nazwą miejsca, bez odpowiedzi i bez głównej liczby;
    - bez źródła („Dane: GUS…”) i bez linku;
-   - hashtagi: 3–4 z miejsca i tematu (miejsce, powiat lub województwo, temat) + stały blok `#ciekawostki #polska #mapa #faktografia`.
+   - hashtagi: maks. 5 – 2 z tematu i miejsca + stały blok `#ciekawostki #polska #mapa` (TikTok więcej nie przyjmuje).
 5. Lokalizacja = miejsce z filmu; w zagadkach (F7, F9 „zgadnij”) bez lokalizacji, bo zdradza odpowiedź. Oznaczenie treści AI włączone.
 6. Przypięty komentarz: tylko zaproszenie „napisz swoją gminę”. Odpowiedź na zagadkę nie trafia ani do opisu, ani do przypiętego komentarza.
 

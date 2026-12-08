@@ -42,7 +42,7 @@ Prosto (decyzja 2.12, poprawka 8.12): jedno zdanie z miejscem, które zaciekawia
 ```
 {jedno zdanie – miejsce i pytanie, bez odpowiedzi}
 
-#{miejsce} #{powiat lub region} #{temat} #{temat 2} #ciekawostki #polska #mapa #faktografia
+#{miejsce albo temat} #{temat} #ciekawostki #polska #mapa   ← maks. 5
 ```
 
 ## 4. X – wpisy (główny format na X)

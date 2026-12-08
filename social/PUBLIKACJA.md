@@ -36,7 +36,7 @@ Rolki: przez pierwsze 2 tygodnie domyślnie **19:30**, co trzecia o **7:30** (te
 ## 5. Opis, hashtagi, lokalizacja
 *Aktualizacja 8.12 (zastępuje wcześniejsze punkty):*
 - **Opis** = jedna linijka: pytanie albo zaczepka z nazwą miejsca. **Bez odpowiedzi i bez głównej liczby** – po nią widz ogląda film. Bez „Dane: GUS”, bez linku.
-- **Hashtagi:** 3–4 z miejsca i tematu (`#bieszczady` `#mieszkania` `#zarobki`) + stały blok `#ciekawostki #polska #mapa #faktografia`. W zagadkach żaden hashtag nie zdradza odpowiedzi.
+- **Hashtagi:** maks. 5 (limit TikToka): 2 z miejsca i tematu (`#bieszczady` `#mieszkania` `#zarobki`) + stały blok `#ciekawostki #polska #mapa`. W zagadkach żaden hashtag nie zdradza odpowiedzi.
 - **Lokalizacja posta** = miejsce z rolki, nie „Poland”. W zagadkach bez lokalizacji.
 - **Przypięty komentarz** (TikTok, IG): „Napisz swoją gminę – wybrane sprawdzę w osobnym filmie.” Źródło podajemy w odpowiedzi, gdy ktoś zapyta.
 - Odpowiadamy na każdy komentarz w ciągu pierwszych 2 godzin (pierwsze godziny decydują o dystrybucji).
