@@ -36,13 +36,13 @@ Na najbliższe 2 tygodnie: **TikTok + IG = rolki, X = wpisy.** X służy też ja
 - Dźwięk zablokowany / wyciszony przez platformę → opublikuj z samym lektorem (plik i tak jest kompletny).
 
 ## 3. Szablony opisów rolek
-Prosto (decyzja 2.12): jedno zdanie z miejscem i liczbą, potem hashtagi. Bez pytania na końcu, bez „Dane: GUS”, bez linku i bez przypiętego komentarza. Źródło podajemy w komentarzu, gdy ktoś zapyta.
+Prosto (decyzja 2.12, poprawka 8.12): jedno zdanie z miejscem, które zaciekawia, ale nie zdradza odpowiedzi ani głównej liczby. Potem hashtagi. Bez „Dane: GUS”, bez linku. Źródło podajemy w komentarzu, gdy ktoś zapyta.
 
 **TikTok i Instagram** (pierwsze słowa = to, czego ktoś szuka: miejsce + zjawisko)
 ```
-{jedno zdanie – miejsce, zjawisko, liczba}
+{jedno zdanie – miejsce i pytanie, bez odpowiedzi}
 
-#polska #ciekawostki #{temat} #{miejsce} #faktografia
+#{miejsce} #{powiat lub region} #{temat} #{temat 2} #ciekawostki #polska #mapa #faktografia
 ```
 
 ## 4. X – wpisy (główny format na X)

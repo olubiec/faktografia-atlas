@@ -34,11 +34,11 @@ Pełny opis ram i ich psychologii: `SERIE.md`. Niżej szczegóły trzech najważ
 Rolki: przez pierwsze 2 tygodnie domyślnie **19:30**, co trzecia o **7:30** (test). Wpisy na X: 8:00, 12:30, 21:00 (`PLATFORMY.md` §7). Po 2 tygodniach zostajemy przy lepszych oknach według średniego czasu oglądania i wyświetleń po 48 h (nie według jednej rolki).
 
 ## 5. Opis, hashtagi, lokalizacja
-- **1. linijka opisu** = rozwinięcie tezy, nie powtórzenie tezy z ekranu. **2. linijka** = pytanie do widza (to samo co na końcu rolki).
-- **3. linijka** = źródło i rok: „Dane: GUS, Bank Danych Lokalnych, 2025.” + zastrzeżenie, jeśli dotyczy (np. „płace w firmach powyżej 9 osób”, „przyczyna to hipoteza”).
-- **3–5 hashtagów:** 1–2 szerokie (`#polska` `#ciekawostki`), 2–3 tematyczne (`#mieszkania` `#zarobki` `#demografia`), + nazwa miejsca, gdy rolka jest o konkretnym regionie (`#bieszczady`). `#faktografia` jako stały, piąty, gdy jest miejsce.
-- **Lokalizacja posta** = miejsce z rolki, nie „Poland”. Lokalni odbiorcy najchętniej udostępniają.
-- **Przypięty komentarz** (TikTok, IG): „Napisz swoją gminę – odpowiem liczbą z GUS, a wybrane gminy sprawdzę w osobnym filmie.”
+*Aktualizacja 8.12 (zastępuje wcześniejsze punkty):*
+- **Opis** = jedna linijka: pytanie albo zaczepka z nazwą miejsca. **Bez odpowiedzi i bez głównej liczby** – po nią widz ogląda film. Bez „Dane: GUS”, bez linku.
+- **Hashtagi:** 3–4 z miejsca i tematu (`#bieszczady` `#mieszkania` `#zarobki`) + stały blok `#ciekawostki #polska #mapa #faktografia`. W zagadkach żaden hashtag nie zdradza odpowiedzi.
+- **Lokalizacja posta** = miejsce z rolki, nie „Poland”. W zagadkach bez lokalizacji.
+- **Przypięty komentarz** (TikTok, IG): „Napisz swoją gminę – wybrane sprawdzę w osobnym filmie.” Źródło podajemy w odpowiedzi, gdy ktoś zapyta.
 - Odpowiadamy na każdy komentarz w ciągu pierwszych 2 godzin (pierwsze godziny decydują o dystrybucji).
 
 ## 6. Dystrybucja poza algorytmem

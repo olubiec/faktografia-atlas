@@ -38,7 +38,7 @@ Granice z `ZASADY.md` §2 (bez clickbaitu, źródło, korelacja to nie przyczyna
 
 ## 2. Ramy stałe (nie eksperymentujemy z nimi)
 
-1. **Każda liczba ma źródło i rok** widoczne w filmie („GUS, BDL · 2025” albo „GUS, komunikat z 15.12.2026”) i link w opisie lub przypiętym komentarzu.
+1. **Każda liczba ma rok** widoczny w filmie (mały napis w rogu, np. „2025”) i da się ją sprawdzić w `public/data` albo w komunikacie GUS. Źródła nie mówimy w głosie i nie piszemy w opisie (decyzja 2.12, potwierdzona 8.12). Podajemy je w komentarzu, gdy ktoś zapyta.
 2. **Każda liczba ma punkt odniesienia:** średnią kraju, sąsiada, ten sam wskaźnik 10–20 lat temu albo „co trzeci mieszkaniec”. Gołej liczby nie pokazujemy.
 3. **Film odpowiada na jedno pytanie.** Pytanie jest wypowiedziane albo napisane w pierwszych 3 s, a odpowiedź pada w filmie, nie w „części 2”.
 4. **„Dlaczego” tylko ze źródłem albo jako hipoteza** („jedno z wyjaśnień…”, „możliwe, że…”). Gdy nie wiemy, mówimy, że nie wiemy.
@@ -223,7 +223,7 @@ W pliku `social/rolki/NN-nazwa.md` obok JSON-a:
 - **Długość docelowa i koszyk:** do 20 / 20–40 / 45–90 / 90+.
 - **Głos:** głos 1 / głos 2 / stary lektor / bez lektora.
 - **Hak:** typ z §6 + dosłowne pierwsze zdanie.
-- **Opis:** pierwsza linijka z nazwą miejsca, 1–3 hashtagi z miejscem i powiatem, 1 tematyczny.
+- **Opis:** pierwsza linijka z nazwą miejsca jako pytanie, bez odpowiedzi; 3–4 hashtagi z miejscem i tematem + stały blok `#ciekawostki #polska #mapa #faktografia`.
 - **Lokalizacja posta.**
 - **Test sensowności (§3):** 8 × „tak”.
 
@@ -238,11 +238,11 @@ W pliku `social/rolki/NN-nazwa.md` obok JSON-a:
 **TikTok:**
 3. Wgrywamy plik z dysku (wariant A: przez „Odpowiedz filmem” pod komentarzem).
 4. **Opis:**
-   - pierwsza linijka to pytanie filmu z nazwą miejsca;
-   - druga to źródło („Dane: GUS, BDL 2025”);
-   - na końcu 2–4 hashtagi (miejsce, powiat lub województwo, temat).
-5. Lokalizacja = miejsce z filmu. Oznaczenie treści AI włączone.
-6. Przypięty komentarz: link do strony z tą gminą albo do komunikatu GUS + zaproszenie „napisz swoją gminę”.
+   - pierwsza linijka to pytanie filmu z nazwą miejsca, bez odpowiedzi i bez głównej liczby;
+   - bez źródła („Dane: GUS…”) i bez linku;
+   - hashtagi: 3–4 z miejsca i tematu (miejsce, powiat lub województwo, temat) + stały blok `#ciekawostki #polska #mapa #faktografia`.
+5. Lokalizacja = miejsce z filmu; w zagadkach (F7, F9 „zgadnij”) bez lokalizacji, bo zdradza odpowiedź. Oznaczenie treści AI włączone.
+6. Przypięty komentarz: tylko zaproszenie „napisz swoją gminę”. Odpowiedź na zagadkę nie trafia ani do opisu, ani do przypiętego komentarza.
 
 **Instagram:**
 7. Ten sam czysty plik, ten sam opis. Filmy z miejsca „eksperyment” najpierw jako próbne rolki (Trial Reels), jeśli konto ma tę funkcję.
