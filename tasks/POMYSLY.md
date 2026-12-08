@@ -5,6 +5,9 @@ Pełne opisy zadań są w historii git (np. `git log --all -- tasks/odlozone`). 
 
 Status: **odłożone** – świadomie przesunięte na później · **wstrzymane** – zatrzymane decyzją właściciela · **poczekalnia** – czeka na decyzję albo pomiar · **niedokończone** – zadanie z fal W27–W28, które nie zostało zrobione.
 
+## Dane GUS w dniu publikacji (decyzja właściciela 8.12.2026 – do rozpisania na falę)
+- GUS-M01 – Robot miesięcznych danych GUS – w dniu publikacji (komunikaty sygnalne GUS od 18.03.2026 o 9:30) robot pobiera nowe liczby do `public/data`, żeby strona i filmy miały je tego samego dnia. Zakres: szybki i ostateczny CPI, płace i zatrudnienie w sektorze przedsiębiorstw, sprzedaż detaliczna, budownictwo mieszkaniowe (kraj); bezrobocie rejestrowane w powiatach (miesięczne tablice XLSX GUS ok. 24. dnia następnego miesiąca; „Obwieszczenie o stopie bezrobocia” jest roczne, stan na 30.06). Źródła do sprawdzenia: API SDP (sekcja „Wskaźniki”), API DBW, plik XLSX z komunikatu jako zapas; licencja CC BY 4.0 (stopka new.stat.gov.pl). Uwaga: stat.gov.pl przekierowuje na new.stat.gov.pl (migracja portalu). Przed rozpisaniem: dopuścić w sieci sesji api.stat.gov.pl, api-dbw.stat.gov.pl, bdl.stat.gov.pl i zweryfikować adresy, klucz (`X-ClientId`), limity i opóźnienie API po 9:30 – w researchu 8.12 hosty były zablokowane, więc nic z tego nie jest potwierdzone u źródła. Wymaga zmian w `scripts/data` i `.github/workflows` (zgoda właściciela: 8.12). · poczekalnia
+
 ## Niedokończone (fale W27–W28)
 - W27-D01 – Nowe wskaźniki główne – 5–7 nowych wskaźników (urodzenia, zgony, seniorzy na 100 dzieci, apteki, drogi rowerowe) na mapie, w profilu i w faktach. · niedokończone
 - W27-D03 – Trendy z Wikipedii – robot co tydzień sprawdza odsłony Wikipedii i podbija fakty z tematów, o których się mówi (bez Search Console). · niedokończone

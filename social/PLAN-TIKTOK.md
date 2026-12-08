@@ -2,6 +2,13 @@
 
 **Obowiązuje od 9.12 i zastępuje `PLAN-2-7-12.md`.** Gdy inny plik w `social/` mówi inaczej (jedna rolka dziennie, „jedna zmienna naraz”, 12–15 s, zakaz drugiej rolki, X codziennie), wygrywa ten plik.
 
+## 0. Decyzje z 8.12 (po pierwszej wersji planu)
+- **ElevenLabs:** jeśli zabraknie znaków – dokupujemy. Filmy z głosem zostają w planie.
+- **Liczby z komunikatów GUS wolno brać do filmów**, a robot ma je pobierać na stronę tego samego dnia (zadanie `GUS-M01` w `tasks/POMYSLY.md`; do czasu robota liczba w filmie = liczba z komunikatu GUS, z datą i linkiem w notatkach dnia).
+- **Generator** (`olubiec/rolki`, gałąź `claude/intelligent-bohr-i3ylyz`): pole `dlugosc` (filmy do 120 s), tryb `bezLektora` (sam tekst, cicha ścieżka), `teza` w scenie (nagłówek zmienia się w trakcie filmu). Naklejkę z komentarzem dodaje sam TikTok przy „Odpowiedz filmem”.
+- **Creator Rewards w Polsce niedostępny** (TikTok Studio, 8.12: program dla USA, UK, Niemiec, Japonii, Korei Płd., Francji, Meksyku, Brazylii). Dłuższe filmy testujemy dla zasięgu, nie dla wypłat. TikTok Shop: od 500 obserwujących.
+- **Konto (TikTok Studio, 7 dni do 8.12):** 812 wyświetleń, 2 obserwujących netto, 30 polubień.
+
 ## 1. Skąd zmiana – liczby, nie wrażenia (TikTok Studio, odczyt 8.12)
 | Rolka | Długość | Wyświetlenia | Śr. czas | % obejrzanego | Do końca | Polubienia / kom. / udost. / zapisy | Obserw. |
 |---|---|---|---|---|---|---|---|
@@ -80,13 +87,13 @@ Badania potwierdzają, że treść ważna „dla mnie i moich bliskich” częś
 - **Wykresy i mapy:** słupki od zera, mapy w przeliczeniu na mieszkańca, skala kolorów, która nie wyróżnia jednego końca.
 - **Kalendarz GUS** jako pretekst, bo można przygotować się wcześniej:
   - 15.12: inflacja za listopad (dane ostateczne);
-  - 17.12: obwieszczenie o stopie bezrobocia w powiatach;
+  - 17.12: obwieszczenie o stopie bezrobocia w powiatach (roczne, stan na 30.06; miesięczne dane powiatów GUS podaje ok. 24. dnia następnego miesiąca);
   - 21.12: płace i budownictwo mieszkaniowe za listopad;
   - 29.12: Rocznik Statystyczny;
   - 30.12: EU-SILC (dochody i warunki życia);
   - 31.12: szybki szacunek inflacji za grudzień.
 
-  Te liczby są spoza `public/data`. Do decyzji: czy w filmach wolno je brać wprost z komunikatu GUS.
+  Te liczby są spoza `public/data` – decyzja 8.12: wolno, z datą i źródłem (komunikat GUS). Komunikaty wychodzą o 9:30, więc film o danych dnia: nagranie po 9:30, publikacja w miejscu 12:30 albo 17:30.
 
 **Nie robimy:**
 - nazwisk i wizerunków polityków (najbezpieczniej: same mapy i liczby);
@@ -114,7 +121,7 @@ Badania potwierdzają, że treść ważna „dla mnie i moich bliskich” częś
 - **Budżet ElevenLabs:** 22,3 tys. znaków do 27.12.
   - Film ~20 s to ok. 450 znaków, film 60 s to ok. 1 200.
   - 2–3 filmy dziennie przez 19 dni to ok. 25–35 tys. znaków, czyli **więcej niż limit**.
-  - Do decyzji: wyższy plan ElevenLabs albo część filmów bez lektora (sam tekst i dźwięk), co i tak jest jednym z wariantów testu.
+  - Decyzja 8.12: gdy zabraknie – dokupujemy. Filmy bez lektora zostają jako wariant testu, nie z oszczędności.
 
 ## 7. Jak eksperymentujemy (żeby z testów coś wynikało)
 Przy ok. 100–400 wyświetleniach na film jeden film nic nie mówi. Żeby wykryć dwa razy lepszy wynik, potrzeba co najmniej kilkunastu filmów na wariant. Dlatego:
@@ -150,11 +157,7 @@ Przy ok. 100–400 wyświetleniach na film jeden film nic nie mówi. Żeby wykry
 | wt 15.12 | H 45 s, głos 1 | A | K: inflacja za listopad (jeśli zgoda na liczby z komunikatu GUS) |
 
 - Rolki 03–07 są zrobione w starym głosie. Służą jako punkt odniesienia dla nowych głosów, więc warto je wrzucić bez przeróbek.
-- Nowe filmy wymagają zmian w generatorze `faktografia-rolki` (prywatne repo):
-  - nowy `voice_id`;
-  - koniec przerywania renderu powyżej 30 s i 75 słów (dla wariantu H);
-  - tryb bez lektora;
-  - naklejka z komentarzem dla wariantu A.
+- Generator gotowy na nowe warianty (8.12, gałąź `claude/intelligent-bohr-i3ylyz` w `olubiec/rolki`, do scalenia): `dlugosc`, `bezLektora`, `teza` w scenie. Nowy głos = inny `voice_id` przy nagrywaniu `lektor.mp3`. Wariant A: film wgrywamy przez „Odpowiedz filmem” pod komentarzem (naklejkę dodaje TikTok).
 
 ## 9. Czego nie robimy (na razie)
 - X (wraca po planie TikToka), YouTube Shorts.
