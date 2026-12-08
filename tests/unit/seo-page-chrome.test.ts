@@ -12,10 +12,10 @@ describe('ramka stron statycznych', () => {
     for (const p of ['/', '/mapa', '/miejsca', '/zestawienia']) expect(hrefs(HEADER)).toContain(p);
   });
 
-  it('stopka ma opis, 7 linków „Strony”, źródło i datę danych (z escapowaniem)', () => {
+  it('stopka ma opis, 6 linków „Strony”, źródło i datę danych (z escapowaniem)', () => {
     const html = footer('2026-11-<27>');
     expect(html).toContain('role="contentinfo"');
-    expect(hrefs(html).filter((h) => !h.startsWith('/brand'))).toHaveLength(7);
+    expect(hrefs(html).filter((h) => !h.startsWith('/brand'))).toHaveLength(6);
     expect(html).toContain('Źródło: GUS, Bank Danych Lokalnych, CC BY 4.0 · dane z 2026-11-&lt;27&gt;');
   });
 

@@ -49,7 +49,6 @@ const FOOTER_LINKS: LinkListItem[] = [
   { to: '/o-projekcie', label: 'O projekcie' },
   { to: '/zrodla', label: 'Skąd są dane' },
   { to: '/prywatnosc', label: 'Prywatność i zgoda' },
-  { to: 'https://github.com/olubiec/faktografia-atlas', label: 'GitHub' },
   { to: 'https://creativecommons.org/licenses/by/4.0/deed.pl', label: 'CC BY 4.0' },
 ];
 
