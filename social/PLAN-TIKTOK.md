@@ -148,6 +148,7 @@ Przy ok. 100–400 wyświetleniach na film jeden film nic nie mówi. Żeby wykry
 - **Wiersz w `wyniki.csv` po 48 h**, osobno TikTok i IG.
 
 ## 8. Pierwszy tydzień (9–15.12)
+**Aktualny plan ze scenariuszami: `PLAN-9-15-12.md`** (tabela niżej to pierwsza wersja z 8.12).
 | Dzień | 12:30 eksperyment | 17:30 twoja miejscowość | 20:00 |
 |---|---|---|---|
 | śr 9.12 | 04 Kraków / Łódź / Wrocław (gotowa, **stary lektor = grupa kontrolna**) | odpowiedź na komentarze pod 01 (jeśli są) albo B: najstarsza gmina – Podkowa Leśna | 05 las (gotowa) |

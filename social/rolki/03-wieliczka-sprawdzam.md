@@ -1,5 +1,7 @@
 # 03 – Sprawdzam: Wieliczka (pn 7.12, z zapasu)
 
+> **Wersja 2 (8.12):** nowy tekst i scenariusz pod nowy format i głos Mikail są w `PLAN-9-15-12.md` (§3–4). Poniżej wersja 1 nagrana 2.12; JSON zmieniamy po nowym nagraniu.
+
 Rolka z zapasu, użyta w pn 7.12 (Solca w tym tygodniu nie robimy). To **nie jest** odpowiedź na komentarz – nie podpisuj jej tak (`PUBLIKACJA.md` §3).
 
 | Pole | Treść |

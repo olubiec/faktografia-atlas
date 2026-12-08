@@ -1,5 +1,7 @@
 # 04 – Pytanie z danych: gdzie najwięcej nowych mieszkań – Kraków, Łódź czy Wrocław
 
+> **Wersja 2 (8.12):** nowy tekst i scenariusz pod nowy format i głos Mikail są w `PLAN-9-15-12.md` (§3–4). Poniżej wersja 1 nagrana 2.12; JSON zmieniamy po nowym nagraniu.
+
 Rolka według `QUIZ.md` (wariant 1, „które z trzech miejsc”): jedno pytanie, trzy odpowiedzi A/B/C, jedno odliczanie 3 s, odpowiedź z liczbą i jedno zdanie kontekstu w tej samej rolce. Bez zwycięzców i bez zestawiania miast jako lepsze lub gorsze. Nazwa pliku jest robocza i nie pada na ekranie.
 
 | Pole | Treść |
