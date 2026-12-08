@@ -20,7 +20,7 @@ _Odświeża robot (2026-12-08). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |   | [**1**](#2026-12-01)<br>⏳📣⚠️ | [**2**](#2026-12-02)<br>⏳📣⚠️ | [**3**](#2026-12-03)<br>⏳📣⚠️ | [**4**](#2026-12-04)<br>⏳📣🤖 | [**5**](#2026-12-05)<br>🤖 | [**6**](#2026-12-06)<br>🤖 |
-| [**7**](#2026-12-07)<br>⏳⚠️ | [**8**](#2026-12-08)<br>🤖 | 9 | 10 | 11 | 12 | 13 |
+| [**7**](#2026-12-07)<br>⏳⚠️ | [**8**](#2026-12-08)<br>⏳🤖 | 9 | 10 | 11 | 12 | 13 |
 | [**14**](#2026-12-14)<br>🤖 | 15 | 16 | 17 | 18 | 19 | 20 |
 | [**21**](#2026-12-21)<br>🤖 | 22 | 23 | 24 | 25 | 26 | 27 |
 | [**28**](#2026-12-28)<br>🤖 | 29 | 30 | 31 |   |   |   |
@@ -218,6 +218,24 @@ _poniedziałek_
 
 _wtorek_
 
+**GUS publikuje:** [Cudzoziemcy wykonujący pracę w Polsce w czerwcu 2026 r.](https://stat.gov.pl/statystyki-eksperymentalne/kapital-ludzki/cudzoziemcy-wykonujacy-prace-w-polsce-w-czerwcu-2026-r-,15,42.html)
+
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
+
+
+</details>
+
+**GUS publikuje:** [Energia ze źródeł odnawialnych w 2025 r.](https://stat.gov.pl/obszary-tematyczne/srodowisko-energia/energia/energia-ze-zrodel-odnawialnych-w-2025-r-,10,9.html)
+
+<details><summary>⏳ 4 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ ogółem – ciepła woda dostarczana z elektrociepłowni, ciepłowni lub kotłowni osiedlowej (2026-12-08)
+- ⏳ ogółem – kocioł/piec na energię elektryczną (2026-12-08)
+- ⏳ ogółem – woda z wodociągów – na 1 korzystającego (2026-12-08)
+- ⏳ rowery elektryczne (2026-12-08)
+
+</details>
+
 **🤖 Nasze działania tego dnia:**
 
 - ✅ zrobione:
@@ -237,9 +255,9 @@ _wtorek_
 - ✅ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47993994980)
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48094159675)
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48115378808)
-- ✅ Odświeżenie tego kalendarza · 9 przebiegów · harmonogram, po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47950092800)
+- ✅ Odświeżenie tego kalendarza · 10 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47950092800)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48053657198)
-- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 3 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47950007400)
+- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 4 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/47950007400)
 - ❌ Testy (CI) · 3 przebiegi · push, pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48025167842)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48094775173)
 

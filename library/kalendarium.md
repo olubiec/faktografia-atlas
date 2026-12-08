@@ -6,7 +6,8 @@ _Odświeża robot (2026-12-08). Treść jest podmieniana automatycznie; nie edyt
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| — | | |
+| 2026-12-08 | [Energia ze źródeł odnawialnych w 2025 r.](/obszary-tematyczne/srodowisko-energia/energia/energia-ze-zrodel-odnawialnych-w-2025-r-,10,9.html) | pobierzemy: 5027 zmiennych biblioteki |
+| 2026-12-08 | [Cudzoziemcy wykonujący pracę w Polsce w czerwcu 2026 r.](/statystyki-eksperymentalne/kapital-ludzki/cudzoziemcy-wykonujacy-prace-w-polsce-w-czerwcu-2026-r-,15,42.html) | pobierzemy: 6704 zmienne biblioteki |
 
 ## Czeka na BDL
 
@@ -62,8 +63,58 @@ _Odświeża robot (2026-12-08). Treść jest podmieniana automatycznie; nie edyt
 | od 2026-11-24 | powierzchnia terenów zieleni ogółem na 1 mieszkańca ([Komunikat w sprawie ceny 1m2 powierzchni użytkowej budynku mieszkalnego za trzeci kwartał 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-ceny-1m2-powierzchni-uzytkowej-budynku-mieszkalnego-za-trzeci-kwartal-2026-r-,265,52.html)) |
 | od 2026-11-24 | udział wydatków inwestycyjnych gmin (łącznie z miastami na prawach powiatu) w wydatkach ogółem ([Wyniki finansowe przedsiębiorstw niefinansowych za 3 kwartały 2026 r. (wyniki wstępne)](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/wyniki-finansowe-przedsiebiorstw-niefinansowych-za-3-kwartaly-2026-r-wyniki-wstepne,12,65.html)) |
 | od 2026-11-25 | porady lekarzy podstawowej opieki zdrowotnej – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | porady w poradniach stomatologicznych – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | służby medycyny pracy ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | niepubliczne ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | publiczne ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | praktyki lekarskie na wsi ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | przychodnie ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | czytelnicy bibliotek publicznych na 1000 ludności ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | podmioty wpisane do rejestru REGON na 10 tys. ludności ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | ludność w wieku poprodukcyjnym na 100 osób w wieku produkcyjnym ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | ludność w wieku poprodukcyjnym na 100 osób w wieku produkcyjnym ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
+| od 2026-11-25 | ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
+| od 2026-11-25 | ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym ([Produkcja ważniejszych wyrobów przemysłowych w październiku 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-wazniejszych-wyrobow-przemyslowych-w-pazdzierniku-2026-r-,2,175.html)) |
+| od 2026-11-25 | ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
+| od 2026-11-25 | w wieku poprodukcyjnym ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
+| od 2026-11-25 | w wieku produkcyjnym ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
+| od 2026-11-25 | w wieku przedprodukcyjnym ([Produkcja ważniejszych wyrobów przemysłowych w październiku 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-wazniejszych-wyrobow-przemyslowych-w-pazdzierniku-2026-r-,2,175.html)) |
+| od 2026-11-25 | w wieku przedprodukcyjnym ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
+| od 2026-11-25 | przeciętna powierzchnia użytkowa 1 mieszkania ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | przeciętna powierzchnia użytkowa 1 mieszkania ([Komunikat Prezesa GUS w sprawie wskaźnika cen nakładów inwestycyjnych za trzy kwartały 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-prezesa-gus-w-sprawie-wskaznika-cen-nakladow-inwestycyjnych-za-trzy-kwartaly-2026-r-,267,42.html)) |
+| od 2026-11-25 | przeciętna powierzchnia użytkowa mieszkania na 1 osobę ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | przeciętna powierzchnia użytkowa mieszkania na 1 osobę ([Komunikat Prezesa GUS w sprawie wskaźnika cen nakładów inwestycyjnych za trzy kwartały 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-prezesa-gus-w-sprawie-wskaznika-cen-nakladow-inwestycyjnych-za-trzy-kwartaly-2026-r-,267,42.html)) |
+| od 2026-11-25 | ludność na aptekę ogólnodostępną ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | ogółem – ogółem ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
+| od 2026-11-25 | porady ogółem – przychodnie podległe samorządowi terytorialnemu ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – dochody własne ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
+| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – dochody własne - dochody podatkowe ustalone i pobierane na podstawie odrębnych ustaw ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | ogółem ([Bezrobotni zarejestrowani i stopa bezrobocia. Stan w końcu października 2026 r.](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/bezrobotni-zarejestrowani-i-stopa-bezrobocia-stan-w-koncu-pazdziernika-2026-r-,2,171.html)) |
+| od 2026-11-25 | ogółem ([Liczba bezrobotnych zarejestrowanych w latach 1990-2026](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/liczba-bezrobotnych-zarejestrowanych-w-latach-1990-2026,6,1.html)) |
+| od 2026-11-25 | ogółem ([Stopa bezrobocia rejestrowanego w latach 1990-2026](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html)) |
+| od 2026-11-25 | ogółem ([Wyrównania sezonowe - Bezrobotni zarejestrowani od 2011](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/wyrownania-sezonowe-bezrobotni-zarejestrowani-od-2011,5,7.html)) |
+| od 2026-11-25 | ogółem ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
+| od 2026-11-25 | mężczyźni ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | mężczyźni ([Bezrobotni zarejestrowani i stopa bezrobocia. Stan w końcu października 2026 r.](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/bezrobotni-zarejestrowani-i-stopa-bezrobocia-stan-w-koncu-pazdziernika-2026-r-,2,171.html)) |
+| od 2026-11-25 | mężczyźni ([Liczba bezrobotnych zarejestrowanych w latach 1990-2026](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/liczba-bezrobotnych-zarejestrowanych-w-latach-1990-2026,6,1.html)) |
+| od 2026-11-25 | mężczyźni ([Stopa bezrobocia rejestrowanego w latach 1990-2026](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html)) |
+| od 2026-11-25 | mężczyźni ([Wyrównania sezonowe - Bezrobotni zarejestrowani od 2011](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/wyrownania-sezonowe-bezrobotni-zarejestrowani-od-2011,5,7.html)) |
+| od 2026-11-25 | mężczyźni ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
+| od 2026-11-25 | kobiety ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-25 | kobiety ([Bezrobotni zarejestrowani i stopa bezrobocia. Stan w końcu października 2026 r.](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/bezrobotni-zarejestrowani-i-stopa-bezrobocia-stan-w-koncu-pazdziernika-2026-r-,2,171.html)) |
+| od 2026-11-25 | kobiety ([Liczba bezrobotnych zarejestrowanych w latach 1990-2026](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/liczba-bezrobotnych-zarejestrowanych-w-latach-1990-2026,6,1.html)) |
+| od 2026-11-25 | kobiety ([Stopa bezrobocia rejestrowanego w latach 1990-2026](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html)) |
+| od 2026-11-25 | kobiety ([Wyrównania sezonowe - Bezrobotni zarejestrowani od 2011](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/wyrownania-sezonowe-bezrobotni-zarejestrowani-od-2011,5,7.html)) |
+| od 2026-11-25 | kobiety ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
 
-_i 1658 więcej_
+_i 1612 więcej_
 
 ## Pobrane
 
@@ -119,65 +170,165 @@ _i 1658 więcej_
 | 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
 | 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
 | 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON |
+| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON |
+| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON |
+| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON |
+| 2026-11-28 | zmienna biblioteki: podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców |
+| 2026-11-28 | zmienna biblioteki: podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców |
+| 2026-11-28 | zmienna biblioteki: podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców |
+| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
+| 2026-11-28 | zmienna biblioteki: powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
+| 2026-11-28 | zmienna biblioteki: powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
+| 2026-11-28 | zmienna biblioteki: powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
+| 2026-11-28 | zmienna biblioteki: powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca |
+| 2026-11-28 | zmienna biblioteki: powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca |
+| 2026-11-28 | zmienna biblioteki: powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca |
+| 2026-11-28 | zmienna biblioteki: powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca |
+| 2026-11-28 | zmienna biblioteki: przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania |
+| 2026-11-28 | zmienna biblioteki: przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania |
+| 2026-11-28 | zmienna biblioteki: przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania |
+| 2026-11-28 | zmienna biblioteki: przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania |
+| 2026-11-28 | zmienna biblioteki: przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania |
+| 2026-11-28 | zmienna biblioteki: przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania |
+| 2026-11-28 | zmienna biblioteki: przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania |
+| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
+| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
+| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
+| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
+| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
+| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
+| 2026-11-28 | zmienna biblioteki: udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej |
+| 2026-11-28 | zmienna biblioteki: udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej |
+| 2026-11-28 | zmienna biblioteki: udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej |
+| 2026-11-28 | zmienna biblioteki: udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej |
+| 2026-11-28 | zmienna biblioteki: udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym |
+| 2026-11-28 | zmienna biblioteki: udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym |
 
-_i 179 więcej_
+_i 129 więcej_
 
 ## Odrzucone
 
 | Data | Zmienna | Powód |
 | --- | --- | --- |
-| 2026-12-07 | pracownicy usług i sprzedawcy | poza wytycznymi biblioteki |
-| 2026-12-07 | ścieki wymagające oczyszczenia ogółem | poza wytycznymi biblioteki |
-| 2026-12-07 | ścieki oczyszczane razem | poza wytycznymi biblioteki |
-| 2026-12-07 | ścieki oczyszczane mechanicznie | poza wytycznymi biblioteki |
-| 2026-12-07 | ścieki oczyszczane biologicznie | poza wytycznymi biblioteki |
-| 2026-12-07 | ścieki nieoczyszczane | poza wytycznymi biblioteki |
-| 2026-12-07 | oczyszczalnie – mechaniczne | poza wytycznymi biblioteki |
-| 2026-12-07 | oczyszczalnie – chemiczne | poza wytycznymi biblioteki |
-| 2026-12-07 | oczyszczalnie – biologiczne | poza wytycznymi biblioteki |
-| 2026-12-07 | przepustowość projektowa oczyszczalni – mechaniczne | poza wytycznymi biblioteki |
-| 2026-12-07 | przepustowość projektowa oczyszczalni – chemiczne | poza wytycznymi biblioteki |
-| 2026-12-07 | przepustowość projektowa oczyszczalni – biologiczne | poza wytycznymi biblioteki |
-| 2026-12-07 | budynki | poza wytycznymi biblioteki |
-| 2026-12-07 | mieszkania | poza wytycznymi biblioteki |
-| 2026-12-07 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
-| 2026-12-07 | ogółem – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-07 | ogółem – izby | poza wytycznymi biblioteki |
-| 2026-12-07 | ogółem – powierzchnia użytkowa | poza wytycznymi biblioteki |
-| 2026-12-07 | spółdzielcze – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-07 | spółdzielcze – izby | poza wytycznymi biblioteki |
-| 2026-12-07 | spółdzielcze – powierzchnia użytkowa | poza wytycznymi biblioteki |
-| 2026-12-07 | zakładowe – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-07 | zakładowe – izby | poza wytycznymi biblioteki |
-| 2026-12-07 | zakładowe – powierzchnia użytkowa | poza wytycznymi biblioteki |
-| 2026-12-07 | komunalne – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-07 | komunalne – izby | poza wytycznymi biblioteki |
-| 2026-12-07 | komunalne – powierzchnia użytkowa | poza wytycznymi biblioteki |
-| 2026-12-07 | indywidualne – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-07 | indywidualne – izby | poza wytycznymi biblioteki |
-| 2026-12-07 | indywidualne – powierzchnia użytkowa | poza wytycznymi biblioteki |
-| 2026-12-07 | mieszkania uzyskane do dyspozycji | poza wytycznymi biblioteki |
-| 2026-12-07 | mieszkania rozdysponowane ogółem | poza wytycznymi biblioteki |
-| 2026-12-07 | mieszkania rozdysponowane na inne cele niż mieszkalne | poza wytycznymi biblioteki |
-| 2026-12-07 | stałe punkty sprzedaży drobnodetalicznej ogółem | poza wytycznymi biblioteki |
-| 2026-12-07 | stałe punkty sprzedaży drobnodetalicznej na targowiskach czynnych codziennie | poza wytycznymi biblioteki |
-| 2026-12-07 | targowiska lub miejsca na ulicach i placach do prowadzenia sprzedaży sezonowej | poza wytycznymi biblioteki |
-| 2026-12-07 | roczne wpływy z opłaty targowej na targowiskach stałych i sezonowych ogółem | poza wytycznymi biblioteki |
-| 2026-12-07 | przedszkola bez specjalnych – oddziały – ogółem | poza wytycznymi biblioteki |
-| 2026-12-07 | przedszkola bez specjalnych – oddziały – prowadzone przez organy samorządu terytorialnego | poza wytycznymi biblioteki |
-| 2026-12-07 | przedszkola specjalne – oddziały – ogółem | poza wytycznymi biblioteki |
-| 2026-12-07 | przedszkola specjalne – oddziały – prowadzone przez organy samorządu terytorialnego | poza wytycznymi biblioteki |
-| 2026-12-07 | pracownicy bibliotek (działalności podstawowej) | poza wytycznymi biblioteki |
-| 2026-12-07 | w sekcji A – sektor publiczny | poza wytycznymi biblioteki |
-| 2026-12-07 | zmienna 1263 | poza wytycznymi biblioteki |
-| 2026-12-07 | zmienna 1266 | poza wytycznymi biblioteki |
-| 2026-12-07 | zmienna 1269 | poza wytycznymi biblioteki |
-| 2026-12-07 | zmienna 1272 | poza wytycznymi biblioteki |
-| 2026-12-07 | zmienna 1275 | poza wytycznymi biblioteki |
-| 2026-12-07 | zmienna 1278 | poza wytycznymi biblioteki |
-| 2026-12-07 | zmienna 1281 | poza wytycznymi biblioteki |
+| 2026-12-08 | odbiorcy energii elektrycznej | poza wytycznymi biblioteki |
+| 2026-12-08 | zużycie energii elektrycznej | poza wytycznymi biblioteki |
+| 2026-12-08 | 380V – ogółem | poza wytycznymi biblioteki |
+| 2026-12-08 | 380V – indywidualne gospodarstwa rolne | poza wytycznymi biblioteki |
+| 2026-12-08 | 220V – ogółem | poza wytycznymi biblioteki |
+| 2026-12-08 | 220V – indywidualne gospodarstwa rolne | poza wytycznymi biblioteki |
+| 2026-12-08 | brak sieci – ogółem | poza wytycznymi biblioteki |
+| 2026-12-08 | brak sieci – indywidualne gospodarstwa rolne | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 3424 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 3425 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 3426 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 3427 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 4739 | poza wytycznymi biblioteki |
+| 2026-12-08 | moc zainstalowana – ogółem | brak danych na poziomie gmin |
+| 2026-12-08 | moc zainstalowana – elektrownie zawodowe | brak danych na poziomie gmin |
+| 2026-12-08 | moc zainstalowana – elektrownie zawodowe cieplne | brak danych na poziomie gmin |
+| 2026-12-08 | moc zainstalowana – elektrownie zawodowe cieplne na węglu kamiennym | brak danych na poziomie gmin |
+| 2026-12-08 | moc zainstalowana – elektrownie zawodowe cieplne na węglu brunatnym | brak danych na poziomie gmin |
+| 2026-12-08 | moc zainstalowana – elektrownie zawodowe wodne i niekonwencjonalne | brak danych na poziomie gmin |
+| 2026-12-08 | moc zainstalowana – inne elektrownie powyżej 0,5 MW | brak danych na poziomie gmin |
+| 2026-12-08 | moc osiągalna – ogółem | brak danych na poziomie gmin |
+| 2026-12-08 | moc osiągalna – elektrownie zawodowe | brak danych na poziomie gmin |
+| 2026-12-08 | moc osiągalna – elektrownie zawodowe cieplne | brak danych na poziomie gmin |
+| 2026-12-08 | moc osiągalna – elektrownie zawodowe cieplne na węglu kamiennym | brak danych na poziomie gmin |
+| 2026-12-08 | moc osiągalna – elektrownie zawodowe cieplne na węglu brunatnym | brak danych na poziomie gmin |
+| 2026-12-08 | moc osiągalna – elektrownie zawodowe wodne i niekonwencjonalne | brak danych na poziomie gmin |
+| 2026-12-08 | moc osiągalna – inne elektrownie powyżej 0,5 MW | brak danych na poziomie gmin |
+| 2026-12-08 | zmienna 5071 | poza wytycznymi biblioteki |
+| 2026-12-08 | ogółem | brak danych na poziomie gmin |
+| 2026-12-08 | elektrownie wodne | brak danych na poziomie gmin |
+| 2026-12-08 | elektrownie cieplne konwencjonalne - zawodowe | brak danych na poziomie gmin |
+| 2026-12-08 | elektrownie cieplne konwencjonalne - przemysłowe | brak danych na poziomie gmin |
+| 2026-12-08 | zmienna 8863 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 8864 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 8865 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 8866 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 8867 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 8868 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 8869 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 35308 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 35309 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 35310 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 35311 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 35713 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 35714 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56299 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56300 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56301 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56302 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56303 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56304 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56305 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56306 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56307 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56308 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56309 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56310 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56311 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56312 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56313 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56314 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56315 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56316 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56317 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56318 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56319 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56320 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56321 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56322 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56323 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56324 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56325 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56326 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56327 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56328 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56329 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56330 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56331 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56332 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56333 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56334 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56335 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56336 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56337 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56338 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56339 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56340 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56341 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56342 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56343 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56344 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56345 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56346 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56347 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 56348 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 58606 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 58607 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 58892 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 63713 | poza wytycznymi biblioteki |
+| 2026-12-08 | zmienna 63714 | poza wytycznymi biblioteki |
 
-_i 990626 więcej_
+_i 1002303 więcej_
 
 ## Wdrożone (na stronie)
 
@@ -233,8 +384,58 @@ _i 990626 więcej_
 | [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
 | [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
 | [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
+| [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
+| [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
+| [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
+| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
+| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
+| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
+| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
+| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
+| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
+| [osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON](https://faktografia.eu/mapa?i=b1645253&y=2025) |
+| [osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON](https://faktografia.eu/mapa?i=b1645253&y=2025) |
+| [osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON](https://faktografia.eu/mapa?i=b1645253&y=2025) |
+| [osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON](https://faktografia.eu/mapa?i=b1645253&y=2025) |
+| [podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b1620132&y=2025) |
+| [podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b1620132&y=2025) |
+| [podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b1620132&y=2025) |
+| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
+| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
+| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
+| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
+| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
+| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
+| [powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646040&y=2025) |
+| [powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646040&y=2025) |
+| [powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646040&y=2025) |
+| [powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646040&y=2025) |
+| [powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca](https://faktografia.eu/mapa?i=b1725019&y=2025) |
+| [powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca](https://faktografia.eu/mapa?i=b1725019&y=2025) |
+| [powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca](https://faktografia.eu/mapa?i=b1725019&y=2025) |
+| [powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca](https://faktografia.eu/mapa?i=b1725019&y=2025) |
+| [przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania](https://faktografia.eu/mapa?i=b747065&y=2025) |
+| [przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania](https://faktografia.eu/mapa?i=b747065&y=2025) |
+| [przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania](https://faktografia.eu/mapa?i=b747065&y=2025) |
+| [przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania](https://faktografia.eu/mapa?i=b747064&y=2025) |
+| [przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania](https://faktografia.eu/mapa?i=b747064&y=2025) |
+| [przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania](https://faktografia.eu/mapa?i=b747064&y=2025) |
+| [przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania](https://faktografia.eu/mapa?i=b747064&y=2025) |
+| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
+| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
+| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
+| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
+| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
+| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
+| [udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej](https://faktografia.eu/mapa?i=b1616125&y=2025) |
+| [udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej](https://faktografia.eu/mapa?i=b1616125&y=2025) |
+| [udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej](https://faktografia.eu/mapa?i=b1616125&y=2025) |
+| [udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej](https://faktografia.eu/mapa?i=b1616125&y=2025) |
+| [udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1644143&y=2025) |
+| [udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1644143&y=2025) |
+| [udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1644143&y=2025) |
 
-_i 179 więcej_
+_i 129 więcej_
 
 ## Odkrycia
 
