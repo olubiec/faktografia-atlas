@@ -221,9 +221,9 @@ _środa_
 **🤖 Nasze działania tego dnia:**
 
 - ✅ zrobione:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
 - 🕐 jeszcze nie było przebiegu:
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - 05:17 · Kontrola strony na produkcji
@@ -233,6 +233,7 @@ _środa_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ✅ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48210298003)
+- ✅ Odświeżenie tego kalendarza · 1 przebieg · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48211223248)
 
 **📣 Pomysły na media w dniu premiery:**
 
