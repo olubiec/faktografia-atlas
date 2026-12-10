@@ -1,0 +1,156 @@
+{
+  "nr": "31",
+  "slug": "dobrodzien-las",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Gmina Dobrodzień.",
+  "wskaznik": "forest-cover",
+  "przedzialy": [
+    10,
+    20,
+    35,
+    50
+  ],
+  "podtytul": "Lesistość (% powierzchni), gminy, 2025",
+  "zaokraglenie": 1,
+  "teza": [
+    "Dobrodzień:",
+    "pół gminy w lesie"
+  ],
+  "dlugosc": [
+    30,
+    55
+  ],
+  "sceny": [
+    {
+      "kamera": "1608013",
+      "zakresl": "1608013",
+      "liczba": {
+        "teryt": "1608013",
+        "zaokraglenie": 1,
+        "przyrostek": "%",
+        "podpis": "powierzchni to las, gmina {nazwa}"
+      },
+      "lektor": "Dobrodzień na Opolszczyźnie. Prawie połowa tej gminy to las.",
+      "wycinek": [
+        0,
+        4.02
+      ]
+    },
+    {
+      "liczba": {
+        "teryt": "1608013",
+        "zaokraglenie": 1,
+        "przyrostek": "%",
+        "podpis": "lasu, {nazwa} · typowa gmina 22%"
+      },
+      "lektor": "Dokładnie czterdzieści siedem procent. W typowej gminie dwadzieścia dwa, czyli ponad dwa razy mniej.",
+      "napis": "Dokładnie 47%. W typowej gminie 22, czyli ponad dwa razy mniej.",
+      "wycinek": [
+        4.02,
+        10.06
+      ]
+    },
+    {
+      "kamera": "16",
+      "zakresl": "1609062",
+      "etykiety": [
+        "1608013",
+        "1609062"
+      ],
+      "liczba": {
+        "teryt": "1609062",
+        "zaokraglenie": 1,
+        "przyrostek": "%",
+        "podpis": "powierzchni to las, gmina {nazwa}"
+      },
+      "lektor": "A w samym opolskim aż dwanaście gmin ma lasu jeszcze więcej. Najwięcej Murów: ponad siedemdziesiąt trzy procent.",
+      "napis": "A w samym opolskim aż 12 gmin ma lasu jeszcze więcej. Najwięcej Murów: ponad 73%.",
+      "wycinek": [
+        10.06,
+        17.52
+      ]
+    },
+    {
+      "kamera": "1263011",
+      "zakresl": "1263011",
+      "etykiety": [],
+      "liczba": {
+        "teryt": "1263011",
+        "zaokraglenie": 1,
+        "przyrostek": "%",
+        "podpis": "powierzchni to las, {nazwa} · ok. 300 ha"
+      },
+      "lektor": "Drugi koniec skali: Tarnów. Las to tam około czterech procent powierzchni miasta, mniej więcej trzysta hektarów.",
+      "napis": "Drugi koniec skali: Tarnów. Las to tam ok. 4% powierzchni miasta, mniej więcej 300 ha.",
+      "wycinek": [
+        17.52,
+        24.64
+      ]
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "etykiety": [
+        "1863011",
+        "2464011",
+        "1263011"
+      ],
+      "liczba": {
+        "teryt": "1863011",
+        "zaokraglenie": 1,
+        "przyrostek": "%",
+        "podpis": "lasu, {nazwa} – najmniej z miast 100 tys.+"
+      },
+      "lektor": "Z miast powyżej stu tysięcy mieszkańców mniej lasu mają tylko Rzeszów i Częstochowa.",
+      "napis": "Z miast powyżej 100 tys. mieszkańców mniej lasu mają tylko Rzeszów i Częstochowa.",
+      "wycinek": [
+        24.64,
+        30.0
+      ]
+    },
+    {
+      "etykiety": [
+        "0862011",
+        "2469011"
+      ],
+      "liczba": {
+        "teryt": "0862011",
+        "zaokraglenie": 1,
+        "przyrostek": "%",
+        "podpis": "lasu, {nazwa} – najwięcej z miast 100 tys.+"
+      },
+      "lektor": "Najwięcej z dużych miast ma Zielona Góra, ponad połowę. Ale od dwa tysiące piętnastego miasto obejmuje też dawną gminę wiejską z jej lasami. Drugie są Katowice: czterdzieści procent.",
+      "napis": "Najwięcej z dużych miast ma Zielona Góra, ponad połowę. Ale od 2015 miasto obejmuje też dawną gminę wiejską z jej lasami. Drugie są Katowice: 40%.",
+      "wycinek": [
+        30.0,
+        41.44
+      ]
+    },
+    {
+      "kamera": "1608013",
+      "zakresl": "1608013",
+      "etykiety": [],
+      "teza": [
+        "Ile lasu",
+        "jest u ciebie?"
+      ],
+      "liczba": {
+        "teryt": "1608013",
+        "zaokraglenie": 1,
+        "przyrostek": "%",
+        "podpis": "powierzchni to las, gmina {nazwa}"
+      },
+      "lektor": "Ile lasu jest u ciebie? Napisz gminę.",
+      "wycinek": [
+        41.44,
+        44.16
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

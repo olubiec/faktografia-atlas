@@ -1,0 +1,121 @@
+{
+  "nr": "30",
+  "slug": "seniorzy-zgadnij",
+  "poziom": "gmina",
+  "rok": 2025,
+  "bezLektora": true,
+  "tytul": "Seniorzy w Polsce.",
+  "wskaznik": "share-65plus",
+  "przedzialy": [
+    17,
+    19,
+    21,
+    24
+  ],
+  "podtytul": "Mieszkańcy w wieku 65+ (%), gminy, 2025",
+  "zaokraglenie": 0,
+  "teza": [
+    "Gdzie w Polsce",
+    "najwięcej seniorów?"
+  ],
+  "dlugosc": [
+    15,
+    30
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "zagadka": true,
+      "czas": 3,
+      "napis": "Gdzie w Polsce jest najwięcej seniorów?"
+    },
+    {
+      "teza": [
+        "Zgadnij.",
+        "Trzy… dwa… jeden…"
+      ],
+      "zagadka": true,
+      "czas": 3,
+      "napis": "Zgadnij. 3… 2… 1…"
+    },
+    {
+      "kamera": "2005052",
+      "zakresl": "2005052",
+      "teza": [
+        "Dubicze Cerkiewne:",
+        "36% to seniorzy"
+      ],
+      "czas": 4,
+      "liczba": {
+        "teryt": "2005052",
+        "przyrostek": "%",
+        "podpis": "mieszkańców ma 65+ lat, gmina {nazwa}"
+      },
+      "napis": "Dubicze Cerkiewne, Podlasie: 36% ma 65+ lat"
+    },
+    {
+      "teza": [
+        "Cała gmina:",
+        "1261 mieszkańców"
+      ],
+      "czas": 3,
+      "wskaznik": "population",
+      "przedzialy": [
+        5000,
+        10000,
+        20000,
+        50000
+      ],
+      "podtytul": "Ludność, gminy, 2025",
+      "liczba": {
+        "teryt": "2005052",
+        "podpis": "mieszkańców, gmina {nazwa} · w tym ok. 450 seniorów"
+      },
+      "napis": "To ok. 450 z 1261 mieszkańców"
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "teza": [
+        "Średnio w Polsce:",
+        "co piąty"
+      ],
+      "czas": 3,
+      "wskaznik": "share-65plus",
+      "przedzialy": [
+        17,
+        19,
+        21,
+        24
+      ],
+      "podtytul": "Mieszkańcy w wieku 65+ (%), gminy, 2025",
+      "napis": "Średnia Polski: 21%"
+    },
+    {
+      "kamera": "3021062",
+      "zakresl": "3021062",
+      "teza": [
+        "Najmniej: Kleszczewo,",
+        "9,7%"
+      ],
+      "czas": 3,
+      "liczba": {
+        "teryt": "3021062",
+        "zaokraglenie": 1,
+        "przyrostek": "%",
+        "podpis": "mieszkańców ma 65+ lat, gmina {nazwa}"
+      },
+      "napis": "Najmniej: Kleszczewo pod Poznaniem – 9,7%"
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "teza": [
+        "A u ciebie?",
+        "Napisz gminę"
+      ],
+      "czas": 3,
+      "napis": "A u ciebie? Napisz gminę"
+    }
+  ]
+}
