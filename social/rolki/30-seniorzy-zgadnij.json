@@ -89,7 +89,12 @@
         24
       ],
       "podtytul": "Mieszkańcy w wieku 65+ (%), gminy, 2025",
-      "napis": "Średnia Polski: 21%"
+      "napis": "Średnia Polski: 21%",
+      "liczba": {
+        "teryt": "2005052",
+        "przyrostek": "%",
+        "podpis": "mieszkańców ma 65+ lat, {nazwa} · średnia Polski 21%"
+      }
     },
     {
       "kamera": "3021062",
