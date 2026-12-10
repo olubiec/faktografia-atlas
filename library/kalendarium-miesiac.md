@@ -234,7 +234,7 @@ _czwartek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ✅ Odświeżenie tego kalendarza · 1 przebieg · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48445692765)
+- ✅ Odświeżenie tego kalendarza · 2 przebiegi · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48445692765)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48445632445)
 
 **📣 Pomysły na media w dniu premiery:**
