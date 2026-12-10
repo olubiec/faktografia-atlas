@@ -12,7 +12,7 @@ _Odświeża robot (2026-12-10). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
-| 23 | [**24**](#2026-11-24)<br>✅ | [**25**](#2026-11-25)<br>⏳✅ | [**26**](#2026-11-26)<br>✅⏳⚠️ | [**27**](#2026-11-27)<br>✅⏳⚠️ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
+| 23 | [**24**](#2026-11-24)<br>✅ | [**25**](#2026-11-25)<br>✅ | [**26**](#2026-11-26)<br>✅⏳⚠️ | [**27**](#2026-11-27)<br>✅⏳⚠️ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
 | [**30**](#2026-11-30)<br>⏳⚠️ |   |   |   |   |   |   |
 
 ### grudzień 2026
@@ -221,9 +221,9 @@ _czwartek_
 **🤖 Nasze działania tego dnia:**
 
 - ✅ zrobione:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - 🕐 jeszcze nie było przebiegu:
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - 05:17 · Kontrola strony na produkcji
@@ -234,7 +234,8 @@ _czwartek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48445632445)
+- ✅ Odświeżenie tego kalendarza · 1 przebieg · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48445692765)
+- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48445632445)
 
 **📣 Pomysły na media w dniu premiery:**
 
@@ -1795,17 +1796,14 @@ _środa_
 
 **GUS publikuje:** [Bezrobotni zarejestrowani i stopa bezrobocia. Stan w końcu października 2026 r.](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/bezrobotni-zarejestrowani-i-stopa-bezrobocia-stan-w-koncu-pazdziernika-2026-r-,2,171.html)
 
-<details><summary>⏳ 3 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
 
-- ⏳ kobiety (2026-11-25)
-- ⏳ mężczyźni (2026-11-25)
-- ⏳ ogółem (2026-11-25)
 
 </details>
 
 **GUS publikuje:** [Biuletyn Statystyczny Nr 10/2026](https://stat.gov.pl/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)
 
-<details><summary>✅ 63 pobrane · ⏳ 111 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 63 pobrane (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [biblioteki publiczne na 10 tys. ludności](https://faktografia.eu/mapa?i=b1609347&y=2025) (2026-11-28)
 - ✅ [dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-5 lat](https://faktografia.eu/mapa?i=b458614&y=2025) (2026-11-27)
@@ -1847,56 +1845,40 @@ _środa_
 - ✅ [podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b1620132&y=2025) (2026-11-28)
 - ✅ [podmioty na 1000 mieszkańców w wieku produkcyjnym](https://faktografia.eu/mapa?i=b410785&y=2025) (2026-11-27)
 - ✅ [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) (2026-11-28)
-- … i 134 kolejnych
+- … i 23 kolejnych
 
 </details>
 
 **GUS publikuje:** [Komunikat Prezesa GUS w sprawie wskaźnika cen nakładów inwestycyjnych za trzy kwartały 2026 r.](https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-prezesa-gus-w-sprawie-wskaznika-cen-nakladow-inwestycyjnych-za-trzy-kwartaly-2026-r-,267,42.html)
 
-<details><summary>✅ 3 pobrane · ⏳ 12 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 3 pobrane (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [miejscowe zagrożenia na 1000 ludności](https://faktografia.eu/mapa?i=b1365292&y=2025) (2026-11-27)
 - ✅ [pożary przypadające na 1000 ludności](https://faktografia.eu/mapa?i=b1365291&y=2025) (2026-11-27)
 - ✅ [zdarzenia wymagające udziału jednostek ochrony przeciwpożarowej na 1000 ludności](https://faktografia.eu/mapa?i=b1365290&y=2025) (2026-11-27)
-- ⏳ koszty gospodarki odpadami (2026-11-25)
-- ⏳ mieszkania na 1000 mieszkańców (2026-11-25)
-- ⏳ przeciętna liczba izb w 1 mieszkaniu (2026-11-25)
-- ⏳ przeciętna liczba osób na 1 izbę (2026-11-25)
-- ⏳ przeciętna liczba osób na 1 mieszkanie (2026-11-25)
-- ⏳ przeciętna powierzchnia użytkowa 1 mieszkania (2026-11-25)
-- ⏳ przeciętna powierzchnia użytkowa mieszkania na 1 osobę (2026-11-25)
-- ⏳ udział wydatków inwestycyjnych gmin (łącznie z miastami na prawach powiatu) w wydatkach ogółem (2026-11-25)
-- ⏳ wskaźnik przedsiębiorstw realizujących odbiór zmieszanych odpadów komunalnych (2026-11-25)
-- ⏳ wskaźnik świadczenia usług odbioru odpadów komunalnych z nieruchomości niezamieszkanych (2026-11-25)
-- ⏳ wskaźnik świadczenia usług odbioru odpadów komunalnych z nieruchomości zamieszkanych (2026-11-25)
-- ⏳ wydatki budżetowe na gospodarkę odpadami (2026-11-25)
 
 </details>
 
 **GUS publikuje:** [Liczba bezrobotnych zarejestrowanych w latach 1990-2026](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/liczba-bezrobotnych-zarejestrowanych-w-latach-1990-2026,6,1.html)
 
-<details><summary>⏳ 3 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
 
-- ⏳ kobiety (2026-11-25)
-- ⏳ mężczyźni (2026-11-25)
-- ⏳ ogółem (2026-11-25)
 
 </details>
 
 **GUS publikuje:** [Obwieszczenie w sprawie wskaźnika cen dóbr inwestycyjnych za trzeci kwartał 2026 r.](https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/obwieszczenie-w-sprawie-wskaznika-cen-dobr-inwestycyjnych-za-trzeci-kwartal-2026-r-,264,53.html)
 
-<details><summary>✅ 3 pobrane · ⏳ 1 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 3 pobrane (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [miejscowe zagrożenia na 1000 ludności](https://faktografia.eu/mapa?i=b1365292&y=2025) (2026-11-27)
 - ✅ [pożary przypadające na 1000 ludności](https://faktografia.eu/mapa?i=b1365291&y=2025) (2026-11-27)
 - ✅ [zdarzenia wymagające udziału jednostek ochrony przeciwpożarowej na 1000 ludności](https://faktografia.eu/mapa?i=b1365290&y=2025) (2026-11-27)
-- ⏳ udział wydatków inwestycyjnych gmin (łącznie z miastami na prawach powiatu) w wydatkach ogółem (2026-11-25)
 
 </details>
 
 **GUS publikuje:** [Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)
 
-<details><summary>✅ 9 pobrane · ⏳ 19 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 9 pobrane (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [ludność na 1 placówkę biblioteczną (łącznie z punktami bibliotecznymi ujętymi zgodnie z siedzibą jednostki macierzystej)](https://faktografia.eu/mapa?i=b60190&y=2025) (2026-11-28)
 - ✅ [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) (2026-11-28)
@@ -1907,31 +1889,12 @@ _środa_
 - ✅ [udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1644143&y=2025) (2026-11-28)
 - ✅ [udział podmiotów gospodarki narodowej o liczbie pracujących do 9 osób w ogólnej liczbie podmiotów wpisanych do rejestru REGON](https://faktografia.eu/mapa?i=b1548709&y=2025) (2026-11-28)
 - ✅ [zdarzenia wymagające udziału jednostek ochrony przeciwpożarowej na 1000 ludności](https://faktografia.eu/mapa?i=b1365290&y=2025) (2026-11-27)
-- ⏳ gęstość zaludnienia powierzchni zabudowanej i zurbanizowanej (osoby/km2) (2026-11-25)
-- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych (2026-11-25)
-- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych (2026-11-25)
-- ⏳ gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem (2026-11-25)
-- ⏳ kobiety (2026-11-25)
-- ⏳ ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym (2026-11-25)
-- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku produkcyjnym (2026-11-25)
-- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym (2026-11-25)
-- ⏳ ludność w wieku produkcyjnym (stan na 30 czerwca) (2026-11-25)
-- ⏳ ludność w wieku uprawniającym do zasiłku rodzinnego (wiek: 0-23 lat - stan na 30 czerwca) (2026-11-25)
-- ⏳ mężczyźni (2026-11-25)
-- ⏳ odsetek osób w wieku 65 lat i więcej w populacji ogółem (2026-11-25)
-- ⏳ ogółem (2026-11-25)
-- ⏳ ogółem – ogółem (2026-11-25)
-- ⏳ przychodnie na 10 tys. ludności (2026-11-25)
-- ⏳ styczeń – mediana wieku – ogółem (2026-11-25)
-- ⏳ w wieku poprodukcyjnym (2026-11-25)
-- ⏳ w wieku produkcyjnym (2026-11-25)
-- ⏳ w wieku przedprodukcyjnym (2026-11-25)
 
 </details>
 
 **GUS publikuje:** [Produkcja ważniejszych wyrobów przemysłowych w październiku 2026 r.](https://stat.gov.pl/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-wazniejszych-wyrobow-przemyslowych-w-pazdzierniku-2026-r-,2,175.html)
 
-<details><summary>✅ 15 pobrane · ⏳ 9 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 15 pobrane (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [liczba mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności](https://faktografia.eu/mapa?i=b1646041&y=2025) (2026-11-27)
 - ✅ [liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646039&y=2025) (2026-11-28)
@@ -1948,35 +1911,20 @@ _środa_
 - ✅ [przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania](https://faktografia.eu/mapa?i=b747064&y=2025) (2026-11-28)
 - ✅ [udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1644143&y=2025) (2026-11-28)
 - ✅ [udział podmiotów gospodarki narodowej o liczbie pracujących do 9 osób w ogólnej liczbie podmiotów wpisanych do rejestru REGON](https://faktografia.eu/mapa?i=b1548709&y=2025) (2026-11-28)
-- ⏳ lesistość w % (2026-11-25)
-- ⏳ liczba osób, którym przyznano zasiłek rodzinny (średniomiesięczna) (2026-11-25)
-- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym (2026-11-25)
-- ⏳ odpady komunalne wytworzone przez jednego mieszkańca (2026-11-25)
-- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 lipca 2019 do 31 grudnia 2019 (2026-11-25)
-- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-11-25)
-- ⏳ przeciętna miesięczna liczba rodzin otrzymujących świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-11-25)
-- ⏳ styczeń – mediana wieku – ogółem (2026-11-25)
-- ⏳ w wieku przedprodukcyjnym (2026-11-25)
 
 </details>
 
 **GUS publikuje:** [Stopa bezrobocia rejestrowanego w latach 1990-2026](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html)
 
-<details><summary>⏳ 3 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
 
-- ⏳ kobiety (2026-11-25)
-- ⏳ mężczyźni (2026-11-25)
-- ⏳ ogółem (2026-11-25)
 
 </details>
 
 **GUS publikuje:** [Wyrównania sezonowe - Bezrobotni zarejestrowani od 2011](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/wyrownania-sezonowe-bezrobotni-zarejestrowani-od-2011,5,7.html)
 
-<details><summary>⏳ 3 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
 
-- ⏳ kobiety (2026-11-25)
-- ⏳ mężczyźni (2026-11-25)
-- ⏳ ogółem (2026-11-25)
 
 </details>
 

@@ -12,108 +12,58 @@ _Odświeża robot (2026-12-10). Treść jest podmieniana automatycznie; nie edyt
 
 | Od kiedy | Zmienna (publikacja) |
 | --- | --- |
-| od 2026-11-25 | porady lekarzy podstawowej opieki zdrowotnej – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | porady w poradniach stomatologicznych – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | służby medycyny pracy ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | niepubliczne ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | publiczne ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | praktyki lekarskie na wsi ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | przychodnie ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | czytelnicy bibliotek publicznych na 1000 ludności ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | podmioty wpisane do rejestru REGON na 10 tys. ludności ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | ludność w wieku poprodukcyjnym na 100 osób w wieku produkcyjnym ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | ludność w wieku poprodukcyjnym na 100 osób w wieku produkcyjnym ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym ([Produkcja ważniejszych wyrobów przemysłowych w październiku 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-wazniejszych-wyrobow-przemyslowych-w-pazdzierniku-2026-r-,2,175.html)) |
-| od 2026-11-25 | ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | w wieku poprodukcyjnym ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | w wieku produkcyjnym ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | w wieku przedprodukcyjnym ([Produkcja ważniejszych wyrobów przemysłowych w październiku 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-wazniejszych-wyrobow-przemyslowych-w-pazdzierniku-2026-r-,2,175.html)) |
-| od 2026-11-25 | w wieku przedprodukcyjnym ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | przeciętna powierzchnia użytkowa 1 mieszkania ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | przeciętna powierzchnia użytkowa 1 mieszkania ([Komunikat Prezesa GUS w sprawie wskaźnika cen nakładów inwestycyjnych za trzy kwartały 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-prezesa-gus-w-sprawie-wskaznika-cen-nakladow-inwestycyjnych-za-trzy-kwartaly-2026-r-,267,42.html)) |
-| od 2026-11-25 | przeciętna powierzchnia użytkowa mieszkania na 1 osobę ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | przeciętna powierzchnia użytkowa mieszkania na 1 osobę ([Komunikat Prezesa GUS w sprawie wskaźnika cen nakładów inwestycyjnych za trzy kwartały 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-prezesa-gus-w-sprawie-wskaznika-cen-nakladow-inwestycyjnych-za-trzy-kwartaly-2026-r-,267,42.html)) |
-| od 2026-11-25 | ludność na aptekę ogólnodostępną ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | ogółem – ogółem ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | porady ogółem – przychodnie podległe samorządowi terytorialnemu ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – dochody własne ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – dochody własne - dochody podatkowe ustalone i pobierane na podstawie odrębnych ustaw ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | ogółem ([Bezrobotni zarejestrowani i stopa bezrobocia. Stan w końcu października 2026 r.](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/bezrobotni-zarejestrowani-i-stopa-bezrobocia-stan-w-koncu-pazdziernika-2026-r-,2,171.html)) |
-| od 2026-11-25 | ogółem ([Liczba bezrobotnych zarejestrowanych w latach 1990-2026](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/liczba-bezrobotnych-zarejestrowanych-w-latach-1990-2026,6,1.html)) |
-| od 2026-11-25 | ogółem ([Stopa bezrobocia rejestrowanego w latach 1990-2026](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html)) |
-| od 2026-11-25 | ogółem ([Wyrównania sezonowe - Bezrobotni zarejestrowani od 2011](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/wyrownania-sezonowe-bezrobotni-zarejestrowani-od-2011,5,7.html)) |
-| od 2026-11-25 | ogółem ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | mężczyźni ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | mężczyźni ([Bezrobotni zarejestrowani i stopa bezrobocia. Stan w końcu października 2026 r.](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/bezrobotni-zarejestrowani-i-stopa-bezrobocia-stan-w-koncu-pazdziernika-2026-r-,2,171.html)) |
-| od 2026-11-25 | mężczyźni ([Liczba bezrobotnych zarejestrowanych w latach 1990-2026](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/liczba-bezrobotnych-zarejestrowanych-w-latach-1990-2026,6,1.html)) |
-| od 2026-11-25 | mężczyźni ([Stopa bezrobocia rejestrowanego w latach 1990-2026](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html)) |
-| od 2026-11-25 | mężczyźni ([Wyrównania sezonowe - Bezrobotni zarejestrowani od 2011](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/wyrownania-sezonowe-bezrobotni-zarejestrowani-od-2011,5,7.html)) |
-| od 2026-11-25 | mężczyźni ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | kobiety ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | kobiety ([Bezrobotni zarejestrowani i stopa bezrobocia. Stan w końcu października 2026 r.](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/bezrobotni-zarejestrowani-i-stopa-bezrobocia-stan-w-koncu-pazdziernika-2026-r-,2,171.html)) |
-| od 2026-11-25 | kobiety ([Liczba bezrobotnych zarejestrowanych w latach 1990-2026](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/liczba-bezrobotnych-zarejestrowanych-w-latach-1990-2026,6,1.html)) |
-| od 2026-11-25 | kobiety ([Stopa bezrobocia rejestrowanego w latach 1990-2026](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html)) |
-| od 2026-11-25 | kobiety ([Wyrównania sezonowe - Bezrobotni zarejestrowani od 2011](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/wyrownania-sezonowe-bezrobotni-zarejestrowani-od-2011,5,7.html)) |
-| od 2026-11-25 | kobiety ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | lesistość w % ([Produkcja ważniejszych wyrobów przemysłowych w październiku 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-wazniejszych-wyrobow-przemyslowych-w-pazdzierniku-2026-r-,2,175.html)) |
-| od 2026-11-25 | farmaceuci (pracujący w aptekach) ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | apteki ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | farmaceuci ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | kluby dziecięce ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | dzieci w wieku 0 lat (łącznie z oddziałami i klubami dziecięcymi) ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | dzieci w wieku 1 lat (łącznie z oddziałami i klubami dziecięcymi) ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | dzieci w wieku 4 lat i więcej (łącznie z oddziałami i klubami dziecięcymi) ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | żłobki ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | dzieci w wieku 2 lat (łącznie z oddziałami i klubami dziecięcymi) ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | przychodnie na 10 tys. ludności ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | przychodnie na 10 tys. ludności ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | gminy łącznie z miastami na prawach powiatu ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | miasta na prawach powiatu ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | mieszkania na 1000 mieszkańców ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | mieszkania na 1000 mieszkańców ([Komunikat Prezesa GUS w sprawie wskaźnika cen nakładów inwestycyjnych za trzy kwartały 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-prezesa-gus-w-sprawie-wskaznika-cen-nakladow-inwestycyjnych-za-trzy-kwartaly-2026-r-,267,42.html)) |
-| od 2026-11-25 | dzieci objęte opieką w żłobkach – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | odsetek dzieci objętych opieką w żłobkach – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | saldo migracji na 1000 ludności – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | gęstość zaludnienia powierzchni zabudowanej i zurbanizowanej (osoby/km2) ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | gęstość zaludnienia powierzchni zabudowanej i zurbanizowanej (osoby/km2) ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | dzieci w klubach dziecięcych stan w dniu 31 grudnia ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | dzieci przebywające w ciągu roku w żłobkach ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | dzieci przebywające w ciągu roku w klubach dziecięcych ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | dzieci w żłobkach stan w dniu 31 grudnia ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | dzieci w oddziałach żłobkowych stan w dniu 31 grudnia ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | dzieci przebywające w ciągu roku w oddziałach żłobkowych ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | miejsca w oddziałach żłobkowych ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | miejsca w klubach dziecięcych ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | przeciętna liczba izb w 1 mieszkaniu ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | przeciętna liczba izb w 1 mieszkaniu ([Komunikat Prezesa GUS w sprawie wskaźnika cen nakładów inwestycyjnych za trzy kwartały 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-prezesa-gus-w-sprawie-wskaznika-cen-nakladow-inwestycyjnych-za-trzy-kwartaly-2026-r-,267,42.html)) |
-| od 2026-11-25 | przeciętna liczba osób na 1 mieszkanie ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | przeciętna liczba osób na 1 mieszkanie ([Komunikat Prezesa GUS w sprawie wskaźnika cen nakładów inwestycyjnych za trzy kwartały 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-prezesa-gus-w-sprawie-wskaznika-cen-nakladow-inwestycyjnych-za-trzy-kwartaly-2026-r-,267,42.html)) |
-| od 2026-11-25 | przeciętna liczba osób na 1 izbę ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | przeciętna liczba osób na 1 izbę ([Komunikat Prezesa GUS w sprawie wskaźnika cen nakładów inwestycyjnych za trzy kwartały 2026 r.](/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-prezesa-gus-w-sprawie-wskaznika-cen-nakladow-inwestycyjnych-za-trzy-kwartaly-2026-r-,267,42.html)) |
-| od 2026-11-25 | odpady komunalne wytworzone przez jednego mieszkańca ([Produkcja ważniejszych wyrobów przemysłowych w październiku 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-wazniejszych-wyrobow-przemyslowych-w-pazdzierniku-2026-r-,2,175.html)) |
-| od 2026-11-25 | saldo migracji wewnętrznych na 1000 ludności – ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | współczynnik obciążenia demograficznego osobami starszymi ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | odsetek osób w wieku 65 lat i więcej w populacji ogółem ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | odsetek osób w wieku 65 lat i więcej w populacji ogółem ([Pracujący, bezrobotni i bierni zawodowo (wyniki wstępne Badania Aktywności Ekonomicznej Ludności w 3 kwartale 2026 r.)](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/pracujacy-bezrobotni-i-bierni-zawodowo-wyniki-wstepne-badania-aktywnosci-ekonomicznej-ludnosci-w-3-kwartale-2026-r-,12,70.html)) |
-| od 2026-11-25 | przeciętna miesięczna liczba rodzin pobierających świadczenie ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | liczba dzieci, na które rodziny otrzymują świadczenie ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
-| od 2026-11-25 | ofiary śmiertelne na 100 wypadków ([Biuletyn Statystyczny Nr 10/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-102026,4,179.html)) |
+| od 2026-11-26 | podmioty wpisane do rejestru REGON na 10 tys. ludności ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | podmioty wpisane do rejestru REGON na 10 tys. ludności ([Pracujący w gospodarce narodowej w Polsce w czerwcu 2026 r.](/obszary-tematyczne/rynek-pracy/pracujacy-zatrudnieni-wynagrodzenia-koszty-pracy/pracujacy-w-gospodarce-narodowej-w-polsce-w-czerwcu-2026-r-,27,43.html)) |
+| od 2026-11-26 | ludność na 1 km2 ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym ([Działalność gospodarcza przedsiębiorstw z kapitałem zagranicznym w 2025 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/dzialalnosc-gospodarcza-przedsiebiorstw-z-kapitalem-zagranicznym-w-2025-r-,26,9.html)) |
+| od 2026-11-26 | w wieku poprodukcyjnym ([Działalność gospodarcza przedsiębiorstw z kapitałem zagranicznym w 2025 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/dzialalnosc-gospodarcza-przedsiebiorstw-z-kapitalem-zagranicznym-w-2025-r-,26,9.html)) |
+| od 2026-11-26 | w wieku produkcyjnym ([Działalność gospodarcza przedsiębiorstw z kapitałem zagranicznym w 2025 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/dzialalnosc-gospodarcza-przedsiebiorstw-z-kapitalem-zagranicznym-w-2025-r-,26,9.html)) |
+| od 2026-11-26 | w wieku przedprodukcyjnym ([Działalność gospodarcza przedsiębiorstw z kapitałem zagranicznym w 2025 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/dzialalnosc-gospodarcza-przedsiebiorstw-z-kapitalem-zagranicznym-w-2025-r-,26,9.html)) |
+| od 2026-11-26 | przeciętna powierzchnia użytkowa 1 mieszkania ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | przeciętna powierzchnia użytkowa mieszkania na 1 osobę ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | ogółem – mieszkania ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | porady ogółem – przychodnie podległe samorządowi terytorialnemu ([Gospodarka finansowa jednostek samorządu terytorialnego 2025](/obszary-tematyczne/rachunki-narodowe/statystyka-sektora-instytucji-rzadowych-i-samorzadowych/gospodarka-finansowa-jednostek-samorzadu-terytorialnego-2025,5,22.html)) |
+| od 2026-11-26 | gminy łącznie z miastami na prawach powiatu – ogółem ([Gospodarka finansowa jednostek samorządu terytorialnego 2025](/obszary-tematyczne/rachunki-narodowe/statystyka-sektora-instytucji-rzadowych-i-samorzadowych/gospodarka-finansowa-jednostek-samorzadu-terytorialnego-2025,5,22.html)) |
+| od 2026-11-26 | gminy łącznie z miastami na prawach powiatu – ogółem ([Gospodarka finansowa jednostek samorządu terytorialnego 2025](/obszary-tematyczne/rachunki-narodowe/statystyka-sektora-instytucji-rzadowych-i-samorzadowych/gospodarka-finansowa-jednostek-samorzadu-terytorialnego-2025,5,22.html)) |
+| od 2026-11-26 | gminy łącznie z miastami na prawach powiatu – dochody własne ([Gospodarka finansowa jednostek samorządu terytorialnego 2025](/obszary-tematyczne/rachunki-narodowe/statystyka-sektora-instytucji-rzadowych-i-samorzadowych/gospodarka-finansowa-jednostek-samorzadu-terytorialnego-2025,5,22.html)) |
+| od 2026-11-26 | gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem ([Gospodarka finansowa jednostek samorządu terytorialnego 2025](/obszary-tematyczne/rachunki-narodowe/statystyka-sektora-instytucji-rzadowych-i-samorzadowych/gospodarka-finansowa-jednostek-samorzadu-terytorialnego-2025,5,22.html)) |
+| od 2026-11-26 | gminy łącznie z miastami na prawach powiatu – dochody własne - dochody podatkowe ustalone i pobierane na podstawie odrębnych ustaw ([Gospodarka finansowa jednostek samorządu terytorialnego 2025](/obszary-tematyczne/rachunki-narodowe/statystyka-sektora-instytucji-rzadowych-i-samorzadowych/gospodarka-finansowa-jednostek-samorzadu-terytorialnego-2025,5,22.html)) |
+| od 2026-11-26 | ogółem – gaz ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | ogółem – kanalizacja ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | ogółem – wodociąg ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | ogółem – sieć gazowa ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | ogółem – sieć kanalizacyjna ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | ogółem – sieć wodociągowa ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | ogółem ([Działalność gospodarcza przedsiębiorstw z kapitałem zagranicznym w 2025 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/dzialalnosc-gospodarcza-przedsiebiorstw-z-kapitalem-zagranicznym-w-2025-r-,26,9.html)) |
+| od 2026-11-26 | mężczyźni ([Działalność gospodarcza przedsiębiorstw z kapitałem zagranicznym w 2025 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/dzialalnosc-gospodarcza-przedsiebiorstw-z-kapitalem-zagranicznym-w-2025-r-,26,9.html)) |
+| od 2026-11-26 | kobiety ([Działalność gospodarcza przedsiębiorstw z kapitałem zagranicznym w 2025 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/dzialalnosc-gospodarcza-przedsiebiorstw-z-kapitalem-zagranicznym-w-2025-r-,26,9.html)) |
+| od 2026-11-26 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych ([Gospodarka finansowa jednostek samorządu terytorialnego 2025](/obszary-tematyczne/rachunki-narodowe/statystyka-sektora-instytucji-rzadowych-i-samorzadowych/gospodarka-finansowa-jednostek-samorzadu-terytorialnego-2025,5,22.html)) |
+| od 2026-11-26 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych ([Gospodarka finansowa jednostek samorządu terytorialnego 2025](/obszary-tematyczne/rachunki-narodowe/statystyka-sektora-instytucji-rzadowych-i-samorzadowych/gospodarka-finansowa-jednostek-samorzadu-terytorialnego-2025,5,22.html)) |
+| od 2026-11-26 | ogółem – woda z wodociągów – na 1 korzystającego ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | drogi dla rowerów na 10 tys. ludności ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | kluby dziecięce ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
+| od 2026-11-26 | dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
+| od 2026-11-26 | dzieci w wieku 0 lat (łącznie z oddziałami i klubami dziecięcymi) ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
+| od 2026-11-26 | dzieci w wieku 1 lat (łącznie z oddziałami i klubami dziecięcymi) ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
+| od 2026-11-26 | dzieci w wieku 4 lat i więcej (łącznie z oddziałami i klubami dziecięcymi) ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
+| od 2026-11-26 | żłobki ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
+| od 2026-11-26 | dzieci w wieku 2 lat (łącznie z oddziałami i klubami dziecięcymi) ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
+| od 2026-11-26 | dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
+| od 2026-11-26 | gminy łącznie z miastami na prawach powiatu ([Gospodarka finansowa jednostek samorządu terytorialnego 2025](/obszary-tematyczne/rachunki-narodowe/statystyka-sektora-instytucji-rzadowych-i-samorzadowych/gospodarka-finansowa-jednostek-samorzadu-terytorialnego-2025,5,22.html)) |
+| od 2026-11-26 | miasta na prawach powiatu ([Gospodarka finansowa jednostek samorządu terytorialnego 2025](/obszary-tematyczne/rachunki-narodowe/statystyka-sektora-instytucji-rzadowych-i-samorzadowych/gospodarka-finansowa-jednostek-samorzadu-terytorialnego-2025,5,22.html)) |
+| od 2026-11-26 | mieszkania na 1000 mieszkańców ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | długość buspasów ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | z gospodarstw domowych ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | gęstość zaludnienia powierzchni zabudowanej i zurbanizowanej (osoby/km2) ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | zmiana liczby ludności na 1000 mieszkańców ([Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)) |
+| od 2026-11-26 | dzieci w klubach dziecięcych stan w dniu 31 grudnia ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
+| od 2026-11-26 | dzieci przebywające w ciągu roku w żłobkach ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
+| od 2026-11-26 | dzieci przebywające w ciągu roku w klubach dziecięcych ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
+| od 2026-11-26 | dzieci w żłobkach stan w dniu 31 grudnia ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
+| od 2026-11-26 | dzieci w oddziałach żłobkowych stan w dniu 31 grudnia ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
+| od 2026-11-26 | dzieci przebywające w ciągu roku w oddziałach żłobkowych ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
 
-_i 1563 więcej_
+_i 1449 więcej_
 
 ## Pobrane
 
@@ -169,58 +119,8 @@ _i 1563 więcej_
 | 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
 | 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
 | 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON |
-| 2026-11-28 | zmienna biblioteki: podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców |
-| 2026-11-28 | zmienna biblioteki: podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców |
-| 2026-11-28 | zmienna biblioteki: podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców |
-| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
-| 2026-11-28 | zmienna biblioteki: powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
-| 2026-11-28 | zmienna biblioteki: powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
-| 2026-11-28 | zmienna biblioteki: powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
-| 2026-11-28 | zmienna biblioteki: powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca |
-| 2026-11-28 | zmienna biblioteki: powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca |
-| 2026-11-28 | zmienna biblioteki: powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca |
-| 2026-11-28 | zmienna biblioteki: powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca |
-| 2026-11-28 | zmienna biblioteki: przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania |
-| 2026-11-28 | zmienna biblioteki: przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania |
-| 2026-11-28 | zmienna biblioteki: przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania |
-| 2026-11-28 | zmienna biblioteki: przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania |
-| 2026-11-28 | zmienna biblioteki: przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania |
-| 2026-11-28 | zmienna biblioteki: przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania |
-| 2026-11-28 | zmienna biblioteki: przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania |
-| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej |
-| 2026-11-28 | zmienna biblioteki: udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej |
-| 2026-11-28 | zmienna biblioteki: udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej |
-| 2026-11-28 | zmienna biblioteki: udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej |
-| 2026-11-28 | zmienna biblioteki: udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym |
 
-_i 129 więcej_
+_i 179 więcej_
 
 ## Odrzucone
 
@@ -276,58 +176,8 @@ _i 129 więcej_
 | 2026-12-08 | zmienna 56301 | poza wytycznymi biblioteki |
 | 2026-12-08 | zmienna 56302 | poza wytycznymi biblioteki |
 | 2026-12-08 | zmienna 56303 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56304 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56305 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56306 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56307 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56308 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56309 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56310 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56311 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56312 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56313 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56314 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56315 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56316 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56317 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56318 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56319 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56320 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56321 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56322 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56323 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56324 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56325 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56326 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56327 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56328 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56329 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56330 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56331 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56332 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56333 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56334 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56335 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56336 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56337 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56338 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56339 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56340 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56341 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56342 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56343 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56344 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56345 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56346 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56347 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56348 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 58606 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 58607 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 58892 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 63713 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 63714 | poza wytycznymi biblioteki |
 
-_i 1002352 więcej_
+_i 1002566 więcej_
 
 ## Wdrożone (na stronie)
 
@@ -383,58 +233,8 @@ _i 1002352 więcej_
 | [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
 | [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
 | [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON](https://faktografia.eu/mapa?i=b1645253&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON](https://faktografia.eu/mapa?i=b1645253&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON](https://faktografia.eu/mapa?i=b1645253&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON](https://faktografia.eu/mapa?i=b1645253&y=2025) |
-| [podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b1620132&y=2025) |
-| [podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b1620132&y=2025) |
-| [podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b1620132&y=2025) |
-| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
-| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
-| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
-| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
-| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
-| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
-| [powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646040&y=2025) |
-| [powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646040&y=2025) |
-| [powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646040&y=2025) |
-| [powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646040&y=2025) |
-| [powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca](https://faktografia.eu/mapa?i=b1725019&y=2025) |
-| [powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca](https://faktografia.eu/mapa?i=b1725019&y=2025) |
-| [powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca](https://faktografia.eu/mapa?i=b1725019&y=2025) |
-| [powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca](https://faktografia.eu/mapa?i=b1725019&y=2025) |
-| [przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania](https://faktografia.eu/mapa?i=b747065&y=2025) |
-| [przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania](https://faktografia.eu/mapa?i=b747065&y=2025) |
-| [przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania](https://faktografia.eu/mapa?i=b747065&y=2025) |
-| [przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania](https://faktografia.eu/mapa?i=b747064&y=2025) |
-| [przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania](https://faktografia.eu/mapa?i=b747064&y=2025) |
-| [przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania](https://faktografia.eu/mapa?i=b747064&y=2025) |
-| [przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania](https://faktografia.eu/mapa?i=b747064&y=2025) |
-| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
-| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
-| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
-| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
-| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
-| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
-| [udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej](https://faktografia.eu/mapa?i=b1616125&y=2025) |
-| [udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej](https://faktografia.eu/mapa?i=b1616125&y=2025) |
-| [udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej](https://faktografia.eu/mapa?i=b1616125&y=2025) |
-| [udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej](https://faktografia.eu/mapa?i=b1616125&y=2025) |
-| [udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1644143&y=2025) |
-| [udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1644143&y=2025) |
-| [udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1644143&y=2025) |
 
-_i 129 więcej_
+_i 179 więcej_
 
 ## Odkrycia
 
