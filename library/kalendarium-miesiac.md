@@ -1,6 +1,6 @@
 # Kalendarium: miesiąc po miesiącu
 
-_Odświeża robot (2026-12-09). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
+_Odświeża robot (2026-12-10). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
 
 ✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media · 🤖 nasze działania (zrobione / tygodniowe) · ⚠️ coś się nie wykonało
 
@@ -12,15 +12,15 @@ _Odświeża robot (2026-12-09). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
-| 23 | [**24**](#2026-11-24)<br>✅ | [**25**](#2026-11-25)<br>⏳✅⚠️ | [**26**](#2026-11-26)<br>✅⏳⚠️ | [**27**](#2026-11-27)<br>✅⏳⚠️ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
+| 23 | [**24**](#2026-11-24)<br>✅ | [**25**](#2026-11-25)<br>⏳✅ | [**26**](#2026-11-26)<br>✅⏳⚠️ | [**27**](#2026-11-27)<br>✅⏳⚠️ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
 | [**30**](#2026-11-30)<br>⏳⚠️ |   |   |   |   |   |   |
 
 ### grudzień 2026
 
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|   | [**1**](#2026-12-01)<br>⏳⚠️ | [**2**](#2026-12-02)<br>⏳📣⚠️ | [**3**](#2026-12-03)<br>⏳📣⚠️ | [**4**](#2026-12-04)<br>⏳📣🤖 | [**5**](#2026-12-05)<br>🤖 | [**6**](#2026-12-06)<br>🤖 |
-| [**7**](#2026-12-07)<br>⏳⚠️ | [**8**](#2026-12-08)<br>⏳🤖 | [**9**](#2026-12-09)<br>📣🤖 | 10 | 11 | 12 | 13 |
+|   | [**1**](#2026-12-01)<br>⏳⚠️ | [**2**](#2026-12-02)<br>⏳⚠️ | [**3**](#2026-12-03)<br>⏳📣⚠️ | [**4**](#2026-12-04)<br>⏳📣🤖 | [**5**](#2026-12-05)<br>🤖 | [**6**](#2026-12-06)<br>🤖 |
+| [**7**](#2026-12-07)<br>⏳⚠️ | [**8**](#2026-12-08)<br>⏳🤖 | [**9**](#2026-12-09)<br>⚠️ | [**10**](#2026-12-10)<br>📣🤖 | 11 | 12 | 13 |
 | [**14**](#2026-12-14)<br>🤖 | 15 | 16 | 17 | 18 | 19 | 20 |
 | [**21**](#2026-12-21)<br>🤖 | 22 | 23 | 24 | 25 | 26 | 27 |
 | [**28**](#2026-12-28)<br>🤖 | 29 | 30 | 31 |   |   |   |
@@ -214,6 +214,34 @@ _poniedziałek_
 - 06:17 · Raport tygodniowy SEO (Search Console)
 - 06:47 · Mnożniki tematów z Search Console
 
+### 2026-12-10
+
+_czwartek_
+
+**🤖 Nasze działania tego dnia:**
+
+- ✅ zrobione:
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- 🕐 jeszcze nie było przebiegu:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+  - 02:10 · Pobranie danych GUS do mapy
+  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - 05:17 · Kontrola strony na produkcji
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+- ↪ przeniesione z 2026-12-09 (tam się nie wykonały):
+  - Premiery GUS z dnia: sprawdzenie i pobranie
+
+**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
+
+- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48445632445)
+
+**📣 Pomysły na media w dniu premiery:**
+
+- Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479 gmin w Polsce. — **20,1 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102)) · GUS, BDL, 2025
+- Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) – największy wzrost z 1 731 gmin w Polsce. — **19 213 zł** ([mapa](https://faktografia.eu/mapa?i=income-per-capita&y=2025&u=0407042)) · GUS, BDL, 2025
+- Ludność ogółem: 1 866 729 osób w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **1 866 729 osób** ([mapa](https://faktografia.eu/mapa?i=population&y=2025&u=1465011)) · GUS, BDL, 2025
+
 ### 2026-12-09
 
 _środa_
@@ -227,7 +255,7 @@ _środa_
   - 05:17 · Kontrola strony na produkcji
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-- 🕐 jeszcze nie było przebiegu:
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
@@ -235,14 +263,9 @@ _środa_
 - ✅ Biblioteka zmiennych BDL: kolejne pobrania · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48210298003)
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48367447533)
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48386170699)
-- ✅ Odświeżenie tego kalendarza · 6 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48211223248)
+- ✅ Odświeżenie tego kalendarza · 7 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48211223248)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48304451610)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48367979200)
-
-**📣 Pomysły na media w dniu premiery:**
-
-- Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479 gmin w Polsce. — **20,1 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102)) · GUS, BDL, 2025
-- Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) – największy wzrost z 1 731 gmin w Polsce. — **19 213 zł** ([mapa](https://faktografia.eu/mapa?i=income-per-capita&y=2025&u=0407042)) · GUS, BDL, 2025
 
 ### 2026-12-08
 
@@ -852,10 +875,6 @@ _środa_
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46987418723)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46839652872)
 - ❌ Testy (CI) · 3 przebiegi · push · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/46832689354)
-
-**📣 Pomysły na media w dniu premiery:**
-
-- Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **14 874 zł** ([mapa](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211)) · GUS, BDL, 2025
 
 ### 2026-12-01
 
@@ -1759,13 +1778,6 @@ _czwartek_
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - 05:17 · Kontrola strony na produkcji
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-- ↪ przeniesione z 2026-11-25 (tam się nie wykonały):
-  - Odświeżenie tego kalendarza
-  - Pobranie danych GUS do mapy
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-  - Premiery GUS z dnia: sprawdzenie i pobranie
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
@@ -1967,24 +1979,6 @@ _środa_
 - ⏳ ogółem (2026-11-25)
 
 </details>
-
-**🤖 Nasze działania tego dnia:**
-
-- ✅ zrobione:
-  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
-  - 02:10 · Pobranie danych GUS do mapy
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-
-**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
-
-- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/45522842731)
-- ❌ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/45588879773)
-- ❌ Testy (CI) · 12 przebiegów · pull request, push · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/45554267863)
 
 ### 2026-11-24
 

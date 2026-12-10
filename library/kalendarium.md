@@ -1,6 +1,6 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-09). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-10). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
@@ -461,6 +461,6 @@ _i 129 więcej_
 | 3 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
 | 4 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
 | 5 | premiera GUS | Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2… | 9 518,0 na 10 tys. | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011) |
-| 6 | premiera GUS | Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów… | 14 874 zł | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211) |
-| 7 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479… | 20,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102) |
-| 8 | skrajność | Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) –… | 19 213 zł | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=income-per-capita&y=2025&u=0407042) |
+| 6 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479… | 20,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102) |
+| 7 | skrajność | Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) –… | 19 213 zł | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=income-per-capita&y=2025&u=0407042) |
+| 8 | skrajność | Ludność ogółem: 1 866 729 osób w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 1 866 729 osób | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=population&y=2025&u=1465011) |
