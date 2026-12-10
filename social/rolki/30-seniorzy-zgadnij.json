@@ -3,7 +3,6 @@
   "slug": "seniorzy-zgadnij",
   "poziom": "gmina",
   "rok": 2025,
-  "bezLektora": true,
   "tytul": "Seniorzy w Polsce.",
   "wskaznik": "share-65plus",
   "przedzialy": [
@@ -20,14 +19,17 @@
   ],
   "dlugosc": [
     15,
-    30
+    35
   ],
   "sceny": [
     {
       "kamera": "polska",
       "zagadka": true,
-      "czas": 3,
-      "napis": "Gdzie w Polsce jest najwięcej seniorów?"
+      "lektor": "Gdzie w Polsce mieszka najwięcej seniorów? Zgadnij, zanim pokażę.",
+      "wycinek": [
+        0,
+        4.24
+      ]
     },
     {
       "teza": [
@@ -35,8 +37,12 @@
         "Trzy… dwa… jeden…"
       ],
       "zagadka": true,
-      "czas": 3,
-      "napis": "Zgadnij. 3… 2… 1…"
+      "napis": "Trzy, dwa, jeden.",
+      "lektor": "Trzy, dwa, jeden.",
+      "wycinek": [
+        4.24,
+        6.48
+      ]
     },
     {
       "kamera": "2005052",
@@ -45,20 +51,23 @@
         "Dubicze Cerkiewne:",
         "36% to seniorzy"
       ],
-      "czas": 4,
       "liczba": {
         "teryt": "2005052",
         "przyrostek": "%",
         "podpis": "mieszkańców ma 65+ lat, gmina {nazwa}"
       },
-      "napis": "Dubicze Cerkiewne, Podlasie: 36% ma 65+ lat"
+      "napis": "Dubicze Cerkiewne na Podlasiu. Tu 36% mieszkańców ma 65+ lat.",
+      "lektor": "Dubicze Cerkiewne na Podlasiu. Tu trzydzieści sześć procent mieszkańców jest po sześćdziesiątym piątym roku życia.",
+      "wycinek": [
+        6.48,
+        13.4
+      ]
     },
     {
       "teza": [
         "Cała gmina:",
         "1261 mieszkańców"
       ],
-      "czas": 3,
       "wskaznik": "population",
       "przedzialy": [
         5000,
@@ -71,7 +80,12 @@
         "teryt": "2005052",
         "podpis": "mieszkańców, gmina {nazwa} · w tym ok. 450 seniorów"
       },
-      "napis": "To ok. 450 z 1261 mieszkańców"
+      "napis": "Cała gmina ma 1261 mieszkańców. Seniorów jest ok. 450.",
+      "lektor": "Cała gmina ma tysiąc dwieście sześćdziesiąt jeden mieszkańców. Seniorów jest około czterystu pięćdziesięciu.",
+      "wycinek": [
+        13.4,
+        19.88
+      ]
     },
     {
       "kamera": "polska",
@@ -80,7 +94,6 @@
         "Średnio w Polsce:",
         "co piąty"
       ],
-      "czas": 3,
       "wskaznik": "share-65plus",
       "przedzialy": [
         17,
@@ -89,12 +102,17 @@
         24
       ],
       "podtytul": "Mieszkańcy w wieku 65+ (%), gminy, 2025",
-      "napis": "Średnia Polski: 21%",
+      "napis": "Średnio w Polsce to co piąta osoba (21%).",
       "liczba": {
         "teryt": "2005052",
         "przyrostek": "%",
         "podpis": "mieszkańców ma 65+ lat, {nazwa} · średnia Polski 21%"
-      }
+      },
+      "lektor": "Średnio w Polsce to co piąta osoba.",
+      "wycinek": [
+        19.88,
+        22.44
+      ]
     },
     {
       "kamera": "3021062",
@@ -103,14 +121,18 @@
         "Najmniej: Kleszczewo,",
         "9,7%"
       ],
-      "czas": 3,
       "liczba": {
         "teryt": "3021062",
         "zaokraglenie": 1,
         "przyrostek": "%",
         "podpis": "mieszkańców ma 65+ lat, gmina {nazwa}"
       },
-      "napis": "Najmniej: Kleszczewo pod Poznaniem – 9,7%"
+      "napis": "Najmniej seniorów ma Kleszczewo pod Poznaniem: niecałe 10% (9,7%).",
+      "lektor": "Najmniej seniorów ma Kleszczewo pod Poznaniem: niecałe dziesięć procent.",
+      "wycinek": [
+        22.44,
+        26.72
+      ]
     },
     {
       "kamera": "polska",
@@ -119,8 +141,16 @@
         "A u ciebie?",
         "Napisz gminę"
       ],
-      "czas": 3,
-      "napis": "A u ciebie? Napisz gminę"
+      "lektor": "A jak jest u ciebie? Napisz gminę.",
+      "wycinek": [
+        26.72,
+        29.04
+      ]
     }
-  ]
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
 }
