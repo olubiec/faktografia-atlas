@@ -20,7 +20,7 @@ _Odświeża robot (2026-12-10). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |   | [**1**](#2026-12-01)<br>⏳⚠️ | [**2**](#2026-12-02)<br>⏳⚠️ | [**3**](#2026-12-03)<br>⏳📣⚠️ | [**4**](#2026-12-04)<br>⏳📣🤖 | [**5**](#2026-12-05)<br>🤖 | [**6**](#2026-12-06)<br>🤖 |
-| [**7**](#2026-12-07)<br>⏳⚠️ | [**8**](#2026-12-08)<br>⏳🤖 | [**9**](#2026-12-09)<br>⚠️ | [**10**](#2026-12-10)<br>📣🤖 | 11 | 12 | 13 |
+| [**7**](#2026-12-07)<br>⏳⚠️ | [**8**](#2026-12-08)<br>⏳🤖 | [**9**](#2026-12-09)<br>⚠️ | [**10**](#2026-12-10)<br>⏳📅📣🤖 | 11 | 12 | 13 |
 | [**14**](#2026-12-14)<br>🤖 | 15 | 16 | 17 | 18 | 19 | 20 |
 | [**21**](#2026-12-21)<br>🤖 | 22 | 23 | 24 | 25 | 26 | 27 |
 | [**28**](#2026-12-28)<br>🤖 | 29 | 30 | 31 |   |   |   |
@@ -218,6 +218,331 @@ _poniedziałek_
 
 _czwartek_
 
+**GUS publikuje:** [Budownictwo w 1-3 kwartale 2026 r.](https://stat.gov.pl/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)
+
+<details><summary>⏳ 94 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ 0 - 9 (2026-12-10)
+- ⏳ 10 - 49 (2026-12-10)
+- ⏳ 1000 i więcej (2026-12-10)
+- ⏳ 250 - 999 (2026-12-10)
+- ⏳ 50 - 249 (2026-12-10)
+- ⏳ budynki biurowe (PKOB 122) (2026-12-10)
+- ⏳ budynki handlowo-usługowe (PKOB 123) (2026-12-10)
+- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-10)
+- ⏳ budynki mieszkalne ogółem (PKOB 11) (2026-12-10)
+- ⏳ budynki mieszkalne wielorodzinne (PKOB 1122) (2026-12-10)
+- ⏳ budynki niemieszkalne ogółem (PKOB 12) (2026-12-10)
+- ⏳ budynki przemysłowe i magazynowe (PKOB 125) (2026-12-10)
+- ⏳ budynki transportu i łączności (PKOB 124) (2026-12-10)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców (2026-12-10)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców (2026-12-10)
+- ⏳ gęstość zaludnienia powierzchni zabudowanej i zurbanizowanej (osoby/km2) (2026-12-10)
+- ⏳ hotele i budynki zakwaterowania turystycznego (PKOB 121) (2026-12-10)
+- ⏳ indywidualne – mieszkania (2026-12-10)
+- ⏳ indywidualne – powierzchnia użytkowa mieszkań (2026-12-10)
+- ⏳ komunalne – mieszkania (2026-12-10)
+- ⏳ komunalne – powierzchnia użytkowa mieszkań (2026-12-10)
+- ⏳ liczba mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności (2026-12-10)
+- ⏳ liczba nowych budynków biurowych oddanych do użytkowania na 1000 ludności (2026-12-10)
+- ⏳ liczba nowych budynków handlowo-usługowych oddanych do użytkowania na 1000 ludności (2026-12-10)
+- ⏳ liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-10)
+- ⏳ liczba nowych budynków niemieszkalnych oddanych do użytkowania na 1000 ludności (2026-12-10)
+- ⏳ liczba nowych budynków oddanych do użytkowania na 1000 ludności (2026-12-10)
+- ⏳ liczba nowych budynków przemysłowych i magazynowych oddanych do użytkowania na 1000 ludności (2026-12-10)
+- ⏳ liczba nowych budynków transportu i łączności oddanych do użytkowania na 1000 ludności (2026-12-10)
+- ⏳ liczba nowych hoteli i budynków zakwaterowania turystycznego oddanych do użytkowania na 1000 ludności (2026-12-10)
+- ⏳ liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności (2026-12-10)
+- ⏳ mieszkania oddane do użytkowania na 10 tys. ludności (2026-12-10)
+- ⏳ mieszkania oddane do użytkowania na 1000 ludności (2026-12-10)
+- ⏳ mieszkania oddane do użytkowania na 1000 zawartych małżeństw (2026-12-10)
+- ⏳ nowe budynki mieszkalne na 1000 ludności (2026-12-10)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 10 tys. mieszkańców (2026-12-10)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 1000 mieszkańców (2026-12-10)
+- ⏳ nowo zarejestrowane podmioty gospodarki narodowej w sektorze prywatnym na 10 tys. mieszkańców (2026-12-10)
+- ⏳ obiekty budowlane ogółem (PKOB 1 i 2) (2026-12-10)
+- ⏳ obiekty inżynierii lądowej i wodnej (PKOB 2) (2026-12-10)
+- … i 56 kolejnych
+
+</details>
+
+**GUS publikuje:** [Popyt na pracę w 3 kwartale 2026 r.](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/popyt-na-prace/popyt-na-prace-w-3-kwartale-2026-r-,2,64.html)
+
+<details><summary>⏳ 6 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego (2026-12-10)
+- ⏳ miejsca w przedszkolach na 1000 dzieci w grupie wieku 3-6 lat (2026-12-10)
+- ⏳ miejsca w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-10)
+- ⏳ miejscowe zagrożenia na 1000 ludności (2026-12-10)
+- ⏳ odsetek obiektów rekreacyjno-sportowych posiadających dostęp do miejsc parkingowych (2026-12-10)
+- ⏳ styczeń – mediana wieku – ogółem (2026-12-10)
+
+</details>
+
+**GUS publikuje:** [Przedsiębiorstwa aktywne w 3 kwartale 2026 r.](https://stat.gov.pl/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/przedsiebiorstwa-aktywne-w-3-kwartale-2026-r-,42,8.html)
+
+<details><summary>⏳ 19 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ alarmy fałszywe na 1000 ludności (2026-12-10)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych (2026-12-10)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych (2026-12-10)
+- ⏳ gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem (2026-12-10)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-12-10)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-12-10)
+- ⏳ miejscowe zagrożenia na 1000 ludności (2026-12-10)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 10 tys. mieszkańców (2026-12-10)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym (2026-12-10)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym (2026-12-10)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 1000 ludności (2026-12-10)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON (2026-12-10)
+- ⏳ pożary przypadające na 1000 ludności (2026-12-10)
+- ⏳ udział osób fizycznych prowadzących działalność gospodarczą w liczbie podmiotów gospodarki narodowej ogółem (2026-12-10)
+- ⏳ udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym (2026-12-10)
+- ⏳ udział wydatków na ścieki w dochodzie rozporządzalnym (2026-12-10)
+- ⏳ udział wydatków na wodę w dochodzie rozporządzalnym (2026-12-10)
+- ⏳ w wieku przedprodukcyjnym (2026-12-10)
+- ⏳ zdarzenia wymagające udziału jednostek ochrony przeciwpożarowej na 1000 ludności (2026-12-10)
+- 📅 Stopa bezrobocia rejestrowanego (%)
+- 📅 Udział ludności 65+ (%)
+
+</details>
+
+**GUS publikuje:** [Raport SDG 2026. Rozwój regionalnie zrównoważony](https://stat.gov.pl/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)
+
+<details><summary>⏳ 43 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ 0 - 9 (2026-12-10)
+- ⏳ 10 - 49 (2026-12-10)
+- ⏳ 1000 i więcej (2026-12-10)
+- ⏳ 250 - 999 (2026-12-10)
+- ⏳ 50 - 249 (2026-12-10)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców (2026-12-10)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców (2026-12-10)
+- ⏳ mieszkania na 1000 mieszkańców (2026-12-10)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 10 tys. mieszkańców (2026-12-10)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 1000 mieszkańców (2026-12-10)
+- ⏳ nowo zarejestrowane podmioty gospodarki narodowej w sektorze prywatnym na 10 tys. mieszkańców (2026-12-10)
+- ⏳ ogółem (2026-12-10)
+- ⏳ ogółem (2026-12-10)
+- ⏳ ogółem – centralne ogrzewanie (2026-12-10)
+- ⏳ ogółem – gaz (2026-12-10)
+- ⏳ ogółem – gaz sieciowy (2026-12-10)
+- ⏳ ogółem – kanalizacja (2026-12-10)
+- ⏳ ogółem – kanalizacja (2026-12-10)
+- ⏳ ogółem – kocioł/piec na energię elektryczną (2026-12-10)
+- ⏳ ogółem – łazienka (2026-12-10)
+- ⏳ ogółem – mieszkania (2026-12-10)
+- ⏳ ogółem – sieć gazowa (2026-12-10)
+- ⏳ ogółem – sieć kanalizacyjna (2026-12-10)
+- ⏳ ogółem – sieć wodociągowa (2026-12-10)
+- ⏳ ogółem – woda z wodociągów – na 1 korzystającego (2026-12-10)
+- ⏳ ogółem – wodociąg (2026-12-10)
+- ⏳ ogółem – wodociąg (2026-12-10)
+- ⏳ ogółem – wodociąg (2026-12-10)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 10 tys. mieszkańców (2026-12-10)
+- ⏳ podmioty gospodarcze w sekcjach J-N na 1000 mieszkańców (2026-12-10)
+- ⏳ podmioty gospodarki narodowej o liczbie pracujących powyżej 49 osób na 10 tys. mieszkańców (2026-12-10)
+- ⏳ podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców (2026-12-10)
+- ⏳ podmioty na 1000 mieszkańców w wieku produkcyjnym (2026-12-10)
+- ⏳ przeciętna liczba izb w 1 mieszkaniu (2026-12-10)
+- ⏳ przeciętna liczba osób na 1 izbę (2026-12-10)
+- ⏳ przeciętna liczba osób na 1 mieszkanie (2026-12-10)
+- ⏳ przeciętna powierzchnia użytkowa 1 mieszkania (2026-12-10)
+- ⏳ przeciętna powierzchnia użytkowa mieszkania na 1 osobę (2026-12-10)
+- ⏳ styczeń – mediana wieku – ogółem (2026-12-10)
+- ⏳ średniomiesięczna liczba świadczeń rodzinnych dla rodzin z dziećmi na 1000 mieszkańców w wieku do 24 roku życia (2026-12-10)
+- … i 3 kolejnych
+
+</details>
+
+**GUS publikuje:** [Sytuacja społeczno-gospodarcza województw Nr 3/2026](https://stat.gov.pl/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)
+
+<details><summary>⏳ 50 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ 0 - 9 (2026-12-10)
+- ⏳ 10 - 49 (2026-12-10)
+- ⏳ 1000 i więcej (2026-12-10)
+- ⏳ 250 - 999 (2026-12-10)
+- ⏳ 50 - 249 (2026-12-10)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców (2026-12-10)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców (2026-12-10)
+- ⏳ liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności (2026-12-10)
+- ⏳ liczba osób, którym przyznano zasiłek rodzinny (średniomiesięczna) (2026-12-10)
+- ⏳ liczba średniomiesięcznie wypłaconych świadczeń opiekuńczych (2026-12-10)
+- ⏳ liczba średniomiesięcznie wypłaconych świadczeń pielęgnacyjnych (2026-12-10)
+- ⏳ ludność w wieku produkcyjnym (stan na 30 czerwca) (2026-12-10)
+- ⏳ ludność w wieku uprawniającym do zasiłku rodzinnego (wiek: 0-23 lat - stan na 30 czerwca) (2026-12-10)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 10 tys. mieszkańców (2026-12-10)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 1000 mieszkańców (2026-12-10)
+- ⏳ ogólnodostępne obiekty kulturalne, budynki o charakterze edukacyjnym, budynki szpitali i zakładów opieki medycznej oraz budynki kultury fizycznej (PKOB 126) (2026-12-10)
+- ⏳ ogółem (2026-12-10)
+- ⏳ ogółem (2026-12-10)
+- ⏳ ogółem – kanalizacja (2026-12-10)
+- ⏳ ogółem – kanalizacja (2026-12-10)
+- ⏳ ogółem – kanalizacja lokalna (2026-12-10)
+- ⏳ ogółem – kanalizacja z sieci (2026-12-10)
+- ⏳ ogółem – sieć gazowa (2026-12-10)
+- ⏳ ogółem – sieć kanalizacyjna (2026-12-10)
+- ⏳ ogółem – sieć wodociągowa (2026-12-10)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON (2026-12-10)
+- ⏳ przeciętna liczba izb w 1 mieszkaniu (2026-12-10)
+- ⏳ przeciętna liczba osób na 1 izbę (2026-12-10)
+- ⏳ przeciętna liczba osób na 1 mieszkanie (2026-12-10)
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 lipca 2019 do 31 grudnia 2019 (2026-12-10)
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-10)
+- ⏳ przeciętna miesięczna liczba dzieci, na które wypłacono świadczenia (2026-12-10)
+- ⏳ przeciętna miesięczna liczba rodzin otrzymujących świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-10)
+- ⏳ przeciętna miesięczna liczba rodzin pobierających świadczenie (2026-12-10)
+- ⏳ przeciętna powierzchnia użytkowa 1 mieszkania (2026-12-10)
+- ⏳ przeciętna powierzchnia użytkowa mieszkania na 1 osobę (2026-12-10)
+- ⏳ średniomiesięczna liczba rodzin otrzymujących świadczenia rodzinne (2026-12-10)
+- ⏳ średniomiesięczna liczba świadczeń opiekuńczych (2026-12-10)
+- ⏳ średniomiesięczna liczba świadczeń rodzicielskich (2026-12-10)
+- ⏳ średniomiesięczna liczba świadczeń rodzicielskich na 1000 mieszkańców (2026-12-10)
+- … i 10 kolejnych
+
+</details>
+
+**GUS publikuje:** [Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](https://stat.gov.pl/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)
+
+<details><summary>⏳ 51 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ beneficjenci środowiskowej pomocy społecznej na 10 tys. ludności (2026-12-10)
+- ⏳ biblioteki publiczne na 10 tys. ludności (2026-12-10)
+- ⏳ boiska do gier małych na 10 tys. ludności (2026-12-10)
+- ⏳ boiska do gier wielkich na 10 tys. ludności (2026-12-10)
+- ⏳ boiska uniwersalne (wielozadaniowe) na 10 tys. ludności (2026-12-10)
+- ⏳ czytelnicy bibliotek publicznych na 1000 ludności (2026-12-10)
+- ⏳ dzieci w wieku 3-5 lat przypadająca na jedną placówkę wychowania przedszkolnego (2026-12-10)
+- ⏳ dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego (2026-12-10)
+- ⏳ gminy łącznie z miastami na prawach powiatu (2026-12-10)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne (2026-12-10)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - dochody podatkowe ustalone i pobierane na podstawie odrębnych ustaw (2026-12-10)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych (2026-12-10)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych (2026-12-10)
+- ⏳ gminy łącznie z miastami na prawach powiatu – ogółem (2026-12-10)
+- ⏳ gminy łącznie z miastami na prawach powiatu – ogółem (2026-12-10)
+- ⏳ gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem (2026-12-10)
+- ⏳ hale i sale sportowe na 10 tys. ludności (2026-12-10)
+- ⏳ hotele i budynki zakwaterowania turystycznego (PKOB 121) (2026-12-10)
+- ⏳ instytucje otoczenia biznesu na 10 tys. podmiotów gospodarki narodowej (2026-12-10)
+- ⏳ korty tenisowe otwarte i kryte na 10 tys. ludności (2026-12-10)
+- ⏳ koszty gospodarki odpadami (2026-12-10)
+- ⏳ księgozbiór bibliotek na 1000 ludności (2026-12-10)
+- ⏳ liczba nowych hoteli i budynków zakwaterowania turystycznego oddanych do użytkowania na 1000 ludności (2026-12-10)
+- ⏳ liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności (2026-12-10)
+- ⏳ lodowiska sztucznie mrożone niezadaszone oraz kryte na 10 tys. ludności (2026-12-10)
+- ⏳ ludność na 1 placówkę biblioteczną (łącznie z punktami bibliotecznymi ujętymi zgodnie z siedzibą jednostki macierzystej) (2026-12-10)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-12-10)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-12-10)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-12-10)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-12-10)
+- ⏳ miasta na prawach powiatu (2026-12-10)
+- ⏳ obiekty sportowe ogółem przypadające na 10 tys. ludności (2026-12-10)
+- ⏳ odsetek obiektów rekreacyjno-sportowych posiadających dostęp do miejsc parkingowych (2026-12-10)
+- ⏳ odsetek obiektów rekreacyjno-sportowych posiadających homologację (2026-12-10)
+- ⏳ ogólnodostępne obiekty kulturalne, budynki o charakterze edukacyjnym, budynki szpitali i zakładów opieki medycznej oraz budynki kultury fizycznej (PKOB 126) (2026-12-10)
+- ⏳ pływalnie sportowe otwarte i kryte, aquaparki na 10 tys. ludności (2026-12-10)
+- ⏳ powierzchnia terenów zieleni ogółem na 1 mieszkańca (2026-12-10)
+- ⏳ pożary przypadające na 1000 ludności (2026-12-10)
+- ⏳ siłownie zewnętrzne na 10 tys. ludności (2026-12-10)
+- ⏳ skateparki na 10 tys. ludności (2026-12-10)
+- … i 12 kolejnych
+
+</details>
+
+**GUS publikuje:** [Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](https://stat.gov.pl/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)
+
+<details><summary>⏳ 23 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ absolwenci ogółem (2026-12-10)
+- ⏳ ćwiczący do lat 18 ogółem (2026-12-10)
+- ⏳ ćwiczący ogółem (2026-12-10)
+- ⏳ gminy łącznie z miastami na prawach powiatu (2026-12-10)
+- ⏳ gminy łącznie z miastami na prawach powiatu – ogółem (2026-12-10)
+- ⏳ gminy łącznie z miastami na prawach powiatu – ogółem (2026-12-10)
+- ⏳ hale sportowe o wymiarach od 36x19 m – ogółem (2026-12-10)
+- ⏳ korty tenisowe – ogółem (2026-12-10)
+- ⏳ miasta na prawach powiatu (2026-12-10)
+- ⏳ obiekty sportowe ogółem przypadające na 10 tys. ludności (2026-12-10)
+- ⏳ ogółem (2026-12-10)
+- ⏳ pływalnie kryte – ogółem (2026-12-10)
+- ⏳ porady ogółem – przychodnie podległe samorządowi terytorialnemu (2026-12-10)
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-10)
+- ⏳ przeciętna miesięczna liczba rodzin otrzymujących świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-10)
+- ⏳ przychodnie ogółem (2026-12-10)
+- ⏳ punkty biblioteczne ogółem (2026-12-10)
+- ⏳ sektor prywatny (2026-12-10)
+- ⏳ sektor publiczny (2026-12-10)
+- ⏳ stadiony – ogółem (2026-12-10)
+- ⏳ studenci ogółem (2026-12-10)
+- ⏳ styczeń – mediana wieku – ogółem (2026-12-10)
+- ⏳ udział wydatków inwestycyjnych gmin (łącznie z miastami na prawach powiatu) w wydatkach ogółem (2026-12-10)
+
+</details>
+
+**GUS publikuje:** [Wypadki przy pracy w 2026 r.  – dane wstępne 1-3 kwartał](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2026-r-dane-wstepne-1-3-kwartal,3,65.html)
+
+<details><summary>⏳ 42 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ 1000 i więcej (2026-12-10)
+- ⏳ budynki biurowe (PKOB 122) (2026-12-10)
+- ⏳ budynki handlowo-usługowe (PKOB 123) (2026-12-10)
+- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-10)
+- ⏳ budynki mieszkalne ogółem (PKOB 11) (2026-12-10)
+- ⏳ budynki mieszkalne wielorodzinne (PKOB 1122) (2026-12-10)
+- ⏳ budynki niemieszkalne ogółem (PKOB 12) (2026-12-10)
+- ⏳ budynki przemysłowe i magazynowe (PKOB 125) (2026-12-10)
+- ⏳ budynki transportu i łączności (PKOB 124) (2026-12-10)
+- ⏳ dzieci w wieku 3-5 lat przypadająca na jedną placówkę wychowania przedszkolnego (2026-12-10)
+- ⏳ dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego (2026-12-10)
+- ⏳ gęstość zaludnienia powierzchni zabudowanej i zurbanizowanej (osoby/km2) (2026-12-10)
+- ⏳ hotele i budynki zakwaterowania turystycznego (PKOB 121) (2026-12-10)
+- ⏳ liczba mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności (2026-12-10)
+- ⏳ liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-10)
+- ⏳ liczba nowych hoteli i budynków zakwaterowania turystycznego oddanych do użytkowania na 1000 ludności (2026-12-10)
+- ⏳ obiekty budowlane ogółem (PKOB 1 i 2) (2026-12-10)
+- ⏳ obiekty inżynierii lądowej i wodnej (PKOB 2) (2026-12-10)
+- ⏳ obiekty sportowe ogółem przypadające na 10 tys. ludności (2026-12-10)
+- ⏳ odsetek osób w wieku 65 lat i więcej w populacji ogółem (2026-12-10)
+- ⏳ ofiary śmiertelne na 100 wypadków (2026-12-10)
+- ⏳ ofiary śmiertelne na 1000 ludności (2026-12-10)
+- ⏳ ogólnodostępne obiekty kulturalne, budynki o charakterze edukacyjnym, budynki szpitali i zakładów opieki medycznej oraz budynki kultury fizycznej (PKOB 126) (2026-12-10)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 10 tys. mieszkańców (2026-12-10)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym (2026-12-10)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym (2026-12-10)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 1000 ludności (2026-12-10)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON (2026-12-10)
+- ⏳ podmioty gospodarki narodowej o liczbie pracujących powyżej 49 osób na 10 tys. mieszkańców (2026-12-10)
+- ⏳ podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców (2026-12-10)
+- ⏳ powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-10)
+- ⏳ powierzchnia użytkowa mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności (2026-12-10)
+- ⏳ pozostałe budynki niemieszkalne (PKOB 127) (2026-12-10)
+- ⏳ pożary przypadające na 1000 ludności (2026-12-10)
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-10)
+- ⏳ przeciętna miesięczna liczba rodzin otrzymujących świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-10)
+- ⏳ ranni na 100 wypadków (2026-12-10)
+- ⏳ stadiony przypadające na 10 tys. ludności (2026-12-10)
+- ⏳ styczeń – mediana wieku – ogółem (2026-12-10)
+- ⏳ udział podmiotów gospodarki narodowej o liczbie pracujących do 9 osób w ogólnej liczbie podmiotów wpisanych do rejestru REGON (2026-12-10)
+- … i 2 kolejnych
+
+</details>
+
+**GUS publikuje:** [Zawartość tłuszczu i białka w skupionym mleku krowim w październiku 2026 r.](https://stat.gov.pl/obszary-tematyczne/rolnictwo-lesnictwo/produkcja-zwierzeca-zwierzeta-gospodarskie/zawartosc-tluszczu-i-bialka-w-skupionym-mleku-krowim-w-pazdzierniku-2026-r-,14,31.html)
+
+<details><summary>⏳ 7 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym (2026-12-10)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym (2026-12-10)
+- ⏳ podmioty na 1000 mieszkańców w wieku produkcyjnym (2026-12-10)
+- ⏳ podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym (2026-12-10)
+- ⏳ styczeń – mediana wieku – ogółem (2026-12-10)
+- ⏳ udział nowo zarejestrowanych podmiotów sektora przetwórstwa rolno-spożywczego w ogólnej liczbie nowo zarejestrowanych podmiotów ogółem (2026-12-10)
+- ⏳ udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym (2026-12-10)
+
+</details>
+
 **🤖 Nasze działania tego dnia:**
 
 - ✅ zrobione:
@@ -225,26 +550,29 @@ _czwartek_
   - 02:10 · Pobranie danych GUS do mapy
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - 05:17 · Kontrola strony na produkcji
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - 🕐 jeszcze nie było przebiegu:
-  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
 - ↪ przeniesione z 2026-12-09 (tam się nie wykonały):
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
+- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48636461337)
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48631060253)
-- ✅ Odświeżenie tego kalendarza · 5 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48445692765)
+- ✅ Odświeżenie tego kalendarza · 6 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48445692765)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48579055427)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48445632445)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48631914814)
 
 **📣 Pomysły na media w dniu premiery:**
 
-- Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479 gmin w Polsce. — **20,1 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102)) · GUS, BDL, 2025
-- Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) – największy wzrost z 1 731 gmin w Polsce. — **19 213 zł** ([mapa](https://faktografia.eu/mapa?i=income-per-capita&y=2025&u=0407042)) · GUS, BDL, 2025
-- Ludność ogółem: 1 866 729 osób w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **1 866 729 osób** ([mapa](https://faktografia.eu/mapa?i=population&y=2025&u=1465011)) · GUS, BDL, 2025
+- Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **81 629,8 na 1000** ([mapa](https://faktografia.eu/mapa?i=tourist-nights-per-1000&y=2025&u=3208)) · GUS, BDL, 2025
+- Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **36,2 %** ([mapa](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052)) · GUS, BDL, 2025
+- Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **22,1 %** ([mapa](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430)) · GUS, BDL, 2025
+- Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **97,1 m²** ([mapa](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013)) · GUS, BDL, 2025
+- Mieszkania oddane do użytku na 1000 ludności: średnio 0,0 na 1000 w latach 2023–2025 – najniższa wartość z 2 461 gmin w Polsce. — **0,0 na 1000** ([mapa](https://faktografia.eu/mapa?i=dwellings-per-1000&y=2025&u=1429032)) · GUS, BDL, 2025
 
 ### 2026-12-09
 
@@ -801,8 +1129,6 @@ _czwartek_
 **📣 Pomysły na media w dniu premiery:**
 
 - Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **16,6 %** ([mapa](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022)) · GUS, BDL, 2025
-- Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **22,1 %** ([mapa](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430)) · GUS, BDL, 2025
-- Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **9 518,0 na 10 tys.** ([mapa](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011)) · GUS, BDL, 2025
 
 ### 2026-12-02
 

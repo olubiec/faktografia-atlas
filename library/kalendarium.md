@@ -6,7 +6,15 @@ _Odświeża robot (2026-12-10). Treść jest podmieniana automatycznie; nie edyt
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| — | | |
+| 2026-12-10 | [Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html) | pobierzemy: 21085 zmiennych biblioteki |
+| 2026-12-10 | [Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html) | pobierzemy: 12763 zmienne biblioteki |
+| 2026-12-10 | [Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html) | pobierzemy: 43616 zmiennych biblioteki |
+| 2026-12-10 | [Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html) | pobierzemy: 1 wskaźnik główny, 12514 zmiennych biblioteki |
+| 2026-12-10 | [Przedsiębiorstwa aktywne w 3 kwartale 2026 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/przedsiebiorstwa-aktywne-w-3-kwartale-2026-r-,42,8.html) | pobierzemy: 2 wskaźniki główne, 22620 zmiennych biblioteki |
+| 2026-12-10 | [Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html) | pobierzemy: 2 wskaźniki główne, 32504 zmienne biblioteki |
+| 2026-12-10 | [Zawartość tłuszczu i białka w skupionym mleku krowim w październiku 2026 r.](/obszary-tematyczne/rolnictwo-lesnictwo/produkcja-zwierzeca-zwierzeta-gospodarskie/zawartosc-tluszczu-i-bialka-w-skupionym-mleku-krowim-w-pazdzierniku-2026-r-,14,31.html) | pobierzemy: 16146 zmiennych biblioteki |
+| 2026-12-10 | [Popyt na pracę w 3 kwartale 2026 r.](/obszary-tematyczne/rynek-pracy/popyt-na-prace/popyt-na-prace-w-3-kwartale-2026-r-,2,64.html) | pobierzemy: 14464 zmienne biblioteki |
+| 2026-12-10 | [Wypadki przy pracy w 2026 r. – dane wstępne 1-3 kwartał](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2026-r-dane-wstepne-1-3-kwartal,3,65.html) | pobierzemy: 20198 zmiennych biblioteki |
 
 ## Czeka na BDL
 
@@ -63,7 +71,7 @@ _Odświeża robot (2026-12-10). Treść jest podmieniana automatycznie; nie edyt
 | od 2026-11-26 | dzieci w oddziałach żłobkowych stan w dniu 31 grudnia ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
 | od 2026-11-26 | dzieci przebywające w ciągu roku w oddziałach żłobkowych ([Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)) |
 
-_i 1449 więcej_
+_i 1784 więcej_
 
 ## Pobrane
 
@@ -126,58 +134,58 @@ _i 179 więcej_
 
 | Data | Zmienna | Powód |
 | --- | --- | --- |
-| 2026-12-08 | odbiorcy energii elektrycznej | poza wytycznymi biblioteki |
-| 2026-12-08 | zużycie energii elektrycznej | poza wytycznymi biblioteki |
-| 2026-12-08 | 380V – ogółem | poza wytycznymi biblioteki |
-| 2026-12-08 | 380V – indywidualne gospodarstwa rolne | poza wytycznymi biblioteki |
-| 2026-12-08 | 220V – ogółem | poza wytycznymi biblioteki |
-| 2026-12-08 | 220V – indywidualne gospodarstwa rolne | poza wytycznymi biblioteki |
-| 2026-12-08 | brak sieci – ogółem | poza wytycznymi biblioteki |
-| 2026-12-08 | brak sieci – indywidualne gospodarstwa rolne | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 3424 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 3425 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 3426 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 3427 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 4739 | poza wytycznymi biblioteki |
-| 2026-12-08 | moc zainstalowana – ogółem | brak danych na poziomie gmin |
-| 2026-12-08 | moc zainstalowana – elektrownie zawodowe | brak danych na poziomie gmin |
-| 2026-12-08 | moc zainstalowana – elektrownie zawodowe cieplne | brak danych na poziomie gmin |
-| 2026-12-08 | moc zainstalowana – elektrownie zawodowe cieplne na węglu kamiennym | brak danych na poziomie gmin |
-| 2026-12-08 | moc zainstalowana – elektrownie zawodowe cieplne na węglu brunatnym | brak danych na poziomie gmin |
-| 2026-12-08 | moc zainstalowana – elektrownie zawodowe wodne i niekonwencjonalne | brak danych na poziomie gmin |
-| 2026-12-08 | moc zainstalowana – inne elektrownie powyżej 0,5 MW | brak danych na poziomie gmin |
-| 2026-12-08 | moc osiągalna – ogółem | brak danych na poziomie gmin |
-| 2026-12-08 | moc osiągalna – elektrownie zawodowe | brak danych na poziomie gmin |
-| 2026-12-08 | moc osiągalna – elektrownie zawodowe cieplne | brak danych na poziomie gmin |
-| 2026-12-08 | moc osiągalna – elektrownie zawodowe cieplne na węglu kamiennym | brak danych na poziomie gmin |
-| 2026-12-08 | moc osiągalna – elektrownie zawodowe cieplne na węglu brunatnym | brak danych na poziomie gmin |
-| 2026-12-08 | moc osiągalna – elektrownie zawodowe wodne i niekonwencjonalne | brak danych na poziomie gmin |
-| 2026-12-08 | moc osiągalna – inne elektrownie powyżej 0,5 MW | brak danych na poziomie gmin |
-| 2026-12-08 | zmienna 5071 | poza wytycznymi biblioteki |
-| 2026-12-08 | ogółem | brak danych na poziomie gmin |
-| 2026-12-08 | elektrownie wodne | brak danych na poziomie gmin |
-| 2026-12-08 | elektrownie cieplne konwencjonalne - zawodowe | brak danych na poziomie gmin |
-| 2026-12-08 | elektrownie cieplne konwencjonalne - przemysłowe | brak danych na poziomie gmin |
-| 2026-12-08 | zmienna 8863 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 8864 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 8865 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 8866 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 8867 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 8868 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 8869 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 35308 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 35309 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 35310 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 35311 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 35713 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 35714 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56299 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56300 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56301 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56302 | poza wytycznymi biblioteki |
-| 2026-12-08 | zmienna 56303 | poza wytycznymi biblioteki |
+| 2026-12-10 | powierzchnia użytków rolnych – ogółem | poza wytycznymi biblioteki |
+| 2026-12-10 | powierzchnia użytków rolnych – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-10 | powierzchnia użytków rolnych – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-10 | grunty orne – ogółem | poza wytycznymi biblioteki |
+| 2026-12-10 | grunty orne – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-10 | grunty orne – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-10 | sady – ogółem | poza wytycznymi biblioteki |
+| 2026-12-10 | sady – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-10 | sady – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-10 | łąki – ogółem | poza wytycznymi biblioteki |
+| 2026-12-10 | łąki – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-10 | łąki – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-10 | pastwiska – ogółem | poza wytycznymi biblioteki |
+| 2026-12-10 | pastwiska – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-10 | pastwiska – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-10 | ogółem | poza wytycznymi biblioteki |
+| 2026-12-10 | zasoby gminne (komunalne) – mieszkania | poza wytycznymi biblioteki |
+| 2026-12-10 | zasoby gminne (komunalne) – izby | poza wytycznymi biblioteki |
+| 2026-12-10 | zasoby gminne (komunalne) – powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
+| 2026-12-10 | zasoby gminne (komunalne) – powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
+| 2026-12-10 | budynki | poza wytycznymi biblioteki |
+| 2026-12-10 | budynki | poza wytycznymi biblioteki |
+| 2026-12-10 | mieszkania | poza wytycznymi biblioteki |
+| 2026-12-10 | mieszkania | poza wytycznymi biblioteki |
+| 2026-12-10 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
+| 2026-12-10 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
+| 2026-12-10 | mieszkania | poza wytycznymi biblioteki |
+| 2026-12-10 | mieszkania | poza wytycznymi biblioteki |
+| 2026-12-10 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
+| 2026-12-10 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
+| 2026-12-10 | zasoby zarządzane przez gminę stanowiące własność gminy | poza wytycznymi biblioteki |
+| 2026-12-10 | zasoby zarządzane przez gminę stanowiące własność gminy | poza wytycznymi biblioteki |
+| 2026-12-10 | zasoby zarządzane przez gminę stanowiące własność osób fizycznych | poza wytycznymi biblioteki |
+| 2026-12-10 | zasoby zarządzane przez gminę stanowiące własność osób fizycznych | poza wytycznymi biblioteki |
+| 2026-12-10 | zasoby zarządzane przez inne jednostki stanowiące własność gminy | poza wytycznymi biblioteki |
+| 2026-12-10 | zasoby zarządzane przez inne jednostki stanowiące własność gminy | poza wytycznymi biblioteki |
+| 2026-12-10 | ogółem – mieszkania | poza wytycznymi biblioteki |
+| 2026-12-10 | ogółem – izby | poza wytycznymi biblioteki |
+| 2026-12-10 | ogółem – powierzchnia użytkowa | poza wytycznymi biblioteki |
+| 2026-12-10 | spółdzielcze – mieszkania | poza wytycznymi biblioteki |
+| 2026-12-10 | spółdzielcze – izby | poza wytycznymi biblioteki |
+| 2026-12-10 | spółdzielcze – powierzchnia użytkowa | poza wytycznymi biblioteki |
+| 2026-12-10 | zakładowe – mieszkania | poza wytycznymi biblioteki |
+| 2026-12-10 | zakładowe – izby | poza wytycznymi biblioteki |
+| 2026-12-10 | zakładowe – powierzchnia użytkowa | poza wytycznymi biblioteki |
+| 2026-12-10 | komunalne – mieszkania | poza wytycznymi biblioteki |
+| 2026-12-10 | komunalne – izby | poza wytycznymi biblioteki |
+| 2026-12-10 | komunalne – powierzchnia użytkowa | poza wytycznymi biblioteki |
+| 2026-12-10 | indywidualne – mieszkania | poza wytycznymi biblioteki |
+| 2026-12-10 | indywidualne – izby | poza wytycznymi biblioteki |
 
-_i 1002566 więcej_
+_i 1198141 więcej_
 
 ## Wdrożone (na stronie)
 
@@ -256,11 +264,11 @@ _i 179 więcej_
 
 | # | Rodzaj | Zdanie | Liczba | Źródło i mapa |
 | --- | --- | --- | --- | --- |
-| 1 | premiera GUS | Mediana wieku: 39,0 lat w 2026 r. – najniższa wartość z 2 473 gmin w Polsce. | 39,0 lat | [GUS, BDL, 2026](https://faktografia.eu/mapa?i=median-age&y=2026&u=2205042) |
-| 2 | premiera GUS | Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479… | 211,3 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021) |
-| 3 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
-| 4 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
-| 5 | premiera GUS | Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2… | 9 518,0 na 10 tys. | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011) |
-| 6 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479… | 20,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102) |
-| 7 | skrajność | Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) –… | 19 213 zł | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=income-per-capita&y=2025&u=0407042) |
-| 8 | skrajność | Ludność ogółem: 1 866 729 osób w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 1 866 729 osób | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=population&y=2025&u=1465011) |
+| 1 | premiera GUS | Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa… | 81 629,8 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=tourist-nights-per-1000&y=2025&u=3208) |
+| 2 | premiera GUS | Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 36,2 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052) |
+| 3 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
+| 4 | premiera GUS | Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2… | 97,1 m² | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013) |
+| 5 | premiera GUS | Mieszkania oddane do użytku na 1000 ludności: średnio 0,0 na 1000 w latach 2023–2025 –… | 0,0 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwellings-per-1000&y=2025&u=1429032) |
+| 6 | premiera GUS | Mediana wieku: 39,0 lat w 2026 r. – najniższa wartość z 2 473 gmin w Polsce. | 39,0 lat | [GUS, BDL, 2026](https://faktografia.eu/mapa?i=median-age&y=2026&u=2205042) |
+| 7 | premiera GUS | Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479… | 211,3 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021) |
+| 8 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
