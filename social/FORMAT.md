@@ -82,10 +82,10 @@ Litery A–H to warianty „Twojej miejscowości” z `PLAN-TIKTOK.md` §4. Rodz
 - **Długość:** 30–60 s, w wersji długiej 60–90 s.
 - **Treść:** 4–6 liczb z różnych dziedzin: ludność i jej zmiana, wiek, dochody gminy, migracje, mieszkania, praca. Każda liczba porównana ze średnią kraju albo z sąsiadem. Na koniec jedno zdanie „co z tego wynika”.
 - **Skąd tematy:**
-  - komentarze („zrób moją gminę”) – wtedy przez „Odpowiedz filmem”;
+  - komentarze („zrób moją gminę”) – film robimy jak zwykły, bez nawiązań do komentarza (bez „Odpowiedz filmem”, „Pytaliście”); pod komentarzem odpisujemy, że film już jest (ustalenie 9.12, `USTALENIA.md`);
   - hasła z Creator Search Insights;
   - gminy z newsów.
-- **Przykład:** „Pytaliście o Solec-Zdrój. Sprawdziłem pięć rzeczy.”
+- **Przykład:** „Solec-Zdrój. Sprawdziłem pięć rzeczy.”
 
 ### F2. Porównanie (wariant C)
 - **Cel:** dwie miejscowości, które ludzie i tak porównują (sąsiedzi, rywale, miasto i jego obwarzanek), i ta sama miara obok siebie.
