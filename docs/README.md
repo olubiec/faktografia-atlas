@@ -9,7 +9,7 @@
 - `config/` – ustawienia treści: lista wskaźników, kolory i kroje (`tokens.json`), tematy, SEO.
 - `docs/` – dokumenty opisane niżej.
 - `social/` – marketing w mediach społecznościowych: strategia, zasady rolek, bank tematów, plan publikacji, wyniki (start: `social/README.md`).
-- `tasks/` – zadania dla sesji Claude: `SZABLON.md` (wzór zadania) i `POMYSLY.md` (lista na później).
+- `tasks/` – zadania dla sesji Claude: `SZABLON.md` (wzór zadania), `POMYSLY.md` (lista na później) i pliki bieżących zadań `W<fala>-<id>-*.md` (zrobione się usuwa).
 - `.github/` – automaty GitHuba (testy, pobieranie danych, SEO) i szablon opisu PR.
 
 ## Dokumenty w `docs/`
@@ -25,6 +25,6 @@
 - `KONCEPT-ODKRYCIA.md`, `KONCEPT-ODKRYCIA-V2.md` – jak działają „Odkrycia” (fakty o miejscach); cytowane w kodzie.
 - `KONCEPT-WYROZNIKI.md` – „wyróżniki miejsca”: algorytm 4–8 najciekawszych faktów dla każdej gminy, powiatu i województwa (panel w profilu, treść i tytuły stron miejsc pod SEO).
 - `data-sources.md` – skąd są mapy i dane; `data-report.md` – raport kompletności danych (generuje skrypt); `data/bdl-mapping.md` – jak kody GUS przekładamy na TERYT.
-- `research/` – kilka raportów, na które powołują się kod, testy lub decyzje (magazyn biblioteki, pismo do GUS, przegląd faktów).
+- `research/` – raporty, na które powołują się kod lub testy: przegląd faktów (`F01-…`) i wyróżników (`H02-…`), generowane skryptami; `u/U08.md` (ścieżki użytkownika, cytowane w testach e2e).
 
-Stare plany, prompty, zrzuty i zrobione zadania usunięto 28.11.2026 – są w historii git.
+Stare plany, prompty, zrzuty i zrobione zadania usunięto 28.11.2026 i 11.12.2026 – są w historii git.

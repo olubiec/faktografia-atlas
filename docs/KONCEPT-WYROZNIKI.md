@@ -1,7 +1,7 @@
 # Wyróżniki miejsca – jeden mechanizm ciekawostek (v2 · 02.12.2026)
 
 Status: **decyzje właściciela przyjęte (§11)**; H01 i H02 wdrożone (logika `src/core/highlights`, robot `scripts/data/build-highlights.mjs`, pliki `public/data/highlights/<WW>.json`); H03 (profil), H05 (strona startowa) i H04 (strony miejsc) wdrożone 02.12.2026.
-Zadania: `tasks/W36-H01…`, `W37-H02…`, `W38-H03…`, `W38-H04…`. Rozwija `docs/KONCEPT-ODKRYCIA.md` (fakty F1–F9) i `docs/KONCEPT-ODKRYCIA-V2.md` (panel „na tle Polski”, ton, ludzka skala) – tamte zasady (zero AI, zero przyczyn, ton redakcyjny, słownik zakazanych słów, mocna i słabsza strona razem) obowiązują bez zmian.
+Zadania W36-H01…W38-H05 (zrobione, pliki w historii git). Rozwija `docs/KONCEPT-ODKRYCIA.md` (fakty F1–F9) i `docs/KONCEPT-ODKRYCIA-V2.md` (panel „na tle Polski”, ton, ludzka skala) – tamte zasady (zero AI, zero przyczyn, ton redakcyjny, słownik zakazanych słów, mocna i słabsza strona razem) obowiązują bez zmian.
 
 Prośba właściciela (02.12.2026, dosłownie): „Ma przeglądać całą bibliotekę, jeśli to możliwe, 20 to bardzo mało, to samo to ze strony głównej. Strona miejsc ma być tym samym co mamy na stronie głównej, ten sam mechanizm, te same wskaźniki itp. Resztę decyzji podejmij sam, tytuł z najlepszych danych brzmi git.”
 
