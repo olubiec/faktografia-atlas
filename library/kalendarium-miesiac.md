@@ -12,7 +12,7 @@ _Odświeża robot (2026-12-11). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
-| 23 | [**24**](#2026-11-24)<br>✅ | [**25**](#2026-11-25)<br>✅ | [**26**](#2026-11-26)<br>✅⏳ | [**27**](#2026-11-27)<br>✅⏳⚠️ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
+| 23 | [**24**](#2026-11-24)<br>✅ | [**25**](#2026-11-25)<br>✅ | [**26**](#2026-11-26)<br>✅ | [**27**](#2026-11-27)<br>✅⏳⚠️ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
 | [**30**](#2026-11-30)<br>⏳⚠️ |   |   |   |   |   |   |
 
 ### grudzień 2026
@@ -221,9 +221,9 @@ _piątek_
 **🤖 Nasze działania tego dnia:**
 
 - ✅ zrobione:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - 🕐 jeszcze nie było przebiegu:
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - 05:17 · Kontrola strony na produkcji
@@ -232,7 +232,8 @@ _piątek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48708915306)
+- ✅ Odświeżenie tego kalendarza · 1 przebieg · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48708957315)
+- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48708915306)
 
 **📣 Pomysły na media w dniu premiery:**
 
@@ -1909,7 +1910,7 @@ _czwartek_
 
 **GUS publikuje:** [Centra integracji społecznej, kluby integracji społecznej, zakłady aktywności zawodowej, warsztaty terapii zajęciowej w 2025 r.](https://stat.gov.pl/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/centra-integracji-spolecznej-kluby-integracji-spolecznej-zaklady-aktywnosci-zawodowej-warsztaty-terapii-zajeciowej-w-2025-r-,6,14.html)
 
-<details><summary>✅ 16 pobrane · ⏳ 19 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 16 pobrane (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [miejscowe zagrożenia na 1000 ludności](https://faktografia.eu/mapa?i=b1365292&y=2025) (2026-11-27)
 - ✅ [osoby fizyczne prowadzące działalność gospodarczą na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b1548701&y=2025) (2026-11-27)
@@ -1927,31 +1928,12 @@ _czwartek_
 - ✅ [udział wydatków na świadczenia opiekuńcze w wydatkach gminy na świadczenia rodzinne](https://faktografia.eu/mapa?i=b1727899&y=2025) (2026-11-27)
 - ✅ [udział wydatków na wodę w dochodzie rozporządzalnym](https://faktografia.eu/mapa?i=b1646282&y=2025) (2026-11-27)
 - ✅ [zdarzenia wymagające udziału jednostek ochrony przeciwpożarowej na 1000 ludności](https://faktografia.eu/mapa?i=b1365290&y=2025) (2026-11-27)
-- ⏳ dzieci przebywające w ciągu roku w klubach dziecięcych (2026-11-26)
-- ⏳ dzieci przebywające w ciągu roku w oddziałach żłobkowych (2026-11-26)
-- ⏳ dzieci przebywające w ciągu roku w żłobkach (2026-11-26)
-- ⏳ dzieci w klubach dziecięcych stan w dniu 31 grudnia (2026-11-26)
-- ⏳ dzieci w oddziałach żłobkowych stan w dniu 31 grudnia (2026-11-26)
-- ⏳ dzieci w wieku 0 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-11-26)
-- ⏳ dzieci w wieku 1 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-11-26)
-- ⏳ dzieci w wieku 2 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-11-26)
-- ⏳ dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-11-26)
-- ⏳ dzieci w wieku 4 lat i więcej (łącznie z oddziałami i klubami dziecięcymi) (2026-11-26)
-- ⏳ dzieci w żłobkach stan w dniu 31 grudnia (2026-11-26)
-- ⏳ dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-11-26)
-- ⏳ kluby dziecięce (2026-11-26)
-- ⏳ miejsca w klubach dziecięcych (2026-11-26)
-- ⏳ miejsca w oddziałach żłobkowych (2026-11-26)
-- ⏳ miejsca w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-11-26)
-- ⏳ udział powierzchni gminnych parków spacerowo-wypoczynkowych w łącznej powierzchni terenów zieleni danej jednostki terytorialnej (2026-11-26)
-- ⏳ udział powierzchni gminnych terenów zieleni w powierzchni danej jednostki terytorialnej (2026-11-26)
-- ⏳ żłobki (2026-11-26)
 
 </details>
 
 **GUS publikuje:** [Działalność gospodarcza przedsiębiorstw z kapitałem zagranicznym w 2025 r.](https://stat.gov.pl/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/dzialalnosc-gospodarcza-przedsiebiorstw-z-kapitalem-zagranicznym-w-2025-r-,26,9.html)
 
-<details><summary>✅ 21 pobrane · ⏳ 13 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 21 pobrane (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b288095&y=2025) (2026-11-27)
 - ✅ [fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców](https://faktografia.eu/mapa?i=b454061&y=2025) (2026-11-27)
@@ -1974,50 +1956,22 @@ _czwartek_
 - ✅ [udział podmiotów wyrejestrowanych w ogólnej liczbie podmiotów wpisanych do rejestru REGON](https://faktografia.eu/mapa?i=b471845&y=2025) (2026-11-28)
 - ✅ [udział wydatków na ścieki w dochodzie rozporządzalnym](https://faktografia.eu/mapa?i=b1646285&y=2025) (2026-11-27)
 - ✅ [udział wydatków na wodę w dochodzie rozporządzalnym](https://faktografia.eu/mapa?i=b1646282&y=2025) (2026-11-27)
-- ⏳ kobiety (2026-11-26)
-- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym (2026-11-26)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-11-26)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-11-26)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-11-26)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-11-26)
-- ⏳ mężczyźni (2026-11-26)
-- ⏳ ogółem (2026-11-26)
-- ⏳ styczeń – mediana wieku – ogółem (2026-11-26)
-- ⏳ w wieku poprodukcyjnym (2026-11-26)
-- ⏳ w wieku produkcyjnym (2026-11-26)
-- ⏳ w wieku przedprodukcyjnym (2026-11-26)
-- ⏳ wskaźnik przedsiębiorstw realizujących odbiór zmieszanych odpadów komunalnych (2026-11-26)
 
 </details>
 
 **GUS publikuje:** [Gospodarka finansowa jednostek samorządu terytorialnego 2025](https://stat.gov.pl/obszary-tematyczne/rachunki-narodowe/statystyka-sektora-instytucji-rzadowych-i-samorzadowych/gospodarka-finansowa-jednostek-samorzadu-terytorialnego-2025,5,22.html)
 
-<details><summary>✅ 3 pobrane · ⏳ 15 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 3 pobrane (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności](https://faktografia.eu/mapa?i=b60529&y=2025) (2026-11-28)
 - ✅ [jednostki nowo zarejestrowane w rejestrze REGON na 1000 ludności](https://faktografia.eu/mapa?i=b1548707&y=2025) (2026-11-27)
 - ✅ [jednostki wykreślone z rejestru REGON na 10 tys. ludności](https://faktografia.eu/mapa?i=b60528&y=2025) (2026-11-28)
-- ⏳ gminy łącznie z miastami na prawach powiatu (2026-11-26)
-- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne (2026-11-26)
-- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - dochody podatkowe ustalone i pobierane na podstawie odrębnych ustaw (2026-11-26)
-- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych (2026-11-26)
-- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych (2026-11-26)
-- ⏳ gminy łącznie z miastami na prawach powiatu – ogółem (2026-11-26)
-- ⏳ gminy łącznie z miastami na prawach powiatu – ogółem (2026-11-26)
-- ⏳ gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem (2026-11-26)
-- ⏳ miasta na prawach powiatu (2026-11-26)
-- ⏳ porady ogółem – przychodnie podległe samorządowi terytorialnemu (2026-11-26)
-- ⏳ udział powierzchni gminnych parków spacerowo-wypoczynkowych w łącznej powierzchni terenów zieleni danej jednostki terytorialnej (2026-11-26)
-- ⏳ udział powierzchni gminnych terenów zieleni w powierzchni danej jednostki terytorialnej (2026-11-26)
-- ⏳ udział wydatków inwestycyjnych gmin (łącznie z miastami na prawach powiatu) w wydatkach ogółem (2026-11-26)
-- ⏳ wskaźnik przedsiębiorstw realizujących odbiór zmieszanych odpadów komunalnych (2026-11-26)
-- ⏳ wydatki budżetowe na gospodarkę odpadami (2026-11-26)
 
 </details>
 
 **GUS publikuje:** [Gospodarka wodociągowa i kanalizacyjna w Polsce w latach 2021-2025](https://stat.gov.pl/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/gospodarka-wodociagowa-i-kanalizacyjna-w-polsce-w-latach-2021-2025,17,1.html)
 
-<details><summary>✅ 13 pobrane · ⏳ 37 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 13 pobrane (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności](https://faktografia.eu/mapa?i=b60529&y=2025) (2026-11-28)
 - ✅ [jednostki nowo zarejestrowane w rejestrze REGON na 1000 ludności](https://faktografia.eu/mapa?i=b1548707&y=2025) (2026-11-27)
@@ -2032,40 +1986,12 @@ _czwartek_
 - ✅ [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) (2026-11-28)
 - ✅ [udział wydatków na ścieki w dochodzie rozporządzalnym](https://faktografia.eu/mapa?i=b1646285&y=2025) (2026-11-27)
 - ✅ [udział wydatków na wodę w dochodzie rozporządzalnym](https://faktografia.eu/mapa?i=b1646282&y=2025) (2026-11-27)
-- ⏳ długość buspasów (2026-11-26)
-- ⏳ drogi dla rowerów na 10 tys. ludności (2026-11-26)
-- ⏳ gęstość zaludnienia powierzchni zabudowanej i zurbanizowanej (osoby/km2) (2026-11-26)
-- ⏳ koszty gospodarki odpadami (2026-11-26)
-- ⏳ ludność na 1 km2 (2026-11-26)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-11-26)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-11-26)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-11-26)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-11-26)
-- ⏳ mieszkania na 1000 mieszkańców (2026-11-26)
-- ⏳ ogółem – centralne ogrzewanie (2026-11-26)
-- ⏳ ogółem – gaz (2026-11-26)
-- ⏳ ogółem – gaz sieciowy (2026-11-26)
-- ⏳ ogółem – kanalizacja (2026-11-26)
-- ⏳ ogółem – kanalizacja (2026-11-26)
-- ⏳ ogółem – łazienka (2026-11-26)
-- ⏳ ogółem – mieszkania (2026-11-26)
-- ⏳ ogółem – sieć gazowa (2026-11-26)
-- ⏳ ogółem – sieć kanalizacyjna (2026-11-26)
-- ⏳ ogółem – sieć wodociągowa (2026-11-26)
-- ⏳ ogółem – woda z wodociągów – na 1 korzystającego (2026-11-26)
-- ⏳ ogółem – wodociąg (2026-11-26)
-- ⏳ ogółem – wodociąg (2026-11-26)
-- ⏳ ogółem – wodociąg (2026-11-26)
-- ⏳ podmioty wpisane do rejestru REGON na 10 tys. ludności (2026-11-26)
-- ⏳ przeciętna liczba izb w 1 mieszkaniu (2026-11-26)
-- ⏳ przeciętna liczba osób na 1 izbę (2026-11-26)
-- … i 10 kolejnych
 
 </details>
 
 **GUS publikuje:** [Pracujący w gospodarce narodowej w Polsce w czerwcu 2026 r.](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/pracujacy-zatrudnieni-wynagrodzenia-koszty-pracy/pracujacy-w-gospodarce-narodowej-w-polsce-w-czerwcu-2026-r-,27,43.html)
 
-<details><summary>✅ 29 pobrane · ⏳ 4 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 29 pobrane (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b288095&y=2025) (2026-11-27)
 - ✅ [fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców](https://faktografia.eu/mapa?i=b454061&y=2025) (2026-11-27)
@@ -2096,18 +2022,13 @@ _czwartek_
 - ✅ [udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1644143&y=2025) (2026-11-28)
 - ✅ [udział podmiotów gospodarki narodowej o liczbie pracujących do 9 osób w ogólnej liczbie podmiotów wpisanych do rejestru REGON](https://faktografia.eu/mapa?i=b1548709&y=2025) (2026-11-28)
 - ✅ [udział podmiotów wyrejestrowanych w ogólnej liczbie podmiotów wpisanych do rejestru REGON](https://faktografia.eu/mapa?i=b471845&y=2025) (2026-11-28)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-11-26)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-11-26)
-- ⏳ podmioty wpisane do rejestru REGON na 10 tys. ludności (2026-11-26)
-- ⏳ styczeń – mediana wieku – ogółem (2026-11-26)
 
 </details>
 
 **GUS publikuje:** [Trwanie życia w zdrowiu w 2025 r.](https://stat.gov.pl/obszary-tematyczne/ludnosc/trwanie-zycia/trwanie-zycia-w-zdrowiu-w-2025-r-,5,6.html)
 
-<details><summary>⏳ 1 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
 
-- ⏳ średniomiesięczna liczba świadczeń rodzinnych dla rodzin z dziećmi na 1000 mieszkańców w wieku do 24 roku życia (2026-11-26)
 
 </details>
 
