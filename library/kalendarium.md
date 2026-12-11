@@ -6,7 +6,7 @@ _Odświeża robot (2026-12-11). Treść jest podmieniana automatycznie; nie edyt
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| — | | |
+| 2026-12-11 | [Miesięczna informacja o podmiotach gospodarki narodowej w rejestrze REGON - listopad 2026](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/zmiany-strukturalne-grup-podmiotow/miesieczna-informacja-o-podmiotach-gospodarki-narodowej-w-rejestrze-regon-listopad-2026,4,119.html) | pobierzemy: 5 wskaźników głównych, 25213 zmiennych biblioteki |
 
 ## Czeka na BDL
 
@@ -113,7 +113,7 @@ _Odświeża robot (2026-12-11). Treść jest podmieniana automatycznie; nie edyt
 | od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
 | od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
 
-_i 1645 więcej_
+_i 1692 więcej_
 
 ## Pobrane
 
@@ -226,108 +226,108 @@ _i 129 więcej_
 
 | Data | Zmienna | Powód |
 | --- | --- | --- |
-| 2026-12-10 | powierzchnia użytków rolnych – ogółem | poza wytycznymi biblioteki |
-| 2026-12-10 | powierzchnia użytków rolnych – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-10 | powierzchnia użytków rolnych – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-10 | grunty orne – ogółem | poza wytycznymi biblioteki |
-| 2026-12-10 | grunty orne – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-10 | grunty orne – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-10 | sady – ogółem | poza wytycznymi biblioteki |
-| 2026-12-10 | sady – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-10 | sady – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-10 | łąki – ogółem | poza wytycznymi biblioteki |
-| 2026-12-10 | łąki – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-10 | łąki – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-10 | pastwiska – ogółem | poza wytycznymi biblioteki |
-| 2026-12-10 | pastwiska – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-10 | pastwiska – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-10 | ogółem | poza wytycznymi biblioteki |
-| 2026-12-10 | zasoby gminne (komunalne) – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | zasoby gminne (komunalne) – izby | poza wytycznymi biblioteki |
-| 2026-12-10 | zasoby gminne (komunalne) – powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
-| 2026-12-10 | zasoby gminne (komunalne) – powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
-| 2026-12-10 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
-| 2026-12-10 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
-| 2026-12-10 | zasoby zarządzane przez gminę stanowiące własność gminy | poza wytycznymi biblioteki |
-| 2026-12-10 | zasoby zarządzane przez gminę stanowiące własność gminy | poza wytycznymi biblioteki |
-| 2026-12-10 | zasoby zarządzane przez gminę stanowiące własność osób fizycznych | poza wytycznymi biblioteki |
-| 2026-12-10 | zasoby zarządzane przez gminę stanowiące własność osób fizycznych | poza wytycznymi biblioteki |
-| 2026-12-10 | zasoby zarządzane przez inne jednostki stanowiące własność gminy | poza wytycznymi biblioteki |
-| 2026-12-10 | zasoby zarządzane przez inne jednostki stanowiące własność gminy | poza wytycznymi biblioteki |
-| 2026-12-10 | ogółem – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | ogółem – izby | poza wytycznymi biblioteki |
-| 2026-12-10 | ogółem – powierzchnia użytkowa | poza wytycznymi biblioteki |
-| 2026-12-10 | spółdzielcze – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | spółdzielcze – izby | poza wytycznymi biblioteki |
-| 2026-12-10 | spółdzielcze – powierzchnia użytkowa | poza wytycznymi biblioteki |
-| 2026-12-10 | zakładowe – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | zakładowe – izby | poza wytycznymi biblioteki |
-| 2026-12-10 | zakładowe – powierzchnia użytkowa | poza wytycznymi biblioteki |
-| 2026-12-10 | komunalne – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | komunalne – izby | poza wytycznymi biblioteki |
-| 2026-12-10 | komunalne – powierzchnia użytkowa | poza wytycznymi biblioteki |
-| 2026-12-10 | indywidualne – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | indywidualne – izby | poza wytycznymi biblioteki |
-| 2026-12-10 | indywidualne – powierzchnia użytkowa | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania uzyskane do dyspozycji | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania rozdysponowane ogółem | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania rozdysponowane na inne cele niż mieszkalne | poza wytycznymi biblioteki |
-| 2026-12-10 | remonty kapitalne – budynki | poza wytycznymi biblioteki |
-| 2026-12-10 | remonty kapitalne – budynki | poza wytycznymi biblioteki |
-| 2026-12-10 | remonty kapitalne – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | remonty kapitalne – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | roboty remontowe – budynki | poza wytycznymi biblioteki |
-| 2026-12-10 | roboty remontowe – budynki | poza wytycznymi biblioteki |
-| 2026-12-10 | roboty remontowe – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | roboty remontowe – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki – ogółem | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki – ogółem | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki – wodociąg | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki – wodociąg | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki – kanalizacja | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki – kanalizacja | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki – kanalizacja | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki – centralne ogrzewanie | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki – centralne ogrzewanie | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki – ciepła woda | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki – ciepła woda | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki – gaz sieciowy | poza wytycznymi biblioteki |
-| 2026-12-10 | budynki – gaz sieciowy | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania, których remont bezpośrednio dotyczył – ogółem | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania, których remont bezpośrednio dotyczył – ogółem | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania, których remont bezpośrednio dotyczył – wodociąg | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania, których remont bezpośrednio dotyczył – wodociąg | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania, których remont bezpośrednio dotyczył – kanalizacja | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania, których remont bezpośrednio dotyczył – kanalizacja | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania, których remont bezpośrednio dotyczył – kanalizacja | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania, których remont bezpośrednio dotyczył – centralne ogrzewanie | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania, których remont bezpośrednio dotyczył – centralne ogrzewanie | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania, których remont bezpośrednio dotyczył – ciepła woda | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania, których remont bezpośrednio dotyczył – ciepła woda | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania, których remont bezpośrednio dotyczył – gaz sieciowy | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania, których remont bezpośrednio dotyczył – gaz sieciowy | poza wytycznymi biblioteki |
-| 2026-12-10 | długość czynnej sieci rozdzielczej | poza wytycznymi biblioteki |
-| 2026-12-10 | przyłącza prowadzące do budynków mieszkalnych i zbiorowego zamieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | przyłącza prowadzące do budynków mieszkalnych i zbiorowego zamieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | woda dostarczona gospodarstwom domowym | poza wytycznymi biblioteki |
-| 2026-12-10 | ludność korzystająca z sieci wodociągowej w miastach | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania w budynkach mieszkalnych nowo dołączonych do sieci wodociągowej | poza wytycznymi biblioteki |
-| 2026-12-10 | mieszkania w budynkach mieszkalnych nowo dołączonych do sieci wodociągowej | poza wytycznymi biblioteki |
-| 2026-12-10 | długość czynnej sieci kanalizacyjnej | poza wytycznymi biblioteki |
-| 2026-12-10 | długość czynnej sieci kanalizacyjnej | poza wytycznymi biblioteki |
-| 2026-12-10 | przyłącza prowadzące do budynków mieszkalnych i zbiorowego zamieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | przyłącza prowadzące do budynków mieszkalnych i zbiorowego zamieszkania | poza wytycznymi biblioteki |
-| 2026-12-10 | przyłącza prowadzące do budynków mieszkalnych i zbiorowego zamieszkania | poza wytycznymi biblioteki |
+| 2026-12-11 | gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-11 | mieszkania uzyskane do dyspozycji | poza wytycznymi biblioteki |
+| 2026-12-11 | mieszkania rozdysponowane ogółem | poza wytycznymi biblioteki |
+| 2026-12-11 | mieszkania rozdysponowane na inne cele niż mieszkalne | poza wytycznymi biblioteki |
+| 2026-12-11 | w sekcji A – ogółem | poza wytycznymi biblioteki |
+| 2026-12-11 | w sekcji A – sektor publiczny | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1261 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1262 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1263 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1264 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1265 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1266 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1267 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1268 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1269 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1270 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1271 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1272 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1273 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1274 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1275 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1276 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1277 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1278 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1279 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1280 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1281 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1282 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1283 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1284 | poza wytycznymi biblioteki |
+| 2026-12-11 | w sekcji I – sektor prywatny | poza wytycznymi biblioteki |
+| 2026-12-11 | w sekcji J – ogółem | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1287 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1288 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1289 | poza wytycznymi biblioteki |
+| 2026-12-11 | w sekcji K – sektor publiczny | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1291 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1292 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1293 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1294 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1295 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1296 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1297 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1298 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1299 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1300 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1301 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1302 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1303 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1304 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1305 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1306 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1307 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1308 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1309 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1478 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1571 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1580 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1599 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1600 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1601 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1602 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1634 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1635 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1636 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1671 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1682 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1683 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1684 | poza wytycznymi biblioteki |
+| 2026-12-11 | zmienna 1685 | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – ogółem – ogółem | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – poniżej 15 lat (urodzeni: 13.06.1981r.-12.06.1996r.) – ogółem | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – 15 lat i więcej (urodzeni przed 13.06.1981r.) – ogółem | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – średnie ogólnokształcące | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – podstawowe ukończone | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – podstawowe nieukończone i bez wykształcenia | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – ogółem – mężczyźni | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – ogółem – kobiety | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – poniżej 15 lat (urodzeni: 13.06.1981r.-12.06.1996r.) – mężczyźni | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – poniżej 15 lat (urodzeni: 13.06.1981r.-12.06.1996r.) – kobiety | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – 15 lat i więcej (urodzeni przed 13.06.1981r.) – mężczyźni | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – 15 lat i więcej (urodzeni przed 13.06.1981r.) – kobiety | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – policealne | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – średnie zawodowe | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – zasadnicze zawodowe | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – wyższe | poza wytycznymi biblioteki |
+| 2026-12-11 | wyłącznie w gospodarstwie – na działce rolnej – mężczyźni | poza wytycznymi biblioteki |
+| 2026-12-11 | wyłącznie w gospodarstwie – na działce rolnej – kobiety | poza wytycznymi biblioteki |
+| 2026-12-11 | głównie w gospodarstwie – na działce rolnej – mężczyźni | poza wytycznymi biblioteki |
+| 2026-12-11 | głównie w gospodarstwie – na działce rolnej – kobiety | poza wytycznymi biblioteki |
+| 2026-12-11 | głównie poza gospodarstwem – na działce rolnej – mężczyźni | poza wytycznymi biblioteki |
+| 2026-12-11 | głównie poza gospodarstwem – na działce rolnej – kobiety | poza wytycznymi biblioteki |
+| 2026-12-11 | wyłącznie poza gospodarstwem – na działce rolnej – mężczyźni | poza wytycznymi biblioteki |
+| 2026-12-11 | wyłącznie poza gospodarstwem – na działce rolnej – kobiety | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – utrzymujący się wyłącznie z pracy w swoim gospodarstwie rolnym (działce) | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – utrzymujący się wyłącznie z pracy w swoim gospodarstwie rolnym (działce) | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – utrzymujący się wyłącznie z jednego źródła dochodu z pracy poza swoim gospodarstwem (działką) | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – utrzymujący się wyłącznie z jednego źródła dochodu z pracy poza swoim gospodarstwem (działką) | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – utrzymujący się wyłącznie z niezarobkowych źródeł dochodów | poza wytycznymi biblioteki |
+| 2026-12-11 | z użytkownikiem działki do 1 ha – utrzymujący się z dwóch źródeł dochodów głównie z pracy w swoim gospodarstwie rolnym | poza wytycznymi biblioteki |
 
-_i 1198180 więcej_
+_i 1223346 więcej_
 
 ## Wdrożone (na stronie)
 
@@ -456,11 +456,11 @@ _i 129 więcej_
 
 | # | Rodzaj | Zdanie | Liczba | Źródło i mapa |
 | --- | --- | --- | --- | --- |
-| 1 | premiera GUS | Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa… | 81 629,8 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=tourist-nights-per-1000&y=2025&u=3208) |
-| 2 | premiera GUS | Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 36,2 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052) |
-| 3 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
-| 4 | premiera GUS | Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2… | 97,1 m² | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013) |
-| 5 | premiera GUS | Mieszkania oddane do użytku na 1000 ludności: średnio 0,0 na 1000 w latach 2023–2025 –… | 0,0 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwellings-per-1000&y=2025&u=1429032) |
-| 6 | premiera GUS | Mediana wieku: 39,0 lat w 2026 r. – najniższa wartość z 2 473 gmin w Polsce. | 39,0 lat | [GUS, BDL, 2026](https://faktografia.eu/mapa?i=median-age&y=2026&u=2205042) |
-| 7 | premiera GUS | Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479… | 211,3 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021) |
-| 8 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479… | 20,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102) |
+| 1 | premiera GUS | Samochody osobowe na 1000 ludności: 1 020,5 na 1000 w 2025 r. – najwyższa wartość z 380… | 1 020,5 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=cars-per-1000&y=2025&u=1432) |
+| 2 | premiera GUS | Czytelnicy bibliotek publicznych na 1000 ludności: 560,0 na 1000 w 2025 r. – najwyższa… | 560,0 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=library-readers-per-1000&y=2025&u=2210011) |
+| 3 | premiera GUS | Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2… | 9 518,0 na 10 tys. | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011) |
+| 4 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
+| 5 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
+| 6 | premiera GUS | Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa… | 81 629,8 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=tourist-nights-per-1000&y=2025&u=3208) |
+| 7 | premiera GUS | Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 36,2 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052) |
+| 8 | premiera GUS | Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2… | 97,1 m² | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013) |
