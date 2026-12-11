@@ -1,20 +1,12 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-10). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-11). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| 2026-12-10 | [Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html) | pobierzemy: 21085 zmiennych biblioteki |
-| 2026-12-10 | [Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html) | pobierzemy: 12763 zmienne biblioteki |
-| 2026-12-10 | [Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html) | pobierzemy: 43616 zmiennych biblioteki |
-| 2026-12-10 | [Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html) | pobierzemy: 1 wskaźnik główny, 12514 zmiennych biblioteki |
-| 2026-12-10 | [Przedsiębiorstwa aktywne w 3 kwartale 2026 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/przedsiebiorstwa-aktywne-w-3-kwartale-2026-r-,42,8.html) | pobierzemy: 2 wskaźniki główne, 22620 zmiennych biblioteki |
-| 2026-12-10 | [Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html) | pobierzemy: 2 wskaźniki główne, 32504 zmienne biblioteki |
-| 2026-12-10 | [Zawartość tłuszczu i białka w skupionym mleku krowim w październiku 2026 r.](/obszary-tematyczne/rolnictwo-lesnictwo/produkcja-zwierzeca-zwierzeta-gospodarskie/zawartosc-tluszczu-i-bialka-w-skupionym-mleku-krowim-w-pazdzierniku-2026-r-,14,31.html) | pobierzemy: 16146 zmiennych biblioteki |
-| 2026-12-10 | [Popyt na pracę w 3 kwartale 2026 r.](/obszary-tematyczne/rynek-pracy/popyt-na-prace/popyt-na-prace-w-3-kwartale-2026-r-,2,64.html) | pobierzemy: 14464 zmienne biblioteki |
-| 2026-12-10 | [Wypadki przy pracy w 2026 r. – dane wstępne 1-3 kwartał](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2026-r-dane-wstepne-1-3-kwartal,3,65.html) | pobierzemy: 20198 zmiennych biblioteki |
+| — | | |
 
 ## Czeka na BDL
 
@@ -271,4 +263,4 @@ _i 179 więcej_
 | 5 | premiera GUS | Mieszkania oddane do użytku na 1000 ludności: średnio 0,0 na 1000 w latach 2023–2025 –… | 0,0 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwellings-per-1000&y=2025&u=1429032) |
 | 6 | premiera GUS | Mediana wieku: 39,0 lat w 2026 r. – najniższa wartość z 2 473 gmin w Polsce. | 39,0 lat | [GUS, BDL, 2026](https://faktografia.eu/mapa?i=median-age&y=2026&u=2205042) |
 | 7 | premiera GUS | Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479… | 211,3 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021) |
-| 8 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
+| 8 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479… | 20,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102) |
