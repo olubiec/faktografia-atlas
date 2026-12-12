@@ -12,7 +12,7 @@ _Odświeża robot (2026-12-12). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
 | 9 | 10 | 11 | 12 | 13 | 14 | 15 |
 | 16 | 17 | 18 | 19 | 20 | 21 | 22 |
-| 23 | [**24**](#2026-11-24)<br>✅ | [**25**](#2026-11-25)<br>✅ | [**26**](#2026-11-26)<br>✅ | [**27**](#2026-11-27)<br>✅⏳ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
+| 23 | [**24**](#2026-11-24)<br>✅ | [**25**](#2026-11-25)<br>✅ | [**26**](#2026-11-26)<br>✅ | [**27**](#2026-11-27)<br>✅ | [**28**](#2026-11-28)<br>🤖 | [**29**](#2026-11-29)<br>🤖 |
 | [**30**](#2026-11-30)<br>⏳⚠️ |   |   |   |   |   |   |
 
 ### grudzień 2026
@@ -221,9 +221,9 @@ _sobota_
 **🤖 Nasze działania tego dnia:**
 
 - ✅ zrobione:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - 🕐 jeszcze nie było przebiegu:
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - 05:17 · Kontrola strony na produkcji
@@ -232,7 +232,8 @@ _sobota_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48926828871)
+- ✅ Odświeżenie tego kalendarza · 1 przebieg · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48926865259)
+- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48926828871)
 
 ### 2026-12-11
 
@@ -1887,65 +1888,18 @@ _piątek_
 
 **GUS publikuje:** [Aktywność ekonomiczna ludności Polski w 2025 r.](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/aktywnosc-ekonomiczna-ludnosci-polski-w-2025-r-,4,62.html)
 
-<details><summary>✅ 3 pobrane · ⏳ 35 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>✅ 3 pobrane (kliknij, żeby rozwinąć)</summary>
 
 - ✅ [miejscowe zagrożenia na 1000 ludności](https://faktografia.eu/mapa?i=b1365292&y=2025) (2026-11-27)
 - ✅ [pożary przypadające na 1000 ludności](https://faktografia.eu/mapa?i=b1365291&y=2025) (2026-11-27)
 - ✅ [zdarzenia wymagające udziału jednostek ochrony przeciwpożarowej na 1000 ludności](https://faktografia.eu/mapa?i=b1365290&y=2025) (2026-11-27)
-- ⏳ beneficjenci środowiskowej pomocy społecznej na 10 tys. ludności (2026-11-27)
-- ⏳ farmaceuci (pracujący w aptekach) (2026-11-27)
-- ⏳ kobiety (2026-11-27)
-- ⏳ liczba osób, którym przyznano zasiłek rodzinny (średniomiesięczna) (2026-11-27)
-- ⏳ liczba średniomiesięcznie wypłaconych świadczeń opiekuńczych (2026-11-27)
-- ⏳ liczba średniomiesięcznie wypłaconych świadczeń pielęgnacyjnych (2026-11-27)
-- ⏳ ludność na aptekę ogólnodostępną (2026-11-27)
-- ⏳ ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym (2026-11-27)
-- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku produkcyjnym (2026-11-27)
-- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym (2026-11-27)
-- ⏳ ludność w wieku produkcyjnym (stan na 30 czerwca) (2026-11-27)
-- ⏳ ludność w wieku uprawniającym do zasiłku rodzinnego (wiek: 0-23 lat - stan na 30 czerwca) (2026-11-27)
-- ⏳ mężczyźni (2026-11-27)
-- ⏳ odsetek osób w wieku 65 lat i więcej w populacji ogółem (2026-11-27)
-- ⏳ ogółem (2026-11-27)
-- ⏳ przychodnie na 10 tys. ludności (2026-11-27)
-- ⏳ służby medycyny pracy (2026-11-27)
-- ⏳ styczeń – mediana wieku – ogółem (2026-11-27)
-- ⏳ średniomiesięczna liczba rodzin otrzymujących świadczenia rodzinne (2026-11-27)
-- ⏳ średniomiesięczna liczba świadczeń opiekuńczych (2026-11-27)
-- ⏳ średniomiesięczna liczba świadczeń rodzicielskich (2026-11-27)
-- ⏳ średniomiesięczna liczba świadczeń rodzicielskich na 1000 mieszkańców (2026-11-27)
-- ⏳ średniomiesięczna liczba świadczeń rodzinnych dla rodzin z dziećmi (2026-11-27)
-- ⏳ średniomiesięczna liczba świadczeń rodzinnych dla rodzin z dziećmi na 1000 mieszkańców w wieku do 24 roku życia (2026-11-27)
-- ⏳ średniomiesięczna liczba świadczeń zasiłku rodzinnego (2026-11-27)
-- ⏳ średniomiesięczne wydatki na świadczenia opiekuńcze w przeliczeniu na 1 świadczeniobiorcę (2026-11-27)
-- ⏳ średniomiesięczne wydatki na zasiłki rodzinne w przeliczeniu na 1 świadczeniobiorcę (2026-11-27)
-- ⏳ udział świadczeń pielęgnacyjnych w świadczeniach opiekuńczych (2026-11-27)
-- ⏳ udział wydatków na świadczenia opiekuńcze w wydatkach gminy na świadczenia rodzinne (2026-11-27)
-- ⏳ w wieku poprodukcyjnym (2026-11-27)
-- ⏳ w wieku produkcyjnym (2026-11-27)
-- ⏳ w wieku przedprodukcyjnym (2026-11-27)
-- ⏳ współczynnik obciążenia demograficznego osobami starszymi (2026-11-27)
-- ⏳ wydatki na zasiłki rodzinne (średniomiesięczne) (2026-11-27)
-- ⏳ żłobki i kluby dziecięce w których zapewnia się opiekę nad dzieckiem w wymiarze powyżej 5 godzin (2026-11-27)
 
 </details>
 
 **GUS publikuje:** [Gospodarka materiałowa w 2025 r.](https://stat.gov.pl/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/gospodarka-materialowa-w-2025-r-,6,21.html)
 
-<details><summary>⏳ 12 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
 
-- ⏳ koszty gospodarki odpadami (2026-11-27)
-- ⏳ ogółem – kanalizacja (2026-11-27)
-- ⏳ ogółem – kanalizacja (2026-11-27)
-- ⏳ ogółem – sieć gazowa (2026-11-27)
-- ⏳ ogółem – sieć kanalizacyjna (2026-11-27)
-- ⏳ ogółem – sieć wodociągowa (2026-11-27)
-- ⏳ ogółem – woda z wodociągów – na 1 korzystającego (2026-11-27)
-- ⏳ wskaźnik przedsiębiorstw realizujących odbiór zmieszanych odpadów komunalnych (2026-11-27)
-- ⏳ wskaźnik świadczenia usług odbioru odpadów komunalnych z nieruchomości niezamieszkanych (2026-11-27)
-- ⏳ wskaźnik świadczenia usług odbioru odpadów komunalnych z nieruchomości zamieszkanych (2026-11-27)
-- ⏳ wydatki budżetowe na gospodarkę odpadami (2026-11-27)
-- ⏳ z gospodarstw domowych (2026-11-27)
 
 </details>
 
