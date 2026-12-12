@@ -222,9 +222,9 @@ _sobota_
 
 - ✅ zrobione:
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+  - 02:10 · Pobranie danych GUS do mapy
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - 🕐 jeszcze nie było przebiegu:
-  - 02:10 · Pobranie danych GUS do mapy
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - 05:17 · Kontrola strony na produkcji
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
@@ -232,8 +232,13 @@ _sobota_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ✅ Odświeżenie tego kalendarza · 2 przebiegi · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48926865259)
+- ✅ github_actions in /. - Update #1783132270 · 1 przebieg · dynamic · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48985906351)
+- ✅ npm_and_yarn in / for @deck.gl/core, @deck.gl/extensions, @deck.gl/layers, @deck.gl/mapbox, iconoir-react, maplibre-gl, posthog-js, react-modal-sheet, react-router, tailwind-merge, @axe-core/playwright, @playwright/test, @tailwindcss/vite, @types/node, @types/react, @vitejs/plugin-react, mapshaper, oxlint, playwright, tailwindcss, vite, vitest - Update #1783132360 · 1 przebieg · dynamic · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48985908492)
+- ✅ npm_and_yarn in /. - Update #1783132263 · 1 przebieg · dynamic · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48985906398)
+- ✅ Odświeżenie tego kalendarza · 3 przebiegi · harmonogram, po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48926865259)
+- ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48992156278)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48926828871)
+- ❌ Testy (CI) · 1 przebieg · pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/48986811860)
 
 ### 2026-12-11
 
