@@ -1,12 +1,12 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-11). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-12). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| 2026-12-11 | [Miesięczna informacja o podmiotach gospodarki narodowej w rejestrze REGON - listopad 2026](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/zmiany-strukturalne-grup-podmiotow/miesieczna-informacja-o-podmiotach-gospodarki-narodowej-w-rejestrze-regon-listopad-2026,4,119.html) | pobierzemy: 5 wskaźników głównych, 25213 zmiennych biblioteki |
+| — | | |
 
 ## Czeka na BDL
 
@@ -220,7 +220,7 @@ _i 1692 więcej_
 | 2026-11-28 | zmienna biblioteki: udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym |
 | 2026-11-28 | zmienna biblioteki: udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym |
 
-_i 129 więcej_
+_i 14 więcej_
 
 ## Odrzucone
 
@@ -434,7 +434,7 @@ _i 1223346 więcej_
 | [udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1644143&y=2025) |
 | [udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1644143&y=2025) |
 
-_i 129 więcej_
+_i 14 więcej_
 
 ## Odkrycia
 
