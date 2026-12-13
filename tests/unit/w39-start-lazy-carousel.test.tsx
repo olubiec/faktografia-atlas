@@ -3,7 +3,7 @@ import { act, createElement } from 'react';
 import availableFixture from '../fixtures/library/available.json';
 import type { ListView } from '../../src/core/start/discoveries';
 
-// W39-P01: wejście na `/` bez ruchu w karuzeli nie pobiera spisu biblioteki ani danych do sprawdzania poziomów.
+// W39-P01: wejście na `/` bez ruchu w karuzeli nie dokłada biblioteki do paska ani nie pobiera danych do sprawdzania poziomów.
 // Test renderuje komponent w drzewie DOM (react-dom/client). Domyślne środowisko Vitest to `node` bez DOM,
 // a pakietu DOM (happy-dom / jsdom) w repo nie ma – bez niego test jest pomijany (powód środowiskowy, opis w PR).
 const HAS_DOM = typeof document !== 'undefined';
@@ -18,8 +18,11 @@ const LISTS: ListView[] = ['population', 'density', 'natural-increase'].map((id)
   href: `/mapa?i=${id}&l=gmi`,
 }));
 
-/** Ścieżki z URL-i żądań, które interesują ten test (spis, jednostki, małe gminy, wartości). */
-const HEAVY = /available\.json|units\.json|gmina-small\.json|\/values\//;
+/**
+ * Żądania, których karuzela nie robi bez ruchu: jednostki, małe gminy, wartości.
+ * `available.json` celowo poza listą (decyzja (b) w PR): pobiera go przycisk „Wybierz dane · N” (useCatalog), co przypina test F02c.
+ */
+const HEAVY = /units\.json|gmina-small\.json|\/values\//;
 
 function fakeFetch(calls: string[]) {
   return vi.fn<(input: RequestInfo | URL) => Promise<Response>>(async (input) => {
@@ -74,7 +77,7 @@ describe.skipIf(!HAS_DOM)('W39-P01: karuzela „Zestawienia” bez ruchu użytko
   });
 
   for (const reduced of [false, true]) {
-    it(`po 10 s bez interakcji: zero żądań spisu, jednostek, małych gmin i wartości (reduced-motion: ${reduced})`, async () => {
+    it(`po 10 s bez interakcji: zero żądań jednostek, małych gmin i wartości; pasek bez biblioteki (reduced-motion: ${reduced})`, async () => {
       stubMotion(reduced);
       const { host, root } = await mount();
       unmount = () => act(() => root.unmount());
@@ -100,7 +103,7 @@ describe.skipIf(!HAS_DOM)('W39-P01: karuzela „Zestawienia” bez ruchu użytko
       next.click();
       await vi.advanceTimersByTimeAsync(100);
     });
-    expect(calls.filter((u) => u.includes('available.json'))).toHaveLength(1);
+    expect(calls.filter((u) => u.includes('available.json')).length).toBeGreaterThanOrEqual(1);
     expect(setSize(host)).toBeGreaterThan(before);
     expect(host.textContent).toContain('z biblioteki');
   });
