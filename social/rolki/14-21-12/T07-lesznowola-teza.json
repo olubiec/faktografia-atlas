@@ -30,13 +30,21 @@
         "podpis": "nowych mieszkań na 1000 mieszkańców, {nazwa}"
       },
       "lektor": "W gminie Lesznowola pod Warszawą oddaje się rocznie trzydzieści sześć nowych mieszkań na tysiąc mieszkańców.",
-      "napis": "W gminie Lesznowola pod Warszawą oddaje się rocznie 36 nowych mieszkań na 1000 mieszkańców."
+      "napis": "W gminie Lesznowola pod Warszawą oddaje się rocznie 36 nowych mieszkań na 1000 mieszkańców.",
+      "wycinek": [
+        0,
+        5.94
+      ]
     },
     {
       "kamera": "polska",
       "zakresl": null,
       "lektor": "W typowej gminie to niecałe trzy, prawie trzynaście razy mniej.",
-      "napis": "W typowej gminie to niecałe 3, prawie 13 razy mniej."
+      "napis": "W typowej gminie to niecałe 3, prawie 13 razy mniej.",
+      "wycinek": [
+        5.94,
+        9.7
+      ]
     },
     {
       "kamera": "1418032",
@@ -45,7 +53,11 @@
         "1465011",
         "1418032"
       ],
-      "lektor": "Najpewniej to ludzie, którzy pracują w Warszawie, a mieszkają tuż za jej granicą."
+      "lektor": "Najpewniej to ludzie, którzy pracują w Warszawie, a mieszkają tuż za jej granicą.",
+      "wycinek": [
+        9.7,
+        13.82
+      ]
     }
   ],
   "glos": {

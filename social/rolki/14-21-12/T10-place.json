@@ -30,7 +30,11 @@
         "podpis": "zł brutto, przeciętna płaca, {nazwa}"
       },
       "lektor": "Najwyższą przeciętną płacę w Polsce ma powiat lubiński: prawie piętnaście tysięcy złotych brutto.",
-      "napis": "Najwyższą przeciętną płacę w Polsce ma powiat lubiński: prawie 15 tys. zł brutto."
+      "napis": "Najwyższą przeciętną płacę w Polsce ma powiat lubiński: prawie 15 tys. zł brutto.",
+      "wycinek": [
+        0,
+        5.552
+      ]
     },
     {
       "kamera": "2467",
@@ -43,7 +47,11 @@
         "podpis": "zł brutto, przeciętna płaca, {nazwa}"
       },
       "lektor": "Drugie jest Jastrzębie-Zdrój: prawie trzynaście tysięcy.",
-      "napis": "Drugie jest Jastrzębie-Zdrój: prawie 13 tys."
+      "napis": "Drugie jest Jastrzębie-Zdrój: prawie 13 tys.",
+      "wycinek": [
+        5.552,
+        8.904
+      ]
     },
     {
       "kamera": "1465",
@@ -56,7 +64,11 @@
         "podpis": "zł brutto, przeciętna płaca, {nazwa}"
       },
       "lektor": "Warszawa jest dopiero trzecia: niecałe dwanaście tysięcy.",
-      "napis": "Warszawa jest dopiero trzecia: niecałe 12 tys."
+      "napis": "Warszawa jest dopiero trzecia: niecałe 12 tys.",
+      "wycinek": [
+        8.904,
+        12.42
+      ]
     },
     {
       "kamera": "polska",
@@ -70,7 +82,11 @@
         "teryt": "0211",
         "podpis": "zł brutto, przeciętna płaca, {nazwa}"
       },
-      "lektor": "Najpewniej to zasługa kopalń: miedzi pod Lubinem i węgla w Jastrzębiu."
+      "lektor": "Najpewniej to zasługa kopalń: miedzi pod Lubinem i węgla w Jastrzębiu.",
+      "wycinek": [
+        12.42,
+        16.46
+      ]
     },
     {
       "kamera": "3012",
@@ -83,7 +99,11 @@
         "podpis": "zł brutto, przeciętna płaca, {nazwa}"
       },
       "lektor": "Najniższe płace ma powiat krotoszyński w Wielkopolsce: niecałe sześć i pół tysiąca.",
-      "napis": "Najniższe płace ma powiat krotoszyński w Wielkopolsce: niecałe 6,5 tys."
+      "napis": "Najniższe płace ma powiat krotoszyński w Wielkopolsce: niecałe 6,5 tys.",
+      "wycinek": [
+        16.48,
+        21.63
+      ]
     },
     {
       "liczba": {
@@ -94,7 +114,11 @@
         "zaokraglenie": 1,
         "podpis": "tyle razy wyższa płaca w powiecie lubińskim"
       },
-      "lektor": "Pod Lubinem zarabia się więc ponad dwa razy więcej."
+      "lektor": "Pod Lubinem zarabia się więc ponad dwa razy więcej.",
+      "wycinek": [
+        21.63,
+        24.46
+      ]
     }
   ],
   "glos": {

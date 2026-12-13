@@ -30,7 +30,11 @@
         "podpis": "firm na 10 tys. mieszkańców, {nazwa}"
       },
       "lektor": "W Karpaczu na dziesięć tysięcy mieszkańców przypada ponad dziewięć i pół tysiąca firm.",
-      "napis": "W Karpaczu na 10 tys. mieszkańców przypada ponad 9,5 tys. firm."
+      "napis": "W Karpaczu na 10 tys. mieszkańców przypada ponad 9,5 tys. firm.",
+      "wycinek": [
+        0,
+        4.672
+      ]
     },
     {
       "kamera": "3205072",
@@ -44,13 +48,21 @@
         "podpis": "firm na 10 tys. mieszkańców, gmina {nazwa}"
       },
       "lektor": "Drugi jest Rewal nad morzem: ponad cztery i pół tysiąca.",
-      "napis": "Drugi jest Rewal nad morzem: ponad 4,5 tys."
+      "napis": "Drugi jest Rewal nad morzem: ponad 4,5 tys.",
+      "wycinek": [
+        4.672,
+        8.11
+      ]
     },
     {
       "kamera": "polska",
       "zakresl": null,
       "lektor": "Najpewniej to pensjonaty i kwatery, a w typowej gminie firm jest dziewięć razy mniej.",
-      "napis": "Najpewniej to pensjonaty i kwatery, a w typowej gminie firm jest 9 razy mniej."
+      "napis": "Najpewniej to pensjonaty i kwatery, a w typowej gminie firm jest 9 razy mniej.",
+      "wycinek": [
+        8.11,
+        12.86
+      ]
     }
   ],
   "glos": {

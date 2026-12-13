@@ -23,7 +23,11 @@
       "kamera": "polska",
       "zagadka": true,
       "pauza": 2,
-      "lektor": "Który powiat ma najwięcej noclegów turystów na mieszkańca?"
+      "lektor": "Który powiat ma najwięcej noclegów turystów na mieszkańca?",
+      "wycinek": [
+        0,
+        2.93
+      ]
     },
     {
       "kamera": "3208",
@@ -36,7 +40,11 @@
         "podpis": "noclegów turystów na 1000 mieszkańców, {nazwa}"
       },
       "lektor": "Powiat kołobrzeski nad morzem: ponad osiemdziesiąt jeden tysięcy na tysiąc mieszkańców.",
-      "napis": "Powiat kołobrzeski nad morzem: ponad 81 tys. na 1000 mieszkańców."
+      "napis": "Powiat kołobrzeski nad morzem: ponad 81 tys. na 1000 mieszkańców.",
+      "wycinek": [
+        2.94,
+        7.63
+      ]
     },
     {
       "kamera": "polska",
@@ -50,7 +58,11 @@
         "podpis": "noclegów turystów na 1000 mieszkańców, {nazwa}"
       },
       "lektor": "Tatry są dopiero drugie, a w typowym powiecie wypada mniej niż jeden nocleg na osobę.",
-      "napis": "Tatry są dopiero drugie, a w typowym powiecie wypada mniej niż 1 nocleg na osobę."
+      "napis": "Tatry są dopiero drugie, a w typowym powiecie wypada mniej niż 1 nocleg na osobę.",
+      "wycinek": [
+        7.63,
+        12.62
+      ]
     }
   ],
   "glos": {

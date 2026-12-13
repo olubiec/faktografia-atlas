@@ -22,12 +22,20 @@
     {
       "kamera": "polska",
       "zagadka": true,
-      "lektor": "Które duże miasto straciło co czwartego mieszkańca?"
+      "lektor": "Które duże miasto straciło co czwartego mieszkańca?",
+      "wycinek": [
+        0,
+        3
+      ]
     },
     {
       "zagadka": true,
       "pauza": 2,
-      "lektor": "Zatrzymaj film i wpisz swój typ."
+      "lektor": "Zatrzymaj film i wpisz swój typ.",
+      "wycinek": [
+        3,
+        5.066
+      ]
     },
     {
       "kamera": "2462011",
@@ -41,7 +49,11 @@
         "rok": 2002
       },
       "lektor": "Bytom: w dwa tysiące drugim roku miał ponad sto dziewięćdziesiąt dwa tysiące mieszkańców.",
-      "napis": "Bytom: w 2002 r. miał ponad 192 tys. mieszkańców."
+      "napis": "Bytom: w 2002 r. miał ponad 192 tys. mieszkańców.",
+      "wycinek": [
+        5.066,
+        9.78
+      ]
     },
     {
       "liczba": {
@@ -49,7 +61,11 @@
         "podpis": "mieszkańców Bytomia dziś"
       },
       "lektor": "Dziś niecałe sto czterdzieści pięć tysięcy, prawie dwadzieścia pięć procent mniej.",
-      "napis": "Dziś niecałe 145 tys., prawie 25% mniej."
+      "napis": "Dziś niecałe 145 tys., prawie 25% mniej.",
+      "wycinek": [
+        9.78,
+        14.186
+      ]
     },
     {
       "kamera": "2478011",
@@ -63,7 +79,11 @@
         "podpis": "mieszkańców Zabrza dziś"
       },
       "lektor": "Tuż obok Zabrze straciło ponad dwadzieścia dwa procent.",
-      "napis": "Tuż obok Zabrze straciło ponad 22%."
+      "napis": "Tuż obok Zabrze straciło ponad 22%.",
+      "wycinek": [
+        14.186,
+        17.46
+      ]
     },
     {
       "kamera": "2814112",
@@ -83,7 +103,11 @@
         "zaokraglenie": 1,
         "podpis": "tyle razy więcej mieszkańców niż w 2002, gmina Stawiguda"
       },
-      "lektor": "A gmina Stawiguda pod Olsztynem urosła w tym czasie ponad trzy razy."
+      "lektor": "A gmina Stawiguda pod Olsztynem urosła w tym czasie ponad trzy razy.",
+      "wycinek": [
+        17.46,
+        21.42
+      ]
     }
   ],
   "glos": {

@@ -30,10 +30,18 @@
         "podpis": "czytelników bibliotek na 1000 mieszkańców, {nazwa}"
       },
       "lektor": "W Suchej Beskidzkiej na tysiąc mieszkańców przypada ponad pięciuset czytelników bibliotek publicznych.",
-      "napis": "W Suchej Beskidzkiej na 1000 mieszkańców przypada ponad 500 czytelników bibliotek publicznych."
+      "napis": "W Suchej Beskidzkiej na 1000 mieszkańców przypada ponad 500 czytelników bibliotek publicznych.",
+      "wycinek": [
+        0,
+        5.226
+      ]
     },
     {
-      "lektor": "To najwięcej w Małopolsce i drugi wynik w całej Polsce, choć Sucha to małe miasto."
+      "lektor": "To najwięcej w Małopolsce i drugi wynik w całej Polsce, choć Sucha to małe miasto.",
+      "wycinek": [
+        5.226,
+        10.1
+      ]
     },
     {
       "liczba": {
@@ -42,7 +50,11 @@
         "rok": 2002
       },
       "lektor": "W dwa tysiące drugim roku było ich tu nieco ponad trzystu na tysiąc osób.",
-      "napis": "W 2002 r. było ich tu nieco ponad 300 na 1000 osób."
+      "napis": "W 2002 r. było ich tu nieco ponad 300 na 1000 osób.",
+      "wycinek": [
+        10.1,
+        14.1
+      ]
     },
     {
       "kamera": "polska",
@@ -52,7 +64,11 @@
         "podpis": "czytelników bibliotek na 1000 mieszkańców, {nazwa}"
       },
       "lektor": "W typowej gminie czytelników jest prawie pięć razy mniej, nieco ponad stu na tysiąc.",
-      "napis": "W typowej gminie czytelników jest prawie 5 razy mniej, nieco ponad 100 na 1000."
+      "napis": "W typowej gminie czytelników jest prawie 5 razy mniej, nieco ponad 100 na 1000.",
+      "wycinek": [
+        14.1,
+        18.614
+      ]
     },
     {
       "kamera": "2210011",
@@ -66,7 +82,11 @@
         "podpis": "czytelników na 1000 mieszkańców, {nazwa}"
       },
       "lektor": "Więcej ma tylko Krynica Morska nad Zalewem Wiślanym: pięćset sześćdziesiąt.",
-      "napis": "Więcej ma tylko Krynica Morska nad Zalewem Wiślanym: 560."
+      "napis": "Więcej ma tylko Krynica Morska nad Zalewem Wiślanym: 560.",
+      "wycinek": [
+        18.627,
+        23.18
+      ]
     }
   ],
   "glos": {

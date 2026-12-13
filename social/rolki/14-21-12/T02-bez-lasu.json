@@ -22,12 +22,20 @@
     {
       "kamera": "polska",
       "zagadka": true,
-      "lektor": "Gdzie w Polsce las zajmuje zero procent powierzchni gminy?"
+      "lektor": "Gdzie w Polsce las zajmuje zero procent powierzchni gminy?",
+      "wycinek": [
+        0,
+        3.46
+      ]
     },
     {
       "zagadka": true,
       "pauza": 2.5,
-      "lektor": "Zatrzymaj film i wpisz swój typ."
+      "lektor": "Zatrzymaj film i wpisz swój typ.",
+      "wycinek": [
+        3.46,
+        5.58
+      ]
     },
     {
       "kamera": "0407011",
@@ -40,7 +48,11 @@
         "podpis": "% powierzchni pod lasem, {nazwa}"
       },
       "lektor": "W siedemnastu gminach, prawie samych miastach, jak Inowrocław, Malbork czy Piastów.",
-      "napis": "W 17 gminach, prawie samych miastach, jak Inowrocław, Malbork czy Piastów."
+      "napis": "W 17 gminach, prawie samych miastach, jak Inowrocław, Malbork czy Piastów.",
+      "wycinek": [
+        5.6,
+        10.28
+      ]
     },
     {
       "kamera": "2862011",
@@ -53,7 +65,11 @@
         "podpis": "% powierzchni pod lasem, {nazwa}"
       },
       "lektor": "W typowej gminie las zajmuje dwadzieścia dwa procent, mniej więcej tyle co w Olsztynie.",
-      "napis": "W typowej gminie las zajmuje 22%, mniej więcej tyle co w Olsztynie."
+      "napis": "W typowej gminie las zajmuje 22%, mniej więcej tyle co w Olsztynie.",
+      "wycinek": [
+        10.28,
+        15.035
+      ]
     },
     {
       "kamera": "1821022",
@@ -66,7 +82,11 @@
         "podpis": "% powierzchni pod lasem, gmina {nazwa}"
       },
       "lektor": "Rekord ma gmina Cisna w Bieszczadach: las zajmuje tam ponad osiemdziesiąt osiem procent.",
-      "napis": "Rekord ma gmina Cisna w Bieszczadach: las zajmuje tam ponad 88%."
+      "napis": "Rekord ma gmina Cisna w Bieszczadach: las zajmuje tam ponad 88%.",
+      "wycinek": [
+        15.035,
+        20.22
+      ]
     }
   ],
   "glos": {

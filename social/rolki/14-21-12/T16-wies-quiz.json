@@ -23,12 +23,20 @@
       "kamera": "polska",
       "zagadka": true,
       "lektor": "Która wiejska gmina urosła najbardziej od dwa tysiące drugiego roku?",
-      "napis": "Która wiejska gmina urosła najbardziej od 2002 roku?"
+      "napis": "Która wiejska gmina urosła najbardziej od 2002 roku?",
+      "wycinek": [
+        0,
+        3.86
+      ]
     },
     {
       "zagadka": true,
       "pauza": 2,
-      "lektor": "Zatrzymaj film i wpisz swój typ."
+      "lektor": "Zatrzymaj film i wpisz swój typ.",
+      "wycinek": [
+        3.86,
+        5.98
+      ]
     },
     {
       "kamera": "3211012",
@@ -42,7 +50,11 @@
         "rok": 2002
       },
       "lektor": "Dobra pod Szczecinem: w dwa tysiące drugim roku dziewięć i pół tysiąca mieszkańców.",
-      "napis": "Dobra pod Szczecinem: w 2002 r. 9,5 tys. mieszkańców."
+      "napis": "Dobra pod Szczecinem: w 2002 r. 9,5 tys. mieszkańców.",
+      "wycinek": [
+        6.6,
+        11.88
+      ]
     },
     {
       "liczba": {
@@ -50,7 +62,11 @@
         "podpis": "mieszkańców gminy Dobra dziś"
       },
       "lektor": "Dziś ponad trzydzieści jeden tysięcy, ponad trzy razy więcej.",
-      "napis": "Dziś ponad 31 tys., ponad 3 razy więcej."
+      "napis": "Dziś ponad 31 tys., ponad 3 razy więcej.",
+      "wycinek": [
+        11.88,
+        15.62
+      ]
     },
     {
       "kamera": "polska",
@@ -59,7 +75,11 @@
         "3211012",
         "3021052"
       ],
-      "lektor": "Najpewniej to ludzie z miasta, którzy budują tu domy."
+      "lektor": "Najpewniej to ludzie z miasta, którzy budują tu domy.",
+      "wycinek": [
+        15.62,
+        18.2
+      ]
     },
     {
       "kamera": "3021052",
@@ -80,7 +100,11 @@
         "podpis": "tyle razy więcej mieszkańców niż w 2002, gmina Dopiewo"
       },
       "lektor": "Prawie tak samo urosło Dopiewo pod Poznaniem: z jedenastu do ponad trzydziestu siedmiu tysięcy.",
-      "napis": "Prawie tak samo urosło Dopiewo pod Poznaniem: z 11 do ponad 37 tys."
+      "napis": "Prawie tak samo urosło Dopiewo pod Poznaniem: z 11 do ponad 37 tys.",
+      "wycinek": [
+        18.2,
+        23.74
+      ]
     }
   ],
   "glos": {

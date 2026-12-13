@@ -23,7 +23,11 @@
       "kamera": "polska",
       "zagadka": true,
       "pauza": 2,
-      "lektor": "Która gmina ma najwyższe dochody budżetu na mieszkańca?"
+      "lektor": "Która gmina ma najwyższe dochody budżetu na mieszkańca?",
+      "wycinek": [
+        0,
+        2.86
+      ]
     },
     {
       "kamera": "1001042",
@@ -36,7 +40,11 @@
         "podpis": "zł dochodu budżetu na mieszkańca, gmina {nazwa}"
       },
       "lektor": "Kleszczów w łódzkim: ponad trzydzieści pięć tysięcy złotych na każdego mieszkańca.",
-      "napis": "Kleszczów w łódzkim: ponad 35 tys. zł na każdego mieszkańca."
+      "napis": "Kleszczów w łódzkim: ponad 35 tys. zł na każdego mieszkańca.",
+      "wycinek": [
+        2.92,
+        7.54
+      ]
     },
     {
       "kamera": "polska",
@@ -44,7 +52,11 @@
       "etykiety": [
         "1001042"
       ],
-      "lektor": "Najpewniej to podatki od kopalni i elektrowni Bełchatów, a typowa gmina ma prawie cztery razy mniej."
+      "lektor": "Najpewniej to podatki od kopalni i elektrowni Bełchatów, a typowa gmina ma prawie cztery razy mniej.",
+      "wycinek": [
+        7.54,
+        13.42
+      ]
     }
   ],
   "glos": {

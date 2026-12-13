@@ -30,7 +30,11 @@
         "podpis": "% – stopa bezrobocia, {nazwa}"
       },
       "lektor": "Najniższe bezrobocie wśród powiatów w Polsce ma powiat poznański: jeden przecinek dwa procent.",
-      "napis": "Najniższe bezrobocie wśród powiatów w Polsce ma powiat poznański: 1,2%."
+      "napis": "Najniższe bezrobocie wśród powiatów w Polsce ma powiat poznański: 1,2%.",
+      "wycinek": [
+        0,
+        5.386
+      ]
     },
     {
       "kamera": "3064",
@@ -43,7 +47,11 @@
         "teryt": "3064",
         "podpis": "% – stopa bezrobocia, {nazwa}"
       },
-      "lektor": "Tuż za nim jest sam Poznań, a dopiero trzecia jest Warszawa."
+      "lektor": "Tuż za nim jest sam Poznań, a dopiero trzecia jest Warszawa.",
+      "wycinek": [
+        5.386,
+        8.5
+      ]
     },
     {
       "kamera": "1465",
@@ -56,7 +64,11 @@
         "podpis": "% – stopa bezrobocia, {nazwa}"
       },
       "lektor": "W stolicy bez pracy jest półtora procent.",
-      "napis": "W stolicy bez pracy jest 1,5%."
+      "napis": "W stolicy bez pracy jest 1,5%.",
+      "wycinek": [
+        8.5,
+        11.02
+      ]
     },
     {
       "kamera": "1430",
@@ -69,7 +81,11 @@
         "podpis": "% – stopa bezrobocia, {nazwa}"
       },
       "lektor": "Najwyższe bezrobocie ma powiat szydłowiecki, też na Mazowszu: ponad dwadzieścia dwa procent.",
-      "napis": "Najwyższe bezrobocie ma powiat szydłowiecki, też na Mazowszu: ponad 22%."
+      "napis": "Najwyższe bezrobocie ma powiat szydłowiecki, też na Mazowszu: ponad 22%.",
+      "wycinek": [
+        11.04,
+        16.334
+      ]
     },
     {
       "liczba": {
@@ -81,7 +97,11 @@
         "podpis": "tyle razy wyższe bezrobocie niż w powiecie poznańskim"
       },
       "lektor": "To ponad osiemnaście razy więcej niż pod Poznaniem.",
-      "napis": "To ponad 18 razy więcej niż pod Poznaniem."
+      "napis": "To ponad 18 razy więcej niż pod Poznaniem.",
+      "wycinek": [
+        16.334,
+        18.98
+      ]
     },
     {
       "liczba": {
@@ -90,7 +110,11 @@
         "rok": 2011
       },
       "lektor": "W dwa tysiące jedenastym roku było tu jeszcze trzydzieści siedem procent.",
-      "napis": "W 2011 r. było tu jeszcze 37%."
+      "napis": "W 2011 r. było tu jeszcze 37%.",
+      "wycinek": [
+        18.98,
+        22.78
+      ]
     }
   ],
   "glos": {

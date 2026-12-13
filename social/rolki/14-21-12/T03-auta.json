@@ -30,16 +30,28 @@
         "podpis": "samochodów osobowych na 1000 mieszkańców, {nazwa}"
       },
       "lektor": "W powiecie warszawskim zachodnim na tysiąc mieszkańców przypada tysiąc dwadzieścia samochodów osobowych.",
-      "napis": "W powiecie warszawskim zachodnim na 1000 mieszkańców przypada 1020 samochodów osobowych."
+      "napis": "W powiecie warszawskim zachodnim na 1000 mieszkańców przypada 1020 samochodów osobowych.",
+      "wycinek": [
+        0,
+        5.38
+      ]
     },
     {
-      "lektor": "Najpewniej to firmy i leasing, które rejestrują pod Warszawą całe floty aut."
+      "lektor": "Najpewniej to firmy i leasing, które rejestrują pod Warszawą całe floty aut.",
+      "wycinek": [
+        5.38,
+        9.62
+      ]
     },
     {
       "kamera": "polska",
       "zakresl": null,
       "lektor": "W typowym powiecie jest ich około sześciuset pięćdziesięciu na tysiąc osób.",
-      "napis": "W typowym powiecie jest ich około 650 na 1000 osób."
+      "napis": "W typowym powiecie jest ich około 650 na 1000 osób.",
+      "wycinek": [
+        9.62,
+        13.34
+      ]
     }
   ],
   "glos": {

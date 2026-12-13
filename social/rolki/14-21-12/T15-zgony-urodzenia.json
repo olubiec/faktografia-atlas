@@ -30,13 +30,21 @@
         "podpis": "urodzeń minus zgony na 1000 mieszkańców, {nazwa}"
       },
       "lektor": "W Łodzi na tysiąc mieszkańców zgonów jest o osiem więcej niż urodzeń.",
-      "napis": "W Łodzi na 1000 mieszkańców zgonów jest o 8 więcej niż urodzeń."
+      "napis": "W Łodzi na 1000 mieszkańców zgonów jest o 8 więcej niż urodzeń.",
+      "wycinek": [
+        0,
+        4.02
+      ]
     },
     {
       "kamera": "polska",
       "zakresl": null,
       "lektor": "Tak jest w dziewięćdziesięciu trzech gminach na sto w całej Polsce.",
-      "napis": "Tak jest w 93 gminach na 100 w całej Polsce."
+      "napis": "Tak jest w 93 gminach na 100 w całej Polsce.",
+      "wycinek": [
+        4.02,
+        7.454
+      ]
     },
     {
       "kamera": "0223012",
@@ -48,7 +56,11 @@
         "teryt": "0223012",
         "podpis": "urodzeń minus zgony na 1000 mieszkańców, gmina {nazwa}"
       },
-      "lektor": "Na plusie jest tylko co szesnasta gmina, na przykład Czernica pod Wrocławiem."
+      "lektor": "Na plusie jest tylko co szesnasta gmina, na przykład Czernica pod Wrocławiem.",
+      "wycinek": [
+        7.454,
+        11.82
+      ]
     }
   ],
   "glos": {

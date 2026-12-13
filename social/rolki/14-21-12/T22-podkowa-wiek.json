@@ -30,11 +30,19 @@
         "podpis": "lat – mediana wieku, gmina {nazwa}"
       },
       "lektor": "W Podkowie Leśnej pod Warszawą połowa mieszkańców ma czterdzieści dziewięć lat albo więcej.",
-      "napis": "W Podkowie Leśnej pod Warszawą połowa mieszkańców ma 49 lat albo więcej."
+      "napis": "W Podkowie Leśnej pod Warszawą połowa mieszkańców ma 49 lat albo więcej.",
+      "wycinek": [
+        0,
+        4.653
+      ]
     },
     {
       "lektor": "To najwyższa mediana wieku w Polsce, typowa gmina ma czterdzieści trzy lata.",
-      "napis": "To najwyższa mediana wieku w Polsce, typowa gmina ma 43 lata."
+      "napis": "To najwyższa mediana wieku w Polsce, typowa gmina ma 43 lata.",
+      "wycinek": [
+        4.653,
+        9.06
+      ]
     },
     {
       "wskaznik": "share-65plus",
@@ -51,7 +59,11 @@
         "rok": 2003
       },
       "lektor": "W dwa tysiące trzecim roku seniorów było tu szesnaście procent.",
-      "napis": "W 2003 r. seniorów było tu 16%."
+      "napis": "W 2003 r. seniorów było tu 16%.",
+      "wycinek": [
+        9.06,
+        12.5
+      ]
     },
     {
       "liczba": {
@@ -59,7 +71,11 @@
         "podpis": "% mieszkańców w wieku 65+, {nazwa}, 2025"
       },
       "lektor": "Dziś to prawie dwadzieścia dziewięć procent.",
-      "napis": "Dziś to prawie 29%."
+      "napis": "Dziś to prawie 29%.",
+      "wycinek": [
+        12.5,
+        14.907
+      ]
     },
     {
       "wskaznik": "forest-cover",
@@ -74,7 +90,11 @@
         "teryt": "1405021",
         "podpis": "% powierzchni pod lasem, gmina {nazwa}"
       },
-      "lektor": "Za to las zajmuje tu ponad trzy czwarte powierzchni, najwięcej na Mazowszu."
+      "lektor": "Za to las zajmuje tu ponad trzy czwarte powierzchni, najwięcej na Mazowszu.",
+      "wycinek": [
+        14.907,
+        19.106
+      ]
     },
     {
       "kamera": "2205042",
@@ -95,7 +115,11 @@
         "podpis": "lat – mediana wieku, gmina {nazwa}"
       },
       "lektor": "Najmłodsza jest gmina Sierakowice na Kaszubach: trzydzieści dziewięć lat.",
-      "napis": "Najmłodsza jest gmina Sierakowice na Kaszubach: 39 lat."
+      "napis": "Najmłodsza jest gmina Sierakowice na Kaszubach: 39 lat.",
+      "wycinek": [
+        19.106,
+        23.101
+      ]
     }
   ],
   "glos": {

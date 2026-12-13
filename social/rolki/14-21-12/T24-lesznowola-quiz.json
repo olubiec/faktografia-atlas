@@ -22,12 +22,20 @@
     {
       "kamera": "polska",
       "zagadka": true,
-      "lektor": "W której gminie buduje się najwięcej nowych mieszkań na mieszkańca?"
+      "lektor": "W której gminie buduje się najwięcej nowych mieszkań na mieszkańca?",
+      "wycinek": [
+        0,
+        3.56
+      ]
     },
     {
       "zagadka": true,
       "pauza": 2,
-      "lektor": "Zatrzymaj film i wpisz swój typ."
+      "lektor": "Zatrzymaj film i wpisz swój typ.",
+      "wycinek": [
+        3.56,
+        5.755
+      ]
     },
     {
       "kamera": "1418032",
@@ -40,7 +48,11 @@
         "podpis": "nowych mieszkań na 1000 mieszkańców, {nazwa}"
       },
       "lektor": "Lesznowola pod Warszawą: trzydzieści sześć nowych mieszkań rocznie na tysiąc mieszkańców.",
-      "napis": "Lesznowola pod Warszawą: 36 nowych mieszkań rocznie na 1000 mieszkańców."
+      "napis": "Lesznowola pod Warszawą: 36 nowych mieszkań rocznie na 1000 mieszkańców.",
+      "wycinek": [
+        5.755,
+        10.584
+      ]
     },
     {
       "kamera": "2002013",
@@ -54,13 +66,21 @@
         "podpis": "nowych mieszkań na 1000 mieszkańców, {nazwa}"
       },
       "lektor": "Druga jest Choroszcz pod Białymstokiem: trzydzieści jeden.",
-      "napis": "Druga jest Choroszcz pod Białymstokiem: 31."
+      "napis": "Druga jest Choroszcz pod Białymstokiem: 31.",
+      "wycinek": [
+        10.584,
+        13.93
+      ]
     },
     {
       "kamera": "polska",
       "zakresl": null,
       "lektor": "W typowej gminie to niecałe trzy, prawie trzynaście razy mniej.",
-      "napis": "W typowej gminie to niecałe 3, prawie 13 razy mniej."
+      "napis": "W typowej gminie to niecałe 3, prawie 13 razy mniej.",
+      "wycinek": [
+        13.94,
+        17.665
+      ]
     },
     {
       "kamera": "1418032",
@@ -81,7 +101,11 @@
         "podpis": "% mieszkańców w wieku 65+, {nazwa}"
       },
       "lektor": "Lesznowola jest też jedną z najmłodszych gmin: seniorów jest tu niecałe jedenaście procent.",
-      "napis": "Lesznowola jest też jedną z najmłodszych gmin: seniorów jest tu niecałe 11%."
+      "napis": "Lesznowola jest też jedną z najmłodszych gmin: seniorów jest tu niecałe 11%.",
+      "wycinek": [
+        17.665,
+        22.94
+      ]
     }
   ],
   "glos": {

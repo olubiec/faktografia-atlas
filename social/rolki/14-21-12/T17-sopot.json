@@ -30,7 +30,11 @@
         "podpis": "% mieszkańców w wieku 65+, {nazwa}"
       },
       "lektor": "W Sopocie ponad trzydzieści procent mieszkańców ma sześćdziesiąt pięć lat albo więcej.",
-      "napis": "W Sopocie ponad 30% mieszkańców ma 65 lat albo więcej."
+      "napis": "W Sopocie ponad 30% mieszkańców ma 65 lat albo więcej.",
+      "wycinek": [
+        0,
+        4.38
+      ]
     },
     {
       "kamera": [
@@ -42,7 +46,11 @@
         "2264",
         "2005"
       ],
-      "lektor": "To najwięcej wśród wszystkich powiatów w Polsce, drugi jest powiat hajnowski na Podlasiu."
+      "lektor": "To najwięcej wśród wszystkich powiatów w Polsce, drugi jest powiat hajnowski na Podlasiu.",
+      "wycinek": [
+        4.38,
+        9.22
+      ]
     },
     {
       "kamera": "polska",
@@ -51,7 +59,11 @@
         "2264"
       ],
       "lektor": "W typowym powiecie seniorów jest nieco ponad dwadzieścia jeden procent.",
-      "napis": "W typowym powiecie seniorów jest nieco ponad 21%."
+      "napis": "W typowym powiecie seniorów jest nieco ponad 21%.",
+      "wycinek": [
+        9.22,
+        13.18
+      ]
     }
   ],
   "glos": {

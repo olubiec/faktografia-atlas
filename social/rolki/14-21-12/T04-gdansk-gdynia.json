@@ -29,12 +29,20 @@
         "2262"
       ],
       "zagadka": true,
-      "lektor": "Gdzie jest więcej seniorów: w Gdańsku czy w Gdyni?"
+      "lektor": "Gdzie jest więcej seniorów: w Gdańsku czy w Gdyni?",
+      "wycinek": [
+        0,
+        3
+      ]
     },
     {
       "zagadka": true,
       "pauza": 2,
-      "lektor": "Zatrzymaj film i wpisz swój typ."
+      "lektor": "Zatrzymaj film i wpisz swój typ.",
+      "wycinek": [
+        3,
+        4.94
+      ]
     },
     {
       "zakresl": "2262",
@@ -43,7 +51,11 @@
         "podpis": "% mieszkańców w wieku 65+, {nazwa}"
       },
       "lektor": "W Gdyni ponad dwadzieścia cztery procent mieszkańców ma sześćdziesiąt pięć lat albo więcej.",
-      "napis": "W Gdyni ponad 24% mieszkańców ma 65 lat albo więcej."
+      "napis": "W Gdyni ponad 24% mieszkańców ma 65 lat albo więcej.",
+      "wycinek": [
+        4.96,
+        10.021
+      ]
     },
     {
       "zakresl": "2261",
@@ -52,7 +64,11 @@
         "podpis": "% mieszkańców w wieku 65+, {nazwa}"
       },
       "lektor": "W Gdańsku prawie dwadzieścia jeden, czyli mniej niż w typowym powiecie.",
-      "napis": "W Gdańsku prawie 21, czyli mniej niż w typowym powiecie."
+      "napis": "W Gdańsku prawie 21, czyli mniej niż w typowym powiecie.",
+      "wycinek": [
+        10.021,
+        13.861
+      ]
     },
     {
       "zakresl": "2262",
@@ -62,7 +78,11 @@
         "rok": 2003
       },
       "lektor": "A w dwa tysiące trzecim roku oba miasta miały po czternaście procent seniorów.",
-      "napis": "A w 2003 r. oba miasta miały po 14% seniorów."
+      "napis": "A w 2003 r. oba miasta miały po 14% seniorów.",
+      "wycinek": [
+        13.861,
+        18.301
+      ]
     }
   ],
   "glos": {

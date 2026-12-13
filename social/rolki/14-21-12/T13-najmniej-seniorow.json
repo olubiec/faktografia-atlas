@@ -23,7 +23,11 @@
       "kamera": "polska",
       "zagadka": true,
       "pauza": 2,
-      "lektor": "Która gmina w Polsce ma najmniej seniorów?"
+      "lektor": "Która gmina w Polsce ma najmniej seniorów?",
+      "wycinek": [
+        0,
+        2.58
+      ]
     },
     {
       "kamera": "3021062",
@@ -36,12 +40,20 @@
         "podpis": "% mieszkańców w wieku 65+, gmina {nazwa}"
       },
       "lektor": "Kleszczewo pod Poznaniem: niecałe dziesięć procent mieszkańców ma tu sześćdziesiąt pięć lat albo więcej.",
-      "napis": "Kleszczewo pod Poznaniem: niecałe 10% mieszkańców ma tu 65 lat albo więcej."
+      "napis": "Kleszczewo pod Poznaniem: niecałe 10% mieszkańców ma tu 65 lat albo więcej.",
+      "wycinek": [
+        2.58,
+        7.94
+      ]
     },
     {
       "kamera": "polska",
       "zakresl": null,
-      "lektor": "W typowej gminie to co piąty mieszkaniec, czyli dwa razy więcej."
+      "lektor": "W typowej gminie to co piąty mieszkaniec, czyli dwa razy więcej.",
+      "wycinek": [
+        7.94,
+        11.34
+      ]
     }
   ],
   "glos": {

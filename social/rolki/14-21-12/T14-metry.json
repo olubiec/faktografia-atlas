@@ -22,12 +22,20 @@
     {
       "kamera": "polska",
       "zagadka": true,
-      "lektor": "W której gminie na mieszkańca przypada najwięcej metrów kwadratowych mieszkania?"
+      "lektor": "W której gminie na mieszkańca przypada najwięcej metrów kwadratowych mieszkania?",
+      "wycinek": [
+        0,
+        4.41
+      ]
     },
     {
       "zagadka": true,
       "pauza": 2,
-      "lektor": "Zatrzymaj film i wpisz swój typ."
+      "lektor": "Zatrzymaj film i wpisz swój typ.",
+      "wycinek": [
+        4.42,
+        6.62
+      ]
     },
     {
       "kamera": "3207013",
@@ -40,7 +48,11 @@
         "podpis": "m² mieszkania na mieszkańca, gmina {nazwa}"
       },
       "lektor": "Dziwnów nad morzem: dziewięćdziesiąt siedem metrów kwadratowych na osobę.",
-      "napis": "Dziwnów nad morzem: 97 m² na osobę."
+      "napis": "Dziwnów nad morzem: 97 m² na osobę.",
+      "wycinek": [
+        6.64,
+        10.448
+      ]
     },
     {
       "kamera": "3209053",
@@ -54,16 +66,28 @@
         "podpis": "m² mieszkania na mieszkańca, gmina {nazwa}"
       },
       "lektor": "Drugie jest Mielno, dziewięćdziesiąt sześć metrów.",
-      "napis": "Drugie jest Mielno, 96 m²."
+      "napis": "Drugie jest Mielno, 96 m².",
+      "wycinek": [
+        10.456,
+        13.47
+      ]
     },
     {
       "kamera": "polska",
       "zakresl": null,
-      "lektor": "Najpewniej to mieszkania wakacyjne: dużo lokali, a mało zameldowanych mieszkańców."
+      "lektor": "Najpewniej to mieszkania wakacyjne: dużo lokali, a mało zameldowanych mieszkańców.",
+      "wycinek": [
+        13.47,
+        18.06
+      ]
     },
     {
       "lektor": "W typowej gminie to trzydzieści dwa metry, trzy razy mniej.",
-      "napis": "W typowej gminie to 32 m², 3 razy mniej."
+      "napis": "W typowej gminie to 32 m², 3 razy mniej.",
+      "wycinek": [
+        18.08,
+        21.66
+      ]
     }
   ],
   "glos": {

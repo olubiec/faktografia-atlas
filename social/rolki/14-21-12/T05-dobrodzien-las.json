@@ -30,7 +30,11 @@
         "podpis": "% powierzchni pod lasem, gmina {nazwa}"
       },
       "lektor": "W gminie Dobrodzień na Opolszczyźnie las zajmuje prawie połowę powierzchni, ponad czterdzieści siedem procent.",
-      "napis": "W gminie Dobrodzień na Opolszczyźnie las zajmuje prawie połowę powierzchni, ponad 47%."
+      "napis": "W gminie Dobrodzień na Opolszczyźnie las zajmuje prawie połowę powierzchni, ponad 47%.",
+      "wycinek": [
+        0,
+        6.26
+      ]
     },
     {
       "kamera": "2862011",
@@ -44,7 +48,11 @@
         "podpis": "% powierzchni pod lasem, {nazwa}"
       },
       "lektor": "W typowej polskiej gminie, na przykład w Olsztynie, to dwadzieścia dwa procent.",
-      "napis": "W typowej polskiej gminie, na przykład w Olsztynie, to 22%."
+      "napis": "W typowej polskiej gminie, na przykład w Olsztynie, to 22%.",
+      "wycinek": [
+        6.26,
+        10.42
+      ]
     },
     {
       "kamera": "1608013",
@@ -57,7 +65,11 @@
         "zaokraglenie": 1,
         "podpis": "tyle razy więcej lasu niż w Olsztynie"
       },
-      "lektor": "Dobrodzień ma więc ponad dwa razy więcej lasu niż typowa gmina."
+      "lektor": "Dobrodzień ma więc ponad dwa razy więcej lasu niż typowa gmina.",
+      "wycinek": [
+        10.42,
+        14.06
+      ]
     }
   ],
   "glos": {

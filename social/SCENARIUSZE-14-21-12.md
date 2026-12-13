@@ -16,6 +16,8 @@ Do planu `PLAN-14-21-12.md`: tam jest, **kiedy** i **dlaczego**, tutaj **co dok�
 ### Do zrobienia w generatorze przed pierwszą paczką (13.12 wieczorem)
 Generator (`olubiec/rolki`, README „Co generator sprawdza”) przyjmuje 12–30 s i 25–75 słów, więc rolki 15 s (30–40 słów, ok. 14–16 s) przechodzą bez zmian w generatorze. Sprawdzone podglądem 13.12: wszystkie 24 pliki przechodzą kontrole.
 
+**Nagrane 13.12** (ElevenLabs, „Faktografia lektor v2”, `eleven_v3`, jedno nagranie na rolkę, ok. 3,8 tys. kredytów). Lektor czyta płynnie, bez wyraźnych pauz, więc granice zdań są wpisane w polu `wycinek` każdej sceny – z czasów słów, które podaje ElevenLabs. Dzięki temu działa też `pauza` (odliczanie w quizach). Pola `wycinek` pasują **tylko do tych nagrań**: nowe nagranie = nowe wycinki.
+
 ### Zużycie ElevenLabs
 Wszystkie 24 skrypty to ok. 7500 znaków (jedno nagranie na rolkę). Limit odnawia się 27.12, więc sprawdź przed pierwszą paczką, ile zostało w planie.
 

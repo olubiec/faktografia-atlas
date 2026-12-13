@@ -30,7 +30,11 @@
       ],
       "zagadka": true,
       "pauza": 2,
-      "lektor": "Gdzie więcej osób chodzi do biblioteki: w Poznaniu czy w Łodzi?"
+      "lektor": "Gdzie więcej osób chodzi do biblioteki: w Poznaniu czy w Łodzi?",
+      "wycinek": [
+        0,
+        3.69
+      ]
     },
     {
       "zakresl": "1061",
@@ -39,7 +43,11 @@
         "podpis": "czytelników bibliotek na 1000 mieszkańców, {nazwa}"
       },
       "lektor": "W Łodzi: dwustu dziesięciu czytelników na tysiąc mieszkańców. W Poznaniu stu dwudziestu dziewięciu.",
-      "napis": "W Łodzi: 210 czytelników na 1000 mieszkańców. W Poznaniu 129."
+      "napis": "W Łodzi: 210 czytelników na 1000 mieszkańców. W Poznaniu 129.",
+      "wycinek": [
+        3.7,
+        9.46
+      ]
     },
     {
       "zakresl": "3064",
@@ -49,7 +57,11 @@
         "rok": 2002
       },
       "lektor": "W dwa tysiące drugim roku było odwrotnie: Poznań miał ich więcej.",
-      "napis": "W 2002 r. było odwrotnie: Poznań miał ich więcej."
+      "napis": "W 2002 r. było odwrotnie: Poznań miał ich więcej.",
+      "wycinek": [
+        9.46,
+        13.34
+      ]
     }
   ],
   "glos": {
