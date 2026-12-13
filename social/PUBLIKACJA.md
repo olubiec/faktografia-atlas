@@ -31,6 +31,8 @@ Pełny opis ram i ich psychologii: `SERIE.md`. Niżej szczegóły trzech najważ
 - **„Mit”** (nazwa robocza) – poniedziałek; teza to samo przekonanie i odpowiedź („Najwięcej zarabia się w Warszawie? Nie.”), bez napisu „Mit tygodnia” – nazwy ram nie pokazujemy na ekranie.
 
 ## 4. Godziny
+**Od 14.12:** jedna rolka dziennie o **17:30**, tylko TikTok + kopia na YouTube Shorts. Instagram tylko jako kopia albo wcale. Test godziny (13:00 vs 17:30) w dniach 28.12–3.01 (`TESTY.md` §3). Starsze ustalenia niżej zostają jako historia.
+
 Rolki: przez pierwsze 2 tygodnie domyślnie **19:30**, co trzecia o **7:30** (test). Wpisy na X: 8:00, 12:30, 21:00 (`PLATFORMY.md` §7). Po 2 tygodniach zostajemy przy lepszych oknach według średniego czasu oglądania i wyświetleń po 48 h (nie według jednej rolki).
 
 ## 5. Opis, hashtagi, lokalizacja
