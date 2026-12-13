@@ -8,6 +8,8 @@ export interface HighlightCard {
   highlight: Highlight;
   /** Etykieta typu na karcie („Na tle kraju”, „Zmiana w 10 lat”…). */
   label: string;
+  /** Krótka nazwa wskaźnika – tytuł karty, żeby duża liczba miała podmiot (pusta dla karty P). */
+  subject: string;
   sentence: string;
   number: string;
   source: string;
@@ -43,6 +45,7 @@ export function highlightCards(shard: HighlightsShard | null | undefined, teryt:
     return {
       highlight: h,
       label: typeLabel(h),
+      subject: ind?.[1] ?? '',
       sentence,
       number: highlightNumber(h, unit),
       source: highlightSource(h, unit),

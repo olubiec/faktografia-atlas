@@ -73,13 +73,14 @@ export function HighlightCard({ card, name, unit, dist, main = false, korekta = 
         <Icon icon={ICONS[h.type]} aria-hidden={true} size={18} />
         <span className="min-w-0 break-words">{card.label}</span>
       </p>
+      {card.subject && <p className="m-0 min-w-0 break-words text-base font-bold leading-snug text-tusz" data-slot="highlight-subject">{card.subject}</p>}
       <p className="m-0 flex min-w-0 flex-wrap items-baseline gap-x-2 gap-y-1 text-tusz" data-slot="highlight-number">
         <span className={`min-w-0 break-words font-extrabold leading-none tabular-nums ${main ? 'text-2xl' : 'text-xl'}`}>{big.number}</span>
         {big.unit && <span className="min-w-0 break-words text-sm font-medium text-olowek">{big.unit}</span>}
       </p>
       <p className="m-0 min-w-0 break-words text-sm leading-snug text-tusz" data-slot="highlight-sentence">{card.sentence}</p>
       {/* Mini-wykres w stałej skali: na szerokiej karcie głównej nie rośnie razem z kartą. */}
-      <div className="w-full max-w-sm">
+      <div className="w-full max-w-sm py-1">
         <HighlightContext highlight={h} unit={unit} name={name} dist={dist} />
       </div>
       <p className="m-0 min-w-0 break-words text-xs text-olowek" data-slot="highlight-source">{card.source}</p>
