@@ -59,3 +59,13 @@ Pomiar 13.12: telefon 94 (TBT 300 ms), komputer 76 (TBT 570 ms, główny wątek 
 - P2-A – Meta, manifest, robots, sitemap – stary pomysł; dziś w większości pokryte przez zadania SEO. · poczekalnia
 - P3-A – Nocny pobór z auto-merge – dane trafiają na main bez ręcznej pracy. · poczekalnia
 - P4-C – Arkusz z 3 punktami zatrzymania – arkusz profilu nie zasłania mapy. · poczekalnia
+
+## Na czasie – drugi krok (po W40-S05…S07; decyzja właściciela 13.12.2026)
+
+- **W41-S08 Blok „Na czasie” na hubach + „Kiedy GUS poda nowe dane?”**
+  - Na `/ranking`, `/zestawienia` i `/nowe-dane` sekcja z 3–5 linkami do rankingów gorących tematów (`hotTopics` z W40-S05). Zmienia się przy każdej budowie i tylko na tych stronach, z prawdziwą datą `lastmod` huba.
+  - Na rankingu w sekcji pytań (W40-S02) pytanie „Kiedy GUS poda nowe dane?” z datą z kalendarza rocznego (W40-S06), gdy jest zapowiedź na 60 dni naprzód; bez zapowiedzi pytania nie ma.
+  - Pliki do ustalenia po scaleniu W40 (ranking-template.ts, list-page.ts, build-pages.mjs).
+- **W41-S09 Szczyty dokładniej niż grupa:** pole `indicators` w `CalendarPeak`, np. Dzień Ziemi → tylko lesistość i odpady, a nie cała grupa Środowisko. Pliki: src/core/facts/calendar.ts, config/facts.json, src/core/seo/hot-pages.ts.
+- **W41-S10 Premiera tego samego dnia:** po przebiegu „Fetch premieres” z nowym rokiem danych robot uruchamia budowę i IndexNow dla stron tematu od razu, a nie następnego ranka. Wymaga zmiany workflow, więc potrzebna zgoda w zadaniu.
+- **Później, do sprawdzenia:** wczesny sygnał spoza Search Console. Kandydat: dzienne odsłony polskiej Wikipedii dla haseł tematów (Wikimedia REST API, bez klucza). Google Trends nie ma stabilnego, publicznego API. NIEPOTWIERDZONE, bo z tej sesji nie dało się otworzyć stron dokumentacji.

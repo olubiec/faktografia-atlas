@@ -39,6 +39,7 @@ AI i Bing: Copilot i część wyszukiwania ChatGPT korzystają z indeksu Binga, 
 - **Co dobę:** kontrola produkcji: `robots.txt` i mapa odpowiadają 200, brak `noindex` na stronach indeksowanych, brak obcych skryptów, ukrytych linków i przekierowań (S16). Problem = zgłoszenie z etykietą `seo-alert`.
 - **Co poniedziałek:** raport „SEO – tydzień” z całą rodziną liczb: wyświetlenia, kliknięcia, zapytania, **stan indeksowania obracaną próbką**, status map, czerwone flagi (S15).
 - **Po aktualizacji danych GUS:** nowe strony, nowy `lastmod`, mapa i IndexNow idą razem (już działa przez build).
+- **Na czasie (D18 w SEO.md, W40-S05…S07):** automat codziennie liczy gorące tematy z czterech źródeł: premiery GUS z ostatnich 7 dni, kalendarz roczny GUS na 21 dni naprzód, coroczne szczyty popytu na 28 dni naprzód i tematy rosnące w Search Console. Rankingi i strony „Nowe dane” tych tematów zajmują do 5 z 10 miejsc na liście dnia i idą do Binga. Odhaczona strona wraca na listę, gdy dostanie nowe dane. Zgłoszenie dnia mówi po polsku, dlaczego dana strona jest na czasie.
 
 Granica: żaden z nich nie „przyspiesza” Google na siłę. Indexing API jest tylko dla ofert pracy i transmisji na żywo, więc go **nie używamy**.
 

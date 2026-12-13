@@ -82,20 +82,21 @@ D1–D10 obowiązują dalej. D11–D17 są nowe w v2: domyślnie przyjęte, a te
 | D10 | Treść stron miejsc i gminy w indeksie | tytuł, opis, sekcja „Co wyróżnia…” i linki z wyróżników (`docs/KONCEPT-WYROZNIKI.md`); gminy do indeksu **partiami** po H04 i ≥ 4 tygodniach obserwacji: najpierw gminy > 10 tys. mieszkańców (z ≥ 6 wyróżnikami), potem kolejne progi – **przyjęte 02.12.2026** (KONCEPT-WYROZNIKI §11.6) | unikalna treść na każdej stronie to obrona przed karą za masową treść; D7 zostaje warunkiem (powiaty zaindeksowane) |
 | D11 | Każda strona indeksowana zaczyna się od odpowiedzi | Pierwsze zdanie i opis (meta description) to liczba, jednostka, rok i „GUS”. Tytuł zgodny z H1. | Google bierze to zdanie do wyniku, a AI do cytatu (§2). |
 | D12 | Pytania poboczne na tej samej stronie, nie na nowych | Ranking ma sekcję „Pytania i odpowiedzi” (największa, najmniejsza, średnio w Polsce, zmiana od 2015, co znaczy wskaźnik), liczoną z danych, bez znaczników FAQ. **Bez osobnych stron „/pytanie/…”.** | Jedna mocna strona zamiast wielu cienkich (kara za masową treść). Odpowiada na zapytania cząstkowe AI. |
-| D13 | Więcej wskaźników z rankingiem: **decyzja właściciela** | 9 zmiennych z biblioteki dostaje strony rankingów (woj, pow, gmi): 60572, 149128, 458603, 450540, 60583, 475803, 288082, 410641, 395397. Lista w `config/seo.json`, wartości pobiera robot. | Popyt z GSC i badania. Dane są w BDL. Bez zmiany mapy i profilu. |
+| D13 | Więcej wskaźników z rankingiem: **zatwierdzone przez właściciela 13.12.2026** | 9 zmiennych z biblioteki dostaje strony rankingów (woj, pow, gmi): 60572, 149128, 458603, 450540, 60583, 475803, 288082, 410641, 395397. Lista w `config/seo.json`, wartości pobiera robot. | Popyt z GSC i badania. Dane są w BDL. Bez zmiany mapy i profilu. |
 | D14 | Zestawienia zmian w czasie | „Najszybciej wyludniające się / rosnące gminy i powiaty 2015–2025” i podobne, z serii, które już mamy. | Popyt co roku, a konkurencja ma tylko miasta. |
 | D15 | Strony-wyjaśnienia wskaźników `/wskaznik/<slug>` | Jedna strona na wskaźnik z rankingiem: definicja GUS, „dlaczego nie ma dla gmin” (bezrobocie, wynagrodzenia), jak liczyć, linki do rankingów. | Pytania szkolne i pytania AI „co to jest…”. Unikalna treść, nie powtarza rankingu. |
 | D16 | Dane do pobrania i osadzenia | Na każdym rankingu CSV (CC BY 4.0) i PNG mapy z podpisem „faktografia.eu”, kod do osadzenia (`<img>` z linkiem). `Dataset.distribution` wskazuje CSV. | Dziennikarze i nauczyciele biorą dane z linkiem; to magnes na wzmianki (§6). |
-| D17 | Nowe źródła spoza obecnego spisu: **decyzja właściciela** | Mediana ceny 1 m² mieszkań (BDL, powiaty) i miesięczne bezrobocie w powiatach (komunikaty GUS). Najpierw sprawdzenie w BDL i stat.gov.pl, potem robot. | Ceny mieszkań to temat o największym popycie bez dobrej odpowiedzi. Miesięczne dane dają świeżość. |
+| D17 | Nowe źródła spoza obecnego spisu: **zatwierdzone przez właściciela 13.12.2026** (najpierw sprawdzenie źródeł) | Mediana ceny 1 m² mieszkań (BDL, powiaty) i miesięczne bezrobocie w powiatach (komunikaty GUS). Najpierw sprawdzenie w BDL i stat.gov.pl, potem robot. | Ceny mieszkań to temat o największym popycie bez dobrej odpowiedzi. Miesięczne dane dają świeżość. |
+| D18 | Automat „na czasie” (decyzja właściciela 13.12.2026) | Indeksowanie i pozycjonowanie idą za kalendarzem: premiery GUS (wyszły w ostatnich 7 dniach), zapowiedzi z **Kalendarza rocznego GUS** (`stat.gov.pl/kalendarz-roczny`, daty na cały rok, sprawdzone 13.12.2026; POTWIERDZONE), coroczne szczyty popytu (Dzień Ziemi, PIT, matury, wakacje, Wszystkich Świętych…) i tematy rosnące w Search Console. Strony takiego tematu dostają do 5 z 10 miejsc na liście dnia i w IndexNow **do 4 tygodni przed szczytem**. Na stronach-hubach pojawia się blok „Na czasie”, a ranking odpowiada na pytanie „kiedy nowe dane GUS”. Bez sztucznego odświeżania dat: `lastmod` zmienia się tylko przy nowych liczbach. | Google potrzebuje tygodni na ponowne odczytanie strony. Kto zgłosi ją przed szczytem, jest w wynikach, gdy ludzie zaczynają pytać. |
 
 ## 4. Plan (fale; numery W pilnuje `docs/FALE.md`)
 
 | Fala | Zadania | Cel | Warunek startu |
 |---|---|---|---|
-| **S-6 „Odpowiedź w pierwszym zdaniu”** | W39-S01 opis rankingu z liderem · W40-S02 pytania i odpowiedzi na rankingu (D12) · W40-S03 tytuły stron miejsc bez szablonu zastępczego · W40-S04 linki ze stron miejsc do rankingów | CTR 1,2% → ≥ 3%, pozycja 11 → ≤ 8 na stronach rankingów | od razu (W39), W40 po scaleniu W39 |
-| **S-7 „Więcej tematów z popytem”** | rankingi 9 zmiennych z biblioteki (D13, najpierw 60572 – powierzchnia 1 mieszkania) · zestawienia zmian (D14) · 20 stron-wyjaśnień (D15) | nowe zapytania: mieszkania, zamożność (PIT), wyludnianie, urodzenia, usługi | zgoda na D13; D14 i D15 bez zgody |
+| **S-6 „Odpowiedź w pierwszym zdaniu” + „Na czasie”** | W39-S01 opis rankingu z liderem · W40-S02 pytania i odpowiedzi na rankingu (D12) · W40-S03 tytuły stron miejsc bez szablonu zastępczego · W40-S04 linki ze stron miejsc do rankingów · W40-S05 lista dnia i IndexNow: gorące najpierw (D18) · W40-S06 zapowiedzi z kalendarza rocznego GUS · W40-S07 kalendarz popytu (20 dat) · W41-S08 blok „Na czasie” i „kiedy nowe dane” (POMYSLY) | CTR 1,2% → ≥ 3%, pozycja 11 → ≤ 8 na stronach rankingów | od razu (W39), W40 po scaleniu W39 |
+| **S-7 „Więcej tematów z popytem”** | rankingi 9 zmiennych z biblioteki (D13, najpierw 60572 – powierzchnia 1 mieszkania) · zestawienia zmian (D14) · 20 stron-wyjaśnień (D15) | nowe zapytania: mieszkania, zamożność (PIT), wyludnianie, urodzenia, usługi | D13 zatwierdzone 13.12.2026 |
 | **S-8 „Magnes na linki”** | CSV + PNG mapy + kod do osadzenia (D16) · obrazek OG z mapą dla rankingów · coroczny raport „Polska lokalna 2025 w 20 mapach” (jedna strona) | wzmianki w mediach lokalnych, edukacji i AI | po S-6 |
-| **S-9 „Świeżość i głębia”** | gminy do indeksu partiami (D10: najpierw > 10 tys. mieszkańców) · mediana ceny 1 m² w powiatach i miesięczne bezrobocie (D17) · kalendarz publikacji GUS → strona aktualizowana w dniu danych | długi ogon „gmina + wskaźnik”, świeże tematy z newsów | gminy: raport indeksowania powiatów ≥ 80% (D7); D17: zgoda |
+| **S-9 „Świeżość i głębia”** | gminy do indeksu partiami (D10: najpierw > 10 tys. mieszkańców) · mediana ceny 1 m² w powiatach i miesięczne bezrobocie (D17) · kalendarz publikacji GUS → strona aktualizowana w dniu danych | długi ogon „gmina + wskaźnik”, świeże tematy z newsów | gminy: raport indeksowania powiatów ≥ 80% (D7); D17 zatwierdzone 13.12.2026 |
 
 Wskaźniki do pełnej obsługi (ranking woj/pow/gmi, pytania, wyjaśnienie). Kolejność według popytu:
 - **ludność**, wynagrodzenie, bezrobocie, gęstość, **zmiana ludności (B)**, **powierzchnia 1 mieszkania (B)**, powierzchnia na osobę, mieszkania oddane, dochody gminy, **PIT na mieszkańca (B)**, wydatki gminy, przyrost naturalny, **urodzenia (B)**, saldo migracji, mediana wieku, 65+, firmy REGON, lesistość, kanalizacja, samochody, **ludność na aptekę (B)**, **odpady (B)**, **drogi rowerowe (B)**, **żłobki (B)**, przedszkola.
@@ -110,6 +111,19 @@ Dochodzi w v2:
 - **Strażnik odpowiedzi w audycie budowy:** każda strona indeksowana ma w pierwszym akapicie liczbę i rok, a opis 70–160 znaków z liczbą. Błąd = czerwony build. Do tego udział tytułów z szablonu zastępczego ≤ 10%.
 - **Robot danych:** wartości zmiennych z listy D13 obok wskaźników głównych; nowe strony powstają przy budowie bez pracy ręcznej. Przy nowym roku danych zmienia się `lastmod` tylko tych stron.
 - **Kalendarz GUS** (już jest `scripts/data/gus-calendar.mjs`): w dniu publikacji danych tematu (np. bezrobocie, ludność) zgłoszenie z listą stron do odświeżenia i gotowym zdaniem „nowe dane” do wpisu w mediach społecznościowych.
+- **Automat „na czasie” (D18, W40-S05…S07, W41-S08).** Cztery sygnały dają jedną listę gorących tematów:
+  - premiera GUS z ostatnich 7 dni (księga kalendarium);
+  - zapowiedź z kalendarza rocznego GUS na 21 dni naprzód;
+  - coroczny szczyt popytu z `calendarPeaks` na 28 dni naprzód;
+  - temat rosnący w Search Console (`trendBoost`).
+
+  Z tej listy korzystają:
+  - lista dnia i IndexNow: do 5 z 10 miejsc; odhaczona strona wraca, gdy dostała nowe dane;
+  - kolejność faktów (już działa);
+  - blok „Na czasie” na `/ranking`, `/zestawienia` i `/nowe-dane`;
+  - odpowiedź „Kiedy GUS poda nowe dane?” na rankingu.
+
+  Właściciel dopisuje nowe wydarzenie jedną linią w `config/facts.json`.
 
 ## 5a. Czego nie robimy
 - Teksty pisane przez AI na tysiącach stron; „artykuły” generowane automatycznie.
