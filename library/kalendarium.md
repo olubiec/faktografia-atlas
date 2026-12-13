@@ -1,6 +1,6 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-12). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-13). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
@@ -119,108 +119,7 @@ _i 1645 więcej_
 
 | Data | Wskaźnik / zmienna |
 | --- | --- |
-| 2026-11-28 | zmienna biblioteki: biblioteki publiczne na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-6 lat |
-| 2026-11-28 | zmienna biblioteki: dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-6 lat |
-| 2026-11-28 | zmienna biblioteki: dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 6 lat |
-| 2026-11-28 | zmienna biblioteki: dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 6 lat |
-| 2026-11-28 | zmienna biblioteki: dzieci w wieku 3-5 lat przypadająca na jedną placówkę wychowania przedszkolnego |
-| 2026-11-28 | zmienna biblioteki: dzieci w wieku 3-5 lat przypadająca na jedną placówkę wychowania przedszkolnego |
-| 2026-11-28 | zmienna biblioteki: instytucje otoczenia biznesu na 10 tys. podmiotów gospodarki narodowej |
-| 2026-11-28 | zmienna biblioteki: instytucje otoczenia biznesu na 10 tys. podmiotów gospodarki narodowej |
-| 2026-11-28 | zmienna biblioteki: jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: jednostki wykreślone z rejestru REGON na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: jednostki wykreślone z rejestru REGON na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: jednostki wykreślone z rejestru REGON na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: jednostki wykreślone z rejestru REGON na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
-| 2026-11-28 | zmienna biblioteki: liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
-| 2026-11-28 | zmienna biblioteki: liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
-| 2026-11-28 | zmienna biblioteki: liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
-| 2026-11-28 | zmienna biblioteki: ludność na 1 placówkę biblioteczną (łącznie z punktami bibliotecznymi ujętymi zgodnie z siedzibą jednostki macierzystej) |
-| 2026-11-28 | zmienna biblioteki: ludność na 1 placówkę biblioteczną (łącznie z punktami bibliotecznymi ujętymi zgodnie z siedzibą jednostki macierzystej) |
-| 2026-11-28 | zmienna biblioteki: mieszkania oddane do użytkowania na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: mieszkania oddane do użytkowania na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: mieszkania oddane do użytkowania na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: ogółem – inny rodzaj ogrzewania (indywidualnego) |
-| 2026-11-28 | zmienna biblioteki: ogółem – inny rodzaj ogrzewania (indywidualnego) |
-| 2026-11-28 | zmienna biblioteki: ogółem – inny rodzaj ogrzewania (indywidualnego) |
-| 2026-11-28 | zmienna biblioteki: ogółem – kanalizacja lokalna |
-| 2026-11-28 | zmienna biblioteki: ogółem – kanalizacja lokalna |
-| 2026-11-28 | zmienna biblioteki: ogółem – kanalizacja lokalna |
-| 2026-11-28 | zmienna biblioteki: ogółem – kanalizacja lokalna |
-| 2026-11-28 | zmienna biblioteki: ogółem – kanalizacja z sieci |
-| 2026-11-28 | zmienna biblioteki: ogółem – kanalizacja z sieci |
-| 2026-11-28 | zmienna biblioteki: ogółem – kanalizacja z sieci |
-| 2026-11-28 | zmienna biblioteki: ogółem – kanalizacja z sieci |
-| 2026-11-28 | zmienna biblioteki: ogółem – kocioł/piec na paliwo gazowe |
-| 2026-11-28 | zmienna biblioteki: ogółem – kocioł/piec na paliwo gazowe |
-| 2026-11-28 | zmienna biblioteki: ogółem – kocioł/piec na paliwo gazowe |
-| 2026-11-28 | zmienna biblioteki: ogółem – kocioł/piec na paliwo stałe |
-| 2026-11-28 | zmienna biblioteki: ogółem – kocioł/piec na paliwo stałe |
-| 2026-11-28 | zmienna biblioteki: ogółem – kocioł/piec na paliwo stałe |
-| 2026-11-28 | zmienna biblioteki: ogółem – wodociąg z sieci |
-| 2026-11-28 | zmienna biblioteki: ogółem – wodociąg z sieci |
-| 2026-11-28 | zmienna biblioteki: ogółem – wodociąg z sieci |
-| 2026-11-28 | zmienna biblioteki: ogółem – wodociąg z sieci |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON |
-| 2026-11-28 | zmienna biblioteki: osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON |
-| 2026-11-28 | zmienna biblioteki: podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców |
-| 2026-11-28 | zmienna biblioteki: podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców |
-| 2026-11-28 | zmienna biblioteki: podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców |
-| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
-| 2026-11-28 | zmienna biblioteki: powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
-| 2026-11-28 | zmienna biblioteki: powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
-| 2026-11-28 | zmienna biblioteki: powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni |
-| 2026-11-28 | zmienna biblioteki: powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca |
-| 2026-11-28 | zmienna biblioteki: powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca |
-| 2026-11-28 | zmienna biblioteki: powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca |
-| 2026-11-28 | zmienna biblioteki: powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca |
-| 2026-11-28 | zmienna biblioteki: przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania |
-| 2026-11-28 | zmienna biblioteki: przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania |
-| 2026-11-28 | zmienna biblioteki: przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania |
-| 2026-11-28 | zmienna biblioteki: przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania |
-| 2026-11-28 | zmienna biblioteki: przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania |
-| 2026-11-28 | zmienna biblioteki: przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania |
-| 2026-11-28 | zmienna biblioteki: przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania |
-| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności |
-| 2026-11-28 | zmienna biblioteki: udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej |
-| 2026-11-28 | zmienna biblioteki: udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej |
-| 2026-11-28 | zmienna biblioteki: udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej |
-| 2026-11-28 | zmienna biblioteki: udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej |
-| 2026-11-28 | zmienna biblioteki: udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym |
-| 2026-11-28 | zmienna biblioteki: udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym |
-
-_i 14 więcej_
+| — | |
 
 ## Odrzucone
 
@@ -333,108 +232,7 @@ _i 1223393 więcej_
 
 | Mapa |
 | --- |
-| [biblioteki publiczne na 10 tys. ludności](https://faktografia.eu/mapa?i=b1609347&y=2025) |
-| [dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-6 lat](https://faktografia.eu/mapa?i=b1612315&y=2025) |
-| [dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-6 lat](https://faktografia.eu/mapa?i=b1612315&y=2025) |
-| [dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 6 lat](https://faktografia.eu/mapa?i=b1612316&y=2025) |
-| [dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 6 lat](https://faktografia.eu/mapa?i=b1612316&y=2025) |
-| [dzieci w wieku 3-5 lat przypadająca na jedną placówkę wychowania przedszkolnego](https://faktografia.eu/mapa?i=b1621851&y=2025) |
-| [dzieci w wieku 3-5 lat przypadająca na jedną placówkę wychowania przedszkolnego](https://faktografia.eu/mapa?i=b1621851&y=2025) |
-| [instytucje otoczenia biznesu na 10 tys. podmiotów gospodarki narodowej](https://faktografia.eu/mapa?i=b1548716&y=2025) |
-| [instytucje otoczenia biznesu na 10 tys. podmiotów gospodarki narodowej](https://faktografia.eu/mapa?i=b1548716&y=2025) |
-| [jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności](https://faktografia.eu/mapa?i=b60529&y=2025) |
-| [jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności](https://faktografia.eu/mapa?i=b60529&y=2025) |
-| [jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności](https://faktografia.eu/mapa?i=b60529&y=2025) |
-| [jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności](https://faktografia.eu/mapa?i=b60529&y=2025) |
-| [jednostki wykreślone z rejestru REGON na 10 tys. ludności](https://faktografia.eu/mapa?i=b60528&y=2025) |
-| [jednostki wykreślone z rejestru REGON na 10 tys. ludności](https://faktografia.eu/mapa?i=b60528&y=2025) |
-| [jednostki wykreślone z rejestru REGON na 10 tys. ludności](https://faktografia.eu/mapa?i=b60528&y=2025) |
-| [jednostki wykreślone z rejestru REGON na 10 tys. ludności](https://faktografia.eu/mapa?i=b60528&y=2025) |
-| [liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646039&y=2025) |
-| [liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646039&y=2025) |
-| [liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646039&y=2025) |
-| [liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646039&y=2025) |
-| [ludność na 1 placówkę biblioteczną (łącznie z punktami bibliotecznymi ujętymi zgodnie z siedzibą jednostki macierzystej)](https://faktografia.eu/mapa?i=b60190&y=2025) |
-| [ludność na 1 placówkę biblioteczną (łącznie z punktami bibliotecznymi ujętymi zgodnie z siedzibą jednostki macierzystej)](https://faktografia.eu/mapa?i=b60190&y=2025) |
-| [mieszkania oddane do użytkowania na 10 tys. ludności](https://faktografia.eu/mapa?i=b747061&y=2025) |
-| [mieszkania oddane do użytkowania na 10 tys. ludności](https://faktografia.eu/mapa?i=b747061&y=2025) |
-| [mieszkania oddane do użytkowania na 10 tys. ludności](https://faktografia.eu/mapa?i=b747061&y=2025) |
-| [ogółem – inny rodzaj ogrzewania (indywidualnego)](https://faktografia.eu/mapa?i=b1635201&y=2025) |
-| [ogółem – inny rodzaj ogrzewania (indywidualnego)](https://faktografia.eu/mapa?i=b1635201&y=2025) |
-| [ogółem – inny rodzaj ogrzewania (indywidualnego)](https://faktografia.eu/mapa?i=b1635201&y=2025) |
-| [ogółem – kanalizacja lokalna](https://faktografia.eu/mapa?i=b1635192&y=2025) |
-| [ogółem – kanalizacja lokalna](https://faktografia.eu/mapa?i=b1635192&y=2025) |
-| [ogółem – kanalizacja lokalna](https://faktografia.eu/mapa?i=b1635192&y=2025) |
-| [ogółem – kanalizacja lokalna](https://faktografia.eu/mapa?i=b1635192&y=2025) |
-| [ogółem – kanalizacja z sieci](https://faktografia.eu/mapa?i=b1635193&y=2025) |
-| [ogółem – kanalizacja z sieci](https://faktografia.eu/mapa?i=b1635193&y=2025) |
-| [ogółem – kanalizacja z sieci](https://faktografia.eu/mapa?i=b1635193&y=2025) |
-| [ogółem – kanalizacja z sieci](https://faktografia.eu/mapa?i=b1635193&y=2025) |
-| [ogółem – kocioł/piec na paliwo gazowe](https://faktografia.eu/mapa?i=b1635196&y=2025) |
-| [ogółem – kocioł/piec na paliwo gazowe](https://faktografia.eu/mapa?i=b1635196&y=2025) |
-| [ogółem – kocioł/piec na paliwo gazowe](https://faktografia.eu/mapa?i=b1635196&y=2025) |
-| [ogółem – kocioł/piec na paliwo stałe](https://faktografia.eu/mapa?i=b1635195&y=2025) |
-| [ogółem – kocioł/piec na paliwo stałe](https://faktografia.eu/mapa?i=b1635195&y=2025) |
-| [ogółem – kocioł/piec na paliwo stałe](https://faktografia.eu/mapa?i=b1635195&y=2025) |
-| [ogółem – wodociąg z sieci](https://faktografia.eu/mapa?i=b1635191&y=2025) |
-| [ogółem – wodociąg z sieci](https://faktografia.eu/mapa?i=b1635191&y=2025) |
-| [ogółem – wodociąg z sieci](https://faktografia.eu/mapa?i=b1635191&y=2025) |
-| [ogółem – wodociąg z sieci](https://faktografia.eu/mapa?i=b1635191&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b288054&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1548710&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON](https://faktografia.eu/mapa?i=b1645253&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON](https://faktografia.eu/mapa?i=b1645253&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON](https://faktografia.eu/mapa?i=b1645253&y=2025) |
-| [osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON](https://faktografia.eu/mapa?i=b1645253&y=2025) |
-| [podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b1620132&y=2025) |
-| [podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b1620132&y=2025) |
-| [podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców](https://faktografia.eu/mapa?i=b1620132&y=2025) |
-| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
-| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
-| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
-| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
-| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
-| [podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym](https://faktografia.eu/mapa?i=b395374&y=2025) |
-| [powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646040&y=2025) |
-| [powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646040&y=2025) |
-| [powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646040&y=2025) |
-| [powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni](https://faktografia.eu/mapa?i=b1646040&y=2025) |
-| [powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca](https://faktografia.eu/mapa?i=b1725019&y=2025) |
-| [powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca](https://faktografia.eu/mapa?i=b1725019&y=2025) |
-| [powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca](https://faktografia.eu/mapa?i=b1725019&y=2025) |
-| [powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca](https://faktografia.eu/mapa?i=b1725019&y=2025) |
-| [przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania](https://faktografia.eu/mapa?i=b747065&y=2025) |
-| [przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania](https://faktografia.eu/mapa?i=b747065&y=2025) |
-| [przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania](https://faktografia.eu/mapa?i=b747065&y=2025) |
-| [przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania](https://faktografia.eu/mapa?i=b747064&y=2025) |
-| [przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania](https://faktografia.eu/mapa?i=b747064&y=2025) |
-| [przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania](https://faktografia.eu/mapa?i=b747064&y=2025) |
-| [przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania](https://faktografia.eu/mapa?i=b747064&y=2025) |
-| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
-| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
-| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
-| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
-| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
-| [spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności](https://faktografia.eu/mapa?i=b1725014&y=2025) |
-| [udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej](https://faktografia.eu/mapa?i=b1616125&y=2025) |
-| [udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej](https://faktografia.eu/mapa?i=b1616125&y=2025) |
-| [udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej](https://faktografia.eu/mapa?i=b1616125&y=2025) |
-| [udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej](https://faktografia.eu/mapa?i=b1616125&y=2025) |
-| [udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1644143&y=2025) |
-| [udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1644143&y=2025) |
-| [udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym](https://faktografia.eu/mapa?i=b1644143&y=2025) |
-
-_i 14 więcej_
+| — |
 
 ## Odkrycia
 
