@@ -1,36 +1,72 @@
-# SEO – strategia, wdrożenie, utrzymanie (v1.1 · 02.12.2026; v1: 22.11.2026)
+# SEO – strategia, wdrożenie, utrzymanie (v2 · 13.12.2026; v1.1: 02.12.2026; v1: 22.11.2026)
 
-Dokument dla właściciela i dla sesji Claude. Zadania wdrożeniowe (W25-S…, W35-S…) są zrobione; nowe pomysły: `tasks/POMYSLY.md` (start fali = decyzja właściciela, `docs/FALE.md`).
-Zmiana v1.1: długi ogon „miejsce + wskaźnik” jako główny cel treści, wyróżniki miejsc na stronach (`docs/KONCEPT-WYROZNIKI.md`, zadania W36-H01…W38-H05; jeden mechanizm z całej biblioteki GUS dla strony startowej, profilu i stron miejsc), decyzja D10 i fala S-5. Rutyna automatu i agenta SEO: `docs/SEO-AUTOMAT.md` (§11).
+Dokument dla właściciela i dla sesji Claude, jedno źródło prawdy o SEO. Rutyna automatów: `docs/SEO-AUTOMAT.md`. Wyróżniki miejsc: `docs/KONCEPT-WYROZNIKI.md`.
+**Zmiana v2:** plan zbudowany na danych z Search Console (28 dni do 13.12.2026) i na badaniu: czterech agentów sprawdziło stan kodu, wyszukiwarki i AI, pytania ludzi z konkurencją oraz nasze dane GUS. Fale S-1…S-5 (W25, W35–W38) są zrobione. Nowe fale to S-6…S-9 (§4).
 
-## 1. Diagnoza (stan na 22.11.2026, z kodu)
+## 1. Gdzie jesteśmy (Search Console, 28 dni do 13.12.2026)
 
-| # | Problem | Skutek | Waga |
-|---|---|---|---|
-| 1 | Strona jest w całości rysowana w przeglądarce. `index.html` ma tylko `<title>Faktografia</title>` i pusty `<div id="root">`. | Google widzi treść dopiero po drugim przejściu (renderowanie JS, z opóźnieniem). Bing, ChatGPT, Perplexity, Claude i inne roboty AI w większości **nie wykonują JS** – widzą pustą stronę. | krytyczna |
-| 2 | Wszystkie miejsca żyją w parametrach `/mapa?u=…&i=…`. | Dla wyszukiwarki to **jedna strona** (`/mapa`). 2875 jednostek z danymi = 0 stron do zaindeksowania. | krytyczna |
-| 3 | Brak `robots.txt` i `sitemap.xml`; reguła w `vercel.json` kieruje każdy adres na `index.html`. | Każdy błędny adres odpowiada kodem 200 („miękkie 404”), `robots.txt` zwraca stronę HTML. | wysoka |
-| 4 | Brak opisu (`meta description`), obrazka do udostępnień (`og:image`), adresu kanonicznego i danych strukturalnych w HTML startowym. | Słabe wyniki w Google, brzydkie podglądy linków w Messengerze/Facebooku/X. | średnia |
-| 5 | Karty do udostępniania drukują adres **faktografia.pl** (`src/core/share/card.ts`, `ShareDialog.tsx`) – tej domeny nie mamy (zajęta przez kogoś innego). | Ruch i linki z udostępnionych kart trafiają na cudzą stronę. | wysoka – naprawa w S13 |
-| 6 | Strony techniczne (`/__test/*`, `/design`) są publiczne. | Śmieci w indeksie. | niska |
+| Miara | Wartość | Co znaczy |
+|---|---|---|
+| Wyświetlenia / kliknięcia | 4,68 tys. / 54 | ruch rośnie od 30.11; pik ok. 1,7 tys. wyświetleń 11.12 |
+| Średni CTR | 1,2% | pokazujemy się, ale ludzie nie klikają |
+| Średnia pozycja | 11,4 | zwykle tuż za 1. stroną wyników; przejście na miejsca 3–5 daje kilka razy więcej kliknięć |
+| Funkcje AI Google (Przegląd od AI, Tryb AI) | 767 wyświetleń / 15 kliknięć | AI już nas cytuje; to 16% wyświetleń i 28% kliknięć |
+| Strona nr 1 | `/ranking/przecietna-pow-uzytkowa-mieszkania-na-osobe/wojewodztwa`: 1770 wyświetleń, 16 kliknięć | jedna strona daje ok. 38% wyświetleń |
+| Zapytania | długie pytania: „w którym województwie według gus-u przeciętna powierzchnia użytkowa mieszkania jest największa?” (243 wyświetlenia), „gus stopa bezrobocia powiaty” | pytanie o **mieszkanie**; nasza strona mówi o powierzchni **na osobę** (inny wskaźnik GUS) |
+| Indeks (z kodu) | 477 adresów w mapie strony: 396 miejsc, 41 rankingów, 34 tematy i zestawienia, 6 stałych | 2413 stron gmin, 340 rankingów gmin w województwach i 608 dalszych stron zestawień ma `noindex` |
 
-Wniosek: dziś strona może pojawiać się w Google praktycznie tylko na zapytanie „Faktografia”. Wszystko poniżej to budowa od zera, nie „optymalizacja”.
+**Wnioski:**
+1. **Ludzie i asystenci AI pytają pełnymi zdaniami** „w którym województwie / gdzie najwięcej / według GUS”. Wygrywa strona, która w pierwszym zdaniu podaje liczbę, jednostkę, rok i źródło. Nasze opisy dziś tego nie robią: pierwszy wariant z liderem jest za długi i odpada, więc Google pokazuje „Miejsca, wartości i mediana”.
+2. **Działają rankingi, a nie strony miejsc.** Strony powiatów nie linkują do rankingów. 214 z 380 stron powiatów i miast ma tytuł z szablonu „– ludność, bezrobocie, dochody (2025)”.
+3. **Pokrywamy tylko 20 wskaźników.** Najczęstsze zapytanie (powierzchnia 1 mieszkania, BDL 60572) jest w naszej bibliotece, ale nie ma strony rankingu.
 
-## 2. Rynek i konkurencja (zimna ocena)
+## 2. Jak wybierają źródła wyszukiwarki i AI (badanie 13.12.2026)
 
-- Google ma w Polsce ok. 95 % wyszukiwań. **Przegląd od AI** działa w Polsce od 26.03.2025, **Tryb AI** od jesieni 2025. Pytania typu „ile mieszkańców ma X” są w dużej części odpowiadane bez kliknięcia.
-- Na zapytania „[miasto] liczba ludności”, „[gmina] statystyki” wygrywają: Wikipedia, GUS (stat.gov.pl, BDL, „Polska w liczbach”), polskawliczbach.pl, strony urzędów, portale regionalne. Mają lata historii i tysiące linków. **Na te zapytania główne realnie nie wygramy w 2026–2027.**
-- Gdzie jest realna szansa (słabsza konkurencja, nasze dane są lepsze):
-  1. **Wskaźnik × miejsce, długi ogon:** „lesistość gmina Wieliczka”, „mediana wieku powiat krośnieński”, „saldo migracji gmina X 2025”, „ile mieszkań oddano w gminie X”. Tysiące małych zapytań, często bez dobrej odpowiedzi. **Najważniejszy kierunek od v1.1:** strona miejsca odpowiada na nie tytułem, opisem i nagłówkami z wyróżników – innym zdaniem z liczbą dla każdego miejsca (np. „Wieliczka: 4,8 razy więcej nowych mieszkań niż w typowej gminie”).
-  2. **Zmiana w czasie:** „jak zmieniała się liczba ludności w gminie X” – mamy serie 1995–2025, konkurencja zwykle pokazuje jeden rok.
-  3. **Rankingi:** „najbardziej zalesione gminy”, „powiaty z najniższym bezrobociem 2025”, „ranking gmin małopolska dochody na mieszkańca”.
-  4. **Mapy (Grafika Google):** „mapa bezrobocia powiaty 2025”, „mapa gęstości zaludnienia Polski”.
-  5. **Cytowania w odpowiedziach AI** (Google, ChatGPT, Perplexity): wymagają czytelnego HTML z liczbą, rokiem i źródłem w jednym zdaniu.
-- Ryzyko: Google od 2024 r. karze „masowo tworzone treści” (scaled content abuse); aktualizacje w marcu, sierpniu i wrześniu 2026 r. mocno uderzyły w strony generowane z szablonu bez wartości (zwłaszcza strony „na każdą miejscowość”). **Nasza obrona: każda strona ma unikalne, prawdziwe liczby i porównania, zero tekstu z AI, strony bez danych mają `noindex`, wdrażamy partiami.**
+> Uwaga o weryfikacji (`docs/FALE.md`): sieć sesji nie wpuszczała na strony Google, Bing i OpenAI. Twierdzenia pochodzą ze streszczeń wyszukiwarki i są **NIEPOTWIERDZONE**. Wnioski niżej są zgodne z obecną praktyką projektu, więc nie wymagają zmiany decyzji. Przed decyzją opartą na jednej konkretnej liczbie trzeba otworzyć źródło.
 
-Szacunek (orientacyjny, duża niepewność): po pełnym wdrożeniu i 6–12 miesiącach – od kilkuset do kilku tysięcy wejść z wyszukiwarki miesięcznie. Kluczowy czynnik, którego kod nie załatwi: **linki z innych stron** (§6).
+- **Google: zwykłe wyniki.**
+  - Strony z szablonu nie są zakazane. Karane jest „masowe tworzenie treści” bez wartości (scaled content abuse; aktualizacje 2024–2026). Granica: unikalne liczby i porównania na każdej stronie albo cienki szablon. Słabe strony mogą obniżyć ocenę **całej** witryny.
+  - Google często przepisuje tytuły i opisy. Bierze wtedy pierwsze zdanie strony, więc ono musi być odpowiedzią.
+  - Rozszerzone wyniki FAQ zniknęły (maj 2026), znaczniki FAQ nic nie dają. `Dataset` działa tylko w Dataset Search. `BreadcrumbList` warto mieć dalej.
+  - `lastmod` w mapie strony liczy się tylko wtedy, gdy jest uczciwy, czyli zmienia się przy zmianie danych.
+- **Google: Przegląd od AI i Tryb AI.** Rozbijają pytanie na wiele zapytań cząstkowych (query fan-out). Cytują fragmenty stron zaindeksowanych, a duża część cytowań pochodzi spoza pierwszej dziesiątki. Strona ma więc odpowiadać także na pytania poboczne: „najmniej”, „średnio w Polsce”, „jak się zmieniło”, „co to znaczy”. Oficjalnie: optymalizacja pod AI to „wciąż SEO”, `llms.txt` nie jest potrzebny.
+- **Bing i Copilot:** IndexNow (już mamy) i raport „AI Performance” w Bing Webmaster Tools. Pokazuje, które strony cytuje Copilot i na jakie zapytania.
+- **ChatGPT, Perplexity, Claude:**
+  - Mają własne roboty wyszukiwania (OAI-SearchBot, PerplexityBot, Claude-SearchBot). U nas są wpuszczone przez `User-agent: *` (D5).
+  - Najczęściej cytują strony ze statystyką, źródłem i datą (badanie GEO: ok. +40% widoczności po dodaniu liczb i źródeł) oraz media. Wzmianki w mediach to większość cytowań, więc **linki i wzmianki (§6) są dźwignią także dla AI**.
+- **Wzór „odpowiedzi do cytowania”** (obowiązuje od v2, D11):
+  - zdanie „Według GUS (Bank Danych Lokalnych, 2025) największą przeciętną powierzchnię użytkową mieszkania na osobę ma województwo mazowieckie: 35,1 m²”,
+  - pod nim tabela HTML,
+  - mapa SVG z opisowym `alt`,
+  - data danych i link do źródła.
 
-## 3. Decyzje (do potwierdzenia przez właściciela; domyślnie obowiązują)
+## 3. Luka: gdzie możemy wygrać (ludzie, konkurencja, nasze dane)
+
+Konkurencja w wynikach:
+- **stat.gov.pl i BDL:** autorytet, ale tabele do wyklikania i PDF-y. W wynikach wiszą PDF-y urzędów statystycznych z lat 2007–2018.
+- **Portale** (money.pl, bankier, forsal, kb.pl, infor): top 5–10 w galerii, często stare. Na „wynagrodzenia w powiatach” wciąż jest tekst z 2018 r.
+- **polskawliczbach.pl:** strony miejsc i rankingi głównie dla miast, z reklamami (strony nie otworzyliśmy, host zablokowany).
+- **Wspólnota, „Rzeczpospolita”:** rankingi w PDF albo za paywallem.
+
+Nikt nie daje naraz pełnej, aktualnej listy wszystkich jednostek, mapy, roku, źródła i odpowiedzi w pierwszym zdaniu. To jest nasza przewaga.
+
+| Obszar (przykładowe pytania) | Popyt (szacunek) | Konkurencja | Nasze dane | Priorytet |
+|---|---|---|---|---|
+| Mieszkania: „w którym województwie największa powierzchnia mieszkania”, „mieszkania oddane”, „cena 1 m² powiat” | wysoki, potwierdzony w GSC | stare PDF-y | 60573 (główny), **60572 i 475703 w bibliotece**, oddane 747060; mediana ceny 1 m² jest w BDL dla powiatów, ale nie ma jej w naszym spisie | **1** |
+| Zamożność: „najbogatsze / najbiedniejsze gminy”, „dochody gminy na mieszkańca” | wysoki, co roku (lipiec: Wspólnota) | portale top 10, PDF | dochody i wydatki (główne), **PIT na mieszkańca 149128** (biblioteka) | **1** |
+| Bezrobocie i zarobki: „bezrobocie w powiatach”, „gdzie zarabia się najwięcej” | wysoki, co miesiąc | portale, stare teksty | stopa bezrobocia i wynagrodzenie (główne, tylko woj/pow); dla gmin GUS ich nie podaje → strona-wyjaśnienie | **1** |
+| Wyludnianie: „najszybciej wyludniające się miasta / gminy” | wysoki (lato) | polskawliczbach (miasta), Wspólnota PDF | ludność 1995–2025, **zmiana ludności 458603** | **2** |
+| Urodzenia, wiek: „gdzie rodzi się najwięcej dzieci”, „najstarsze miasto” | średni–wysoki (styczeń, maj) | portale | przyrost, mediana wieku, 65+ (główne), **urodzenia 450540** | 2 |
+| Pytania szkolne o województwa („według GUS”) | średni, cały rok szkolny | PDF-y, podręczniki | 16 województw × wszystkie wskaźniki | 2 |
+| Usługi: apteki, przychodnie, żłobki, przedszkola | średni | słaba | **60583, 395397, 410641**, przedszkola (główny) | 3 |
+| Środowisko: lesistość, odpady, drogi rowerowe | średni | słaba | lesistość (główny), **475803, 288082** | 3 |
+| Poza BDL (smog, przestępczość w gminach, zadłużenie, egzaminy) | wysoki | – | nie mamy (GIOŚ, MF, CKE); przestępczość tylko woj/pow i 2025 | nie teraz |
+
+Biblioteka: 3745 zmiennych, w tym 969 z danymi dla gmin i ostatnim rokiem ≥ 2023. Żywe serie gminne mają medianę 24 lat. Pełna lista 25 wskaźników do obsługi SEO jest w §4, fala S-7.
+
+## 3a. Decyzje
+
+D1–D10 obowiązują dalej. D11–D17 są nowe w v2: domyślnie przyjęte, a te oznaczone „decyzja właściciela” czekają na zgodę.
 
 | # | Decyzja | Domyślnie | Dlaczego |
 |---|---|---|---|
@@ -44,58 +80,60 @@ Szacunek (orientacyjny, duża niepewność): po pełnym wdrożeniu i 6–12 mies
 | D8 | Tekst na stronach | wyłącznie stałe szablony zdań + liczby z `public/data`; **zero tekstu z AI** | zgodne z AGENTS.md i z polityką Google |
 | D9 | Stopka | 7. link „Miejsca” → `/miejsca` (spis województw, powiatów, rankingów); PRODUKT §3.1 mówi „ok. 6” | bez tego strony miejsc nie mają linków z całego serwisu |
 | D10 | Treść stron miejsc i gminy w indeksie | tytuł, opis, sekcja „Co wyróżnia…” i linki z wyróżników (`docs/KONCEPT-WYROZNIKI.md`); gminy do indeksu **partiami** po H04 i ≥ 4 tygodniach obserwacji: najpierw gminy > 10 tys. mieszkańców (z ≥ 6 wyróżnikami), potem kolejne progi – **przyjęte 02.12.2026** (KONCEPT-WYROZNIKI §11.6) | unikalna treść na każdej stronie to obrona przed karą za masową treść; D7 zostaje warunkiem (powiaty zaindeksowane) |
+| D11 | Każda strona indeksowana zaczyna się od odpowiedzi | Pierwsze zdanie i opis (meta description) to liczba, jednostka, rok i „GUS”. Tytuł zgodny z H1. | Google bierze to zdanie do wyniku, a AI do cytatu (§2). |
+| D12 | Pytania poboczne na tej samej stronie, nie na nowych | Ranking ma sekcję „Pytania i odpowiedzi” (największa, najmniejsza, średnio w Polsce, zmiana od 2015, co znaczy wskaźnik), liczoną z danych, bez znaczników FAQ. **Bez osobnych stron „/pytanie/…”.** | Jedna mocna strona zamiast wielu cienkich (kara za masową treść). Odpowiada na zapytania cząstkowe AI. |
+| D13 | Więcej wskaźników z rankingiem: **decyzja właściciela** | 9 zmiennych z biblioteki dostaje strony rankingów (woj, pow, gmi): 60572, 149128, 458603, 450540, 60583, 475803, 288082, 410641, 395397. Lista w `config/seo.json`, wartości pobiera robot. | Popyt z GSC i badania. Dane są w BDL. Bez zmiany mapy i profilu. |
+| D14 | Zestawienia zmian w czasie | „Najszybciej wyludniające się / rosnące gminy i powiaty 2015–2025” i podobne, z serii, które już mamy. | Popyt co roku, a konkurencja ma tylko miasta. |
+| D15 | Strony-wyjaśnienia wskaźników `/wskaznik/<slug>` | Jedna strona na wskaźnik z rankingiem: definicja GUS, „dlaczego nie ma dla gmin” (bezrobocie, wynagrodzenia), jak liczyć, linki do rankingów. | Pytania szkolne i pytania AI „co to jest…”. Unikalna treść, nie powtarza rankingu. |
+| D16 | Dane do pobrania i osadzenia | Na każdym rankingu CSV (CC BY 4.0) i PNG mapy z podpisem „faktografia.eu”, kod do osadzenia (`<img>` z linkiem). `Dataset.distribution` wskazuje CSV. | Dziennikarze i nauczyciele biorą dane z linkiem; to magnes na wzmianki (§6). |
+| D17 | Nowe źródła spoza obecnego spisu: **decyzja właściciela** | Mediana ceny 1 m² mieszkań (BDL, powiaty) i miesięczne bezrobocie w powiatach (komunikaty GUS). Najpierw sprawdzenie w BDL i stat.gov.pl, potem robot. | Ceny mieszkań to temat o największym popycie bez dobrej odpowiedzi. Miesięczne dane dają świeżość. |
 
-## 4. Plan wdrożenia (fale)
+## 4. Plan (fale; numery W pilnuje `docs/FALE.md`)
 
-**Fala S-1 – fundament (bezpieczne, 1–2 dni pracy agentów): S01–S04 + S13**
-- S01 `robots.txt`, podstawowe meta w `index.html` (opis, `og:*`, `lang`, `theme-color`), statyczna mapa strony dla 4 stron.
-- S02 `vercel.json`: prawdziwe 404, `noindex` dla `/__test/*` i `/design`.
-- S13 karty do udostępniania: adres `faktografia.eu` zamiast `faktografia.pl`.
-- S03 `PageMeta`: `og:image`, `og:url`, `og:locale`, karta X, kanoniczny adres na każdej stronie; obrazek 1200×630 z logo.
-- S04 dane strukturalne: `Organization` + `WebSite` (strona startowa), `Dataset` (strona „Skąd są dane”).
+| Fala | Zadania | Cel | Warunek startu |
+|---|---|---|---|
+| **S-6 „Odpowiedź w pierwszym zdaniu”** | W39-S01 opis rankingu z liderem · W40-S02 pytania i odpowiedzi na rankingu (D12) · W40-S03 tytuły stron miejsc bez szablonu zastępczego · W40-S04 linki ze stron miejsc do rankingów | CTR 1,2% → ≥ 3%, pozycja 11 → ≤ 8 na stronach rankingów | od razu (W39), W40 po scaleniu W39 |
+| **S-7 „Więcej tematów z popytem”** | rankingi 9 zmiennych z biblioteki (D13, najpierw 60572 – powierzchnia 1 mieszkania) · zestawienia zmian (D14) · 20 stron-wyjaśnień (D15) | nowe zapytania: mieszkania, zamożność (PIT), wyludnianie, urodzenia, usługi | zgoda na D13; D14 i D15 bez zgody |
+| **S-8 „Magnes na linki”** | CSV + PNG mapy + kod do osadzenia (D16) · obrazek OG z mapą dla rankingów · coroczny raport „Polska lokalna 2025 w 20 mapach” (jedna strona) | wzmianki w mediach lokalnych, edukacji i AI | po S-6 |
+| **S-9 „Świeżość i głębia”** | gminy do indeksu partiami (D10: najpierw > 10 tys. mieszkańców) · mediana ceny 1 m² w powiatach i miesięczne bezrobocie (D17) · kalendarz publikacji GUS → strona aktualizowana w dniu danych | długi ogon „gmina + wskaźnik”, świeże tematy z newsów | gminy: raport indeksowania powiatów ≥ 80% (D7); D17: zgoda |
 
-**Fala S-2 – strony miejsc (główny silnik):**
-- S05 logika adresów (slug) – czysta funkcja + testy kolizji.
-- S06 model strony miejsca: tytuł, opis, H1, 20 wskaźników (wartość, rok, miejsce w kraju i województwie, zmiana w 5 i 10 lat), linki (wyżej, niżej, sąsiedzi w rankingu), flaga „indeksuj”.
-- S07 generator HTML przy budowie (`scripts/seo/`), mapa strony z `lastmod` = data danych, dane strukturalne `Place` + `BreadcrumbList`.
-- S08 strażnik jakości w CI: unikalne tytuły i opisy, jeden H1, kanoniczny adres, brak martwych linków, budżet wagi strony, mapa strony = strony indeksowane.
-- S09 linki wewnętrzne: profil na mapie → „Strona miejsca”, stopka → 16 województw, `/mapa?u=` → kanoniczny adres strony miejsca.
+Wskaźniki do pełnej obsługi (ranking woj/pow/gmi, pytania, wyjaśnienie). Kolejność według popytu:
+- **ludność**, wynagrodzenie, bezrobocie, gęstość, **zmiana ludności (B)**, **powierzchnia 1 mieszkania (B)**, powierzchnia na osobę, mieszkania oddane, dochody gminy, **PIT na mieszkańca (B)**, wydatki gminy, przyrost naturalny, **urodzenia (B)**, saldo migracji, mediana wieku, 65+, firmy REGON, lesistość, kanalizacja, samochody, **ludność na aptekę (B)**, **odpady (B)**, **drogi rowerowe (B)**, **żłobki (B)**, przedszkola.
+- (B) = dziś tylko w bibliotece (D13). Dla wskaźników bez danych gminnych strony gmin pokazują wartość powiatu i to wyjaśniają.
 
-**Fala S-3 – rankingi:** S10 `/ranking/<wskaźnik>/<poziom>` (60 stron) i `/ranking/<wskaźnik>/gminy/<województwo>` (320 stron).
+## 5. Automatyzacja
 
-**Fala S-4 – automatyzacja:** S11 IndexNow (Bing i wyszukiwarki partnerskie, po zmianie danych – tylko zmienione adresy). S12 tygodniowy raport z Search Console jako zgłoszenie (Issue) na GitHubie.
+Działa (W25, W35): mapa strony do Search Console po wdrożeniu, IndexNow codziennie (zmienione adresy), strażnik produkcji, raport tygodniowy, lista dnia, sygnały GSC → fakty.
 
-Gminy włączamy do mapy strony dopiero po sprawdzeniu fali S-2 na powiatach (D7) – przełącznik w generatorze, nie osobny kod.
+Dochodzi w v2:
+- **Raport tygodniowy z CTR i pozycją na typ strony** (ranking, miejsce, zestawienie) oraz z listą „zapytania na pozycjach 5–20 z ≥ 50 wyświetleniami”. To lista pytań, na które strona ma odpowiedzieć lepiej. Raz w miesiącu sesja Claude zamienia ją na 1–3 zadania (§8).
+- **Strażnik odpowiedzi w audycie budowy:** każda strona indeksowana ma w pierwszym akapicie liczbę i rok, a opis 70–160 znaków z liczbą. Błąd = czerwony build. Do tego udział tytułów z szablonu zastępczego ≤ 10%.
+- **Robot danych:** wartości zmiennych z listy D13 obok wskaźników głównych; nowe strony powstają przy budowie bez pracy ręcznej. Przy nowym roku danych zmienia się `lastmod` tylko tych stron.
+- **Kalendarz GUS** (już jest `scripts/data/gus-calendar.mjs`): w dniu publikacji danych tematu (np. bezrobocie, ludność) zgłoszenie z listą stron do odświeżenia i gotowym zdaniem „nowe dane” do wpisu w mediach społecznościowych.
 
-**Fala S-5 – wyróżniki miejsc (długi ogon, v1.1):** W36-H01 logika wyróżników (`src/core/highlights`) → W37-H02 robot `public/data/highlights/<WW>.json` (20 głównych + biblioteka) + zdania + przegląd 50 miejsc przez właściciela (H01 i H02 wdrożone 02.12) → W38-H03 panel „Co wyróżnia…” w profilu, W38-H05 ten sam panel na stronie startowej i W38-H04 strony miejsc (tytuł, opis, sekcja, linki, `additionalProperty`, strażnicy audytu). Potem D10 (gminy partiami).
-
-## 5. Automatyzacja – co tak, co nie
-
-Tak (nie szkodzi zasięgom):
-- Strony i mapa strony odtwarzane przy każdej aktualizacji danych przez robota GUS; `lastmod` zmienia się **tylko** przy realnej zmianie liczb.
-- IndexNow po wdrożeniu: tylko adresy, które się zmieniły.
-- Strażnik jakości w CI blokuje PR, który psuje tytuły, linki, kanoniczne adresy lub dodaje strony bez danych do indeksu.
-- Tygodniowy raport z Search Console (spadki, błędy indeksowania, nowe zapytania).
-
-Nie (szkodzi albo nic nie daje):
+## 5a. Czego nie robimy
 - Teksty pisane przez AI na tysiącach stron; „artykuły” generowane automatycznie.
 - Strony dla każdej miejscowości lub każdej pary „gmina A vs gmina B” (2479² kombinacji).
 - Osobne strony „miejsce × wskaźnik” (`/gmina/x/lesistosc`) – 20 razy więcej cienkich stron; długi ogon zbiera jedna strona miejsca.
 - Sztuczne odświeżanie dat, ręczne zgłaszanie adresów w Google co dzień, kupowanie linków, katalogi stron, wymiana linków.
 - `llms.txt` i podobne pliki „dla AI” – brak dowodów działania; pomijamy.
+- Osobnych stron „/pytanie/…” dla każdego sformułowania pytania (D12); stron „gmina A vs gmina B” dla wszystkich par.
+- Znaczników FAQ „dla wyników rozszerzonych” – Google ich już nie pokazuje (§2).
 
-## 6. Linki z zewnątrz (tylko właściciel; największa dźwignia)
+## 6. Wzmianki i linki (największa dźwignia; dla Google i dla AI)
 
-Raz w miesiącu jedno z poniższych:
-- Lokalne media i portale („mapa: gdzie w województwie X jest najstarsza ludność”) – gotowy obrazek mapy + link do rankingu.
-- Nauczyciele geografii i WOS (grupy na Facebooku, platformy edukacyjne) – mapy jako materiał do lekcji, licencja CC BY.
-- Samorządy i lokalne stowarzyszenia – link do strony ich gminy.
-- Reddit r/Polska, Wykop – tylko gdy mapa jest naprawdę ciekawa; jeden wpis, bez powtarzania.
-- Wikipedia – **nie dodajemy** linków do własnej strony (zakaz autopromocji, ryzyko bana domeny).
-- Po każdej publikacji danych GUS (np. bezrobocie, ludność): jedna mapa na kontach Faktografii z linkiem do rankingu.
+Co dajemy innym (S-8): stały link do rankingu, CSV, PNG mapy z podpisem, gotowe zdanie do zacytowania („Powiat X jest 7. na 380 w Polsce pod względem …, GUS 2025”).
 
-## 7. Narzędzia do podpięcia (właściciel)
+| Kto | Po co mu my | Akcja (właściciel, 1 w miesiącu) |
+|---|---|---|
+| Portale lokalne i regionalne | piszą „nasz powiat w rankingu”, „bezrobocie w regionie” | w dniu danych GUS: mail do 5–10 redakcji z mapą województwa, linkiem do rankingu i CSV |
+| Dziennikarze danych (money.pl, bankier, forsal, oko.press, wartowiedziec) | potrzebują pełnej listy, mapy i źródła | raz na kwartał: jeden wniosek z danych (np. „gdzie mieszka się najciaśniej”) + mapa + CSV |
+| Nauczyciele geografii i WOS | zadania „według GUS…”, mapy do lekcji | strona „Dla nauczycieli” z mapami do druku (CC BY); grupy nauczycieli w mediach społecznościowych |
+| Samorządy | chwalą się miejscami w rankingach | gotowe zdanie i link „Twoja gmina: 1. w powiecie pod względem …”; bez masowej wysyłki |
+| dane.gov.pl | prezentuje aplikacje na danych publicznych | zgłoszenie Faktografii jako aplikacji |
+| Wikipedia | – | **nie dodajemy** linków sami (D: zakaz autopromocji); cytują nas media → mogą trafić do przypisów |
 
+## 7. Narzędzia (właściciel)
 Stan 22.11.2026 (zgłoszone przez właściciela): Search Console, Bing Webmaster Tools, przekierowanie `www` w Vercel i sekret `GSC_SERVICE_ACCOUNT` – **zrobione**. Pozostaje opcjonalnie Ahrefs Webmaster Tools.
 
 | Narzędzie | Koszt | Po co | Kiedy |
@@ -107,23 +145,35 @@ Stan 22.11.2026 (zgłoszone przez właściciela): Search Console, Bing Webmaster
 | PostHog (już jest) | – | zachowanie po wejściu; liczy tylko osoby ze zgodą, więc zaniża ruch – **liczby ruchu bierzemy z Search Console** | – |
 
 Klucza konta usługi nigdy nie wklejasz do czatu ani do repo – tylko jako sekret w ustawieniach repozytorium GitHub.
+- **Nowe w v2:** w Bing Webmaster Tools otworzyć raport „AI Performance” (cytowania w Copilocie). W Search Console otworzyć raport funkcji AI raz w miesiącu i porównać z raportem tygodniowym.
 
-## 8. Rutyna utrzymania
+## 8. Rutyna, mierniki i cele
 
-| Kiedy | Kto | Co (czas) |
+| Kiedy | Kto | Co |
 |---|---|---|
-| Co tydzień | właściciel | przeczytać zgłoszenie „SEO – tydzień” na GitHubie; działać tylko przy czerwonym punkcie (5 min, telefon) |
-| Co miesiąc | właściciel + Claude | sesja: „przeanalizuj raporty SEO z ostatniego miesiąca” → Claude wypisuje 1–3 poprawki jako zadania (30 min) |
-| Co miesiąc | właściciel | jedna akcja z §6 (linki) |
-| Po aktualizacji danych GUS | automat | nowe strony, mapa strony, IndexNow; właściciel: jeden wpis z mapą na kontach Faktografii |
-| Co kwartał | Claude | audyt: Search Console (strony „Wykryto, nie zindeksowano”), konkurencja na 20 wybranych zapytań, decyzja o kolejnych typach stron |
+| Co tydzień | właściciel | zgłoszenie „SEO – tydzień”: działać tylko przy czerwonej fladze (5 min, telefon) |
+| Co miesiąc | właściciel + Claude | „przeanalizuj raport SEO”: zapytania z pozycji 5–20 → 1–3 zadania; jedna akcja z §6 |
+| Po danych GUS | automat + właściciel | strony, mapa strony i IndexNow same; właściciel: mail do redakcji (§6) i wpis z mapą |
+| Co kwartał | Claude | audyt: indeksowanie, CTR na typ strony, 20 zapytań konkurencji, decyzja o następnej fali |
 
-Mierniki (Search Console, co miesiąc): liczba stron zaindeksowanych / w mapie strony (cel ≥ 80 %), wyświetlenia, kliknięcia, liczba zapytań z ≥ 1 kliknięciem, Core Web Vitals = „Dobre”.
+Cele (Search Console, 28 dni; orientacyjne, duża niepewność):
 
-Czerwone flagi (wymagają sesji Claude): spadek zaindeksowanych stron > 20 % w tydzień; „Wykryto – obecnie nie zindeksowano” > 50 % stron gmin po 8 tygodniach (sygnał słabej jakości – nie dokładamy stron, poprawiamy istniejące); ręczne działanie w Search Console; błędy 5xx.
+| Miara | 13.12.2026 | Marzec 2027 | Czerwiec 2027 |
+|---|---|---|---|
+| Kliknięcia | 54 | 300 | 1500 |
+| CTR | 1,2% | ≥ 3% | ≥ 4% |
+| Średnia pozycja | 11,4 | ≤ 8 | ≤ 6 |
+| Zapytania z ≥ 1 kliknięciem | ok. 20 (szacunek) | 100 | 500 |
+| Strony zaindeksowane / w mapie | b.d. | ≥ 80% | ≥ 80% (z gminami) |
+| Domeny linkujące (Ahrefs WMT) | b.d. | 10 | 30 |
 
-## Zewnętrzny audyt planu (23.11.2026) – co sprawdzono i co z tego wynika
+Czerwone flagi:
+- spadek zaindeksowanych stron o ponad 20% w tydzień;
+- „Wykryto – obecnie nie zindeksowano” na ponad 50% nowych stron po 8 tygodniach (wtedy nie dokładamy stron, tylko poprawiamy istniejące);
+- ręczne działanie w Search Console;
+- spadek CTR rankingów po zmianie opisów (wtedy wracamy do poprzedniego wzoru).
 
+## Zewnętrzny audyt planu v1 (23.11.2026) – co sprawdzono
 | Zarzut | Stan w kodzie | Decyzja |
 |---|---|---|
 | Strony gmin to „chuda” tabela szablonowa | Strony miejsc mają fakty z silnika (`src/core/facts`: 3 fakty na 81% stron), sąsiadów, bliźniaka, miejsce w województwie i w Polsce, zmianę w czasie. Gminy są poza indeksem (D7) | Bez zmian; przed włączeniem gmin (D7) obserwacja raportu indeksowania |
