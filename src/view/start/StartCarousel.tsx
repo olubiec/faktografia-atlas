@@ -74,7 +74,8 @@ export function StartCarousel({ lists, ready, to, onWarm }: StartCarouselProps) 
   }, [lists, extra]);
   const ids = useMemo(() => featured.map((l) => l.indicatorId!), [featured]);
   // Pierścień karuzeli: zestawienia redakcyjne, potem cała biblioteka (po nazwie); wybrany z menu wskaźnik spoza spisu dochodzi na końcu.
-  const available = useLibraryRing(ready);
+  // Spis (1 MB i budowa rejestru) dopiero po pierwszym ruchu w karuzeli: samo wejście na `/` go nie pobiera.
+  const available = useLibraryRing(ready && armed);
   const stripIds = useMemo(() => {
     const seen = new Set(ids);
     // Rejestr z pełnego spisu (zbudowany raz i współdzielony), zawężony do popularnych: bez drugiego, kosztownego budowania.
@@ -92,7 +93,8 @@ export function StartCarousel({ lists, ready, to, onWarm }: StartCarouselProps) 
   const pre = featured.find((l) => l.indicatorId === selId) ?? null;
   const ind = selId ? indicatorOf(selId) : null;
   // Poziomy z danymi: wybrany poziom bez danych zastępujemy najgłębszym, który je ma (jego przycisk jest nieklikalny).
-  const dataLevels = useLevelsWithData(selId, ready);
+  // Sprawdzanie (units.json, gmina-small.json, wartości) dopiero po pierwszym ruchu; wcześniej nic nie blokujemy.
+  const dataLevels = useLevelsWithData(selId, ready && armed);
   const withData = dataLevels?.levels ?? [];
   const deepest = withData[withData.length - 1] ?? null;
   const chosenLevel = level && ind ? clampLevel(level, ind.minLevel) : null;
@@ -119,12 +121,13 @@ export function StartCarousel({ lists, ready, to, onWarm }: StartCarouselProps) 
     setChosen(id);
   };
 
-  // Mapa po kliknięciu nie czeka na sieć: wartości zaznaczonego wskaźnika pobieramy z góry, ale dopiero po budżecie startu (3 s).
+  // Mapa po kliknięciu nie czeka na sieć: wartości zaznaczonego wskaźnika pobieramy z góry, ale dopiero po pierwszym ruchu
+  // i budżecie startu (3 s). Bez ruchu rozgrzewkę robi `warm()` przy najechaniu, dotyku i fokusie.
   useEffect(() => {
-    if (!selId || !ready || isFrugalNetwork()) return;
+    if (!selId || !ready || !armed || isFrugalNetwork()) return;
     const t = window.setTimeout(() => void loadUnits().then((units) => loadAnyValues(selId, { units })).catch(() => undefined), 3200);
     return () => window.clearTimeout(t);
-  }, [selId, ready]);
+  }, [selId, ready, armed]);
 
   if (lists.length === 0 || !selId) return null;
   const name = ind ? shortIndicatorName(ind.name, ind.unit) : (pre?.title ?? '');
