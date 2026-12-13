@@ -235,10 +235,10 @@ _niedziela_
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49150817640)
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49159304571)
 - ✅ npm_and_yarn in / for @deck.gl/core, @deck.gl/extensions, @deck.gl/layers, @deck.gl/mapbox, @fontsource/atkinson-hyperlegible-mono, @fontsource/atkinson-hyperlegible-next, iconoir-react, maplibre-gl, posthog-js, radix-ui, react-modal-sheet, react-router, tailwind-merge, @axe-core/playwright, @playwright/test, @tailwindcss/vite, @types/node, @types/react, @vitejs/plugin-react, mapshaper, oxlint, playwright, tailwindcss, vite, vitest - Update #1785742936 · 1 przebieg · dynamic · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49157494711)
-- ✅ Odświeżenie tego kalendarza · 7 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49055778962)
+- ✅ Odświeżenie tego kalendarza · 8 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49055778962)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49121170515)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49055755283)
-- ❌ Testy (CI) · 16 przebiegów · pull request, push, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49123626719)
+- ❌ Testy (CI) · 18 przebiegów · pull request, push, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49123626719)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49151286555)
 
 ### 2026-12-12
