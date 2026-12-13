@@ -7,7 +7,7 @@ Kodu z cudzych repozytoriów nie kopiujemy (poziom E tylko z licencją i atrybuc
 | Element | Typ | Źródło | Wersja | Licencja | Do czego | Atrybucja? | Data |
 |---|---|---|---|---|---|---|---|
 | react, react-dom | pakiet | https://www.npmjs.com/package/react | 19.3.1 | MIT | interfejs | nie | 2026-10-16 |
-| react-router | pakiet | https://www.npmjs.com/package/react-router | 8.5.0 | MIT | strony (`/`, `/o-projekcie`…) | nie | 2026-10-16 |
+| react-router | pakiet | https://www.npmjs.com/package/react-router | 8.5.4 | MIT | strony (`/`, `/o-projekcie`…) | nie | 2026-10-16 |
 | maplibre-gl | pakiet | https://www.npmjs.com/package/maplibre-gl | 6.15.0 | BSD-3-Clause | silnik mapy | licencja w paczce | 2026-10-16 |
 | react-map-gl | pakiet | https://www.npmjs.com/package/react-map-gl | 8.1.3 | MIT | MapLibre w React | nie | 2026-10-16 |
 | @deck.gl/core, /layers, /mapbox, /extensions | pakiet | https://www.npmjs.com/package/@deck.gl/core | 9.4.0 | MIT | warstwy mapy (kolory, obrysy, miejscowości; S16 – kafelki) | nie | 2026-10-16 |
@@ -22,7 +22,7 @@ Kodu z cudzych repozytoriów nie kopiujemy (poziom E tylko z licencją i atrybuc
 | zod | pakiet | https://www.npmjs.com/package/zod | 4.6.7 | MIT | sprawdzanie plików danych | nie | 2026-10-16 |
 | p-throttle | pakiet | https://www.npmjs.com/package/p-throttle | 8.1.1 | MIT | limit zapytań do BDL (robot) | nie | 2026-10-16 |
 | tweakpane | pakiet | https://www.npmjs.com/package/tweakpane | 4.0.5 | MIT | panel `?tune` | nie | 2026-10-16 |
-| posthog-js | pakiet | https://www.npmjs.com/package/posthog-js | 1.438.13 | Apache-2.0 AND MIT | statystyki po zgodzie (region EU) | nie | 2026-10-16 |
+| posthog-js | pakiet | https://www.npmjs.com/package/posthog-js | 1.458.6 | Apache-2.0 AND MIT | statystyki po zgodzie (region EU) | nie | 2026-10-16 |
 | @fontsource/atkinson-hyperlegible-next, -mono | zasób (czcionka) | https://fontsource.org | 5.3.0 | OFL-1.1 | kroje strony | licencja w paczce | 2026-10-16 |
 
 ## Pakiety nieużywane – usunięte (zadanie W0.1, fala F1, 2026-10-24)
