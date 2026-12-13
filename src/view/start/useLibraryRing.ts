@@ -4,8 +4,8 @@ import { loadAvailable, peekAvailable } from '@/core/indicators/load-available';
 import type { AvailableFile } from '@/core/indicators/registry';
 
 /**
- * Spis biblioteki dla karuzeli: wczytujemy go dopiero, gdy dane startu są gotowe (`ready`), żeby nie zabierać
- * budżetu pierwszego ładowania. Zwraca popularne wskaźniki z biblioteki (jak menu „Wybierz dane”) albo null przed wczytaniem.
+ * Spis biblioteki dla karuzeli: wczytujemy go dopiero, gdy `ready` (dane startu gotowe i pierwszy ruch w karuzeli
+ * albo wybór z menu), żeby nie zabierać budżetu pierwszego ładowania (1 MB i budowa rejestru). Zwraca popularne wskaźniki z biblioteki (jak menu „Wybierz dane”) albo null przed wczytaniem.
  */
 export function useLibraryRing(ready: boolean): AvailableFile | null {
   const [available, setAvailable] = useState<AvailableFile | null>(() => popularOnly(peekAvailable() ?? null));
