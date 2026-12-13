@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, type MouseEvent } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import { coverForMap } from './mapCover';
-import { isFrugalNetwork, preloadMap, preloadMapData } from './preloadMap';
+import { isFrugalNetwork, onFirstInput, preloadMap, preloadMapData } from './preloadMap';
 import { StartBackground } from './StartBackground';
 import { useReducedMotion } from '@/view/map/hooks/useReducedMotion';
 import { SiteLayout } from '../layout/SiteLayout';
@@ -13,11 +13,12 @@ import { Discoveries } from './Discoveries';
 import { START_SITE_NAME, START_TAGLINE } from '@/core/start/copy';
 import { removeStartShell } from '@/core/seo/start-shell';
 
-/** Dane mapy rozgrzewamy dopiero po tym czasie (po „networkidle” strony), żeby `/` ładowała się lekko. */
-// Kod mapy (ok. 1,3 MB) nie jest „na zapas” zaraz po starcie: najpierw strona ma być lekka (Lighthouse: TBT, nieużywany JS).
-// Pobieramy go, gdy przeglądarka odpoczywa, po dłuższej chwili; zamiar użytkownika (dotyk, najechanie) uruchamia to od razu.
+// Kod mapy (deck.gl + MapLibre, ok. 540 KB po kompresji) i jej dane pobieramy dopiero po pierwszym ruchu na stronie
+// (przewinięcie, dotyk, klawisz): sam pomiar (Lighthouse) i robot nie płacą za nie wcale. Najpierw kod w wolnej chwili
+// (najpóźniej po CODE_PRELOAD_MS), dane DATA_AFTER_CODE_MS później, też w wolnej chwili (najpóźniej po DATA_PRELOAD_MS).
 const CODE_PRELOAD_MS = 8000;
 const DATA_PRELOAD_MS = 10000;
+const DATA_AFTER_CODE_MS = 2000;
 
 const STEPS = [
   '1. Wybierz dane, np. bezrobocie albo ludność.',
@@ -46,21 +47,24 @@ export function StartPage() {
   // Statyczna powłoka z builda (h1 widoczny przed JS) znika w tym samym malowaniu, w którym pojawia się ta strona.
   useLayoutEffect(() => removeStartShell(), []);
 
-  // Po wczytaniu strony (w wolnej chwili) pobieramy kod mapy, a chwilę później jej dane (nie przy oszczędzaniu danych).
+  // Pierwszy ruch użytkownika: kod mapy w wolnej chwili, a 2 s później dane (nie przy oszczędzaniu danych).
   useEffect(() => {
-    let idleId: number | undefined;
-    const codeId = window.setTimeout(() => {
+    const idleIds: number[] = [];
+    let dataId: number | undefined;
+    const whenIdle = (run: () => void, timeout: number) => {
+      if ('requestIdleCallback' in window) idleIds.push(window.requestIdleCallback(run, { timeout }));
+      else run();
+    };
+    const stop = onFirstInput(window, () => {
       if (isFrugalNetwork()) return;
-      if ('requestIdleCallback' in window) idleId = window.requestIdleCallback(preloadMap, { timeout: 4000 });
+      if ('requestIdleCallback' in window) idleIds.push(window.requestIdleCallback(preloadMap, { timeout: CODE_PRELOAD_MS }));
       else preloadMap();
-    }, CODE_PRELOAD_MS);
-    const dataId = window.setTimeout(() => {
-      if (!isFrugalNetwork()) preloadMapData();
-    }, DATA_PRELOAD_MS);
+      dataId = window.setTimeout(() => whenIdle(preloadMapData, DATA_PRELOAD_MS), DATA_AFTER_CODE_MS);
+    });
     return () => {
-      window.clearTimeout(codeId);
+      stop();
       window.clearTimeout(dataId);
-      if (idleId !== undefined) window.cancelIdleCallback(idleId);
+      idleIds.forEach((id) => window.cancelIdleCallback(id));
     };
   }, []);
 
