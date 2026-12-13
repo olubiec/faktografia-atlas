@@ -10,6 +10,15 @@ Status: **odłożone** – świadomie przesunięte na później · **wstrzymane*
 - W27-D03 – Trendy z Wikipedii – robot co tydzień sprawdza odsłony Wikipedii i podbija fakty z tematów, o których się mówi (bez Search Console). · niedokończone
 - W28-D04 – Propozycje tematów na czasie – robot proponuje do 5 zmiennych z biblioteki GUS pasujących do rosnących tematów; decyduje właściciel. · niedokończone
 
+## Optymalizacja po PageSpeed i Search Console 13.12.2026 (po fali W39: W39-P01, W39-P02, W39-S01)
+Pomiar 13.12: telefon 94 (TBT 300 ms), komputer 76 (TBT 570 ms, główny wątek 2,1 s). Strony statyczne (`/ranking/…`, `/powiat/…`) są lekkie (TBT poniżej 30 ms przy procesorze spowolnionym 4×). Problem to `/` (przyczyna: W39-P01, W39-P02) i `/mapa`.
+- P03 – Strażnik TBT strony startowej – e2e z procesorem spowolnionym 4×: suma długich zadań na `/` do 6 s ≤ 200 ms, zero żądań `available.json`. Dopiero po scaleniu W39-P01 i P02 (inaczej czerwony). · poczekalnia
+- P04 – Mapa `/mapa` bez długich zadań – pomiar 13.12 (4×): TBT ok. 2,5 s, w tym zadanie 1,3 s (start deck.gl i MapLibre, chunki `map-shapes` i `AtlasMap`) oraz budowa rejestru biblioteki ok. 365 ms przy wejściu. Najpierw raport (profil, co da się odłożyć: rejestr dopiero przy otwarciu „Wybierz dane”, `DataMenu` leniwie, warstwy deck.gl po pierwszej klatce), potem zadania. Dotyka plików ekranu (`AtlasMap.tsx`, `map/hooks/*`) – prompt musi je wymienić. · poczekalnia
+- P05 – Rejestr biblioteki taniej – `buildRegistry` na 3745 zmiennych: ok. 150 ms na szybkim komputerze, kilkaset ms na telefonie (porządkowanie nazw `standaloneName`, sortowanie). Opcja A: robot zapisuje gotowe nazwy w `available.json` (zmiana `scripts/data` – decyzja właściciela). Opcja B: budowa w Web Workerze. · poczekalnia
+- P06 – Lżejszy CSS stron statycznych – strony z `scripts/seo` ładują cały CSS aplikacji (70 KB, PageSpeed: „nieużywany CSS 14 KiB”, „blokowanie renderowania”) i blokujący `theme-init.js`. Osobny mały arkusz albo krytyczny CSS w `<head>`. Zmiana konfiguracji Vite/Tailwind – decyzja właściciela. · poczekalnia
+- S02 – Ranking „przeciętna powierzchnia użytkowa 1 mieszkania” – najczęstsze zapytanie w Search Console (243 + 130 + 67 + 41 wyświetleń w 28 dni) pyta o powierzchnię mieszkania, a my mamy tylko „na osobę”. W bibliotece GUS jest zmienna 60572 (woj/pow/gmi). Dodanie jej jako wskaźnika głównego (`config/indicators.json`, robot danych) da stronę `/ranking/…/wojewodztwa`, która odpowiada wprost. Decyzja właściciela (config). · poczekalnia
+- S03 – Klikalność z Search Console co tydzień – po W39-S01 porównać CTR stron rankingów (4 tygodnie przed i po) w raporcie `seo-weekly`; gdy rośnie, ten sam wzór opisu („Najwięcej: …”) dla stron miejsc i zestawień. · poczekalnia
+
 ## Etap B: widoki i druga mapa (odłożone 21.11.2026 – plan za obszerny na start strony)
 - B08 – Przełącznik widoków i Ranking – zakładki nad mapą, widok Ranking zamiast osobnej strony Rankingi. · odłożone
 - B09 – Widok Wykres – linia lat dla miejsca z medianą poziomu, dwie skale przy dwóch wskaźnikach. · odłożone
