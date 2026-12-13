@@ -25,7 +25,7 @@ Zasady wspólne: wygląd i język z `ROLKA.md`, liczby z `public/data`, zastrze�
 **Po 3 tygodniach** (piątkowy przegląd 18.12, `WYNIKI.md`): ramy z najwyższym średnim czasem oglądania i liczbą komentarzy dostają 2 dni w tygodniu, a najsłabsza wypada.
 
 ## Plan 1–21.12
-**Stan 13.12:** z tygodnia 2 na TikToku wyszły tylko 05, 03, 06 i 08. Rolki 12, 22 i 11 przeszły na 14–16.12, a 13 i 10 do zapasu. **Tydzień 3 niżej już nie obowiązuje.** Plan na 14–21.12 i powody zmian są w `PLAN-14-21-12.md`, a zasady testów w `TESTY.md`. Tabele niżej zostają jako bank liczb.
+**Stan 13.12:** z tygodnia 2 na TikToku wyszły tylko 05, 03, 06 i 08. Wszystkie zaległe rolki i cały tydzień 3 weszły do planu 14–21.12 (3 rolki dziennie). **Tydzień 3 niżej już nie obowiązuje.** Plan na 14–21.12 i powody zmian są w `PLAN-14-21-12.md`, a zasady testów w `TESTY.md`. Tabele niżej zostają jako bank liczb.
 
 Liczby sprawdzone w `public/data` (dane 2025, jeśli nie napisano inaczej). Przed nagraniem: potwierdź w BDL (`PRODUKCJA.md`). W kolumnie „Uwaga” są zastrzeżenia, które idą do opisu albo do odpowiedzi w komentarzach.
 

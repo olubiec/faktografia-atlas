@@ -5,7 +5,7 @@
 Ten folder zastępuje wszystkie wcześniejsze wytyczne (stary format „mała analiza”, 53 s, „Mapa tygodnia”, „Gmina na życzenie”). **Wygląd i sposób mówienia pierwszej rolki zostają** (decyzja 30.11 wieczór, `ROLKA.md`): rolka wygląda jak strona. Stare pliki są tylko w historii git (do commita `c601543`). **Gdy coś poza tym folderem mówi inaczej, obowiązuje ten folder.**
 
 - `grafiki/marka/` – zdjęcie profilowe, baner X, 3 szablony relacji (opis: ROLKA.md)
-- **`PLAN-14-21-12.md` – plan na 14–21.12 po statystykach 8–11.12: rolka 17:30, test hooka A/B; `TESTY.md` – stałe, kalendarz zmiennych do 17.01, reguły decyzji** (zacznij tutaj; diagnoza: `WYNIKI.md` §0)
+- **`PLAN-14-21-12.md` – plan na 14–21.12 po statystykach 8–11.12: 3 rolki dziennie (13:00, 17:30, 21:00), test godziny, hooka A/B i długości naraz; `TESTY.md` – stałe, kalendarz zmiennych do 17.01, reguły decyzji** (zacznij tutaj; diagnoza: `WYNIKI.md` §0)
 - `PLAN-2-7-12.md` – plan dzień po dniu na 2–7.12 (od 2.12: rolka wieczorem, wpisy na X rano dzień później, rolka na X następnego dnia o 9:00)** (historia)
 
 ## Pliki – w kolejności czytania
