@@ -16,6 +16,7 @@ const LEVELS: Level[] = ['woj', 'pow', 'gmi'];
  * Poziomy, na których wskaźnik ma dość danych na zestawienie (te same reguły co samo zestawienie).
  * Spis GUS bywa łaskawszy niż rzeczywiste wartości, więc przycisk poziomu bez danych ma być nieklikalny.
  * `null` = jeszcze nie wiadomo (albo nie udało się sprawdzić) – wtedy nic nie blokujemy.
+ * `enabled` = dane startu gotowe i pierwszy ruch w karuzeli (W39-P01): samo wejście na `/` niczego nie pobiera.
  */
 export function useLevelsWithData(id: string | null, enabled: boolean): { id: string; levels: Level[] } | null {
   const [found, setFound] = useState<{ id: string; levels: Level[] } | null>(null);
