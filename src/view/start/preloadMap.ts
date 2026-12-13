@@ -28,3 +28,19 @@ export function isFrugalNetwork(conn: Connection | undefined = (navigator as { c
 export function preloadMapData(): void {
   void Promise.all([loadUnits(), loadAdminTopo()]).catch(() => undefined);
 }
+
+/** Sygnały, że ktoś naprawdę używa strony (robot pomiarowy ich nie wysyła). */
+const FIRST_INPUT_EVENTS = ['pointerdown', 'keydown', 'scroll', 'touchstart'] as const;
+
+/** Woła `run` raz, przy pierwszym ruchu użytkownika (nasłuch jednorazowy, pasywny); zwraca zdjęcie nasłuchów. */
+export function onFirstInput(target: EventTarget, run: () => void): () => void {
+  // `capture`: przewinięcie dowolnego elementu też dociera do okna.
+  const opts = { once: true, passive: true, capture: true } as const;
+  const off = () => FIRST_INPUT_EVENTS.forEach((type) => target.removeEventListener(type, handle, opts));
+  function handle() {
+    off();
+    run();
+  }
+  FIRST_INPUT_EVENTS.forEach((type) => target.addEventListener(type, handle, opts));
+  return off;
+}
