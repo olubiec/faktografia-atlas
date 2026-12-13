@@ -14,7 +14,7 @@ Do planu `PLAN-14-21-12.md`: tam jest, **kiedy** i **dlaczego**, tutaj **co dok�
 - **Szacunek długości** liczę jako 2,7 słowa/s (tempo 1,08) plus pauzy. Prawdziwy lektor bywa o ok. 10% krótszy. Jeśli rolka po nagraniu wyjdzie poza 13–17 s albo 23–27 s, popraw pauzę (`pauza`) albo wytnij zdanie (`wycinek`), a dopiero potem nagrywaj od nowa.
 
 ### Do zrobienia w generatorze przed pierwszą paczką (13.12 wieczorem)
-Generator (prywatne repo `faktografia-rolki`) przerywa dziś render, gdy rolka ma poniżej 18 s albo poniżej 40 słów (`ROLKA.md` §8). Rolki 15 s mają 30–40 słów i ok. 14–16 s. **Na ten tydzień obniż te progi do 13 s i 28 słów**, bo inaczej żadna z 12 rolek 15 s się nie wyrenderuje. Górne granice (30 s, 75 słów) zostają.
+Generator (`olubiec/rolki`, README „Co generator sprawdza”) przyjmuje 12–30 s i 25–75 słów, więc rolki 15 s (30–40 słów, ok. 14–16 s) przechodzą bez zmian w generatorze. Sprawdzone podglądem 13.12: wszystkie 24 pliki przechodzą kontrole.
 
 ### Zużycie ElevenLabs
 Wszystkie 24 skrypty to ok. 7500 znaków (jedno nagranie na rolkę). Limit odnawia się 27.12, więc sprawdź przed pierwszą paczką, ile zostało w planie.
@@ -33,16 +33,16 @@ Wszystkie 24 skrypty to ok. 7500 znaków (jedno nagranie na rolkę). Limit odnaw
 | T09 | śr 16.12 | 21:00 | A15 | L | Gdzie na Pomorzu jest najwięcej urodzeń? | 32 | ok. 15 s |
 | T10 | czw 17.12 | 13:00 | B25 | N5 | Najwyższe płace w Polsce nie są w Warszawie | 58 | ok. 24 s |
 | T11 | czw 17.12 | 17:30 | A15 | M | Gdzie więcej czytelników: Poznań czy Łódź? | 35 | ok. 16 s |
-| T12 | czw 17.12 | 21:00 | A25 | P3 | Które miasto straciło co czwartego mieszkańca? | 57 | ok. 25 s |
+| T12 | czw 17.12 | 21:00 | A25 | P3 | Które miasto straciło ćwierć mieszkańców? | 57 | ok. 25 s |
 | T13 | pt 18.12 | 13:00 | A15 | N1 | Gdzie w Polsce jest najmniej seniorów? | 32 | ok. 15 s |
 | T14 | pt 18.12 | 17:30 | A25 | M | Gdzie jest najwięcej m² na osobę? | 51 | ok. 23 s |
-| T15 | pt 18.12 | 21:00 | B15 | N7 | Więcej zgonów niż urodzeń prawie w całej Polsce | 35 | ok. 14 s |
+| T15 | pt 18.12 | 21:00 | B15 | N7 | Prawie wszędzie więcej zgonów niż urodzeń | 35 | ok. 14 s |
 | T16 | sob 19.12 | 13:00 | A25 | N | Która wiejska gmina urosła najbardziej? | 61 | ok. 27 s |
 | T17 | sob 19.12 | 17:30 | B15 | M | Najwięcej seniorów wśród powiatów ma Sopot | 35 | ok. 14 s |
 | T18 | sob 19.12 | 21:00 | B25 | N | Dwie gminy, jedna nazwa: przedszkola 173% i 20% | 62 | ok. 25 s |
 | T19 | nd 20.12 | 13:00 | B15 | P1 | Tu jest prawie tyle firm, co mieszkańców | 37 | ok. 15 s |
 | T20 | nd 20.12 | 17:30 | B25 | L | Tu co drugi mieszkaniec czyta w bibliotece | 65 | ok. 26 s |
-| T21 | nd 20.12 | 21:00 | A15 | M | Która gmina ma najwięcej pieniędzy na mieszkańca? | 35 | ok. 16 s |
+| T21 | nd 20.12 | 21:00 | A15 | M | Która gmina ma najwięcej pieniędzy na osobę? | 35 | ok. 16 s |
 | T22 | pn 21.12 | 13:00 | B25 | L | Tu połowa mieszkańców ma 49 lat lub więcej | 62 | ok. 25 s |
 | T23 | pn 21.12 | 17:30 | A15 | N6 | Gdzie przybywa najwięcej nowych mieszkańców? | 35 | ok. 16 s |
 | T24 | pn 21.12 | 21:00 | A25 | M | Gdzie w Polsce buduje się najwięcej mieszkań? | 57 | ok. 25 s |
@@ -391,7 +391,7 @@ Gotowa odpowiedź na komentarz (gdy ktoś zapyta o więcej): Rekord wśród powi
 
 | | |
 |---|---|
-| Teza na ekranie | „Które miasto straciło” / „co czwartego mieszkańca?” |
+| Teza na ekranie | „Które miasto straciło” / „ćwierć mieszkańców?” |
 | Hook | A, pytanie-quiz: mapa bez kolorów, odpowiedź po odliczaniu |
 | Wskaźnik | `population`, gmina, 2025; progi 5000 / 10000 / 20000 / 50000 |
 | Długość | 57 słów, szacunek ok. 25 s (cel 23–27 s); odpowiedź ok. 8. s |
@@ -415,7 +415,7 @@ Dane: GUS, BDL, 2025
 
 #polska #ciekawostki #miasta #demografia #quiz
 ```
-Tytuł na YouTube Shorts: **Które miasto straciło co czwartego mieszkańca?**
+Tytuł na YouTube Shorts: **Które miasto straciło ćwierć mieszkańców?**
 
 Gotowa odpowiedź na komentarz (gdy ktoś zapyta o więcej): Wśród miast, które w 2002 r. miały ponad 100 tys. mieszkańców: Bytom −24,9%, Zabrze −22,5%, Sosnowiec −21%. Część różnicy to korekta po spisie 2021.
 
@@ -484,7 +484,7 @@ Gotowa odpowiedź na komentarz (gdy ktoś zapyta o więcej): Trzeci jest Rewal: 
 
 | | |
 |---|---|
-| Teza na ekranie | „Więcej zgonów niż urodzeń” / „prawie w całej Polsce” |
+| Teza na ekranie | „Prawie wszędzie więcej” / „zgonów niż urodzeń” |
 | Hook | B, teza z liczbą: liczba pod mapą od 0 s |
 | Wskaźnik | `natural-increase`, gmina, 2025; progi -6 / -4 / -2 / 0 |
 | Długość | 35 słów, szacunek ok. 14 s (cel 13–17 s) |
@@ -671,7 +671,7 @@ Gotowa odpowiedź na komentarz (gdy ktoś zapyta o więcej): Trzecia w Polsce je
 
 | | |
 |---|---|
-| Teza na ekranie | „Która gmina ma najwięcej” / „pieniędzy na mieszkańca?” |
+| Teza na ekranie | „Która gmina ma najwięcej” / „pieniędzy na osobę?” |
 | Hook | A, pytanie-quiz: mapa bez kolorów, odpowiedź po odliczaniu |
 | Wskaźnik | `income-per-capita`, gmina, 2025; progi 8000 / 9000 / 10500 / 13000 |
 | Długość | 35 słów, szacunek ok. 16 s (cel 13–17 s); odpowiedź ok. 6. s |
@@ -692,7 +692,7 @@ Dane: GUS, BDL, 2025
 
 #polska #ciekawostki #pieniądze #gminy #quiz
 ```
-Tytuł na YouTube Shorts: **Która gmina ma najwięcej pieniędzy na mieszkańca?**
+Tytuł na YouTube Shorts: **Która gmina ma najwięcej pieniędzy na osobę?**
 
 Gotowa odpowiedź na komentarz (gdy ktoś zapyta o więcej): Kleszczów 35 169 zł, Krynica Morska 25 667 zł, Rewal 24 259 zł. Sąsiedni Bełchatów: 7796 zł.
 
