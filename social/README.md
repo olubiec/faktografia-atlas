@@ -6,6 +6,7 @@ Ten folder zastępuje wszystkie wcześniejsze wytyczne (stary format „mała an
 
 - `grafiki/marka/` – zdjęcie profilowe, baner X, 3 szablony relacji (opis: ROLKA.md)
 - **`PLAN-14-21-12.md` – plan na 14–21.12 po statystykach 8–11.12: 3 rolki dziennie (13:00, 17:30, 21:00), test godziny, hooka A/B i długości naraz; `TESTY.md` – stałe, kalendarz zmiennych do 17.01, reguły decyzji** (zacznij tutaj; diagnoza: `WYNIKI.md` §0)
+- **`SCENARIUSZE-14-21-12.md` – 24 rolki na 14–21.12: lektor scena po scenie, co na mapie, opisy, tytuły YouTube, gotowe odpowiedzi na komentarze; pliki dla generatora w `rolki/14-21-12/`**
 - `PLAN-2-7-12.md` – plan dzień po dniu na 2–7.12 (od 2.12: rolka wieczorem, wpisy na X rano dzień później, rolka na X następnego dnia o 9:00)** (historia)
 
 ## Pliki – w kolejności czytania
