@@ -1,5 +1,29 @@
 # Wyniki, testy, plan 30/60/90
 
+## 0. Diagnoza 8–11.12 (TikTok, 9 filmów)
+Wiersze w `wyniki.csv`. Razem ok. 3,8 tys. wyświetleń i +10 obserwujących. **Od 14.12 testy prowadzi `TESTY.md`. Ma pierwszeństwo przed §2 niżej.**
+
+| Film | Długość | Wyświetlenia | Obejrzany % | Do końca |
+|---|---|---|---|---|
+| Gdzie w Polsce najwięcej seniorów? | 30 s | 704 | **32%** | 8,9% |
+| Wieliczka buduje więcej niż Kraków | 43 s | 655 | **29%** | 2,8% |
+| Gdzie najwięcej lasu? | 51 s | 756 | **26%** | 4,1% |
+| Najstarsza gmina | 46 s | 254 | 23% | 4,4% |
+| Ząbki w liczbach | 57 s | 253 | 18% | 4,3% |
+| Dobrodzień: pół gminy w lesie | 45 s | 312 | 18% | 4,1% |
+| Rewal: firma na dwie osoby | 50 s | 204 | 17% | 0,9% |
+| Solec (odpowiedź na komentarz) | 52 s | 255 | 15% | 1,4% |
+| Polska, która rośnie i która znika | 74 s | 200 | 14% | 2,8% |
+
+Wnioski:
+1. **Granica to ok. 25% obejrzanego czasu.** Trzy filmy powyżej tej granicy dostały 650–760 wyświetleń. Wszystkie poniżej utknęły w pierwszej paczce widzów (200–310).
+2. **Filmy były 2–5 razy za długie** w stosunku do `ROLKA.md` (12–15 s). Najkrótszy miał najlepszy wynik, najdłuższy najgorszy. Rolka 01 (22 s) miała 42%.
+3. **Pierwsza sekunda:** statyczna mapa i mały tytuł. Przy 74 s większość odpadła po 0:01.
+4. **Skala:** wygrały pytania o całą Polskę i znane nazwy. Tematy o jednej mniej znanej gminie stanęły. Wyjątek to Dobrodzień: 19 udostępnień przy 312 wyświetleniach, czyli ktoś rozesłał go lokalnie (test 5 w `TESTY.md`).
+5. **Tempo:** 8 i 9.12 po 3 filmy dziennie. Filmy odbierały sobie widzów, a godziny były przypadkowe (9:21–22:01).
+6. **Quiz działa na komentarze:** pod seniorami ludzie wpisywali typy (Kołobrzeg, Nowy Targ). Odpowiedzi nie było. Lokalizacja posta („Dubicze Cerkiewne”) zdradzała odpowiedź.
+7. **Próba jest mała** (9 filmów). To są hipotezy do testu, nie pewniki.
+
 ## 1. Metryki – w kolejności lejka
 Nie patrzymy na obserwujących, dopóki nie działa pierwsza sekunda.
 

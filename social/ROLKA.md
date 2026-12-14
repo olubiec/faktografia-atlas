@@ -3,6 +3,8 @@
 **Decyzja 30.11 (wieczór):** rolka wygląda jak **strona Faktografii** (`docs/STYL.md`, „Kalka i korekta”, tryb jasny), tak jak pierwsza rolka z 30.11, i mówi **naturalną polszczyzną** jak jej lektor. Z nowego formatu zostaje to, co poprawia zasięg: **teza od pierwszej klatki, 18–30 s, jedna główna liczba na scenę, pytanie na końcu.** Odrzucone jako „AI slop”: ciemne tło z szarą mapą, biała belka-pudełko, wielkie napisy karaoke z obrysem, pulsowanie, kalki z angielskiego („tyle miejsca, co 35 boisk”, „A najgęściej? Nie w Warszawie.”).
 
 ## Długość i tempo (od 2.12, po statystykach 01)
+**Uwaga 13.12:** filmy z 8–11.12 miały 30–74 s i łamały te zasady. Wynik: 14–32% obejrzanego czasu (`WYNIKI.md` §0). Od 14.12 obowiązują stałe S1–S10 z `TESTY.md`: 15–20 s (quiz do 22 s; w tygodniu 14–21.12 długość jest zmienną: 15 albo 25 s), ruch i lektor od 0,0 s, liczba albo pytanie przed 3. s, w quizie bez lokalizacji posta. Jeśli liczby niżej mówią coś innego, wygrywa `TESTY.md`.
+
 Dane: TikTok 1.12, rolka 01 (22 s) – po 1 s zostaje 76% widzów, po 3 s ok. 50%, do końca ogląda 9,45%, średnio 9,2 s z 22 s. Te zasady mają pierwszeństwo przed „18–30 s” i „5–7 zdań” w §1, §7 i §8.
 1. **Długość 12–15 s** (rolka z pytaniem i odliczaniem najwyżej ok. 17 s; odliczanie jedno, 3 s).
 2. **Ruch i lektor od pierwszej klatki** – zero ciszy i statycznej klatki na starcie (generator: lektor od 0 s, wyraźniejszy najazd kamery od pierwszej klatki).
