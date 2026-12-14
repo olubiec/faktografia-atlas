@@ -130,7 +130,7 @@ test.describe('Full Urban-Rural Parts Flow (@S20)', () => {
       expect(noOverflow).toBe(true);
 
       // 2. Search urban-rural gmina "Brzesko" via visible search button (lupa in mobile header)
-      const searchTrigger = page.locator('header button[aria-label="Szukaj miejsca"]');
+      const searchTrigger = page.locator('header button[aria-label^="Szukaj miejsca"]');
       await expect(searchTrigger).toBeVisible();
       await searchTrigger.click();
 
@@ -231,7 +231,7 @@ test.describe('Full Urban-Rural Parts Flow (@S20)', () => {
     await page.waitForFunction(() => (window as any).__atlas?.ready === true);
 
     // 2. Search urban-rural gmina "Brzesko" via visible search button
-    const searchTrigger = page.locator('header button[aria-label="Szukaj miejsca"]');
+    const searchTrigger = page.locator('header button[aria-label^="Szukaj miejsca"]');
     await expect(searchTrigger).toBeVisible();
     await searchTrigger.click();
 

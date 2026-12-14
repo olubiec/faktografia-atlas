@@ -3,7 +3,7 @@
 Zgoda właściciela (14.12): „Dopasuj, masz zgodę” – wolno zmieniać istniejące testy e2e,
 które opisują stary wygląd. Kodu strony nie zmieniamy.
 
-Zmieniaj: `tests/e2e/*.spec.ts`, ten plik.
+Zmieniaj: `tests/e2e/*.spec.ts`, `src/view/Header.tsx` (tylko napis przycisku wyszukiwania – zgoda właściciela z 14.12), ten plik.
 
 Gotowe, gdy:
 - testy logo sprawdzają 40 px na telefonie i 48 px na komputerze (STYL §4);
