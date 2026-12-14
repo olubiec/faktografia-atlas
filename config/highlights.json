@@ -1,5 +1,5 @@
 {
-  "$opis": "Wyróżniki miejsca (docs/KONCEPT-WYROZNIKI.md §3–§4): jeden mechanizm ciekawostek dla strony startowej, profilu na mapie i stron miejsc. Źródła: 20 wskaźników głównych (public/data/values) + cała biblioteka GUS po wspólnym sicie (gałąź data/library, ten sam wybór co panel „na tle Polski”). Wagi i progi zmieniasz tutaj bez kodu; potem uruchom node scripts/data/build-highlights.mjs. Kolejność kategorii ma znaczenie: pierwsza pasująca wygrywa.",
+  "$opis": "Wyróżniki miejsca (docs/KONCEPT-WYROZNIKI.md §3–§4): jeden mechanizm ciekawostek dla strony startowej, profilu na mapie i stron miejsc. Źródła: 20 wskaźników głównych (public/data/values) + cała biblioteka GUS po wspólnym sicie (gałąź data/library, ten sam wybór co panel „na tle Polski”). Wagi i progi zmieniasz tutaj bez kodu; potem uruchom node scripts/data/build-highlights.mjs. Kolejność kategorii ma znaczenie: pierwsza pasująca wygrywa. Sito jakości (W41-H07): thresholds.mMinMedianShare – porównanie z typowym miejscem (M) tylko, gdy mediana ≥ tej części p99 rozkładu (inaczej „X razy więcej” niż prawie zero); penalties.oneYearFactor – kara dla K, R i M, gdy miejsce jest w skrajnych oneYearTail tylko w ostatnim roku, a w żadnym z oneYearLookback poprzednich lat z danymi nie było w skrajnych oneYearPrevTail (jednorazowa akcja, nie cecha miejsca).",
   "levels": {
     "gmi": {
       "minUnits": 1500
@@ -50,7 +50,8 @@
     "fairnessShare": 0.5,
     "commonShare": 0.1,
     "commonFactor": 0.85,
-    "commonPasses": 5
+    "commonPasses": 5,
+    "mMinMedianShare": 0.05
   },
   "penalties": {
     "smallPopulation": 5000,
@@ -60,7 +61,11 @@
     "stepShare": 0.8,
     "stepFactor": 0.5,
     "staleFactor": 0.7,
-    "boundaryJump": 0.03
+    "boundaryJump": 0.03,
+    "oneYearTail": 0.05,
+    "oneYearPrevTail": 0.25,
+    "oneYearLookback": 2,
+    "oneYearFactor": 0.4
   },
   "ratioExcluded": ["population", "density", "b60559"],
   "categories": [
