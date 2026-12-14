@@ -1,3 +1,16 @@
 {
-  "indexGminy": false
+  "indexGminy": false,
+  "libraryRankings": [
+    {
+      "id": "b60572",
+      "bdlVarId": 60572,
+      "name": "Przeciętna powierzchnia użytkowa 1 mieszkania (m²)",
+      "unit": "m²",
+      "higherIsBetter": true,
+      "minLevel": "pow",
+      "topic": "Powierzchnia mieszkania",
+      "leader": "Największe mieszkania",
+      "seeAlso": ["dwelling-area-per-person"]
+    }
+  ]
 }
