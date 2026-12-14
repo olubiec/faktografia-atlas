@@ -71,6 +71,13 @@ ${page.bottom.map(tr).join('\n')}
 </tbody></table></div></section>`;
 }
 
+/** „Pytania i odpowiedzi” (D12): zwykłe h3 + p, bez znaczników FAQPage. */
+const answersSection = (page: RankingPage) =>
+  page.answers.length === 0
+    ? ''
+    : `<section id="pytania" aria-labelledby="pytania-h" class="${SECTION}"><h2 id="pytania-h" class="${H2}">Pytania i odpowiedzi</h2>
+${page.answers.map((x) => `<h3 class="mt-6 font-bold">${text(x.q)}</h3><p class="mt-2 max-w-prose">${text(x.a)}</p>`).join('\n')}</section>`;
+
 const linkList = (id: string, title: string, links: RankingPage['related'][number]['links']) =>
   links.length === 0
     ? ''
@@ -98,6 +105,7 @@ ${mapButton(page.mapHref, 'Zobacz na mapie')}
 ${mapFigure(page)}
 ${about.length || definition ? `<section aria-labelledby="o-wskazniku" class="${SECTION}"><h2 id="o-wskazniku" class="${H2}">O wskaźniku</h2>${about.join('')}${definition}</section>` : ''}
 ${rankingTable(page)}
+${answersSection(page)}
 ${page.related.map((r) => linkList(r.id, r.title, r.links)).join('\n')}`;
   return renderDocument({ ...page, ld: [datasetLd(page), breadcrumbLd(page.crumbs)] }, main, assets);
 }
