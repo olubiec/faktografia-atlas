@@ -1,6 +1,6 @@
 // Model stron rankingów wskaźników (S10, docs/SEO.md §2 pkt 3, D7, D8). Czyste funkcje, bez Reacta.
 // Kolejność i miejsca liczy rankUnits (src/core/ranking) – ta sama logika co ranking na mapie.
-// Zdania ze stałych szablonów; każda liczba pochodzi z public/data/values/<id>.json. Opis zaczyna się od lidera (W39-S01).
+// Zdania ze stałych szablonów; każda liczba pochodzi z public/data/values/<id>.json.
 import type { IndicatorValues } from '../profile/profile';
 import { rankUnits, type RankedUnit } from '../ranking/ranking';
 import type { Unit } from '../units/types';
@@ -132,7 +132,8 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
   const split = !voiv && spec.level === 'gmi' && ranked.length > 2 * NATIONAL_GMINA_SHOWN;
   const top = (split ? ranked.slice(0, NATIONAL_GMINA_SHOWN) : ranked).map(row);
   const bottom = split ? ranked.slice(-NATIONAL_GMINA_SHOWN).map(row) : [];
-  const [first, last] = [top[0], bottom.at(-1) ?? top.at(-1)];
+  const first = top[0];
+  const last = bottom.at(-1) ?? top.at(-1);
   const asc = ind.higherIsBetter === false;
   const y = year === null ? '' : ` ${year}`;
 
