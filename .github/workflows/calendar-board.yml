@@ -8,7 +8,7 @@ name: Calendar board
 on:
   workflow_run:
     # Wszystkie roboty poza CI, zrzutami i nami samymi (bez pętli). Test pilnuje, żeby lista zgadzała się z nazwami w plikach.
-    workflows: ['BDL record', 'Fetch data', 'Fetch library', 'Fetch localities (PRNG)', 'Fetch premieres', 'SEO – IndexNow', 'SEO – kontrola produkcji', 'SEO – lista dnia', 'SEO – mnożniki tematów (Search Console)', 'SEO – raport tygodniowy', 'SEO – wysyłka mapy do Google']
+    workflows: ['BDL record', 'Fetch data', 'Fetch library', 'Fetch localities (PRNG)', 'Fetch premieres', 'Merge data', 'SEO – IndexNow', 'SEO – kontrola produkcji', 'SEO – lista dnia', 'SEO – mnożniki tematów (Search Console)', 'SEO – raport tygodniowy', 'SEO – wysyłka mapy do Google']
     types: [completed]
   workflow_dispatch:
   schedule:

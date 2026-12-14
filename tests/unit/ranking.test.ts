@@ -178,8 +178,13 @@ describe('rankUnits pure logic', () => {
         higherIsBetter: indicator.higherIsBetter,
       });
 
-      // Sample 10 units at that level and check buildProfile match
-      const matchingUnits = units.filter((u) => u.level === tc.level).slice(0, 10);
+      // Sample 10 units at that level and check buildProfile match.
+      // Tylko jednostki z wartością w ostatnim roku: bez niej profil pokazuje wcześniejszy rok
+      // (np. lesistość gminy 0202021 kończy się na 2020 r.), a ranking liczy się dla ostatniego.
+      const rows = tc.values.values as unknown as Record<string, (number | null)[] | undefined>;
+      const hasLatest = (teryt: string) => rows[teryt]?.[tc.values.years.length - 1] != null;
+      const matchingUnits = units.filter((u) => u.level === tc.level && hasLatest(u.teryt)).slice(0, 10);
+      expect(matchingUnits).toHaveLength(10);
 
       for (const u of matchingUnits) {
         const profile = buildProfile(u.teryt, [indicator], valuesById, units);

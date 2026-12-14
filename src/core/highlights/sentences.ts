@@ -13,9 +13,14 @@ export interface SentenceContext {
   name?: string;
   /** Nazwa województwa w mianowniku („małopolskie”) – typ W. */
   wojName?: string;
+  /** Drugi wskaźnik pary J (nazwa i jednostka). */
+  second?: { subject: string; unit: string };
 }
 
 interface LevelWords {
+  /** „Jedyna gmina” / „Jedyny powiat” / „Jedyne województwo” + zaimek „która/który/które” (typ J). */
+  only: string;
+  which: string;
   genPl: string;
   typical: string;
   every: string;
@@ -24,9 +29,9 @@ interface LevelWords {
 }
 
 const WORDS: Record<Level, LevelWords> = {
-  gmi: { genPl: 'gmin', typical: 'w typowej gminie', every: 'każdej', neighboursGen: 'sąsiednich gmin', none: 'żadna' },
-  pow: { genPl: 'powiatów', typical: 'w typowym powiecie', every: 'każdym', neighboursGen: 'sąsiednich powiatów', none: 'żaden' },
-  woj: { genPl: 'województw', typical: 'w typowym województwie', every: 'każdym', neighboursGen: 'sąsiednich województw', none: 'żadne' },
+  gmi: { only: 'Jedyna gmina', which: 'która', genPl: 'gmin', typical: 'w typowej gminie', every: 'każdej', neighboursGen: 'sąsiednich gmin', none: 'żadna' },
+  pow: { only: 'Jedyny powiat', which: 'który', genPl: 'powiatów', typical: 'w typowym powiecie', every: 'każdym', neighboursGen: 'sąsiednich powiatów', none: 'żaden' },
+  woj: { only: 'Jedyne województwo', which: 'które', genPl: 'województw', typical: 'w typowym województwie', every: 'każdym', neighboursGen: 'sąsiednich województw', none: 'żadne' },
 };
 
 export const levelWords = (level: Level): LevelWords => WORDS[level];
@@ -63,6 +68,46 @@ export function highlightTemplate(h: Highlight): string {
   return h.type;
 }
 
+const lowerFirst = (s: string) => (/^\p{Lu}\p{Ll}/u.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s);
+/** Nazwa skrócona na granicy słowa, bez wiszącego krótkiego słowa („w”, „na”, „–”) – ostatnia opcja zdania J. */
+function clip(s: string, max: number): string {
+  if (s.length <= max) return s;
+  const words = s.slice(0, max).split(' ').slice(0, -1);
+  while (words.length > 1 && (words[words.length - 1].length <= 2 || /[–(,]$/u.test(words[words.length - 1]))) words.pop();
+  return `${words.join(' ')}…`;
+}
+/** Skrajne J w procentach („w 5% najwyższych”) – próg COMBO.tail w combos.ts liczony z tej stałej. */
+export const COMBO_TAIL_PCT = 5;
+const MAX_SENTENCE = 180;
+
+/**
+ * Zdanie J, np. „Jedyna gmina w Polsce, która ma jednocześnie jedną z 5% najwyższych wartości: ranni (9,1 na 1000
+ * mieszkańców, 2025) i jedną z 5% najniższych: dochody budżetu gminy na mieszkańca (3 120 zł, 2025).” Nazwy wskaźników
+ * po dwukropku (bez odmiany), więc zdanie jest poprawne dla każdej nazwy GUS. Najdłuższa wersja mieszcząca się w 180 znakach.
+ */
+function comboSentence(h: Highlight, ctx: SentenceContext): string {
+  const c = h.compare;
+  if (c.kind !== 'J') return '';
+  const w = WORDS[h.level];
+  const side = (dir: number) => `5% ${dir === 1 ? 'najwyższych' : 'najniższych'}`;
+  const [hi, lo] = [side(c.dir), side(c.secondDir)];
+  const a = lowerFirst(ctx.subject);
+  const b = lowerFirst(ctx.second?.subject ?? '');
+  const va = `${valueText(h.value, ctx.unit)}, ${h.year}`;
+  const vb = `${valueText(c.secondValue, ctx.second?.unit ?? '')}, ${c.secondYear}`;
+  const year = c.secondYear === h.year ? `(${h.year})` : `(${h.year} i ${c.secondYear})`;
+  const short = (x: string, y: string) => `${w.only} w Polsce w ${hi}: ${x} i zarazem w ${lo}: ${y} ${year}.`;
+  const options = [
+    `${w.only} w Polsce, ${w.which} ma jednocześnie jedną z ${hi} wartości: ${a} (${va}) i jedną z ${lo}: ${b} (${vb}).`,
+    `${w.only} w Polsce w ${hi}: ${a} (${va}) i zarazem w ${lo}: ${b} (${vb}).`,
+    short(a, b),
+  ];
+  const fit = options.find((x) => x.length <= MAX_SENTENCE);
+  if (fit) return fit;
+  const room = Math.floor((MAX_SENTENCE - short('', '').length) / 2);
+  return short(clip(a, Math.max(room, room * 2 - b.length)), clip(b, Math.max(room, room * 2 - a.length)));
+}
+
 /** Pełne zdanie z liczbą, punktem odniesienia i rokiem. */
 export function highlightSentence(h: Highlight, ctx: SentenceContext): string {
   const w = WORDS[h.level];
@@ -72,11 +117,15 @@ export function highlightSentence(h: Highlight, ctx: SentenceContext): string {
   switch (c.kind) {
     case 'K': {
       if (c.rank === 1) return `${head} – ${c.dir === 1 ? 'najwięcej' : 'najmniej'} spośród ${int(c.total)} ${w.genPl} w Polsce.`;
-      const word = c.dir === 1 ? 'Wyższą' : 'Niższą';
-      if (c.beyond === 0) return `${head}. ${c.dir === 1 ? 'Wyższej' : 'Niższej'} wartości nie ma ${w.none} z ${int(c.total)} ${w.genPl} w Polsce.`;
-      if (c.beyond <= 100) return `${head}. ${word} wartość ma ${int(c.beyond)} z ${int(c.total)} ${w.genPl} w Polsce.`;
-      const q = Math.max(1, Math.round((c.beyond / c.total) * 100));
-      return `${head}. ${word} wartość ma ${q}% ${w.genPl} w Polsce.`;
+      // Miejsce liczone od bliższego końca: N = ile jednostek ma wartość ściśle dalej + 1 (remisy jak w sporcie).
+      const place = c.beyond + 1;
+      const end = c.dir === 1 ? 'najwyższej' : 'najniższej';
+      const of = `${int(c.total)} ${w.genPl} w Polsce`;
+      if (c.beyond === 0) return `${head} – wspólne 1. miejsce wśród ${of} (od ${end} wartości).`;
+      if (place <= 100) return `${head} – ${int(place)}. miejsce wśród ${of} (od ${end} wartości).`;
+      // Procent w górę: „w pierwszych 3%” jest prawdą tylko, gdy miejsce / N ≤ 3%.
+      const q = Math.max(1, Math.ceil((place / c.total) * 100));
+      return `${head} – w pierwszych ${q}% spośród ${of} z ${c.dir === 1 ? 'najwyższą' : 'najniższą'} wartością.`;
     }
     case 'R':
       return `${head}. ${c.dir === 1 ? 'Co najmniej' : 'Najwyżej'} ${valueText(c.threshold, ctx.unit)} ma ${int(c.count)} z ${int(c.total)} ${w.genPl} w Polsce.`;
@@ -90,7 +139,7 @@ export function highlightSentence(h: Highlight, ctx: SentenceContext): string {
       const start = ctx.unit.length <= 3 ? valueText(c.fromValue, ctx.unit) : num(c.fromValue);
       const from = `${ctx.subject}: ${start} w ${c.fromYear} → ${val} w ${h.year} (${changeText(h, ctx.unit)}).`;
       if (c.rank === 1) return `${from} ${more ? 'Największy' : 'Najmniejszy'} ${what} spośród ${int(c.total)} ${w.genPl} w Polsce.`;
-      return `${from} ${more ? 'Większy' : 'Mniejszy'} ${what} ma ${int(c.rank - 1)} z ${int(c.total)} ${w.genPl}.`;
+      return `${from} ${int(c.rank)}. ${more ? 'największy' : 'najmniejszy'} ${what} wśród ${int(c.total)} ${w.genPl}.`;
     }
     case 'S':
       return `${head} – ${c.dir === 1 ? 'więcej' : 'mniej'} niż w ${w.every} z ${c.count} ${w.neighboursGen} (od ${num(c.min)} do ${num(c.max)}).`;
@@ -101,6 +150,8 @@ export function highlightSentence(h: Highlight, ctx: SentenceContext): string {
     }
     case 'T':
       return `${head} – prawie tyle, co ${w.typical} w Polsce (${num(c.median)}).`;
+    case 'J':
+      return comboSentence(h, ctx);
     case 'P':
       return `W ${c.typical} z ${c.of} wskaźników (${h.year}) ${ctx.name ?? 'to miejsce'} mieści się w środkowych 10% ${w.genPl} w Polsce.`;
   }
@@ -111,10 +162,13 @@ export function highlightNumber(h: Highlight, unit: string): string {
   if (h.compare.kind === 'Z') return changeText(h, unit);
   if (h.compare.kind === 'M') return times(h.compare.ratio);
   if (h.compare.kind === 'P') return `${h.compare.typical} z ${h.compare.of}`;
+  if (h.compare.kind === 'J') return `${int(h.compare.count)} z ${int(h.compare.total)} ${WORDS[h.level].genPl}`;
   return valueText(h.value, unit);
 }
 
 /** Linia źródła: „GUS BDL, 2025 · na 1000 mieszkańców”. */
 export function highlightSource(h: Highlight, unit: string): string {
+  // J łączy dwa wskaźniki o różnych jednostkach – jednostki są w zdaniu, w źródle tylko rok(i).
+  if (h.compare.kind === 'J') return h.compare.secondYear === h.year ? `GUS BDL, ${h.year}` : `GUS BDL, ${h.year} i ${h.compare.secondYear}`;
   return unit ? `GUS BDL, ${h.year} · ${unit}` : `GUS BDL, ${h.year}`;
 }

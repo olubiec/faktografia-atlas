@@ -91,17 +91,11 @@ describe('dobór wyróżników na prawdziwych danych', () => {
     const museum = hs.find((h) => h.indicatorId === 'b1243');
     expect(museum?.compare.kind === 'K' && museum.compare.rank).toBeLessThanOrEqual(15);
   });
-  it('powiat tatrzański: fakt główny to noclegi wobec typowego powiatu, punkty ograniczone limitem siły M', () => {
+  it('powiat tatrzański: fakt główny to noclegi; od W41-H07 jako rekord (R), bo typowa wartość jest bliska zera', () => {
     const lead = of('1217')[0];
     expect(lead.indicatorId).toBe('tourist-nights-per-1000');
-    expect(lead.type).toBe('M');
-    // Siła M = min(5, log2 stosunku); stosunek ~70 dałby 6,1 – liczy się limit. Ewentualna korekta powszechności to × 0,85^k.
-    const capped = config.thresholds.ratioCap * config.typeWeights.M * config.indicators['tourist-nights-per-1000'].weight;
-    const k = Math.round(Math.log(lead.score / capped) / Math.log(config.thresholds.commonFactor));
-    expect(k).toBeGreaterThanOrEqual(0);
-    expect(k).toBeLessThanOrEqual(config.thresholds.commonPasses);
-    expect(lead.score).toBeCloseTo(capped * config.thresholds.commonFactor ** k, 5);
-    expect(lead.compare.kind === 'M' && lead.compare.ratio).toBeGreaterThan(32);
+    expect(lead.type).toBe('R');
+    expect(lead.score).toBeGreaterThan(0);
   });
   it('wskaźnik prawie identyczny z innym (|r| ≥ 0,95) nie pojawia się obok niego – zostaje jedna miara', () => {
     const copy = (s: HighlightSource[]) => {

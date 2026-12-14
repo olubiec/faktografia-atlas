@@ -4,6 +4,7 @@ name: Fetch data
 # Uruchamia się: (1) ręcznie (Run workflow, NIE Re-run), (2) nocą, (3) po zmianie skryptu pobierania lub config/indicators.json na main.
 # Dane NIGDY nie trafiają prosto na main: workflow zapisuje je na osobną gałąź i sam otwiera PR, ale tylko
 # gdy przeszły test kontraktu i liczby kontrolne oraz zmieniło się coś poza znacznikami czasu.
+# PR z gałęzi data/nightly scala osobny workflow „Merge data” – tylko przy zielonym CI. PR „Nowe dane GUS” czekają na właściciela.
 # Ręczne uruchomienie jest wznawialne: gotowe pliki są pomijane (--skip-existing), więc jeśli krok nie zdąży, uruchom jeszcze raz.
 on:
   workflow_dispatch:
@@ -245,7 +246,7 @@ jobs:
             BODY="Zakres: public/data/values/*.json, public/data/profiles/*.json oraz części miasto/wieś (data/parts/*.json, public/data/parts/*.json) (z workflow „Fetch data”, przebieg $GITHUB_RUN_ID).
 
           Test kontraktu i liczby kontrolne (16 województw, ≥ 2470 gmin, suma ludności 36–39 mln) przeszły. Zmienione wskaźniki: ${LISTA:-wszystkie}.
-          Przed scaleniem sprawdź kilka liczb z bdl.stat.gov.pl (Polska, małopolskie, Zakopane)."
+          PR scali się sam (workflow „Merge data”), gdy CI na ostatnim commicie będzie zielone."
             N="$(gh api -X POST "repos/$GITHUB_REPOSITORY/pulls" -f title="data: aktualizacja wartości wskaźników BDL" -f head="$BRANCH" -f base=main -f body="$BODY" --jq .number)" \
               || { echo "::warning::Nie udało się otworzyć PR (Settings → Actions → General → zaznacz „Allow GitHub Actions to create and approve pull requests”). Gałąź $BRANCH jest wypchnięta, PR otwórz ręcznie."; exit 0; }
           fi
