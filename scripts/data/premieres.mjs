@@ -5,7 +5,7 @@
 import { readFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { calendarHits, fetchHtml, loadCalendar, stemsFromTitles } from './gus-calendar.mjs';
+import { calendarHits, fetchHtml, loadCalendar, loadYearCalendar, stemsFromTitles } from './gus-calendar.mjs';
 import { probeAll } from './probe-new-year.mjs';
 import { idsWithNewYear } from './library-plan.mjs';
 
@@ -46,6 +46,23 @@ export function matchPublication(pub, { indicators = [], variables = [] }) {
 /** Premiery z listy publikacji kalendarium (tylko te, które do czegoś pasują). */
 export function findPremieres(items, ctx) {
   return items.map((p) => matchPublication(p, ctx)).filter(Boolean);
+}
+
+/** Klucz „ten sam tytuł i dzień” (bez wielkości liter, spacji i interpunkcji): zapowiedź i publikacja dnia to jeden wpis. */
+const titleKey = (p) => `${p.date}|${String(p.title ?? '').toLocaleLowerCase('pl').replace(/[^\p{L}\p{N}]+/gu, ' ').trim()}`;
+
+/**
+ * Zapowiedzi z kalendarza rocznego GUS (W40-S06) na `ahead` dni naprzód, dopasowane jak premiery (MIN_HITS).
+ * Błąd sieci = pusta lista.
+ */
+export async function plannedPremieres(fetchText, ctx, { now = new Date(), ahead = 21 } = {}) {
+  return findPremieres(await loadYearCalendar(fetchText, { now, ahead }), ctx);
+}
+
+/** Premiery z kalendarium dnia plus zapowiedzi, bez zapowiedzi o tym samym tytule i dniu co publikacja dnia. */
+export function mergePremieres(daily, planned) {
+  const seen = new Set(daily.map(titleKey));
+  return [...daily, ...planned.filter((p) => !seen.has(titleKey(p)) && seen.add(titleKey(p)))];
 }
 
 const isRecent = (date, today) => date === today || date === new Date(Date.parse(today) - DAY).toISOString().slice(0, 10);
@@ -104,11 +121,15 @@ export function factsFromValues(values, { unit, name }) {
  */
 export function updateLedger(prev, { today, premieres, factsOf }) {
   const byKey = new Map((prev?.entries ?? []).map((e) => [`${e.date}|${e.href}`, e]));
+  // Ten sam tytuł i dzień pod innym adresem (zapowiedź z kalendarza rocznego, potem publikacja dnia) = ten sam wpis.
+  const byTitle = new Map([...byKey].map(([key, e]) => [titleKey(e), key]));
   for (const p of premieres) {
-    const e = byKey.get(`${p.date}|${p.href}`) ?? { date: p.date, title: p.title, href: p.href, main: [], library: [] };
+    const key = byKey.has(`${p.date}|${p.href}`) ? `${p.date}|${p.href}` : byTitle.get(titleKey(p)) ?? `${p.date}|${p.href}`;
+    const e = byKey.get(key) ?? { date: p.date, title: p.title, href: p.href, main: [], library: [] };
     const known = new Map(e.library.map((v) => [v.id, v]));
     for (const id of p.library) if (!known.has(id)) known.set(id, { id, state: 'planned', base: factsOf(id).lastYear });
-    byKey.set(`${p.date}|${p.href}`, { ...e, main: p.main, library: [...known.values()] });
+    byKey.set(key, { ...e, main: p.main, library: [...known.values()] });
+    byTitle.set(titleKey(p), key);
   }
   const entries = [...byKey.values()]
     .filter((e) => dayDiff(e.date, today) <= KEEP_DAYS)
