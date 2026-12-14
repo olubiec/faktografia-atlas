@@ -72,11 +72,15 @@ export function highlightSentence(h: Highlight, ctx: SentenceContext): string {
   switch (c.kind) {
     case 'K': {
       if (c.rank === 1) return `${head} – ${c.dir === 1 ? 'najwięcej' : 'najmniej'} spośród ${int(c.total)} ${w.genPl} w Polsce.`;
-      const word = c.dir === 1 ? 'Wyższą' : 'Niższą';
-      if (c.beyond === 0) return `${head}. ${c.dir === 1 ? 'Wyższej' : 'Niższej'} wartości nie ma ${w.none} z ${int(c.total)} ${w.genPl} w Polsce.`;
-      if (c.beyond <= 100) return `${head}. ${word} wartość ma ${int(c.beyond)} z ${int(c.total)} ${w.genPl} w Polsce.`;
-      const q = Math.max(1, Math.round((c.beyond / c.total) * 100));
-      return `${head}. ${word} wartość ma ${q}% ${w.genPl} w Polsce.`;
+      // Miejsce liczone od bliższego końca: N = ile jednostek ma wartość ściśle dalej + 1 (remisy jak w sporcie).
+      const place = c.beyond + 1;
+      const end = c.dir === 1 ? 'najwyższej' : 'najniższej';
+      const of = `${int(c.total)} ${w.genPl} w Polsce`;
+      if (c.beyond === 0) return `${head} – wspólne 1. miejsce wśród ${of} (od ${end} wartości).`;
+      if (place <= 100) return `${head} – ${int(place)}. miejsce wśród ${of} (od ${end} wartości).`;
+      // Procent w górę: „w pierwszych 3%” jest prawdą tylko, gdy miejsce / N ≤ 3%.
+      const q = Math.max(1, Math.ceil((place / c.total) * 100));
+      return `${head} – w pierwszych ${q}% spośród ${of} z ${c.dir === 1 ? 'najwyższą' : 'najniższą'} wartością.`;
     }
     case 'R':
       return `${head}. ${c.dir === 1 ? 'Co najmniej' : 'Najwyżej'} ${valueText(c.threshold, ctx.unit)} ma ${int(c.count)} z ${int(c.total)} ${w.genPl} w Polsce.`;
@@ -90,7 +94,7 @@ export function highlightSentence(h: Highlight, ctx: SentenceContext): string {
       const start = ctx.unit.length <= 3 ? valueText(c.fromValue, ctx.unit) : num(c.fromValue);
       const from = `${ctx.subject}: ${start} w ${c.fromYear} → ${val} w ${h.year} (${changeText(h, ctx.unit)}).`;
       if (c.rank === 1) return `${from} ${more ? 'Największy' : 'Najmniejszy'} ${what} spośród ${int(c.total)} ${w.genPl} w Polsce.`;
-      return `${from} ${more ? 'Większy' : 'Mniejszy'} ${what} ma ${int(c.rank - 1)} z ${int(c.total)} ${w.genPl}.`;
+      return `${from} ${int(c.rank)}. ${more ? 'największy' : 'najmniejszy'} ${what} wśród ${int(c.total)} ${w.genPl}.`;
     }
     case 'S':
       return `${head} – ${c.dir === 1 ? 'więcej' : 'mniej'} niż w ${w.every} z ${c.count} ${w.neighboursGen} (od ${num(c.min)} do ${num(c.max)}).`;
