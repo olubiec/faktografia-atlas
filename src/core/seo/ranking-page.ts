@@ -3,6 +3,7 @@
 // Zdania ze stałych szablonów; każda liczba pochodzi z public/data/values/<id>.json.
 import type { IndicatorValues } from '../profile/profile';
 import { rankUnits, type RankedUnit } from '../ranking/ranking';
+import { median, rankingAnswers, type RankingAnswer } from './ranking-answers';
 import type { Unit } from '../units/types';
 import { placeIn, plNumber, shortIndicatorName, showValue } from './sentences';
 import { indicatorSlug, slugify, type SlugUnit, type UnitPaths } from './slug';
@@ -65,6 +66,8 @@ export interface RankingPage {
   description: string;
   h1: string;
   lead: string[];
+  /** Pytania i odpowiedzi (D12, ranking-answers): 2–4 zdania z liczbą, rokiem i „GUS”; pusta bez danych. */
+  answers: RankingAnswer[];
   /** Krótko (short) i „jak czytać” z explanations.json oraz link do definicji GUS. */
   explanation: { short: string | null; howToRead: string | null; definitionUrl: string | null };
   year: number | null;
@@ -85,6 +88,8 @@ export interface RankingPage {
   lastmod: string;
 }
 
+export { median };
+
 const voivSlug = (v: Pick<Unit, 'name'>) => slugify(v.name);
 
 /** `/ranking/<wskaźnik>/<poziom>` albo `/ranking/<wskaźnik>/gminy/<województwo>`. */
@@ -99,12 +104,6 @@ function latestYear(values: IndicatorValues, scope: readonly SlugUnit[]): number
     if (scope.some((u) => typeof values.values[u.teryt]?.[i] === 'number')) return values.years[i] ?? null;
   }
   return null;
-}
-
-export function median(sorted: readonly number[]): number | null {
-  if (sorted.length === 0) return null;
-  const mid = Math.floor(sorted.length / 2);
-  return sorted.length % 2 ? sorted[mid]! : (sorted[mid - 1]! + sorted[mid]!) / 2;
 }
 
 const pick = (options: string[], max: number) => options.find((o) => o.length <= max) ?? options[options.length - 1]!;
@@ -196,6 +195,7 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
     description,
     h1,
     lead,
+    answers: year === null ? [] : rankingAnswers({ ranked, values, year, gen, short, unit: ind.unit, where, name: (t, n) => ctx.headings.get(t) ?? n }),
     explanation: { short: ex?.short ?? null, howToRead: ex?.howToRead ?? null, definitionUrl: ex?.definitionUrl ?? null },
     year,
     total: ranked.length,

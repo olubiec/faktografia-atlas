@@ -71,6 +71,13 @@ ${page.bottom.map(tr).join('\n')}
 </tbody></table></div></section>`;
 }
 
+/** Pytania i odpowiedzi (D12): zwykłe nagłówki i akapity, bez znaczników FAQPage. */
+function answersSection(page: RankingPage): string {
+  if (page.answers.length === 0) return '';
+  const items = page.answers.map((x) => `<h3 class="mt-6 font-bold">${text(x.q)}</h3><p class="mt-1 max-w-prose">${text(x.a)}</p>`);
+  return `<section id="pytania" aria-labelledby="pytania-naglowek" class="${SECTION}"><h2 id="pytania-naglowek" class="${H2}">Pytania i odpowiedzi</h2>${items.join('')}</section>`;
+}
+
 const linkList = (id: string, title: string, links: RankingPage['related'][number]['links']) =>
   links.length === 0
     ? ''
@@ -98,6 +105,7 @@ ${mapButton(page.mapHref, 'Zobacz na mapie')}
 ${mapFigure(page)}
 ${about.length || definition ? `<section aria-labelledby="o-wskazniku" class="${SECTION}"><h2 id="o-wskazniku" class="${H2}">O wskaźniku</h2>${about.join('')}${definition}</section>` : ''}
 ${rankingTable(page)}
+${answersSection(page)}
 ${page.related.map((r) => linkList(r.id, r.title, r.links)).join('\n')}`;
   return renderDocument({ ...page, ld: [datasetLd(page), breadcrumbLd(page.crumbs)] }, main, assets);
 }
