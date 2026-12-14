@@ -17,8 +17,8 @@ test.describe('Annotation Scroll & Resize (@S14)', () => {
     const scrollContainer = page.locator('[data-slot="side"]');
     await expect(scrollContainer).toBeVisible();
 
-    // Element tekstu zakreślonego (duża liczba)
-    const textElement = page.locator('span.text-3xl');
+    // Element tekstu zakreślonego (duża liczba; od zmiany wyglądu text-2xl, wskazujemy przez data-slot)
+    const textElement = page.locator('[data-slot="big-number"]');
     await expect(textElement).toBeVisible();
 
     const textBoxBefore = await textElement.boundingBox();
@@ -65,7 +65,7 @@ test.describe('Annotation Scroll & Resize (@S14)', () => {
     await mobileAnnotationSvg.scrollIntoViewIfNeeded();
     await expect(mobileAnnotationSvg).toBeVisible();
 
-    const textElement = page.locator('span.text-3xl');
+    const textElement = page.locator('[data-slot="big-number"]');
     const textBox = await textElement.boundingBox();
     const svgBox = await mobileAnnotationSvg.boundingBox();
 
