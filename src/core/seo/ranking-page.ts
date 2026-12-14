@@ -162,14 +162,13 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
       : [h1, `${short} – ranking ${gen}${y}`, `${short} – ranking ${gen}`, `${compact} – ranking ${gen} w Polsce${y}`, `${compact} – ranking ${gen}${y}`],
     TITLE_MAX,
   );
-  const descriptions =
-    first && last
-      ? [
-          `${asc ? 'Najmniej' : 'Najwięcej'}: ${first.name} – ${first.value} (GUS,${y}). Ranking ${plNumber(ranked.length)} ${gen} ${where} według wskaźnika „${short}”.`,
-          `Ranking ${plNumber(ranked.length)} ${gen} ${where} według wskaźnika „${short}” (GUS,${y}): 1. ${first.name} – ${first.value}, ostatnie ${last.name} – ${last.value}.`,
-          `${short}: ranking ${plNumber(ranked.length)} ${gen} ${where} według danych GUS za${y} r. Miejsca, wartości i mediana.`,
-        ]
-      : [`${short}: ranking ${gen} ${where}. GUS nie podaje tego wskaźnika dla ${gen} – zobacz ranking powiatów.`];
+  // Opis: najpierw sama odpowiedź („gdzie najwięcej/najmniej”, W39-S01) z wiersza `first`; dalej warianty zapasowe.
+  const descriptions = first && last ? [
+    `${asc ? 'Najmniej' : 'Najwięcej'}: ${first.name} – ${first.value} (GUS,${y}). Ranking ${plNumber(ranked.length)} ${gen} ${where} według wskaźnika „${short}”.`,
+    `Ranking ${plNumber(ranked.length)} ${gen} ${where} według wskaźnika „${short}” (GUS,${y}): 1. ${first.name} – ${first.value}, ostatnie ${last.name} – ${last.value}.`,
+    `${short}: ranking ${plNumber(ranked.length)} ${gen} ${where} według danych GUS za${y} r. Miejsca, wartości i mediana.`,
+  ]
+  : [`${short}: ranking ${gen} ${where}. GUS nie podaje tego wskaźnika dla ${gen} – zobacz ranking powiatów.`];
   let description = pick(descriptions, DESC_MAX).slice(0, DESC_MAX);
   if (description.length < DESC_MIN) description = `${description} Źródło: GUS, Bank Danych Lokalnych.`;
 

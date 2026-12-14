@@ -74,7 +74,7 @@ export function StartCarousel({ lists, ready, to, onWarm }: StartCarouselProps) 
   }, [lists, extra]);
   const ids = useMemo(() => featured.map((l) => l.indicatorId!), [featured]);
   // Pierścień karuzeli: zestawienia redakcyjne, potem cała biblioteka (po nazwie); wybrany z menu wskaźnik spoza spisu dochodzi na końcu.
-  // Spis (1 MB) i budowa rejestru dopiero po pierwszym ruchu w karuzeli albo wyborze z menu, nie przy wejściu na stronę.
+  // Spis (1 MB i budowa rejestru) dopiero po pierwszym ruchu w karuzeli: samo wejście na `/` go nie pobiera.
   const available = useLibraryRing(ready && armed);
   const stripIds = useMemo(() => {
     const seen = new Set(ids);
@@ -93,7 +93,7 @@ export function StartCarousel({ lists, ready, to, onWarm }: StartCarouselProps) 
   const pre = featured.find((l) => l.indicatorId === selId) ?? null;
   const ind = selId ? indicatorOf(selId) : null;
   // Poziomy z danymi: wybrany poziom bez danych zastępujemy najgłębszym, który je ma (jego przycisk jest nieklikalny).
-  // Sprawdzanie poziomów (units.json, gmina-small.json, wartości) też dopiero po pierwszym ruchu; do tego czasu nic nie blokujemy.
+  // Sprawdzanie (units.json, gmina-small.json, wartości) dopiero po pierwszym ruchu; wcześniej nic nie blokujemy.
   const dataLevels = useLevelsWithData(selId, ready && armed);
   const withData = dataLevels?.levels ?? [];
   const deepest = withData[withData.length - 1] ?? null;
@@ -122,7 +122,7 @@ export function StartCarousel({ lists, ready, to, onWarm }: StartCarouselProps) 
   };
 
   // Mapa po kliknięciu nie czeka na sieć: wartości zaznaczonego wskaźnika pobieramy z góry, ale dopiero po pierwszym ruchu
-  // w karuzeli i budżecie startu (3 s). Bez ruchu mapę rozgrzewa `onWarm` przy najechaniu, dotyku i fokusie.
+  // i budżecie startu (3 s). Bez ruchu rozgrzewkę robi `warm()` przy najechaniu, dotyku i fokusie.
   useEffect(() => {
     if (!selId || !ready || !armed || isFrugalNetwork()) return;
     const t = window.setTimeout(() => void loadUnits().then((units) => loadAnyValues(selId, { units })).catch(() => undefined), 3200);

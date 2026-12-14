@@ -2,21 +2,13 @@ import React from 'react';
 import { renderToString } from 'react-dom/server';
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest';
 
-// W39-P02: kod i dane mapy na stronie startowej dopiero po pierwszym ruchu użytkownika (robot pomiarowy nic nie pobiera).
-// Środowisko testów to Node bez DOM: efekty uruchamiamy od razu (podmieniony useEffect), `window` to zwykły EventTarget.
-const cleanups: Array<() => void> = [];
-vi.mock('react', async (orig) => {
-  const actual = await orig<typeof import('react')>();
-  const useEffect = (fn: () => void | (() => void)) => {
-    const off = fn();
-    if (typeof off === 'function') cleanups.push(off);
-  };
-  return { ...actual, default: { ...actual, useEffect }, useEffect };
-});
-
+// W39-P02: kod i dane mapy pobierane z wyprzedzeniem dopiero po pierwszym ruchu na `/`.
+const preloadMap = vi.fn<() => void>();
+const preloadMapData = vi.fn<() => void>();
 const handlers: Record<string, Record<string, () => void>> = {};
+
 vi.mock('react-router', () => ({
-  useNavigate: () => () => undefined,
+  useNavigate: () => vi.fn<() => void>(),
   useLocation: () => ({ search: '' }),
   Link: ({ to, children, ...rest }: { to: string; children: React.ReactNode } & Record<string, unknown>) => {
     handlers[String(children)] = rest as Record<string, () => void>;
@@ -28,115 +20,96 @@ vi.mock('../../src/view/layout/SiteLayout', () => ({ SiteLayout: ({ children }: 
 vi.mock('../../src/view/start/StartBackground', () => ({ StartBackground: () => null }));
 vi.mock('../../src/view/start/Discoveries', () => ({ Discoveries: () => null }));
 vi.mock('../../src/view/start/mapCover', () => ({ coverForMap: () => undefined }));
-const code = vi.fn<() => void>();
-const data = vi.fn<() => void>();
+// Prawdziwe `preloadOnFirstInput` i `isFrugalNetwork`; samo pobieranie (kod, dane) podmienione na szpiegi.
 vi.mock('../../src/view/start/preloadMap', async (orig) => ({
   ...(await orig<typeof import('../../src/view/start/preloadMap')>()),
-  preloadMap: () => code(),
-  preloadMapData: () => data(),
+  preloadMap: () => preloadMap(),
+  preloadMapData: () => preloadMapData(),
 }));
 
+import { preloadOnFirstInput } from '../../src/view/start/preloadMap';
 import { StartPage } from '../../src/view/start/StartPage';
 
-/** Udawane okno: zdarzenia jak w przeglądarce, zegary fałszywe, wolna chwila zaraz po bieżącym zadaniu. */
-function fakeWindow(withIdle = true) {
-  const win = Object.assign(new EventTarget(), {
-    setTimeout: (cb: () => void, ms?: number) => setTimeout(cb, ms),
-    clearTimeout: (id: number) => clearTimeout(id),
-  });
-  if (withIdle) {
-    Object.assign(win, {
-      requestIdleCallback: (cb: () => void) => setTimeout(cb, 0),
-      cancelIdleCallback: (id: number) => clearTimeout(id),
-    });
-  }
-  vi.stubGlobal('window', win);
-  return win;
-}
-
-function mount() {
-  renderToString(<StartPage />);
-}
-const unmount = () => cleanups.splice(0).forEach((off) => off());
-const fire = (win: EventTarget, type: string) => win.dispatchEvent(new Event(type));
+let target: EventTarget;
+let stop: () => void;
+const fire = (type: string) => target.dispatchEvent(new Event(type));
 
 beforeEach(() => {
   vi.useFakeTimers();
   vi.stubGlobal('navigator', { connection: { saveData: false, effectiveType: '4g' } });
+  target = new EventTarget();
+  stop = preloadOnFirstInput(target, preloadMap, preloadMapData);
 });
 afterEach(() => {
-  unmount();
+  stop();
   vi.useRealTimers();
   vi.unstubAllGlobals();
-  code.mockClear();
-  data.mockClear();
+  preloadMap.mockClear();
+  preloadMapData.mockClear();
 });
 
-describe('W39-P02 mapa „na zamiar” na stronie startowej', () => {
-  it('bez żadnego ruchu przez 20 s nie pobieramy ani kodu, ani danych mapy', () => {
-    fakeWindow();
-    mount();
+describe('W39-P02 start: mapa rozgrzewana na zamiar, nie na czas', () => {
+  it('bez zdarzeń przez 20 s nic nie jest pobierane (robot pomiarowy)', () => {
     vi.advanceTimersByTime(20_000);
-    expect(code).not.toHaveBeenCalled();
-    expect(data).not.toHaveBeenCalled();
+    expect(preloadMap).not.toHaveBeenCalled();
+    expect(preloadMapData).not.toHaveBeenCalled();
   });
 
-  it('po przewinięciu: kod mapy w wolnej chwili, dane 2 s później; drugie zdarzenie nic nie powtarza', () => {
-    const win = fakeWindow();
-    mount();
-    vi.advanceTimersByTime(5000);
-    fire(win, 'scroll');
-    vi.advanceTimersByTime(0);
-    expect(code).toHaveBeenCalledTimes(1);
-    expect(data).not.toHaveBeenCalled();
+  it.each(['scroll', 'pointerdown', 'keydown', 'touchstart'])('po „%s”: kod od razu (raz), dane po kolejnych 2 s; drugie zdarzenie nic nie woła', (type) => {
+    fire(type);
+    expect(preloadMap).toHaveBeenCalledTimes(1);
     vi.advanceTimersByTime(1999);
-    expect(data).not.toHaveBeenCalled();
-    // 2 s po kodzie dane czekają jeszcze na wolną chwilę (tu: 1 ms – fałszywe zegary odkładają zagnieżdżony setTimeout(0)).
-    vi.advanceTimersByTime(2);
-    expect(data).toHaveBeenCalledTimes(1);
-    fire(win, 'scroll');
-    fire(win, 'pointerdown');
+    expect(preloadMapData).not.toHaveBeenCalled();
+    vi.advanceTimersByTime(1);
+    expect(preloadMapData).toHaveBeenCalledTimes(1);
+
+    fire(type);
+    fire('pointerdown');
     vi.advanceTimersByTime(20_000);
-    expect(code).toHaveBeenCalledTimes(1);
-    expect(data).toHaveBeenCalledTimes(1);
+    expect(preloadMap).toHaveBeenCalledTimes(1);
+    expect(preloadMapData).toHaveBeenCalledTimes(1);
   });
 
-  it.each(['pointerdown', 'keydown', 'touchstart'])('%s też jest sygnałem (przeglądarka bez requestIdleCallback: kod od razu)', (type) => {
-    const win = fakeWindow(false);
-    mount();
-    fire(win, type);
-    expect(code).toHaveBeenCalledTimes(1);
-    vi.advanceTimersByTime(2000);
-    expect(data).toHaveBeenCalledTimes(1);
+  it('kod mapy idzie przez requestIdleCallback, gdy przeglądarka go ma', () => {
+    const idle = vi.fn<(cb: () => void, opts?: unknown) => number>(() => 7);
+    vi.stubGlobal('requestIdleCallback', idle);
+    vi.stubGlobal('cancelIdleCallback', vi.fn<(id: number) => void>());
+    stop();
+    stop = preloadOnFirstInput(target, preloadMap, preloadMapData);
+    fire('scroll');
+    expect(idle).toHaveBeenCalledTimes(1);
+    expect(preloadMap).not.toHaveBeenCalled();
+    idle.mock.calls[0][0]();
+    expect(preloadMap).toHaveBeenCalledTimes(1);
   });
 
-  it('po odmontowaniu nasłuchy i zaplanowane pobrania są zdjęte', () => {
-    const win = fakeWindow();
-    mount();
-    unmount();
-    fire(win, 'scroll');
+  it('odmontowanie przed ruchem: nasłuchy zdjęte, późniejszy ruch nic nie pobiera', () => {
+    stop();
+    fire('scroll');
     vi.advanceTimersByTime(20_000);
-    expect(code).not.toHaveBeenCalled();
-
-    mount();
-    fire(win, 'pointerdown');
-    unmount();
-    vi.advanceTimersByTime(20_000);
-    expect(code).not.toHaveBeenCalled();
-    expect(data).not.toHaveBeenCalled();
+    expect(preloadMap).not.toHaveBeenCalled();
+    expect(preloadMapData).not.toHaveBeenCalled();
   });
 
-  it('oszczędzanie danych: ruch niczego nie pobiera, a najechanie na „Otwórz mapę” nadal rozgrzewa mapę', () => {
+  it('odmontowanie po ruchu, przed upływem 2 s: dane nie są już pobierane', () => {
+    fire('scroll');
+    stop();
+    vi.advanceTimersByTime(20_000);
+    expect(preloadMap).toHaveBeenCalledTimes(1);
+    expect(preloadMapData).not.toHaveBeenCalled();
+  });
+
+  it('oszczędzanie danych: ruch niczego nie pobiera, a najechanie na „Otwórz mapę” (warm) nadal tak', () => {
     vi.stubGlobal('navigator', { connection: { saveData: true } });
-    const win = fakeWindow();
-    mount();
-    fire(win, 'scroll');
+    fire('scroll');
+    fire('pointerdown');
     vi.advanceTimersByTime(20_000);
-    expect(code).not.toHaveBeenCalled();
-    expect(data).not.toHaveBeenCalled();
+    expect(preloadMap).not.toHaveBeenCalled();
+    expect(preloadMapData).not.toHaveBeenCalled();
 
+    renderToString(<StartPage />);
     handlers['Otwórz mapę'].onPointerEnter();
-    expect(code).toHaveBeenCalledTimes(1);
-    expect(data).toHaveBeenCalledTimes(1);
+    expect(preloadMap).toHaveBeenCalledTimes(1);
+    expect(preloadMapData).toHaveBeenCalledTimes(1);
   });
 });

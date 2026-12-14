@@ -1,7 +1,7 @@
 import { useEffect, useLayoutEffect, type MouseEvent } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router';
 import { coverForMap } from './mapCover';
-import { isFrugalNetwork, onFirstInput, preloadMap, preloadMapData } from './preloadMap';
+import { preloadMap, preloadMapData, preloadOnFirstInput } from './preloadMap';
 import { StartBackground } from './StartBackground';
 import { useReducedMotion } from '@/view/map/hooks/useReducedMotion';
 import { SiteLayout } from '../layout/SiteLayout';
@@ -12,13 +12,6 @@ import { homeSearch } from '@/core/url/home';
 import { Discoveries } from './Discoveries';
 import { START_SITE_NAME, START_TAGLINE } from '@/core/start/copy';
 import { removeStartShell } from '@/core/seo/start-shell';
-
-// Kod mapy (deck.gl + MapLibre, ok. 540 KB po kompresji) i jej dane pobieramy dopiero po pierwszym ruchu na stronie
-// (przewinięcie, dotyk, klawisz): sam pomiar (Lighthouse) i robot nie płacą za nie wcale. Najpierw kod w wolnej chwili
-// (najpóźniej po CODE_PRELOAD_MS), dane DATA_AFTER_CODE_MS później, też w wolnej chwili (najpóźniej po DATA_PRELOAD_MS).
-const CODE_PRELOAD_MS = 8000;
-const DATA_PRELOAD_MS = 10000;
-const DATA_AFTER_CODE_MS = 2000;
 
 const STEPS = [
   '1. Wybierz dane, np. bezrobocie albo ludność.',
@@ -47,26 +40,9 @@ export function StartPage() {
   // Statyczna powłoka z builda (h1 widoczny przed JS) znika w tym samym malowaniu, w którym pojawia się ta strona.
   useLayoutEffect(() => removeStartShell(), []);
 
-  // Pierwszy ruch użytkownika: kod mapy w wolnej chwili, a 2 s później dane (nie przy oszczędzaniu danych).
-  useEffect(() => {
-    const idleIds: number[] = [];
-    let dataId: number | undefined;
-    const whenIdle = (run: () => void, timeout: number) => {
-      if ('requestIdleCallback' in window) idleIds.push(window.requestIdleCallback(run, { timeout }));
-      else run();
-    };
-    const stop = onFirstInput(window, () => {
-      if (isFrugalNetwork()) return;
-      if ('requestIdleCallback' in window) idleIds.push(window.requestIdleCallback(preloadMap, { timeout: CODE_PRELOAD_MS }));
-      else preloadMap();
-      dataId = window.setTimeout(() => whenIdle(preloadMapData, DATA_PRELOAD_MS), DATA_AFTER_CODE_MS);
-    });
-    return () => {
-      stop();
-      window.clearTimeout(dataId);
-      idleIds.forEach((id) => window.cancelIdleCallback(id));
-    };
-  }, []);
+  // Kod mapy (ok. 540 KB po kompresji) i jej dane pobieramy z wyprzedzeniem dopiero po pierwszym ruchu
+  // (przewinięcie, dotyk, klawisz): robot pomiarowy i samo czytanie nie płacą za deck.gl i MapLibre.
+  useEffect(() => preloadOnFirstInput(window, preloadMap, preloadMapData), []);
 
   // Zamiar otwarcia mapy (najechanie, dotyk, fokus): kod i dane od razu.
   const warm = () => {
