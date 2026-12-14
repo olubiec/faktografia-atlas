@@ -230,7 +230,7 @@ _poniedziałek_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49389861954)
-- ✅ Odświeżenie tego kalendarza · 5 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49196721912)
+- ✅ Odświeżenie tego kalendarza · 6 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49196721912)
 - ⚠️ Odświeżenie wzorców zrzutów · 3 przebiegi (✅ 2, ❌ 1) · ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49384065134)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49323640791)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49196694350)
