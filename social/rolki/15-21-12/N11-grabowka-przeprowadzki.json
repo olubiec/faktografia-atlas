@@ -1,0 +1,119 @@
+{
+  "nr": "N11",
+  "slug": "grabowka-przeprowadzki",
+  "format": "F3 / B",
+  "publikacja": "wt 15.12, 20:00",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Saldo migracji.",
+  "wskaznik": "migration-balance",
+  "przedzialy": [
+    -5,
+    -2,
+    0,
+    5
+  ],
+  "podtytul": "Saldo migracji na 1000 mieszkańców, gminy, 2025",
+  "teza": [
+    "Tu przeprowadza się",
+    "najwięcej ludzi"
+  ],
+  "dlugosc": [
+    25,
+    45
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Do której gminy w Polsce przeprowadza się najwięcej ludzi? Nie pod Warszawą. Pod Białymstokiem."
+    },
+    {
+      "kamera": "2002162",
+      "zakresl": "2002162",
+      "liczba": {
+        "teryt": "2002162",
+        "podpis": "na 1000 mieszkańców przybyło w rok, {nazwa}",
+        "zaokraglenie": 0,
+        "przyrostek": ""
+      },
+      "lektor": "Grabówka. W ciągu roku przybyło tu, na czysto, czterdzieści jeden osób na każdy tysiąc mieszkańców.",
+      "napis": "Grabówka. W ciągu roku przybyło tu, na czysto, 41 osób na każdy tysiąc mieszkańców."
+    },
+    {
+      "kamera": "1405062",
+      "zakresl": "1405062",
+      "liczba": {
+        "teryt": "1405062",
+        "podpis": "na 1000 mieszkańców, {nazwa} · typowa gmina: −2",
+        "zaokraglenie": 1,
+        "przyrostek": ""
+      },
+      "lektor": "Druga jest Żabia Wola pod Warszawą. A z typowej gminy więcej ludzi wyjeżdża, niż przyjeżdża."
+    },
+    {
+      "kamera": "2002162",
+      "zakresl": "2002162",
+      "wskaznik": "forest-cover",
+      "przedzialy": [
+        10,
+        20,
+        30,
+        50
+      ],
+      "podtytul": "Lesistość, % powierzchni, gminy, 2025",
+      "teza": [
+        "Grabówka: gmina w lesie"
+      ],
+      "liczba": {
+        "teryt": "2002162",
+        "podpis": "powierzchni to las, {nazwa} · typowa gmina: 22%",
+        "zaokraglenie": 0,
+        "przyrostek": "%"
+      },
+      "lektor": "Grabówka ma ponad dziesięć tysięcy mieszkańców, a ponad sześćdziesiąt procent jej powierzchni to las.",
+      "napis": "Grabówka ma ponad 10 tysięcy mieszkańców, a ponad 60% jej powierzchni to las."
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "lektor": "Możliwe, że to właśnie przyciąga: dom w lesie, a duże miasto tuż obok."
+    },
+    {
+      "kamera": "2818022",
+      "zakresl": "2818022",
+      "wskaznik": "migration-balance",
+      "przedzialy": [
+        -5,
+        -2,
+        0,
+        5
+      ],
+      "podtytul": "Saldo migracji na 1000 mieszkańców, gminy, 2025",
+      "teza": [
+        "A najwięcej ubywa?"
+      ],
+      "liczba": {
+        "teryt": "2818022",
+        "podpis": "na 1000 mieszkańców, {nazwa}",
+        "zaokraglenie": 0,
+        "przyrostek": ""
+      },
+      "lektor": "Najwięcej ludzi ubywa z Dubeninek na Mazurach, dwadzieścia dwie osoby na tysiąc.",
+      "napis": "Najwięcej ludzi ubywa z Dubeninek na Mazurach, 22 osoby na tysiąc."
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "teza": [
+        "A u ciebie?"
+      ],
+      "lektor": "A do twojej gminy więcej ludzi przyjeżdża czy wyjeżdża?"
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

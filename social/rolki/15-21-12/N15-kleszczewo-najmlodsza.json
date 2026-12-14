@@ -1,0 +1,103 @@
+{
+  "nr": "N15",
+  "slug": "kleszczewo-najmlodsza",
+  "format": "F3 / B",
+  "publikacja": "czw 17.12, 20:00",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Seniorzy w gminach.",
+  "wskaznik": "share-65plus",
+  "przedzialy": [
+    16,
+    20,
+    24,
+    28
+  ],
+  "podtytul": "Osoby w wieku 65+, % mieszkańców, gminy, 2025",
+  "teza": [
+    "Najmniej seniorów",
+    "w Polsce"
+  ],
+  "dlugosc": [
+    25,
+    45
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Która gmina w Polsce ma najmniej seniorów? Kleszczewo pod Poznaniem."
+    },
+    {
+      "kamera": "3021062",
+      "zakresl": "3021062",
+      "liczba": {
+        "teryt": "3021062",
+        "podpis": "% mieszkańców ma 65+ lat · typowa gmina: 20%",
+        "zaokraglenie": 1,
+        "przyrostek": "%"
+      },
+      "lektor": "Po sześćdziesiątym piątym roku życia jest tu niecałe dziesięć procent mieszkańców. W typowej gminie co piąty.",
+      "napis": "Po 65. roku życia jest tu niecałe 10% mieszkańców. W typowej gminie co piąty."
+    },
+    {
+      "kamera": [
+        "3021072",
+        "1418032"
+      ],
+      "etykiety": [
+        "3021072",
+        "1418032"
+      ],
+      "zakresl": null,
+      "lektor": "Tuż za nim Komorniki, też pod Poznaniem, i Lesznowola pod Warszawą."
+    },
+    {
+      "kamera": "3021062",
+      "zakresl": "3021062",
+      "wskaznik": "population",
+      "przedzialy": [
+        5000,
+        10000,
+        20000,
+        50000
+      ],
+      "podtytul": "Liczba mieszkańców, gminy, 2025",
+      "teza": [
+        "Kleszczewo rośnie"
+      ],
+      "liczba": {
+        "teryt": "3021062",
+        "podpis": "mieszkańców, {nazwa}"
+      },
+      "lektor": "Kleszczewo przez dwadzieścia lat urosło ponad dwa razy: z pięciu do ponad dwunastu tysięcy mieszkańców.",
+      "napis": "Kleszczewo przez 20 lat urosło ponad dwa razy: z 5 do ponad 12 tysięcy mieszkańców."
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "lektor": "Jedno z wyjaśnień: wprowadzają się młode rodziny z Poznania, więc seniorów jest tu względnie mniej."
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "wskaznik": "share-65plus",
+      "przedzialy": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "podtytul": "Osoby w wieku 65+, % mieszkańców, gminy, 2025",
+      "teza": [
+        "A u ciebie?"
+      ],
+      "lektor": "Ilu seniorów jest w twojej gminie? Napisz."
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

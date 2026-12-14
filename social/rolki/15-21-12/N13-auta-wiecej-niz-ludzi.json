@@ -1,0 +1,77 @@
+{
+  "nr": "N13",
+  "slug": "auta-wiecej-niz-ludzi",
+  "format": "F3 / B",
+  "publikacja": "śr 16.12, 20:00",
+  "poziom": "powiat",
+  "rok": 2025,
+  "tytul": "Samochody na mieszkańca.",
+  "wskaznik": "cars-per-1000",
+  "przedzialy": [
+    600,
+    650,
+    700,
+    800
+  ],
+  "podtytul": "Samochody osobowe na 1000 mieszkańców, powiaty, 2025",
+  "teza": [
+    "Więcej aut",
+    "niż ludzi"
+  ],
+  "dlugosc": [
+    25,
+    45
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Gdzie w Polsce jest więcej samochodów niż ludzi?"
+    },
+    {
+      "kamera": "1432",
+      "zakresl": "1432",
+      "liczba": {
+        "teryt": "1432",
+        "podpis": "aut osobowych na 1000 mieszkańców, {nazwa}"
+      },
+      "lektor": "W powiecie warszawskim zachodnim. Na tysiąc mieszkańców tysiąc dwadzieścia aut osobowych.",
+      "napis": "W powiecie warszawskim zachodnim. Na 1000 mieszkańców 1020 aut osobowych."
+    },
+    {
+      "lektor": "Dziesięć lat temu było ich niecałe siedemset. W typowym powiecie jest dziś około sześćset pięćdziesiąt.",
+      "napis": "10 lat temu było ich niecałe 700. W typowym powiecie jest dziś około 650."
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "lektor": "Jedno z wyjaśnień: firmy i leasing. Pod Warszawą rejestruje się całe floty aut."
+    },
+    {
+      "kamera": "0265",
+      "zakresl": "0265",
+      "teza": [
+        "A najmniej?"
+      ],
+      "liczba": {
+        "teryt": "0265",
+        "podpis": "aut na 1000 mieszkańców, {nazwa}"
+      },
+      "lektor": "Najmniej aut ma Wałbrzych: mniej niż pięćset na tysiąc osób.",
+      "napis": "Najmniej aut ma Wałbrzych: mniej niż 500 na tysiąc osób."
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "teza": [
+        "A u ciebie?"
+      ],
+      "lektor": "A ile aut macie w domu? Napisz."
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}
