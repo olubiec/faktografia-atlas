@@ -9,6 +9,7 @@ import { indicatorOf, type HighlightsShard } from '../highlights/codec';
 import { changeText, levelWords, valueText } from '../highlights/sentences';
 import type { Highlight } from '../highlights/types';
 import { TITLE_MAX } from './audit';
+import { distOf, highlightVisual, type HighlightVisual } from './highlight-html';
 import { similarUnits } from './highlight-index';
 import { titleIndicatorName } from './title-names';
 
@@ -36,6 +37,8 @@ export interface HighlightCardModel {
   sentence: string;
   source: string;
   ranking: string | null;
+  /** Obrazek karty (słupki albo skala) – jak w aplikacji. */
+  visual: HighlightVisual | null;
 }
 
 export interface PropertyValue {
@@ -179,12 +182,13 @@ export function highlightsSection(teryt: string, heading: string, ctx: Highlight
     return {
       type: h.type,
       indicatorId: h.indicatorId,
-      heading: subject ? `${subject} – ${heading}` : `${c.label} – ${heading}`,
+      heading: subject || c.label,
       label: c.label,
       number: c.number,
       sentence: c.sentence,
       source: c.source,
       ranking: h.indicatorId && ctx.rankingPath ? ctx.rankingPath(h.indicatorId, h.level) : null,
+      visual: highlightVisual(h, unitOf(ctx.shard, h), heading, distOf(ctx.shard, h)),
     };
   });
   const properties = cards.flatMap((c): PropertyValue[] => {
@@ -206,5 +210,5 @@ export function highlightsSection(teryt: string, heading: string, ctx: Highlight
   };
 }
 
-export { accusative, highlightsHtml } from './highlight-html';
+export { accusative, highlightVisual, highlightsHtml, type HighlightVisual } from './highlight-html';
 export { buildMainIndex, similarUnits } from './highlight-index';
