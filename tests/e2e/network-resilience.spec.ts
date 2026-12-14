@@ -116,7 +116,7 @@ test.describe('Odporność na błędy sieci, CORS i wyścigi kliknięć (@W17-T0
     await page.waitForFunction(() => (window as any).__atlas?.profileOpen === true);
 
     const rankingContainer = page.locator('[data-slot="side"]');
-    const showAllBtn = rankingContainer.locator('button', { hasText: /Pokaż wszystkie/ });
+    const showAllBtn = rankingContainer.locator('button:not([data-slot="highlights-more"])', { hasText: /Pokaż wszystkie/ });
     if (await showAllBtn.isVisible()) {
       await showAllBtn.click();
     }

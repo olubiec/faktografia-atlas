@@ -80,7 +80,7 @@ test.describe('Profile Overview (@S14)', () => {
     await expect(rankingListItems).toHaveCount(10);
 
     // Przycisk "Pokaż wszystkie"
-    const showAllBtn = rankingContainer.locator('button', { hasText: /Pokaż wszystkie/ });
+    const showAllBtn = rankingContainer.locator('button:not([data-slot="highlights-more"])', { hasText: /Pokaż wszystkie/ });
     await expect(showAllBtn).toBeVisible();
     await showAllBtn.click();
 
@@ -103,7 +103,7 @@ test.describe('Profile Overview (@S14)', () => {
     const rankingTitle = rankingContainer.locator('h3', { hasText: 'w powiatach województwa małopolskiego' });
     await expect(rankingTitle).toBeVisible();
 
-    const showAllBtn = rankingContainer.locator('button', { hasText: /Pokaż wszystkie/ });
+    const showAllBtn = rankingContainer.locator('button:not([data-slot="highlights-more"])', { hasText: /Pokaż wszystkie/ });
     if (await showAllBtn.isVisible()) {
       await showAllBtn.click();
     }
@@ -123,7 +123,7 @@ test.describe('Profile Overview (@S14)', () => {
     await page.waitForFunction(() => (window as any).__atlas?.profileOpen === true);
 
     const rankingContainer = page.locator('[data-slot="side"]');
-    const showAllBtn = rankingContainer.locator('button', { hasText: /Pokaż wszystkie/ });
+    const showAllBtn = rankingContainer.locator('button:not([data-slot="highlights-more"])', { hasText: /Pokaż wszystkie/ });
     await showAllBtn.click();
 
     // Klik w inne województwo np. mazowieckie w sekcji Rankingu
@@ -205,7 +205,7 @@ test.describe('Profile Overview (@S14)', () => {
 
     // Klik w "Pokaż wszystkie" oraz w inne województwo
     const rankingContainer = page.locator('[data-slot="side"]');
-    const showAllBtn = rankingContainer.locator('button', { hasText: /Pokaż wszystkie/ });
+    const showAllBtn = rankingContainer.locator('button:not([data-slot="highlights-more"])', { hasText: /Pokaż wszystkie/ });
     await showAllBtn.click();
 
     // 0 dodatkowych values/* requestów z tytułu kalkulacji rankingu

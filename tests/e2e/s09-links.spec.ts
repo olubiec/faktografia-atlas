@@ -49,7 +49,8 @@ test.describe('@S25 @S09 linki wewnętrzne do stron miejsc', () => {
     await link.click();
     await expect(page).toHaveURL(/\/miejsca$/);
     await expect(page.locator('h1')).toHaveText('Miejsca w Polsce');
-    await expect(page.locator('main h2')).toHaveCount(16);
+    // Spis województw: 16 nagłówków z id w01–w32 (pozostałe h2 to sekcje Rankingi i Tematy).
+    await expect(page.locator('main h2[id^="w"]')).toHaveCount(16);
     await expect(page.getByRole('link', { name: 'Województwo małopolskie' })).toHaveAttribute(
       'href',
       '/wojewodztwo/malopolskie',

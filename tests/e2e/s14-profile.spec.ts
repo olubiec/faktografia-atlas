@@ -54,7 +54,7 @@ test.describe('Full Desktop Profile Flow (@S14)', () => {
     expect(profileRequests[profileRequests.length - 1]).toContain('/data/profiles/12.json');
 
     // Sprawdź przegląd: duża liczba, kółko, ranking z 16 pozycjami po "Pokaż wszystkie"
-    const showAllBtn = sidePanel.locator('button', { hasText: /Pokaż wszystkie/ });
+    const showAllBtn = sidePanel.locator('button:not([data-slot="highlights-more"])', { hasText: /Pokaż wszystkie/ });
     await expect(showAllBtn).toBeVisible();
     await showAllBtn.click();
 
@@ -80,7 +80,7 @@ test.describe('Full Desktop Profile Flow (@S14)', () => {
     expect(valuesRequests.length).toBe(reqCountBeforeExpandValues);
 
     // 4. „Pokaż na mapie” zmienia ?i= i window.__atlas
-    const showOnMapBtn = sidePanel.locator('button', { hasText: 'Pokaż na mapie' });
+    const showOnMapBtn = sidePanel.locator('button:not([data-link="map"])', { hasText: 'Pokaż na mapie' });
     await expect(showOnMapBtn).toBeVisible();
 
     const valuesReqBeforeMapClick = valuesRequests.length;

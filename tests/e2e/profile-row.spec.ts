@@ -137,7 +137,7 @@ test.describe('Profile Indicator Row Expansion @S14', () => {
     });
     await rowButton.click();
 
-    const showOnMapBtn = profileSheet.locator('button', { hasText: 'Pokaż na mapie' });
+    const showOnMapBtn = profileSheet.locator('button:not([data-link="map"])', { hasText: 'Pokaż na mapie' });
     await expect(showOnMapBtn).toBeVisible();
     await showOnMapBtn.click();
 
@@ -178,7 +178,7 @@ test.describe('Profile Indicator Row Expansion @S14', () => {
     });
     await rowButton.click();
 
-    const showOnMapBtn = profileSheet.locator('button', { hasText: 'Pokaż na mapie' });
+    const showOnMapBtn = profileSheet.locator('button:not([data-link="map"])', { hasText: 'Pokaż na mapie' });
     await showOnMapBtn.click();
 
     await page.waitForFunction(() => window.location.search.includes('i=unemployment-rate'));
