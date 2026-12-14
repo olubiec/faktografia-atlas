@@ -19,8 +19,8 @@ _Odświeża robot (2026-12-14). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|   | [**1**](#2026-12-01)<br>⏳⚠️ | [**2**](#2026-12-02)<br>⏳⚠️ | [**3**](#2026-12-03)<br>⏳⚠️ | [**4**](#2026-12-04)<br>⏳🤖 | [**5**](#2026-12-05)<br>🤖 | [**6**](#2026-12-06)<br>🤖 |
-| [**7**](#2026-12-07)<br>⏳⚠️ | [**8**](#2026-12-08)<br>⏳🤖 | [**9**](#2026-12-09)<br>⚠️ | [**10**](#2026-12-10)<br>⏳📣🤖 | [**11**](#2026-12-11)<br>⏳📣🤖 | [**12**](#2026-12-12)<br>🤖 | [**13**](#2026-12-13)<br>🤖 |
+|   | [**1**](#2026-12-01)<br>⏳⚠️ | [**2**](#2026-12-02)<br>⏳⚠️ | [**3**](#2026-12-03)<br>⏳⚠️ | [**4**](#2026-12-04)<br>⏳⚠️ | [**5**](#2026-12-05)<br>⚠️ | [**6**](#2026-12-06)<br>⚠️ |
+| [**7**](#2026-12-07)<br>⏳⚠️ | [**8**](#2026-12-08)<br>⏳⚠️ | [**9**](#2026-12-09)<br>⚠️ | [**10**](#2026-12-10)<br>⏳📣⚠️ | [**11**](#2026-12-11)<br>⏳📣⚠️ | [**12**](#2026-12-12)<br>⚠️ | [**13**](#2026-12-13)<br>⚠️ |
 | [**14**](#2026-12-14)<br>🤖 | 15 | 16 | 17 | 18 | 19 | 20 |
 | [**21**](#2026-12-21)<br>🤖 | 22 | 23 | 24 | 25 | 26 | 27 |
 | [**28**](#2026-12-28)<br>🤖 | 29 | 30 | 31 |   |   |   |
@@ -58,6 +58,7 @@ _Odświeża robot (2026-12-14). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 
 - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
 - 02:10 · Pobranie danych GUS do mapy
+- 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
 - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
 - 05:17 · Kontrola strony na produkcji
 - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
@@ -214,22 +215,28 @@ _poniedziałek_
 - ✅ zrobione:
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
+  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - 05:17 · Kontrola strony na produkcji
   - 06:17 · Raport tygodniowy SEO (Search Console)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - 🕐 jeszcze nie było przebiegu:
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 06:47 · Mnożniki tematów z Search Console
+- ↪ przeniesione z 2026-12-13 (tam się nie wykonały):
+  - Merge data
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ✅ Odświeżenie tego kalendarza · 4 przebiegi · harmonogram, po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49196721912)
+- ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49389861954)
+- ✅ Odświeżenie tego kalendarza · 5 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49196721912)
+- ⚠️ Odświeżenie wzorców zrzutów · 3 przebiegi (✅ 2, ❌ 1) · ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49384065134)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49323640791)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49196694350)
 - ✅ Raport tygodniowy SEO (Search Console) · 1 przebieg · ręcznie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49287754801)
-- ❌ Testy (CI) · 8 przebiegów · push, pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49214631361)
+- ❌ Testy (CI) · 34 przebiegi · push, pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49214631361)
+- ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49390912977)
 
 ### 2026-12-13
 
@@ -245,6 +252,10 @@ _niedziela_
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
+- ↪ przeniesione z 2026-12-12 (tam się nie wykonały):
+  - Merge data
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
@@ -272,6 +283,10 @@ _sobota_
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
+- ↪ przeniesione z 2026-12-11 (tam się nie wykonały):
+  - Merge data
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
@@ -349,6 +364,10 @@ _piątek_
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
+- ↪ przeniesione z 2026-12-10 (tam się nie wykonały):
+  - Merge data
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
@@ -706,7 +725,10 @@ _czwartek_
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
 - ↪ przeniesione z 2026-12-09 (tam się nie wykonały):
+  - Merge data
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
@@ -739,7 +761,10 @@ _środa_
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
 - ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ↪ przeniesione z 2026-12-08 (tam się nie wykonały):
+  - Merge data
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
@@ -782,7 +807,10 @@ _wtorek_
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
 - ↪ przeniesione z 2026-12-07 (tam się nie wykonały):
+  - Merge data
   - Raport tygodniowy SEO (Search Console)
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
@@ -860,8 +888,11 @@ _poniedziałek_
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 06:47 · Mnożniki tematów z Search Console
 - ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 06:17 · Raport tygodniowy SEO (Search Console)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ↪ przeniesione z 2026-12-06 (tam się nie wykonały):
+  - Merge data
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
@@ -888,6 +919,10 @@ _niedziela_
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
+- ↪ przeniesione z 2026-12-05 (tam się nie wykonały):
+  - Merge data
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
@@ -914,6 +949,10 @@ _sobota_
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
+- ↪ przeniesione z 2026-12-04 (tam się nie wykonały):
+  - Merge data
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
@@ -991,8 +1030,11 @@ _piątek_
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
 - ↪ przeniesione z 2026-12-03 (tam się nie wykonały):
   - Pobranie danych GUS do mapy
+  - Merge data
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
@@ -1259,7 +1301,9 @@ _czwartek_
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ❌ nie wykonano (limit, błąd albo brak uruchomienia):
   - 02:10 · Pobranie danych GUS do mapy
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
 - ↪ przeniesione z 2026-12-02 (tam się nie wykonały):
+  - Merge data
   - Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - Kontrola strony na produkcji
 
@@ -1333,9 +1377,11 @@ _środa_
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - 05:17 · Kontrola strony na produkcji
 - ↪ przeniesione z 2026-12-01 (tam się nie wykonały):
+  - Merge data
   - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
@@ -1520,8 +1566,10 @@ _wtorek_
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
 - ↪ przeniesione z 2026-11-30 (tam się nie wykonały):
+  - Merge data
   - Raport tygodniowy SEO (Search Console)
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
@@ -1862,6 +1910,7 @@ _poniedziałek_
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 06:47 · Mnożniki tematów z Search Console
 - ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 06:17 · Raport tygodniowy SEO (Search Console)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 
