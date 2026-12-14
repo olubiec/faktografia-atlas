@@ -133,7 +133,7 @@ try {
   const auditList = [];
   let maxGmina = { bytes: 0, path: '' };
 
-  // Rankingi liczymy przed stronami miejsc: karty wyróżników linkują tylko do istniejących stron rankingów (H04).
+  // Rankingi liczymy przed stronami miejsc: karty wyróżników (H04) i tabela „Dane GUS” (W40-S04) linkują tylko do istniejących stron rankingów.
   const ranking = await vite.ssrLoadModule('/src/core/seo/ranking-template.ts');
   const { rankingPath } = await vite.ssrLoadModule('/src/core/seo/ranking-page.ts');
   // Rankingi wskaźników (S10): 380 stron + spis /ranking, własna mapa strony dopisana do indeksu.
@@ -185,6 +185,7 @@ try {
           localities: unit.level === 'gmi' ? localityNames(teryt) : undefined,
         },
         { css },
+        rankingOf,
       );
       const bytes = Buffer.byteLength(html, 'utf8');
       if (unit.level === 'gmi' && bytes > maxGmina.bytes) maxGmina = { bytes, path: urlPath };
