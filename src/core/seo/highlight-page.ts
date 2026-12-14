@@ -156,7 +156,7 @@ export function placeTitle(heading: string, shard: HighlightsShard, cards: reado
 }
 
 /** Początek zdania wyróżnika do roku włącznie („Temat: wartość (2025).”), bez porównania (do opisu). */
-const firstClause = (s: string) => `${(/^.*?\(\d{4}\)/u.exec(s)?.[0] ?? s).replace(/\.$/, '')}.`;
+export const firstClause = (s: string) => `${(/^.*?\(\d{4}\)/u.exec(s)?.[0] ?? s).replace(/\.$/, '')}.`;
 
 /** Opis 120–160 znaków: zdanie faktu głównego, drugi wyróżnik (skrócony), „Dane GUS {rok}.”; null = fallback. */
 export function highlightDescription(heading: string, cards: readonly HighlightCard[], main: HighlightCard): string | null {
