@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { parseCheckedOn, parseCheckedUrls, pickDailyBatch, renderIssueBody } from '../../src/core/seo/daily-batch';
+import { mergeCheckedOn, parseCheckedOn, parseCheckedUrls, pickDailyBatch, renderIssueBody } from '../../src/core/seo/daily-batch';
 import { hotNote, hotSignals, hotTopics, hotUrls, type HotInput } from '../../src/core/seo/hot-pages';
 import { rankingPath } from '../../src/core/seo/ranking-page';
 import { matchPublication } from '../../scripts/data/premieres.mjs';
@@ -185,5 +185,16 @@ describe('W40-S05 gminy nigdy', () => {
     expect(forced).not.toContain(rank('forest-cover', 'gmi'));
     expect(forced.some((u) => /gmin/.test(u))).toBe(false);
     expect(forced[0]).toBe(rank('forest-cover', 'pow'));
+  });
+});
+
+describe('W40-S05 daty odhaczeń z kilku zgłoszeń', () => {
+  it('stare zamknięte zgłoszenie nie przesuwa daty na dziś; najnowsza lista dostaje dzisiejszą', () => {
+    const old = renderIssueBody([`${S}/a`], '2026-11-20').replace(`- [ ] ${S}/a`, `- [x] ${S}/a`);
+    const panel = renderIssueBody([`${S}/b`], '2026-12-13').replace(`- [ ] ${S}/b`, `- [x] ${S}/b`);
+    const on = mergeCheckedOn([panel, old], TODAY);
+    expect(on.get(`${S}/a`)).toBe('2026-11-20');
+    expect(on.get(`${S}/b`)).toBe(TODAY);
+    expect(mergeCheckedOn([panel, old], '2026-12-20').get(`${S}/a`)).toBe('2026-11-20');
   });
 });

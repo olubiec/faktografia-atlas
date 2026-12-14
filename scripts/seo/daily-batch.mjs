@@ -96,10 +96,7 @@ async function main() {
     const bodies = args.done ? [await readFile(args.done, 'utf8')] : await issueBodies(db.DAILY_LABEL);
     const urls = [...lastmod.keys()];
     const done = bodies.flatMap((b) => db.parseCheckedUrls(b));
-    const checkedOn = new Map();
-    for (const [u, d] of bodies.flatMap((b) => [...db.parseCheckedOn(b, date)])) {
-      if (!checkedOn.has(u) || d > checkedOn.get(u)) checkedOn.set(u, d);
-    }
+    const checkedOn = db.mergeCheckedOn(bodies, date);
     const { hot, note } = await hotPages(vite, urls, date);
     const batch = db.pickDailyBatch({ urls, done, date, hot, lastmod, checkedOn });
     const hotNote = batch.some((u) => hot.includes(u)) ? note : '';

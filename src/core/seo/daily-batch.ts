@@ -186,3 +186,22 @@ export function parseCheckedOn(body: string, today: string): Map<string, string>
   if (cut >= 0) add(body.slice(cut), true);
   return out;
 }
+
+/** Dzień listy z treści zgłoszenia („Lista na RRRR-MM-DD: …”) albo pusty tekst. */
+const listDateOf = (body: string): string => /^Lista na (\d{4}-\d{2}-\d{2}):/m.exec(body)?.[1] ?? '';
+
+/**
+ * Daty odhaczeń ze wszystkich zgłoszeń (stałe i stare duplikaty): odhaczenie na liście dostaje `today` tylko
+ * w zgłoszeniu z najnowszą listą, w starszych – dzień ich listy (inaczej data przesuwałaby się co dzień). Wygrywa najpóźniejsza.
+ */
+export function mergeCheckedOn(bodies: readonly string[], today: string): Map<string, string> {
+  const newest = bodies.map(listDateOf).reduce((a, b) => (b > a ? b : a), '');
+  const out = new Map<string, string>();
+  for (const body of bodies) {
+    const own = listDateOf(body);
+    for (const [url, d] of parseCheckedOn(body, own !== '' && own === newest ? today : own)) {
+      if (!out.has(url) || d > (out.get(url) ?? '')) out.set(url, d);
+    }
+  }
+  return out;
+}
