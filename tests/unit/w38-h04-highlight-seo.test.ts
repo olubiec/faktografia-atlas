@@ -9,7 +9,6 @@ import { highlightCards } from '../../src/core/highlights/cards';
 import { auditPages, readPage } from '../../src/core/seo/audit';
 import { buildMainIndex, highlightTitle, mainHighlight, type HighlightsContext } from '../../src/core/seo/highlight-page';
 import { renderUnitPage } from '../../src/core/seo/page-template';
-import { pageTitle } from '../../src/core/seo/sentences';
 import { buildUnitPaths, type SlugUnit } from '../../src/core/seo/slug';
 import { buildUnitPage, type PageProfile } from '../../src/core/seo/unit-page';
 
@@ -45,7 +44,10 @@ describe('W38-H04 tytuł i opis z faktu głównego', () => {
     // Fakt M bez krótkiej formy i z długą nazwą tematu → żaden kandydat nie mieści się w 65 znakach.
     const long: HighlightsShard = { ...shard, ind: shard.ind.map((x) => (x[0] === 'b1243' ? ['bx', 'Bardzo długa i techniczna nazwa zmiennej z katalogu GUS bez krótkiej formy', x[2], x[3], x[4], x[5]] : x)) };
     const lp = page('1219053', { shard: long });
-    expect(lp.title).toBe(pageTitle('Gmina Wieliczka', 2025));
+    // Od W40-S03: zamiast ogólnego pageTitle bierzemy tytuł z innego faktu miejsca (placeTitle).
+    expect(lp.title).not.toContain('Bardzo długa');
+    expect(lp.title.startsWith('Gmina Wieliczka')).toBe(true);
+    expect(lp.title.length).toBeLessThanOrEqual(65);
     // Powtórzony tytuł → fallback.
     const main = mainHighlight(highlightCards(shard, '1219053'))!;
     expect(highlightTitle('Gmina Wieliczka', shard, main.highlight, new Set([p.title]))).toBeNull();

@@ -3,95 +3,81 @@ import { describe, expect, it } from 'vitest';
 import * as cal from '../../scripts/data/gus-calendar.mjs';
 import * as pre from '../../scripts/data/premieres.mjs';
 
-// W40-S06: kalendarz roczny GUS (stat.gov.pl/kalendarz-roczny) → zapowiedzi w księdze kalendarium.
+// Skrócony zapis prawdziwej strony https://stat.gov.pl/kalendarz-roczny/ (bez sieci w testach).
 const html = readFileSync('tests/fixtures/gus-calendar/kalendarz-roczny.html', 'utf8');
 const indicators = JSON.parse(readFileSync('config/indicators.json', 'utf8'));
+const v = (id: number, n1: string) => ({ variable: { id, n1 }, path: ['RYNEK PRACY'] });
+const variables = [v(1, 'Bezrobotni zarejestrowani według płci'), v(2, 'Udzielone noclegi turystom')];
 type Item = { date: string; title: string; href: string };
+const find = (items: Item[], re: RegExp) => items.find((x) => re.test(x.title));
+const old = { lastYear: 2024, doneOn: null, niche: false };
 
-describe('W40-S06 parseYearCalendar', () => {
+describe('W40-S06 kalendarz roczny GUS: parseYearCalendar', () => {
   const items: Item[] = cal.parseYearCalendar(html, 2026);
-
-  it('czyta daty i tytuły z nagranej strony (rok z argumentu)', () => {
-    const pop = items.find((x) => x.title.startsWith('Ludność. Stan i struktura'));
-    expect(pop?.date).toBe('2026-04-29');
-    expect(pop?.title).toBe('Ludność. Stan i struktura oraz ruch naturalny w przekroju terytorialnym w 2025 r. Stan w dniu 31 grudnia');
-    expect(pop?.href).toMatch(/^https:\/\/stat\.gov\.pl\/obszary-tematyczne\/ludnosc\//);
-    expect(items.find((x) => x.title === 'Bezrobocie rejestrowane 1 kwartał 2026 r.')?.date).toBe('2026-06-25');
-    expect(items.find((x) => x.title === 'Turystyka w 2025 r.')?.date).toBe('2026-06-30');
-    expect(items.find((x) => x.title.startsWith('Mały Rocznik'))?.date).toBe('2026-07-15');
-    expect(cal.parseYearCalendar(html, 2027).find((x: Item) => x.title === 'Turystyka w 2025 r.')?.date).toBe('2027-06-30');
+  it('czyta daty, tytuły i linki z nagranej strony (miesiąc z nagłówka, dzień z kolumny, rok z argumentu)', () => {
+    const lud = find(items, /^Ludność\. Stan i struktura/);
+    expect(lud?.date).toBe('2026-04-29');
+    expect(lud?.title).toBe('Ludność. Stan i struktura oraz ruch naturalny w przekroju terytorialnym w 2025 r. Stan w dniu 31 grudnia');
+    expect(lud?.href).toMatch(/^https:\/\/stat\.gov\.pl\//);
+    expect(find(items, /^Pogłowie świń/)?.date).toBe('2026-01-28');
+    expect(find(items, /^Turystyka w 2025/)?.date).toBe('2026-06-30');
+    expect(find(items, /^Powierzchnia i ludność/)?.date).toBe('2026-07-21');
+    expect(items).toHaveLength(11);
+    expect(cal.parseYearCalendar(html, 2027).every((x: Item) => x.date.startsWith('2027-'))).toBe(true);
   });
-
-  it('wiersz bez dnia albo z niepoprawnym dniem jest pomijany; encje i &#8203; są dekodowane', () => {
-    const row = (title: string, day: string) => `<tr><td class="text-left"><div><a href="https://stat.gov.pl/x">${title}</a></div></td><td> ${day} </td></tr>`;
-    const page = `<h2 class="month-02" data-name="month-02">Luty</h2><table class="nice-table">${row('Bez dnia', '')}${row('Zły dzień', '30')}${row('Tekst', 'abc')}${row('Turystyka&#8203; &amp; noclegi​', '3')}</table>`;
-    expect(cal.parseYearCalendar(page, 2026)).toEqual([{ date: '2026-02-03', title: 'Turystyka & noclegi', href: 'https://stat.gov.pl/x' }]);
+  it('pomija wiersz bez dnia i z niepoprawnym dniem; dekoduje encje i usuwa &#8203;', () => {
+    const row = (title: string, day: string) => `<tr><td class="text-left"><div><a href="/a,${day}.html">${title}</a></div></td><td>${day}</td></tr>`;
+    const page = `<h2 class="month-02" data-name="month-02">Luty</h2><table class="nice-table">${row('Bez dnia', ' ')}${row('Za duży dzień', '30')}${row('Zły dzień', 'x')}${row('Ceny&#8203; &amp; usługi​', '3')}</table>`;
+    expect(cal.parseYearCalendar(page, 2026)).toEqual([{ date: '2026-02-03', title: 'Ceny & usługi', href: '/a,3.html' }]);
+    expect(cal.parseYearCalendar('<p>brak tabeli</p>', 2026)).toEqual([]);
   });
 });
 
-describe('W40-S06 loadYearCalendar', () => {
+describe('W40-S06 kalendarz roczny GUS: loadYearCalendar', () => {
   it('now = 10 czerwca, ahead = 21 → tylko pozycje 10.06–01.07', async () => {
     const urls: string[] = [];
-    const out: Item[] = await cal.loadYearCalendar(async (u: string) => (urls.push(u), html), { now: new Date('2026-06-10T10:00:00Z'), ahead: 21 });
-    expect(urls).toEqual([cal.YEAR_URL]);
-    expect(out.length).toBeGreaterThan(0);
+    const out: Item[] = await cal.loadYearCalendar(async (u: string) => (urls.push(u), html), { now: new Date('2026-06-10T08:00:00Z'), ahead: 21 });
+    expect(urls).toEqual(['https://stat.gov.pl/kalendarz-roczny/']);
+    expect(out.map((x) => x.date)).toEqual(['2026-06-10', '2026-06-25', '2026-06-30', '2026-07-01']);
     expect(out.every((x) => x.date >= '2026-06-10' && x.date <= '2026-07-01')).toBe(true);
-    const dates = out.map((x) => x.date);
-    expect(dates).toContain('2026-06-10');
-    expect(dates).toContain('2026-07-01');
-    expect(dates).not.toContain('2026-06-09');
-    expect(dates).not.toContain('2026-07-02');
-    expect(dates).toEqual([...dates].sort());
   });
-
-  it('błąd sieci albo brak strony → pusta lista, bez wyjątku', async () => {
-    const now = new Date('2026-06-10T10:00:00Z');
-    await expect(cal.loadYearCalendar(async () => { throw new Error('sieć'); }, { now })).resolves.toEqual([]);
-    await expect(cal.loadYearCalendar(async () => null, { now })).resolves.toEqual([]);
-    await expect(cal.loadYearCalendar(() => { throw new Error('sync'); }, { now })).resolves.toEqual([]);
+  it('domyślnie ahead = 21', async () => {
+    const out: Item[] = await cal.loadYearCalendar(async () => html, { now: new Date('2026-06-10T08:00:00Z') });
+    expect(out.at(-1)?.date).toBe('2026-07-01');
+  });
+  it('błąd sieci → pusta lista, bez wyjątku (także brak strony)', async () => {
+    await expect(cal.loadYearCalendar(async () => { throw new Error('sieć'); }, { now: new Date('2026-06-10T08:00:00Z') })).resolves.toEqual([]);
+    await expect(cal.loadYearCalendar(async () => null, { now: new Date('2026-06-10T08:00:00Z') })).resolves.toEqual([]);
+    await expect(pre.loadPlannedPremieres(() => Promise.reject(new Error('sieć')), { indicators, variables }, { now: new Date('2026-06-10T08:00:00Z') })).resolves.toEqual([]);
   });
 });
 
-describe('W40-S06 dopasowanie zapowiedzi', () => {
-  it('„Bezrobocie rejestrowane …” pasuje do bezrobocia, „Pogłowie świń …” do niczego', () => {
-    const items: Item[] = cal.parseYearCalendar(html, 2026);
-    const unemp = items.find((x) => x.title.startsWith('Bezrobocie rejestrowane'));
-    expect(pre.matchPublication(unemp, { indicators })?.main).toContain('unemployment-rate');
-    expect(pre.matchPublication({ date: '2026-01-28', title: 'Pogłowie świń według stanu w grudniu 2025 r.', href: 'https://stat.gov.pl/p' }, { indicators })).toBeNull();
+describe('W40-S06 zapowiedzi w księdze kalendarium', () => {
+  const items: Item[] = cal.parseYearCalendar(html, 2026);
+  it('„Bezrobocie rejestrowane …” pasuje do wskaźnika bezrobocia, „Pogłowie świń …” do niczego', () => {
+    const unemployment = pre.matchPublication(find(items, /^Bezrobocie rejestrowane/), { indicators, variables });
+    expect(unemployment?.main).toContain('unemployment-rate');
+    expect(unemployment?.library).toEqual([1]);
+    expect(pre.matchPublication(find(items, /^Pogłowie świń/), { indicators, variables })).toBeNull();
   });
-
-  it('plannedPremieres bierze z kalendarza rocznego tylko pasujące pozycje', async () => {
-    const out = await pre.plannedPremieres(async () => html, { indicators }, { now: new Date('2026-06-10T10:00:00Z') });
-    expect(out.map((p: { title: string }) => p.title)).toContain('Bezrobocie rejestrowane 1 kwartał 2026 r.');
-    expect(out.every((p: { main: string[]; library: number[] }) => p.main.length + p.library.length > 0)).toBe(true);
-    await expect(pre.plannedPremieres(async () => { throw new Error('sieć'); }, { indicators })).resolves.toEqual([]);
+  it('zapowiedzi trafiają do księgi jako planned z datą; dwa przebiegi dają jeden wpis', async () => {
+    const now = new Date('2026-06-10T08:00:00Z');
+    const run = () => pre.loadPlannedPremieres(async () => html, { indicators, variables }, { now });
+    const first = await run();
+    expect(first.map((p: { date: string }) => p.date)).toContain('2026-06-25');
+    let l = pre.updateLedger(null, { today: '2026-06-10', premieres: first, factsOf: () => old });
+    l = pre.updateLedger(l, { today: '2026-06-10', premieres: await run(), factsOf: () => old });
+    const same = l.entries.filter((e: Item) => e.date === '2026-06-25' && /^Bezrobocie/.test(e.title));
+    expect(same).toHaveLength(1);
+    expect(same[0].library).toEqual([{ id: 1, state: 'planned', base: 2024 }]);
   });
-});
-
-describe('W40-S06 księga: zapowiedzi', () => {
-  const planned = { date: '2026-06-25', title: 'Bezrobocie rejestrowane 1 kwartał 2026 r.', href: 'https://stat.gov.pl/rok/bezrobocie', main: ['unemployment-rate'], library: [7] };
-  const factsOf = () => ({ lastYear: 2024, niche: false });
-
-  it('dwa przebiegi z tą samą zapowiedzią dają jeden wpis (stan planned)', () => {
-    const one = pre.updateLedger({ entries: [] }, { today: '2026-06-10', premieres: [planned], factsOf });
-    const two = pre.updateLedger(one, { today: '2026-06-11', premieres: [planned], factsOf });
-    expect(two.entries).toHaveLength(1);
-    expect(two.entries[0].library).toEqual([{ id: 7, base: 2024, state: 'planned' }]);
-  });
-
-  it('ten sam tytuł i data z innym adresem (kalendarium dnia) nie robi duplikatu; po premierze wpis idzie ścieżką jak dziś', () => {
-    const one = pre.updateLedger({ entries: [] }, { today: '2026-06-10', premieres: [planned], factsOf });
-    const daily = { ...planned, title: 'Bezrobocie  rejestrowane 1 kwartał 2026 r. ', href: 'https://stat.gov.pl/dzien/bezrobocie' };
-    const two = pre.updateLedger(one, { today: '2026-06-25', premieres: [daily], factsOf });
-    expect(two.entries).toHaveLength(1);
-    expect(two.entries[0].library).toEqual([{ id: 7, base: 2024, state: 'waiting' }]);
-    const three = pre.updateLedger(two, { today: '2026-06-26', premieres: [], factsOf: () => ({ lastYear: 2025, niche: false, doneOn: '2026-06-26' }) });
-    expect(three.entries[0].library[0]).toMatchObject({ id: 7, state: 'downloaded' });
-  });
-
-  it('mergePremieres: zapowiedź o tym samym tytule i dniu co publikacja dnia nie jest dublowana', () => {
-    const daily = { ...planned, href: 'https://stat.gov.pl/dzien/bezrobocie' };
-    const other = { ...planned, date: '2026-06-30', title: 'Turystyka w 2025 r.' };
-    expect(pre.mergePremieres([daily], [planned, other])).toEqual([daily, other]);
+  it('ta sama publikacja z podstrony dnia (inny link) nie tworzy drugiego wpisu i idzie dalej ścieżką jak dziś', async () => {
+    const planned = await pre.loadPlannedPremieres(async () => html, { indicators, variables }, { now: new Date('2026-06-10T08:00:00Z') });
+    let l = pre.updateLedger(null, { today: '2026-06-10', premieres: planned, factsOf: () => old });
+    const day = pre.findPremieres([{ date: '2026-06-25', title: 'Bezrobocie rejestrowane 1 kwartał 2026 r.', href: '/obszary-tematyczne/rynek-pracy/bezrobocie,4,1.html' }], { indicators, variables });
+    l = pre.updateLedger(l, { today: '2026-06-25', premieres: day, factsOf: () => old });
+    const same = l.entries.filter((e: Item) => e.date === '2026-06-25' && /^Bezrobocie/.test(e.title));
+    expect(same).toHaveLength(1);
+    expect(same[0].library[0].state).toBe('waiting');
   });
 });

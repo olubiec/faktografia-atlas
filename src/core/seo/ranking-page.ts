@@ -7,14 +7,13 @@ import type { Unit } from '../units/types';
 import { placeIn, plNumber, shortIndicatorName, showValue } from './sentences';
 import { indicatorSlug, slugify, type SlugUnit, type UnitPaths } from './slug';
 import type { MapValue } from './ranking-map';
-import { titleIndicatorName } from './title-names';
+import { rankingTitle } from './ranking-title';
 import type { PageIndicator, PageLink } from './unit-page';
 
 export type RankingLevel = Unit['level'];
 export const RANKING_ROOT = '/ranking';
 /** Ranking gmin w Polsce: tyle pozycji z góry i z dołu tabeli (warunek S10). */
 export const NATIONAL_GMINA_SHOWN = 100;
-const TITLE_MAX = 65;
 const DESC_MIN = 70;
 const DESC_MAX = 160;
 
@@ -33,12 +32,7 @@ export interface RankingSpec {
 }
 
 /** Wpis z public/data/explanations.json (tylko pola potrzebne stronie). */
-export interface RankingExplanation {
-  indicatorId: string;
-  short?: string | null;
-  howToRead?: string | null;
-  definitionUrl?: string | null;
-}
+export interface RankingExplanation { indicatorId: string; short?: string | null; howToRead?: string | null; definitionUrl?: string | null }
 
 export interface RankingContext {
   units: readonly SlugUnit[];
@@ -51,12 +45,7 @@ export interface RankingContext {
   indexGminy: boolean;
 }
 
-export interface RankingRow {
-  rank: number;
-  name: string;
-  path: string;
-  value: string;
-}
+export interface RankingRow { rank: number; name: string; path: string; value: string }
 
 export interface RankingPage {
   spec: RankingSpec;
@@ -65,6 +54,8 @@ export interface RankingPage {
   description: string;
   h1: string;
   lead: string[];
+  /** „Pytania i odpowiedzi” (D12): najwyższa, najniższa, mediana, zmiana od 2015 r.; pusta bez danych. */
+  answers: { q: string; a: string }[];
   /** Krótko (short) i „jak czytać” z explanations.json oraz link do definicji GUS. */
   explanation: { short: string | null; howToRead: string | null; definitionUrl: string | null };
   year: number | null;
@@ -107,6 +98,15 @@ export function median(sorted: readonly number[]): number | null {
   return sorted.length % 2 ? sorted[mid]! : (sorted[mid - 1]! + sorted[mid]!) / 2;
 }
 
+const WHICH: Record<RankingLevel, string> = { woj: 'Które województwo', pow: 'Który powiat', gmi: 'Która gmina' };
+/** Jednostka z największym wzrostem od 2015 r. (różnica w jednostce wskaźnika), gdy 2015 r. ma ≥ 90% jednostek z rankingu. */
+function biggestRise(values: IndicatorValues, ranked: readonly RankedUnit[], year: number) {
+  const from = year > 2015 ? values.years.indexOf(2015) : -1;
+  const changes = from < 0 ? [] : ranked.flatMap((r) => { const old = values.values[r.teryt]?.[from]; return typeof old === 'number' ? [{ r, old, diff: r.value - old }] : []; });
+  const best = changes.length >= 0.9 * ranked.length ? changes.reduce<(typeof changes)[number] | null>((m, c) => (!m || c.diff > m.diff ? c : m), null) : null;
+  return best && best.diff > 0 ? best : null;
+}
+
 const pick = (options: string[], max: number) => options.find((o) => o.length <= max) ?? options[options.length - 1]!;
 
 /** Buduje model jednej strony rankingu. */
@@ -138,8 +138,19 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
   const y = year === null ? '' : ` ${year}`;
 
   const lead: string[] = [];
+  const answers: RankingPage['answers'] = [];
   if (first && last && year !== null) {
     const med = median(ranked.map((r) => r.value).sort((a, b) => a - b));
+    // „Pytania i odpowiedzi” (D12): kierunek według wartości, nie higherIsBetter; liczby te same co w tabeli i leadzie.
+    const [high, low, gus, about] = [asc ? last : first, asc ? first : last, `(GUS, ${year})`, `wartość wskaźnika „${short}”`];
+    const rise = biggestRise(values, ranked, year);
+    const by = rise && (ind.unit === '%' ? `${plNumber(rise.diff, 1)} pkt proc.` : showValue(rise.diff, ind.unit));
+    answers.push(
+      { q: `${WHICH[spec.level]} ${where} ma najwyższą ${about}?`, a: `Najwyższą wartość ma ${high.name}: ${high.value} ${gus}.` },
+      { q: `${WHICH[spec.level]} ${where} ma najniższą ${about}?`, a: `Najniższą wartość ma ${low.name}: ${low.value} ${gus}.` },
+      ...(med === null ? [] : [{ q: `Ile wynosi „${short}” ${where} (mediana ${gen})?`, a: `Mediana dla ${plNumber(ranked.length)} ${gen} ${where} wynosi ${showValue(med, ind.unit)} ${gus}.` }]),
+      ...(rise ? [{ q: `Gdzie ${about} wzrosła najbardziej od 2015 r.?`, a: `Największy wzrost: ${ctx.headings.get(rise.r.teryt) ?? rise.r.name} – o ${by}, z ${showValue(rise.old, ind.unit)} do ${showValue(rise.r.value, ind.unit)} ${gus}.` }] : []),
+    );
     lead.push(
       `Liczba ${gen} ${where} z danymi GUS za ${year} r.: ${plNumber(ranked.length)}.`,
       `Listę otwiera ${first.name} z ${asc ? 'najniższą' : 'najwyższą'} wartością (${first.value}), a zamyka ${last.name} z ${asc ? 'najwyższą' : 'najniższą'} (${last.value}).`,
@@ -154,15 +165,7 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
     lead.push(`GUS nie podaje wskaźnika „${short}” dla ${gen} ${where}. Zobacz ranking powiatów.`);
   }
 
-  const h1 = `${short} – ranking ${gen} ${where}${y}`;
-  // Krótka nazwa wskaźnika tylko wtedy, gdy pełna nie mieści się w 65 znakach (H1 zostaje pełny).
-  const compact = titleIndicatorName(ind);
-  const title = pick(
-    voiv
-      ? [h1, `${short} – ranking gmin, woj. ${voiv.name}${y}`, `${short} – gminy, woj. ${voiv.name}`, `${compact} – ranking gmin, woj. ${voiv.name}${y}`, `${compact} – gminy, woj. ${voiv.name}`]
-      : [h1, `${short} – ranking ${gen}${y}`, `${short} – ranking ${gen}`, `${compact} – ranking ${gen} w Polsce${y}`, `${compact} – ranking ${gen}${y}`],
-    TITLE_MAX,
-  );
+  const { h1, title } = rankingTitle({ ind, short, level: spec.level, gen, where, voivName: voiv?.name ?? null, year });
   // Opis: najpierw sama odpowiedź („gdzie najwięcej/najmniej”, W39-S01) z wiersza `first`; dalej warianty zapasowe.
   const descriptions = first && last ? [
     `${asc ? 'Najmniej' : 'Najwięcej'}: ${first.name} – ${first.value} (GUS,${y}). Ranking ${plNumber(ranked.length)} ${gen} ${where} według wskaźnika „${short}”.`,
@@ -175,9 +178,8 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
 
   const ex = ctx.explanations.find((e) => e.indicatorId === ind.id);
   const national = (level: RankingLevel): PageLink => ({ teryt: '', name: LEVELS[level].label, path: rankingPath(ind, level) });
-  const voivodeships = ctx.units.filter((u) => u.level === 'woj');
-  const voivLinks = voivodeships
-    .filter((v) => v.teryt !== voiv?.teryt)
+  const voivLinks = ctx.units
+    .filter((v) => v.level === 'woj' && v.teryt !== voiv?.teryt)
     .map((v) => ({ teryt: v.teryt, name: `Województwo ${v.name}`, path: rankingPath(ind, 'gmi', v) }));
   const related = voiv
     ? [
@@ -190,19 +192,10 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
       ];
 
   return {
-    spec,
-    path: spec.path,
-    title,
-    description,
-    h1,
-    lead,
+    spec, path: spec.path, title, description, h1, lead, answers,
     explanation: { short: ex?.short ?? null, howToRead: ex?.howToRead ?? null, definitionUrl: ex?.definitionUrl ?? null },
-    year,
-    total: ranked.length,
-    top,
-    bottom,
-    indicatorName: short,
-    unit: ind.unit,
+    year, total: ranked.length, top, bottom,
+    indicatorName: short, unit: ind.unit,
     scopeName: voiv ? `województwo ${voiv.name}` : 'Polska',
     mapHref: `/mapa?i=${encodeURIComponent(ind.id)}&l=${spec.level}`,
     mapValues: !voiv && spec.level === 'gmi' ? [] : ranked.map((r) => ({ teryt: r.teryt, name: ctx.headings.get(r.teryt) ?? r.name, value: r.value })),
