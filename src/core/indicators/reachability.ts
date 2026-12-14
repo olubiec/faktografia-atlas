@@ -1,4 +1,5 @@
 // Strażnik osiągalności wskaźników – czysta funkcja audytu (pliki czyta test, nie moduł).
+import seo from '../../../config/seo.json';
 import type { Indicator } from '../profile/profile';
 import { normalize } from '../search/normalize';
 import { buildRegistry, isLibraryIndicatorId, type AvailableFile } from './registry';
@@ -10,6 +11,8 @@ export type AuditInput = {
   basic?: readonly string[];
   /** Województwo -> id wskaźników z klucza `years` pliku profilu. */
   profileShards?: Record<string, string[]>;
+  /** Pliki wartości rankingów z biblioteki (config/seo.json → libraryRankings, D13); domyślnie z configu. */
+  libraryRankingIds?: readonly string[];
 };
 
 export type AuditResult = { checked: number; problems: string[] };
@@ -34,6 +37,7 @@ function findDuplicates(ids: string[]): string[] {
 /** Zwraca listę problemów (po polsku, każdy z id) i liczbę sprawdzonych wskaźników. */
 export function auditIndicators(input: AuditInput): AuditResult {
   const { main, valuesFileIds, available, basic = [], profileShards } = input;
+  const libraryRankingIds = new Set(input.libraryRankingIds ?? seo.libraryRankings.map((r) => r.id));
   const problems: string[] = [];
   const mainIds = new Set(main.map((i) => i.id));
   const files = new Set(valuesFileIds);
@@ -45,7 +49,7 @@ export function auditIndicators(input: AuditInput): AuditResult {
     if (!files.has(id)) problems.push(`wskaźnik ${id} bez pliku wartości`);
   }
   for (const id of files) {
-    if (!mainIds.has(id)) problems.push(`plik bez wpisu w config: ${id}`);
+    if (!mainIds.has(id) && !libraryRankingIds.has(id)) problems.push(`plik bez wpisu w config: ${id}`);
   }
   for (const id of basic) {
     if (!mainIds.has(id)) problems.push(`wskaźnik podstawowy ${id} nie istnieje w configu`);
