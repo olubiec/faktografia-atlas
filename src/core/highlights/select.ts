@@ -2,9 +2,10 @@
 // skorelowanych, regułą uczciwości (mocna i słabsza strona) i korektą powszechności faktu głównego.
 import type { Level } from '../facts/types';
 import { candidatesFrom, type Candidate } from './candidates';
+import { COMBO, ComboIndex, comboKey, pickCombos, type ComboCandidate } from './combos';
 import { CorrelationCache } from './correlation';
 import { LEVELS, prepareAll, type Prepared } from './prepare';
-import type { DistTuple, Highlight, HighlightsBuild, HighlightsConfig, HighlightsInput, SourceMeta } from './types';
+import type { ComboHighlight, DistTuple, Highlight, HighlightsBuild, HighlightsConfig, HighlightsInput, SourceMeta } from './types';
 
 const byScore = (a: Candidate, b: Candidate) =>
   b.score - a.score || (a.indicatorId as string).localeCompare(b.indicatorId as string) || a.type.localeCompare(b.type);
@@ -70,9 +71,14 @@ export function selectUnit(all: Candidate[], lim: Limits): Highlight[] {
       out.push(strip(c));
     }
   }
-  const main = out.filter((h) => h.type !== 'T' && h.type !== 'P').sort((a, b) => b.score - a.score);
-  const tail = out.filter((h) => h.type === 'T' || h.type === 'P').sort((a, b) => b.score - a.score);
-  return [...main, ...tail];
+  return ordered(out);
+}
+
+/** Kolejność zestawu: wyróżniki bez T/P według punktów, potem T/P (J jak zwykły wyróżnik). */
+export function ordered(list: readonly Highlight[]): Highlight[] {
+  const soft = (h: Highlight) => h.type === 'T' || h.type === 'P';
+  const by = (a: Highlight, b: Highlight) => b.score - a.score;
+  return [...list.filter((h) => !soft(h)).sort(by), ...list.filter(soft).sort(by)];
 }
 
 function strip(c: Candidate): Highlight {
@@ -108,6 +114,7 @@ export function buildHighlights(inp: HighlightsInput): HighlightsBuild {
     (dist.get(p.meta.id) ?? dist.set(p.meta.id, {}).get(p.meta.id) as Partial<Record<Level, DistTuple>>)[p.level] = p.dist;
   }
   const byUnit = new Map<string, Highlight[]>();
+  const combos = new Map<string, ComboHighlight[]>();
   const th = inp.config.thresholds;
   for (const level of LEVELS) {
     const ids = levels[level].ids;
@@ -121,24 +128,52 @@ export function buildHighlights(inp: HighlightsInput): HighlightsBuild {
       const list2 = own.flatMap((p: Prepared) => candidatesFrom(p, ctx, newest));
       if (list2.length) cands.set(t, list2);
     }
+    // Kandydaci J (combos.ts) po wyborze mocnych kandydatów: pary z wybranych K/R miejsca.
+    const index = new ComboIndex(ids, corr, inp.config);
+    const jCands = new Map<string, ComboCandidate[]>();
+    for (const [t, cs] of cands) {
+      const hs = selectUnit(cs, lim);
+      const picked = cs.filter((c) => hs.some((h) => h.indicatorId === c.indicatorId && h.type === c.type));
+      const js = index.candidates(t, picked, cs);
+      if (js.length) jCands.set(t, js);
+    }
     // Korekta powszechności: ten sam fakt główny na > commonShare jednostek → × commonFactor, najwyżej commonPasses razy.
+    // J liczy się do niej, gdy wyprzedza najmocniejszy zwykły wyróżnik miejsca.
     const factor = new Map<string, number>();
+    const adjust = <C extends { key: string; score: number }>(c: C): C => (factor.has(c.key) ? { ...c, score: c.score * (factor.get(c.key) as number) } : c);
     let result = new Map<string, Highlight[]>();
+    let picks = new Map<string, ComboHighlight[]>();
     for (let pass = 0; pass <= th.commonPasses; pass++) {
       result = new Map();
+      picks = new Map();
       const counts = new Map<string, number>();
-      for (const [t, cs] of cands) {
-        const adj = factor.size ? cs.map((c) => (factor.has(c.key) ? { ...c, score: c.score * (factor.get(c.key) as number) } : c)) : cs;
-        const hs = selectUnit(adj, lim);
-        result.set(t, hs);
-        const k = leadKey(hs[0]);
+      const bump = (k: string | null) => {
         if (k) counts.set(k, (counts.get(k) ?? 0) + 1);
+      };
+      for (const [t, cs] of cands) {
+        const js = jCands.get(t);
+        const all = selectUnit(factor.size ? cs.map(adjust) : cs, lim);
+        const { combos: j, regular: hs } = js ? pickCombos(factor.size ? js.map(adjust) : js, all, inp.config) : { combos: [], regular: all };
+        result.set(t, hs);
+        bump(leadKey(hs[0]));
+        if (!j.length) continue;
+        picks.set(t, j);
+        if (j[0].score > (leadKey(hs[0]) ? hs[0].score : 0)) bump(comboKey(j[0]));
       }
       const over = [...counts].filter(([, n]) => n > th.commonShare * cands.size).map(([k]) => k);
       if (!over.length || pass === th.commonPasses) break;
       for (const k of over) factor.set(k, (factor.get(k) ?? 1) * inp.config.thresholds.commonFactor);
     }
-    for (const [t, hs] of result) byUnit.set(t, hs);
+    // Rzadkość: J najwyżej na maxShare jednostek poziomu (najmocniejsze J); pozostałe wracają do zwykłego zestawu.
+    const capped = [...picks].sort(([a, x], [b, y]) => y[0].score - x[0].score || a.localeCompare(b)).slice(Math.floor(COMBO.maxShare * cands.size));
+    for (const [t] of capped) {
+      picks.delete(t);
+      const cs = cands.get(t) as Candidate[];
+      result.set(t, selectUnit(factor.size ? cs.map(adjust) : cs, lim));
+    }
+    // byUnit = pełny zestaw miejsca (J na swoim miejscu według punktów); combos = same J.
+    for (const [t, hs] of result) byUnit.set(t, ordered([...hs, ...(picks.get(t) ?? [])]));
+    for (const [t, j] of picks) combos.set(t, j);
   }
-  return { byUnit, meta, dist };
+  return { byUnit, combos, meta, dist };
 }

@@ -1,6 +1,6 @@
 // Karta wyróżnika (KONCEPT-WYROZNIKI §7, §9): etykieta typu z ikoną, duża liczba, zdanie, mini-kontekst, źródło
 // i „Pokaż na mapie”. Ta sama karta w profilu (H03) i na stronie startowej (H05). Tekst tylko przez React.
-import { Community, Compass, GraphUp, Group, Leaderboard, Medal, Ruler, StatsUpSquare } from 'iconoir-react';
+import { Community, Compass, Fingerprint, GraphUp, Group, Leaderboard, Medal, Ruler, StatsUpSquare } from 'iconoir-react';
 import { Link } from 'react-router';
 import { Button } from '@/components/ui/button';
 import type { HighlightCard as Card } from '@/core/highlights/cards';
@@ -17,6 +17,7 @@ const ICONS: Record<HighlightType, typeof GraphUp> = {
   W: Leaderboard,
   T: Compass,
   P: Group,
+  J: Fingerprint,
 };
 
 /** Duża liczba bez długiej jednostki („27 003” + „na 1000 mieszkańców”); krótkie (%, zł) zostają przy liczbie. */

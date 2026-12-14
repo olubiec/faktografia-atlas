@@ -64,6 +64,7 @@ const PHRASES: Record<string, string> = {
   ...Object.fromEntries(Object.entries(config.indicators).map(([id, v]) => [id, v.phrase])),
   ...(config.phrases as Record<string, string>),
 };
+const ONLY_SUCH = { gmi: 'jedyna taka gmina', pow: 'jedyny taki powiat', woj: 'jedyne takie województwo' } as const;
 const TYPICAL = { gmi: 'w typowej gminie', pow: 'w typowym powiecie', woj: 'w typowym województwie' } as const;
 const lowerFirst = (s: string) => (/^\p{Lu}\p{Ll}/u.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s);
 const subjectOf = (shard: HighlightsShard, h: Highlight) => indicatorOf(shard, h.indicatorId)?.[1] ?? '';
@@ -108,6 +109,8 @@ function titleCandidates(heading: string, shard: HighlightsShard, h: Highlight, 
       return [`${heading}: ${subject} ${valueText(h.value, unit)} – ${c.count} z ${c.total} ${w.genPl} ma tyle lub ${c.dir === 1 ? 'więcej' : 'mniej'}`];
     case 'Z':
       return [`${heading}: ${subject} ${changeText(h, unit)} od ${c.fromYear}`];
+    case 'J':
+      return [`${heading}: ${subject} i ${lowerFirst(indicatorOf(shard, c.second)?.[1] ?? '')} – ${ONLY_SUCH[h.level]} w Polsce`];
     default:
       return [];
   }
@@ -182,7 +185,8 @@ export function highlightsSection(teryt: string, heading: string, ctx: Highlight
     return {
       type: h.type,
       indicatorId: h.indicatorId,
-      heading: subject || c.label,
+      // J łączy dwa tematy – nagłówek z etykiety („Jedyne w Polsce”), nie z pierwszego wskaźnika.
+      heading: h.type === 'J' ? c.label : subject || c.label,
       label: c.label,
       number: c.number,
       sentence: c.sentence,

@@ -1,5 +1,6 @@
 // HTML sekcji „Co wyróżnia …” strony miejsca (wydzielone z highlight-page.ts – limit linii).
-// Obrazek karty (S12) jak w aplikacji (src/view/highlights/HighlightContext.tsx): słupki M/Z/S, skala K/R/T.
+// Obrazek karty (S12) jak w aplikacji (src/view/highlights/HighlightContext.tsx): słupki M/Z/S, skala K/R/T/J
+// (J: miejsce na skali pierwszego wskaźnika pary).
 import type { Level } from '../facts/types';
 import type { HighlightsShard } from '../highlights/codec';
 import { levelWords, num, valueText } from '../highlights/sentences';
@@ -42,7 +43,7 @@ function position(h: Highlight, dist: DistTuple | null): number | null {
     return c.dir === 1 ? 1 - fromEnd : fromEnd;
   }
   if (dist && dist[2] > dist[1]) return Math.min(1, Math.max(0, (h.value - dist[1]) / (dist[2] - dist[1])));
-  if (c.kind === 'R') return c.dir === 1 ? 1 : 0;
+  if (c.kind === 'R' || c.kind === 'J') return c.dir === 1 ? 1 : 0;
   return c.kind === 'T' ? 0.5 : null;
 }
 
@@ -54,6 +55,7 @@ export function highlightVisual(h: Highlight, unit: string, name: string, dist: 
   switch (c.kind) {
     case 'K':
     case 'R':
+    case 'J':
     case 'T': {
       const x = position(h, dist);
       if (x === null) return null;

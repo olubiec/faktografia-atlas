@@ -76,7 +76,7 @@ function scalePosition(h: Highlight, dist: DistTuple | null | undefined): number
     const [, lo, hi] = dist;
     if (hi > lo) return clamp01((h.value - lo) / (hi - lo));
   }
-  if (c.kind === 'R') return c.dir === 1 ? 1 : 0;
+  if (c.kind === 'R' || c.kind === 'J') return c.dir === 1 ? 1 : 0;
   if (c.kind === 'T') return 0.5;
   return null;
 }
@@ -109,6 +109,7 @@ export function HighlightContext({ highlight: h, unit, name, dist }: HighlightCo
   switch (c.kind) {
     case 'K':
     case 'R':
+    case 'J':
     case 'T':
       return <Scale h={h} name={name} unit={unit} dist={dist} />;
     case 'M': {
