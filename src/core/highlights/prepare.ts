@@ -97,7 +97,7 @@ function prepareOne(src: HighlightSource, meta: SourceMeta, level: Level, lx: Le
   };
 }
 
-/** Wszystkie wskaźniki × poziomy; odpadają za stare (rok < najnowszy − maxAgeYears na danym poziomie). */
+/** Wszystkie wskaźniki × poziomy; próg config.levels[poziom].minUnits (jednostki z wartością) i świeżość: odpadają za stare (rok < najnowszy − maxAgeYears na danym poziomie). */
 export function prepareAll(inp: HighlightsInput): { list: Prepared[]; levels: Record<Level, LevelIndex> } {
   const levels = {} as Record<Level, LevelIndex>;
   for (const l of LEVELS) {
