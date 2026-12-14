@@ -213,10 +213,10 @@ _poniedziałek_
 
 - ✅ zrobione:
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+  - 02:10 · Pobranie danych GUS do mapy
   - 06:17 · Raport tygodniowy SEO (Search Console)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - 🕐 jeszcze nie było przebiegu:
-  - 02:10 · Pobranie danych GUS do mapy
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - 05:17 · Kontrola strony na produkcji
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
@@ -225,7 +225,8 @@ _poniedziałek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ✅ Odświeżenie tego kalendarza · 3 przebiegi · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49196721912)
+- ✅ Odświeżenie tego kalendarza · 4 przebiegi · harmonogram, po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49196721912)
+- ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49323640791)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49196694350)
 - ✅ Raport tygodniowy SEO (Search Console) · 1 przebieg · ręcznie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49287754801)
 - ❌ Testy (CI) · 8 przebiegów · push, pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49214631361)
