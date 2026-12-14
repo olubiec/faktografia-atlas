@@ -140,7 +140,13 @@ try {
   const explanations = await readJson(path.join(dataDir, 'explanations.json'));
   const values = {};
   for (const ind of indicators) values[ind.id] = await readJson(path.join(dataDir, 'values', `${ind.id}.json`));
-  const rankingCtx = { units, paths, headings: ranking.rankingHeadings(units), indicators, explanations: explanations.items, indexGminy: config.indexGminy };
+  // W41-S11 (D13): rankingi zmiennych z biblioteki (config/seo.json → libraryRankings); bez pliku wartości strony nie powstają.
+  const library = [];
+  for (const lib of config.libraryRankings ?? []) {
+    const v = await readJson(path.join(dataDir, 'values', `${lib.id}.json`)).catch((e) => { if (e.code === 'ENOENT') return null; throw e; });
+    if (v) { values[lib.id] = v; library.push(lib); } else console.log(`Ranking ${lib.id}: brak pliku wartości – pomijam.`);
+  }
+  const rankingCtx = { units, paths, headings: ranking.rankingHeadings(units), indicators, explanations: explanations.items, indexGminy: config.indexGminy, library };
   // Statyczne mapy rankingów: granice z public/geo (to samo źródło co mapa na /mapa).
   const topo = await readJson(path.join(root, 'public/geo/admin.topo.json'));
   const geo = Object.fromEntries(['woj', 'pow', 'gmi'].map((l) => [l, feature(topo, topo.objects[l]).features]));
@@ -207,7 +213,7 @@ try {
   const discover = await vite.ssrLoadModule('/src/core/seo/discover-site.ts');
   const { topicsSection } = await vite.ssrLoadModule('/src/core/seo/discover-template.ts');
   const { topicsOf } = await vite.ssrLoadModule('/src/core/seo/topics.ts');
-  const placesExtra = `${ranking.rankingIndexSection(indicators)}\n${topicsSection(topicsOf(indicators))}`;
+  const placesExtra = `${ranking.rankingIndexSection(indicators, 'rankingi', library)}\n${topicsSection(topicsOf(indicators))}`;
   const placesHtml = renderPlacesPage(placesIndex(units), { css, escapeAttr, escapeHtml, absoluteUrl }, placesExtra);
   await mkdir(path.join(dist, 'miejsca'), { recursive: true });
   await writeFile(path.join(dist, 'miejsca', 'index.html'), placesHtml);
