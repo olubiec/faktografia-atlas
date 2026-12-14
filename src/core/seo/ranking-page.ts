@@ -7,14 +7,15 @@ import type { Unit } from '../units/types';
 import { placeIn, plNumber, shortIndicatorName, showValue } from './sentences';
 import { indicatorSlug, slugify, type SlugUnit, type UnitPaths } from './slug';
 import type { MapValue } from './ranking-map';
-import { titleIndicatorName } from './title-names';
+import { rankingTitle } from './ranking-title';
 import type { PageIndicator, PageLink } from './unit-page';
 
 export type RankingLevel = Unit['level'];
 export const RANKING_ROOT = '/ranking';
 /** Ranking gmin w Polsce: tyle pozycji z góry i z dołu tabeli (warunek S10). */
 export const NATIONAL_GMINA_SHOWN = 100;
-const [TITLE_MAX, DESC_MIN, DESC_MAX] = [65, 70, 160];
+const DESC_MIN = 70;
+const DESC_MAX = 160;
 
 export const LEVELS: Record<RankingLevel, { slug: string; gen: string; label: string; column: string; short: string }> = {
   woj: { slug: 'wojewodztwa', gen: 'województw', label: 'Ranking województw', column: 'Województwo', short: 'województwa' },
@@ -164,15 +165,7 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
     lead.push(`GUS nie podaje wskaźnika „${short}” dla ${gen} ${where}. Zobacz ranking powiatów.`);
   }
 
-  const h1 = `${short} – ranking ${gen} ${where}${y}`;
-  // Krótka nazwa wskaźnika tylko wtedy, gdy pełna nie mieści się w 65 znakach (H1 zostaje pełny).
-  const compact = titleIndicatorName(ind);
-  const title = pick(
-    voiv
-      ? [h1, `${short} – ranking gmin, woj. ${voiv.name}${y}`, `${short} – gminy, woj. ${voiv.name}`, `${compact} – ranking gmin, woj. ${voiv.name}${y}`, `${compact} – gminy, woj. ${voiv.name}`]
-      : [h1, `${short} – ranking ${gen}${y}`, `${short} – ranking ${gen}`, `${compact} – ranking ${gen} w Polsce${y}`, `${compact} – ranking ${gen}${y}`],
-    TITLE_MAX,
-  );
+  const { h1, title } = rankingTitle({ ind, short, level: spec.level, gen, where, voivName: voiv?.name ?? null, year });
   // Opis: najpierw sama odpowiedź („gdzie najwięcej/najmniej”, W39-S01) z wiersza `first`; dalej warianty zapasowe.
   const descriptions = first && last ? [
     `${asc ? 'Najmniej' : 'Najwięcej'}: ${first.name} – ${first.value} (GUS,${y}). Ranking ${plNumber(ranked.length)} ${gen} ${where} według wskaźnika „${short}”.`,
