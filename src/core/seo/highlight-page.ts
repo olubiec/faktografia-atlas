@@ -10,6 +10,7 @@ import { changeText, levelWords, valueText } from '../highlights/sentences';
 import type { Highlight } from '../highlights/types';
 import { TITLE_MAX } from './audit';
 import { escapeAttr as attr, escapeHtml as text } from './html';
+import { titleIndicatorName } from './title-names';
 
 export interface HighlightsContext {
   /** Plik wyróżników województwa (z krótkimi nazwami – withShortNames). */
@@ -66,11 +67,7 @@ const subjectOf = (shard: HighlightsShard, h: Highlight) => indicatorOf(shard, h
 const unitOf = (shard: HighlightsShard, h: Highlight) => indicatorOf(shard, h.indicatorId)?.[2] ?? '';
 
 /** Kierunek faktu (1 = więcej / wyżej, −1 = mniej / niżej). */
-function dirOf(h: Highlight): number {
-  const c = h.compare;
-  if (c.kind === 'M') return c.ratio >= 1 ? 1 : -1;
-  return 'dir' in c ? c.dir : 0;
-}
+const dirOf = (h: Highlight, c = h.compare): number => (c.kind === 'M' ? (c.ratio >= 1 ? 1 : -1) : 'dir' in c ? c.dir : 0);
 
 /** Klucz faktu głównego do „Podobne pod względem…”: wskaźnik + typ + kierunek. */
 export const mainKey = (h: Highlight): string => `${h.indicatorId}|${h.type}|${dirOf(h)}`;
@@ -80,8 +77,8 @@ export const mainHighlight = (cards: readonly HighlightCard[]): HighlightCard | 
   cards.find((c) => c.highlight.type !== 'T' && c.highlight.type !== 'P' && c.highlight.indicatorId !== null) ?? null;
 
 /** Kandydaci na tytuł od najdłuższego; null, gdy szablon wymaga krótkiej formy, której nie ma. */
-function titleCandidates(heading: string, shard: HighlightsShard, h: Highlight): string[] {
-  const subject = lowerFirst(subjectOf(shard, h));
+function titleCandidates(heading: string, shard: HighlightsShard, h: Highlight, name = subjectOf(shard, h)): string[] {
+  const subject = lowerFirst(name);
   const unit = unitOf(shard, h);
   const phrase = h.indicatorId ? PHRASES[h.indicatorId] : undefined;
   const w = levelWords(h.level);
@@ -109,9 +106,20 @@ function titleCandidates(heading: string, shard: HighlightsShard, h: Highlight):
   }
 }
 
+const fitting = (titles: string[], used?: ReadonlySet<string>) => titles.find((t) => t.length <= TITLE_MAX && !used?.has(t)) ?? null;
+
 /** Tytuł ≤ 65 znaków z faktu głównego; null = fallback `pageTitle` (brak krótkiej formy, za długi, powtórzony). */
 export function highlightTitle(heading: string, shard: HighlightsShard, h: Highlight, used?: ReadonlySet<string>): string | null {
-  return titleCandidates(heading, shard, h).find((t) => t.length <= TITLE_MAX && !used?.has(t)) ?? null;
+  return fitting(titleCandidates(heading, shard, h), used);
+}
+
+/** Dalsze próby tytułu powiatu, miasta i województwa (W40-S03): wszystkie wyróżniki, krótsza nazwa wskaźnika, miejsce w rankingu. */
+function moreTitles(heading: string, shard: HighlightsShard, facts: readonly Highlight[]): string[] {
+  const short = (h: Highlight, x = indicatorOf(shard, h.indicatorId)) => (x ? titleIndicatorName({ id: x[0], name: x[1], unit: x[2] }) : null);
+  // Miejsce od góry listy (przy najniższych wartościach liczone od końca), tylko pierwsza i ostatnia dziesiątka kraju.
+  const rank = (h: Highlight, c = h.compare, n = short(h)) => (c.kind === 'K' && c.beyond < 10 && n ? [`${heading}: ${c.dir === 1 ? c.beyond + 1 : c.total - c.beyond}. miejsce w Polsce – ${lowerFirst(n)} (${h.year})`] : []);
+  const shorter = (h: Highlight, n = short(h)) => (n ? titleCandidates(heading, shard, h, n) : []);
+  return [...facts.flatMap((h) => titleCandidates(heading, shard, h)), ...facts.flatMap((h) => shorter(h)), ...facts.flatMap((h) => rank(h))];
 }
 
 /** Początek zdania wyróżnika do roku włącznie („Temat: wartość (2025).”), bez porównania (do opisu). */
@@ -150,10 +158,7 @@ export function similarUnits(teryt: string, key: string, ctx: HighlightsContext)
   const pool = (ctx.index?.get(key) ?? []).filter((t) => t !== teryt && t.length === teryt.length && ctx.pathByTeryt?.get(t));
   const ordered = [...pool.filter((t) => t.startsWith(teryt.slice(0, 2))), ...pool.filter((t) => !t.startsWith(teryt.slice(0, 2)))];
   const ownPath = ctx.pathByTeryt?.get(teryt);
-  return ordered
-    .map((t) => ({ teryt: t, path: ctx.pathByTeryt?.get(t) as string }))
-    .filter((x) => x.path !== ownPath)
-    .slice(0, 3);
+  return ordered.map((t) => ({ teryt: t, path: ctx.pathByTeryt?.get(t) as string })).filter((x) => x.path !== ownPath).slice(0, 3);
 }
 
 /** Sekcja wyróżników strony miejsca; null, gdy jednostka nie ma wyróżników w pliku. */
@@ -161,21 +166,16 @@ export function highlightsSection(teryt: string, heading: string, ctx: Highlight
   const cards = highlightCards(ctx.shard, teryt, ctx.names);
   if (cards.length === 0) return null;
   const main = mainHighlight(cards);
-  const title = main ? highlightTitle(heading, ctx.shard, main.highlight, ctx.usedTitles) : null;
+  const facts = cards.flatMap((c) => (c === main || c.highlight.type === 'T' || c.highlight.type === 'P' || !c.highlight.indicatorId ? [] : [c.highlight]));
+  // Gminy (poza indeksem) zostają przy samym fakcie głównym (H04); null = fallback `pageTitle`.
+  const title = !main ? null : (highlightTitle(heading, ctx.shard, main.highlight, ctx.usedTitles) ?? (main.highlight.level === 'gmi' ? null : fitting(moreTitles(heading, ctx.shard, [main.highlight, ...facts]), ctx.usedTitles)));
   if (title) ctx.usedTitles?.add(title);
   const models = cards.map((c): HighlightCardModel => {
     const h = c.highlight;
+    const { label, number, sentence, source } = c;
     const subject = subjectOf(ctx.shard, h);
-    return {
-      type: h.type,
-      indicatorId: h.indicatorId,
-      heading: subject ? `${subject} – ${heading}` : `${c.label} – ${heading}`,
-      label: c.label,
-      number: c.number,
-      sentence: c.sentence,
-      source: c.source,
-      ranking: h.indicatorId && ctx.rankingPath ? ctx.rankingPath(h.indicatorId, h.level) : null,
-    };
+    const ranking = h.indicatorId && ctx.rankingPath ? ctx.rankingPath(h.indicatorId, h.level) : null;
+    return { type: h.type, indicatorId: h.indicatorId, heading: `${subject || label} – ${heading}`, label, number, sentence, source, ranking };
   });
   const properties = cards.flatMap((c): PropertyValue[] => {
     const h = c.highlight;
