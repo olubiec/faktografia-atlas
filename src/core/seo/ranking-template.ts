@@ -6,6 +6,7 @@ import { escapeAttr as attr, escapeHtml as text } from './html';
 import type { LdObject } from './json-ld';
 import { a, breadcrumbLd, crumbNav, H2, LINK, mapButton, renderDocument, SECTION, type PageAssets } from './page-template';
 import { buildRankingPage, LEVELS, RANKING_ROOT, rankingPath, type RankingContext, type RankingPage, type RankingRow, type RankingSpec } from './ranking-page';
+import { insightsFor, insightsSection, type RankingInsight } from './ranking-insights';
 import { rankingMapAlt, rankingMapFigure, rankingMapSrc, rankingMapSvg } from './ranking-map';
 import { shortIndicatorName, unitHeading } from './sentences';
 import { absoluteUrl } from './site';
@@ -71,6 +72,13 @@ ${page.bottom.map(tr).join('\n')}
 </tbody></table></div></section>`;
 }
 
+/** „Pytania i odpowiedzi” (D12): zwykłe h3 + p, bez znaczników FAQPage. */
+const answersSection = (page: RankingPage) =>
+  page.answers.length === 0
+    ? ''
+    : `<section id="pytania" aria-labelledby="pytania-h" class="${SECTION}"><h2 id="pytania-h" class="${H2}">Pytania i odpowiedzi</h2>
+${page.answers.map((x) => `<h3 class="mt-6 font-bold">${text(x.q)}</h3><p class="mt-2 max-w-prose">${text(x.a)}</p>`).join('\n')}</section>`;
+
 const linkList = (id: string, title: string, links: RankingPage['related'][number]['links']) =>
   links.length === 0
     ? ''
@@ -84,8 +92,10 @@ function mapFigure(page: RankingPage): string {
   return rankingMapFigure(rankingMapSrc(page.path), alt, `Mapa: ${page.h1}. Źródło: GUS, Bank Danych Lokalnych.`);
 }
 
-/** Pełny dokument strony rankingu. */
-export function renderRankingPage(page: RankingPage, assets: PageAssets): string {
+type InsightLinks = Pick<RankingContext, 'paths' | 'headings'>;
+
+/** Pełny dokument strony rankingu; `insights` (W42-S13) to sekcja „Co ciekawego” nad tabelą. */
+export function renderRankingPage(page: RankingPage, assets: PageAssets, insights: readonly RankingInsight[] = [], links?: InsightLinks): string {
   const ex = page.explanation;
   const about = [ex.short, ex.howToRead].filter((s): s is string => !!s).map((s) => `<p class="mt-3 max-w-prose">${text(s)}</p>`);
   const definition = ex.definitionUrl
@@ -97,7 +107,9 @@ export function renderRankingPage(page: RankingPage, assets: PageAssets): string
 ${mapButton(page.mapHref, 'Zobacz na mapie')}
 ${mapFigure(page)}
 ${about.length || definition ? `<section aria-labelledby="o-wskazniku" class="${SECTION}"><h2 id="o-wskazniku" class="${H2}">O wskaźniku</h2>${about.join('')}${definition}</section>` : ''}
+${links ? insightsSection(insights, links.headings, links.paths) : ''}
 ${rankingTable(page)}
+${answersSection(page)}
 ${page.related.map((r) => linkList(r.id, r.title, r.links)).join('\n')}`;
   return renderDocument({ ...page, ld: [datasetLd(page), breadcrumbLd(page.crumbs)] }, main, assets);
 }
@@ -174,7 +186,7 @@ export function buildRankingSite(
     const page = buildRankingPage(spec, v, ctx);
     const mapSvg = mapSvgFor(page, geo);
     // Bez pliku mapy strona nie pokazuje obrazka (żadnych linków do nieistniejących plików).
-    const html = renderRankingPage(mapSvg ? page : { ...page, mapValues: [] }, assets);
+    const html = renderRankingPage(mapSvg ? page : { ...page, mapValues: [] }, assets, insightsFor(spec, page.year, v, ctx), ctx);
     pages.push({ path: page.path, html, indexable: page.indexable, lastmod: page.lastmod, level: spec.level, ...(mapSvg ? { mapSvg } : {}) });
   }
   const lastmod = pages.map((p) => p.lastmod).sort().at(-1) ?? new Date(0).toISOString();

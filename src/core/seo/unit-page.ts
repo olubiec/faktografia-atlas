@@ -4,8 +4,9 @@ import type { ProfileShard, ProfileShardItem } from '../data/load-profile';
 import { formatValue } from '../format/number';
 import type { Indicator } from '../profile/profile';
 import { isCityCounty } from '../units/label';
-import { extremes, factLead, mergeLead, type PageFacts, type TwinLink } from './fact-lead';
+import { extremes, factLead, highlightLead, mergeLead, type PageFacts, type TwinLink } from './fact-lead';
 import { highlightsSection, type HighlightsContext, type HighlightsSection } from './highlight-page';
+import { placeBasics } from './place-basics';
 import type { UnitPaths, SlugUnit } from './slug';
 import {
   changeSince,
@@ -152,11 +153,8 @@ function pageLinks(unit: SlugUnit, profile: PageProfile, ctx: UnitPageContext): 
     neighbours = others.slice(start, start + LINKS_NEIGHBOURS);
   }
 
-  return {
-    parents,
-    children: children.map(link),
-    neighbours: neighbours.flatMap((t) => (byTeryt.has(t) ? [link(byTeryt.get(t)!)] : [])),
-  };
+  const near = neighbours.flatMap((t) => (byTeryt.has(t) ? [link(byTeryt.get(t)!)] : []));
+  return { parents, children: children.map(link), neighbours: near };
 }
 
 /** Buduje model strony jednostki. Gmina miasta na prawach powiatu daje ten sam model co powiat. */
@@ -171,10 +169,13 @@ export function buildUnitPage(unitIn: SlugUnit, profile: PageProfile, ctx: UnitP
   const bareName = unit.name.replace(/^powiat\s+/i, '');
 
   const pop = get('population');
-  const popBefore = pop ? valueBefore(profile, pop, 10) : null;
   const { best, worst } = extremes(items, ctx);
   const fl = ctx.facts ? factLead(unit, ctx.facts, ctx) : null;
-  const lead = mergeLead(fl, populationSentence(kind, bareName, pop ? { value: pop.value!, year: pop.year!, before: popBefore } : null), [
+  // D19: najpierw podstawy (ludność, rodzaj, województwo); tytuł z faktu zostaje dla gmin i jako zapas.
+  const basics = ctx.highlights && pop ? placeBasics(unit, heading, { value: pop.value!, year: pop.year! }, ctx.units, ctx.highlights.usedTitles) : null;
+  const hl = ctx.highlights ? highlightsSection(unit.teryt, heading, { pathByTeryt: ctx.paths.pathByTeryt, ...ctx.highlights, ...(basics?.title ? { usedTitles: undefined } : {}) }) : null;
+  const intro = populationSentence(kind, bareName, pop ? { value: pop.value!, year: pop.year!, before: valueBefore(profile, pop, 10) } : null);
+  const lead = hl ? highlightLead(intro, hl.cards, { best, worst }) : mergeLead(fl, intro, [
     [populationRankSentence(kind, voiv?.name ?? '', {
       rank: kind === 'województwo' ? (pop?.rankNational ?? null) : (pop?.rankVoivodeship ?? null),
       total: kind === 'województwo' ? (pop?.totalNational ?? 0) : (pop?.totalVoivodeship ?? 0),
@@ -199,19 +200,18 @@ export function buildUnitPage(unitIn: SlugUnit, profile: PageProfile, ctx: UnitP
     return i.value !== null && i.year !== null && latest !== null && i.year >= latest - 1;
   }).length;
 
-  const hl = ctx.highlights ? highlightsSection(unit.teryt, heading, { pathByTeryt: ctx.paths.pathByTeryt, ...ctx.highlights }) : null;
   const similarLinks = (hl?.similar ?? []).flatMap((x) => (byTeryt.has(x.teryt) ? [{ teryt: x.teryt, name: unitHeading(byTeryt.get(x.teryt)!, ctx.units), path: x.path }] : []));
   return {
     teryt: unit.teryt,
     path: ctx.paths.pathByTeryt.get(unit.teryt) ?? '',
-    title: hl?.title ?? pageTitle(heading, year),
-    description: hl?.description ?? pageDescription(heading, year, parts),
+    title: basics?.title ?? hl?.title ?? pageTitle(heading, year),
+    description: (hl && basics?.description(hl.cards)) || (hl?.description ?? pageDescription(heading, year, parts)),
     h1: heading,
     kind,
     lead,
     rows: buildRows(profile, items, ctx),
     links: { ...pageLinks(unit, profile, ctx), ...(fl ? { around: fl.around, twin: fl.twin } : {}) },
-    ...(hl ? { templates: [...(fl?.templates ?? []), ...hl.templates] } : fl ? { templates: fl.templates } : {}),
+    ...(hl ? { templates: hl.templates } : fl ? { templates: fl.templates } : {}),
     ...(hl ? { highlights: { ...hl, similarLinks } } : {}),
     indexable: fresh >= MIN_FRESH_INDICATORS,
     lastmod: profile.generatedAt,

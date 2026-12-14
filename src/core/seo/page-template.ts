@@ -128,14 +128,14 @@ export function crumbNav(crumbs: PageLink[]): string {
   return `<nav aria-label="Okruszki" class="text-sm"><ol class="flex flex-wrap gap-x-4">${items.join('')}</ol></nav>`;
 }
 
+/** W40-S04: adres rankingu wskaźnika na danym poziomie albo null, gdy strony rankingu nie ma (build-pages.mjs). */
+export type RankingOf = (indicatorId: string, level: SlugUnit['level']) => string | null;
+
 const cell = (v: string | null, extra = '') =>
   `<td class="border-b border-linia px-3 py-2 align-top ${extra}">${v === null ? '–' : text(v)}</td>`;
 
-/** W40-S04: adres istniejącej strony rankingu wskaźnika na danym poziomie albo null (build-pages.mjs). */
-export type RankingOf = (indicatorId: string, level: SlugUnit['level']) => string | null;
 function table(rows: readonly PageRow[], h1: string, level: SlugUnit['level'], rankingOf?: RankingOf): string {
   if (rows.length === 0) return '';
-  // Nazwa wskaźnika: link do rankingu na poziomie strony tylko, gdy ta strona rankingu istnieje; inaczej tekst.
   const name = (r: PageRow, href = rankingOf?.(r.indicatorId, level)) => (href ? a(href, r.name) : text(r.name));
   const th = (label: string) => `<th scope="col" class="border-b border-tusz px-3 py-2 text-left align-bottom font-bold">${label}</th>`;
   const body = rows.map(

@@ -1,103 +1,146 @@
-// Mini-kontekst karty wyróżnika (KONCEPT-WYROZNIKI §9): pasek rozkładu kraju (K/R/M/T), dwa punkty (Z),
-// oś sąsiadów (S), miejsce w województwie tekstem (W). SVG z tokenów (fill-/stroke-), bez animacji i bez korekty.
-import { formatValue } from '@/core/format/number';
-import { levelWords, num } from '@/core/highlights/sentences';
+// Mini-kontekst karty wyróżnika (KONCEPT-WYROZNIKI §9), wersja uproszczona (13.12.2026, prośba właściciela:
+// „logiczne, ładne, minimalistyczne, bardzo proste”). Dwa wzory zamiast czterech wykresów:
+// 1) słupki z podpisem i liczbą w każdym wierszu – porównanie dwóch wartości (M: miejsce i typowe miejsce,
+//    Z: rok początkowy i ostatni, S: miejsce i najbliższy sąsiad); bez osi i legendy, bo każdy wiersz mówi, co to jest;
+// 2) skala „najmniej – najwięcej” z kropką miejsca (K/R/T) – gdzie miejsce leży wśród wszystkich jednostek poziomu.
+// Tekst w zwykłym HTML (zawija się, nie nachodzi na siebie), kolory z tokenów, bez animacji.
+import { levelWords, num, valueText } from '@/core/highlights/sentences';
 import type { DistTuple, Highlight } from '@/core/highlights/types';
-
-const W = 320;
-const H = 56;
-const BASE = 36;
+import type { Level } from '@/core/facts/types';
 
 export interface HighlightContextProps {
   highlight: Highlight;
   unit: string;
   name: string;
-  /** Rozkład kraju z pliku (`dist`) – tylko K/R/M/T. */
+  /** Rozkład kraju z pliku (`dist`) – mediana i zakres do skali K/R/T. */
   dist?: DistTuple | null;
 }
 
-/** Pozycja 0–1 wartości między `lo` i `hi`, ucięta do krawędzi. */
-const pos = (v: number, lo: number, hi: number) => (hi <= lo ? 0.5 : Math.min(1, Math.max(0, (v - lo) / (hi - lo))));
-const anchorOf = (x: number) => (x < 70 ? 'start' : x > W - 70 ? 'end' : 'middle');
+const TYPICAL: Record<Level, string> = { gmi: 'typowa gmina', pow: 'typowy powiat', woj: 'typowe województwo' };
+const NEIGHBOUR: Record<Level, { max: string; min: string }> = {
+  gmi: { max: 'sąsiednia gmina z najwyższą wartością', min: 'sąsiednia gmina z najniższą wartością' },
+  pow: { max: 'sąsiedni powiat z najwyższą wartością', min: 'sąsiedni powiat z najniższą wartością' },
+  woj: { max: 'sąsiednie województwo z najwyższą wartością', min: 'sąsiednie województwo z najniższą wartością' },
+};
 
-function DistBar({ dist, value, name, unit, levelGen }: { dist: DistTuple; value: number; name: string; unit: string; levelGen: string }) {
-  const [median, lo, hi, bins] = dist;
-  if (!bins.length) return null;
-  const max = Math.max(...bins, 1);
-  const bw = W / bins.length;
-  const x = pos(value, lo, hi) * W;
-  const mx = pos(median, lo, hi) * W;
-  const bin = Math.min(bins.length - 1, Math.floor(pos(value, lo, hi) * bins.length));
-  const label = `${name}: ${formatValue(value, unit || null)}; mediana ${levelGen} w Polsce: ${formatValue(median, unit || null)}`;
+/** Liczba w wierszu: krótka jednostka (%, zł) zostaje, długą („na 1000 mieszkańców”) podaje już duża liczba karty. */
+const short = (v: number, unit: string) => (unit.length <= 3 ? valueText(v, unit) : num(v));
+const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
+
+interface Row {
+  label: string;
+  value: number;
+  /** Wiersz miejsca: ciemny słupek i pogrubiony tekst. */
+  me?: boolean;
+}
+
+interface BarsProps {
+  rows: Row[];
+  unit: string;
+  kind: 'dist' | 'change' | 'neighbours';
+  label: string;
+}
+
+/** Słupki poziome od zera. Przy wartościach ujemnych słupki skłamałyby – zostają same wiersze z liczbami. */
+function Bars({ rows, unit, kind, label }: BarsProps) {
+  const max = Math.max(...rows.map((r) => r.value));
+  const bars = rows.every((r) => r.value >= 0) && max > 0;
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={label} className="block h-auto w-full" data-slot="highlight-context" data-kind="dist">
-      {bins.map((c, i) => {
-        const h = Math.max(1, (c / max) * 26);
-        return <rect key={i} x={i * bw + 1} y={BASE - h} width={bw - 2} height={h} className={i === bin ? 'fill-tusz' : 'fill-linia'} />;
-      })}
-      <line x1={mx} x2={mx} y1={BASE - 30} y2={BASE + 2} strokeWidth={1} className="stroke-olowek" />
-      <path d={`M ${x} ${BASE + 3} l -4 7 h 8 z`} className="fill-tusz" />
-      <text x={x} y={H - 2} textAnchor={anchorOf(x)} className="fill-tusz text-xs">{name}</text>
-    </svg>
+    <div role="img" aria-label={label} className="flex flex-col gap-2" data-slot="highlight-context" data-kind={kind}>
+      {rows.map((r) => (
+        <div key={r.label} className="flex flex-col gap-1" aria-hidden="true">
+          <p className={`m-0 flex min-w-0 items-baseline justify-between gap-3 text-sm ${r.me ? 'font-semibold text-tusz' : 'text-olowek'}`}>
+            <span className="min-w-0 break-words">{r.label}</span>
+            <span className="shrink-0 tabular-nums">{short(r.value, unit)}</span>
+          </p>
+          {bars && (
+            <div className="h-2 w-full bg-kalka">
+              {/* Najmniejszy słupek ma choć wąski ślad, żeby było widać, że wartość jest, tylko mała. */}
+              <div className={`h-2 ${r.me ? 'bg-tusz' : 'bg-olowek'}`} style={{ width: `${Math.max(1, (r.value / max) * 100)}%` }} />
+            </div>
+          )}
+        </div>
+      ))}
+    </div>
   );
 }
 
-function ChangePoints({ h, unit, name }: { h: Highlight; unit: string; name: string }) {
-  if (h.compare.kind !== 'Z') return null;
-  const { fromValue, fromYear } = h.compare;
-  const lo = Math.min(fromValue, h.value);
-  const hi = Math.max(fromValue, h.value);
-  // Wyżej = więcej; margines, żeby punkty i podpisy mieściły się w polu.
-  const y = (v: number) => (hi === lo ? 24 : 38 - pos(v, lo, hi) * 28);
-  const x0 = 40;
-  const x1 = W - 40;
-  const label = `${name}: ${formatValue(fromValue, unit || null)} w ${fromYear}, ${formatValue(h.value, unit || null)} w ${h.year}`;
-  return (
-    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={label} className="block h-auto w-full" data-slot="highlight-context" data-kind="change">
-      <line x1={x0} x2={x1} y1={y(fromValue)} y2={y(h.value)} strokeWidth={2} className="stroke-tusz" />
-      <circle cx={x0} cy={y(fromValue)} r={4} className="fill-arkusz stroke-tusz" strokeWidth={2} />
-      <circle cx={x1} cy={y(h.value)} r={4} className="fill-tusz" />
-      <text x={x0} y={H - 2} textAnchor="middle" className="fill-olowek text-xs">{String(fromYear)}</text>
-      <text x={x1} y={H - 2} textAnchor="middle" className="fill-tusz text-xs">{String(h.year)}</text>
-    </svg>
-  );
+/** Pozycja 0–1 miejsca na skali „najmniej → najwięcej”: z miejsca w rankingu (K), inaczej z rozkładu kraju. */
+function scalePosition(h: Highlight, dist: DistTuple | null | undefined): number | null {
+  const c = h.compare;
+  if (c.kind === 'K' && c.total > 1) {
+    const fromEnd = (c.rank - 1) / (c.total - 1);
+    return c.dir === 1 ? 1 - fromEnd : fromEnd;
+  }
+  if (dist) {
+    const [, lo, hi] = dist;
+    if (hi > lo) return clamp01((h.value - lo) / (hi - lo));
+  }
+  if (c.kind === 'R' || c.kind === 'J') return c.dir === 1 ? 1 : 0;
+  if (c.kind === 'T') return 0.5;
+  return null;
 }
 
-function NeighbourAxis({ h, unit, name }: { h: Highlight; unit: string; name: string }) {
-  if (h.compare.kind !== 'S') return null;
-  const { min, max, count } = h.compare;
-  const lo = Math.min(min, h.value);
-  const hi = Math.max(max, h.value);
-  const x = (v: number) => 12 + pos(v, lo, hi) * (W - 24);
-  const label = `${name}: ${formatValue(h.value, unit || null)}; ${count} sąsiadów od ${num(min)} do ${num(max)}`;
-  const me = x(h.value);
+function Scale({ h, name, unit, dist }: { h: Highlight; name: string; unit: string; dist?: DistTuple | null }) {
+  const x = scalePosition(h, dist);
+  if (x === null) return null;
+  const words = levelWords(h.level);
+  const median = dist ? dist[0] : null;
+  const label = `${name}: ${valueText(h.value, unit)}${median !== null ? `; mediana ${words.genPl} w Polsce: ${valueText(median, unit)}` : ''}`;
+  // Kropka cała w polu także na samym brzegu (1. albo ostatnie miejsce).
+  const pct = `${(1.5 + x * 97).toFixed(1)}%`;
   return (
-    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label={label} className="block h-auto w-full" data-slot="highlight-context" data-kind="neighbours">
-      <line x1={12} x2={W - 12} y1={24} y2={24} strokeWidth={1} className="stroke-linia" />
-      <line x1={x(min)} x2={x(max)} y1={24} y2={24} strokeWidth={6} className="stroke-linia" />
-      <text x={(x(min) + x(max)) / 2} y={12} textAnchor={anchorOf((x(min) + x(max)) / 2)} className="fill-olowek text-xs">sąsiedzi</text>
-      <path d={`M ${me} 30 l -4 7 h 8 z`} className="fill-tusz" />
-      <text x={me} y={H - 2} textAnchor={anchorOf(me)} className="fill-tusz text-xs">{name}</text>
-    </svg>
+    <div role="img" aria-label={label} className="flex flex-col gap-1" data-slot="highlight-context" data-kind="dist">
+      <p className="m-0 text-xs text-olowek" aria-hidden="true">{`${name} wśród wszystkich ${words.genPl} w Polsce`}</p>
+      <div className="relative h-4 w-full" aria-hidden="true">
+        <div className="absolute inset-x-0 top-1/2 h-px -translate-y-1/2 bg-linia" />
+        <div className="absolute top-1/2 size-3 -translate-x-1/2 -translate-y-1/2 bg-tusz" style={{ left: pct }} />
+      </div>
+      <p className="m-0 flex justify-between gap-3 text-xs text-olowek" aria-hidden="true">
+        <span>najmniej</span>
+        <span>najwięcej</span>
+      </p>
+    </div>
   );
 }
 
 export function HighlightContext({ highlight: h, unit, name, dist }: HighlightContextProps) {
-  const genPl = levelWords(h.level).genPl;
-  switch (h.type) {
+  const c = h.compare;
+  switch (c.kind) {
     case 'K':
     case 'R':
-    case 'M':
+    case 'J':
     case 'T':
-      return dist ? <DistBar dist={dist} value={h.value} name={name} unit={unit} levelGen={genPl} /> : null;
-    case 'Z':
-      return <ChangePoints h={h} unit={unit} name={name} />;
-    case 'S':
-      return <NeighbourAxis h={h} unit={unit} name={name} />;
+      return <Scale h={h} name={name} unit={unit} dist={dist} />;
+    case 'M': {
+      const words = levelWords(h.level);
+      const label = `${name}: ${valueText(h.value, unit)}; mediana ${words.genPl} w Polsce: ${valueText(c.median, unit)}`;
+      const rows = [
+        { label: name, value: h.value, me: true },
+        { label: TYPICAL[h.level], value: c.median },
+      ];
+      return <Bars rows={rows} unit={unit} kind="dist" label={label} />;
+    }
+    case 'Z': {
+      const label = `${name}: ${valueText(c.fromValue, unit)} w ${c.fromYear}, ${valueText(h.value, unit)} w ${h.year}`;
+      const rows = [
+        { label: String(c.fromYear), value: c.fromValue },
+        { label: String(h.year), value: h.value, me: true },
+      ];
+      return <Bars rows={rows} unit={unit} kind="change" label={label} />;
+    }
+    case 'S': {
+      const above = h.value > c.max;
+      const other = above ? c.max : c.min;
+      const label = `${name}: ${valueText(h.value, unit)}; ${c.count} sąsiadów od ${num(c.min)} do ${num(c.max)}`;
+      const rows = [
+        { label: name, value: h.value, me: true },
+        { label: above ? NEIGHBOUR[h.level].max : NEIGHBOUR[h.level].min, value: other },
+      ];
+      return <Bars rows={rows} unit={unit} kind="neighbours" label={label} />;
+    }
     case 'W':
-      return h.compare.kind === 'W' ? (
-        <p className="m-0 text-sm text-olowek" data-slot="highlight-context" data-kind="woj">{`${h.compare.rank}. miejsce z ${h.compare.total} ${genPl} województwa`}</p>
-      ) : null;
+      return <p className="m-0 text-sm text-olowek" data-slot="highlight-context" data-kind="woj">{`${c.rank}. miejsce z ${c.total} ${levelWords(h.level).genPl} województwa`}</p>;
     default:
       return null;
   }

@@ -1,5 +1,6 @@
 // Kandydaci na wyróżniki jednej jednostki (KONCEPT-WYROZNIKI §2–§3): siła × waga typu × waga kategorii × kary.
 import type { NeighbourRing } from '../facts/types';
+import { quantile } from '../facts/percentiles';
 import { fastPercentile, rankOf, type Prepared } from './prepare';
 import type { Dir, Highlight, HighlightsConfig } from './types';
 
@@ -61,6 +62,43 @@ function stepPenalty(p: Prepared, t: string, total: number, ctx: UnitContext): n
   return max > ctx.config.penalties.stepShare * Math.abs(whole) ? ctx.config.penalties.stepFactor : 1;
 }
 
+// Posortowane wartości poziomu w latach przed bieżącym (indeks roku → lista), liczone leniwie raz na wskaźnik × poziom.
+const pastSorted = new WeakMap<Prepared, Map<number, number[] | null>>();
+
+function sortedAt(p: Prepared, i: number, minUnits: number): number[] | null {
+  const cache = pastSorted.get(p) ?? pastSorted.set(p, new Map()).get(p) as Map<number, number[] | null>;
+  let list = cache.get(i);
+  if (list === undefined) {
+    const vals: number[] = [];
+    for (const t of p.at.keys()) {
+      const x = p.src.values[t]?.[i];
+      if (typeof x === 'number' && Number.isFinite(x)) vals.push(x);
+    }
+    list = vals.length >= minUnits ? vals.sort((a, b) => a - b) : null;
+    cache.set(i, list);
+  }
+  return list;
+}
+
+/** Kara „wyskok jednego roku” (K, R, M): skrajne oneYearTail teraz, a w żadnym z poprzednich lat z danymi nie w skrajnych oneYearPrevTail po tej samej stronie. */
+function oneYearPenalty(p: Prepared, t: string, v: number, dir: Dir, ctx: UnitContext): number {
+  const pen = ctx.config.penalties;
+  const now = rankOf(p.sorted, v);
+  if (now.dir !== dir || now.rank / p.sorted.length > pen.oneYearTail) return 1;
+  const minUnits = ctx.config.levels[p.level].minUnits;
+  let seen = 0;
+  for (let i = p.yi - 1; i >= 0 && seen < pen.oneYearLookback; i--) {
+    const x = p.src.values[t]?.[i];
+    const sorted = typeof x === 'number' && Number.isFinite(x) ? sortedAt(p, i, minUnits) : null;
+    if (!sorted || typeof x !== 'number') continue;
+    seen++;
+    const r = rankOf(sorted, x);
+    if (r.dir === dir && r.rank / sorted.length <= pen.oneYearPrevTail) return 1;
+  }
+  // Bez historii nie ma czego porównać – kary nie ma.
+  return seen > 0 ? pen.oneYearFactor : 1;
+}
+
 const valOf = (p: Prepared): number => (p.meta.valence === 'u' ? 1 : p.meta.valence === 'd' ? -1 : 0);
 
 /** Kandydaci jednostki z jednego wskaźnika (wszystkie typy, punkty przed korektą powszechności). */
@@ -86,20 +124,23 @@ export function candidatesFrom(p: Prepared, ctx: UnitContext, newestYear: number
   if (tail <= th.softTail) {
     const strength = -Math.log10(Math.max(tail, 1 / N));
     const soft = tail > th.tail;
+    const kPen = pen * oneYearPenalty(p, t, v, dir, ctx);
     const thr = rank >= 2 && rank <= th.rareMaxRank && N >= th.rareMinUnits && p.nonNegative ? niceThreshold(v, dir) : 0;
     const count = thr > 0 ? (dir === 1 ? p.sorted.filter((x) => x >= thr).length : p.sorted.filter((x) => x <= thr).length) : 0;
     if (thr > 0 && count >= rank && count <= th.rareMaxRank) {
-      add({ type: 'R', compare: { kind: 'R', dir, threshold: thr, count, total: N }, score: strength * tw.R * w * pen, valDir: dir * val, soft }, dir);
+      add({ type: 'R', compare: { kind: 'R', dir, threshold: thr, count, total: N }, score: strength * tw.R * w * kPen, valDir: dir * val, soft }, dir);
     } else {
-      add({ type: 'K', compare: { kind: 'K', dir, rank, total: N, beyond }, score: strength * tw.K * w * pen, valDir: dir * val, soft }, dir);
+      add({ type: 'K', compare: { kind: 'K', dir, rank, total: N, beyond }, score: strength * tw.K * w * kPen, valDir: dir * val, soft }, dir);
     }
   }
-  if (!config.ratioExcluded.includes(p.meta.id) && p.nonNegative && p.median > 0 && v > 0) {
+  // M tylko przy medianie wyraźnie powyżej zera (≥ mMinMedianShare × p99): „54 razy więcej niż 0,18” to artefakt, nie cecha.
+  const medianOk = p.median >= th.mMinMedianShare * quantile(p.sorted, 0.99);
+  if (!config.ratioExcluded.includes(p.meta.id) && p.nonNegative && p.median > 0 && medianOk && v > 0) {
     const ratio = v / p.median;
     if (ratio >= th.ratio || ratio <= 1 / th.ratio) {
       const d: Dir = ratio > 1 ? 1 : -1;
       const strength = Math.min(ratio > 1 ? th.ratioCap : th.ratioCapDown, Math.abs(Math.log2(ratio)));
-      add({ type: 'M', compare: { kind: 'M', median: p.median, ratio }, score: strength * tw.M * w * pen, valDir: d * val, soft: false }, d);
+      add({ type: 'M', compare: { kind: 'M', median: p.median, ratio }, score: strength * tw.M * w * pen * oneYearPenalty(p, t, v, d, ctx), valDir: d * val, soft: false }, d);
     }
   }
   const ch = p.change.get(t);
