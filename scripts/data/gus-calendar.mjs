@@ -8,7 +8,8 @@ export const dayUrl = (d) => {
   return `https://stat.gov.pl/kalendarium/${day}-${m}-${y}.html`;
 };
 
-const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&nbsp;/g, ' ').replace(/<[^>]+>/g, '').trim();
+const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#0?39;/g, "'").replace(/&nbsp;/g, ' ')
+  .replace(/&#8203;|\u200b/g, '').replace(/<[^>]+>/g, '').trim();
 
 /** Publikacje GUS z podstrony dnia (tylko sekcja „Publikacje GUS”, bez urzędów statystycznych i spoza służb). */
 export function parseDay(html) {
@@ -40,8 +41,8 @@ export function stemsFromTitles(titles) {
  * fetchText(url) → html | null. Zwraca { stems, latest, titles, items }:
  *  - stems/latest/titles dotyczą tylko dni już opublikowanych (dziś i wcześniej),
  *  - items = każda publikacja { date, title, href, desc } także z przyszłych dni.
- * `ahead` domyślnie 0: sprawdzone 25.11.2026 – podstrony przyszłych dni istnieją (z urzędami statystycznymi),
- * ale sekcja „Publikacje GUS” jest na nich pusta (GUS ogłasza harmonogram dopiero w dniu publikacji).
+ * `ahead` domyślnie 0: sprawdzone 25.11 i 13.12.2026 – podstrony przyszłych dni istnieją (z urzędami statystycznymi),
+ * ale sekcja „Publikacje GUS” jest na nich pusta. Daty z wyprzedzeniem daje kalendarz roczny (`loadYearCalendar` niżej).
  */
 export async function loadCalendar(fetchText, { now = new Date(), days = 3, ahead = 0 } = {}) {
   const titles = [];
@@ -59,6 +60,45 @@ export async function loadCalendar(fetchText, { now = new Date(), days = 3, ahea
   }
   items.sort((a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title, 'pl'));
   return { stems: stemsFromTitles(titles), latest, titles, items };
+}
+
+export const YEAR_URL = 'https://stat.gov.pl/kalendarz-roczny/';
+const iso = (d) => d.toISOString().slice(0, 10);
+
+/**
+ * Kalendarz roczny GUS: zakładki `<h2 class="month-MM">` i tabele „Nazwa informacji” (link) | „Dzień publikacji”.
+ * Zwraca [{ date: 'RRRR-MM-DD', title, href }] posortowane po dacie. Rok z argumentu (strona go nie podaje w tabeli).
+ * Wiersz bez dnia albo z dniem spoza miesiąca (np. 30 lutego) jest pomijany.
+ */
+export function parseYearCalendar(html, year) {
+  const out = [];
+  const parts = String(html ?? '').split(/<h2 class="month-(\d\d)"/);
+  for (let i = 1; i < parts.length; i += 2) {
+    const month = Number(parts[i]);
+    const rows = parts[i + 1].matchAll(/<a href="([^"]+)"[^>]*>([\s\S]*?)<\/a>[\s\S]*?<\/td>\s*<td[^>]*>([^<]*)<\/td>/g);
+    for (const [, href, rawTitle, rawDay] of rows) {
+      const day = rawDay.trim();
+      if (!/^\d{1,2}$/.test(day)) continue;
+      const d = new Date(Date.UTC(year, month - 1, Number(day)));
+      if (d.getUTCMonth() !== month - 1 || d.getUTCDate() !== Number(day)) continue;
+      const title = decode(rawTitle).replace(/\s+/g, ' ');
+      if (title) out.push({ date: iso(d), title, href });
+    }
+  }
+  return out.sort((a, b) => a.date.localeCompare(b.date) || a.title.localeCompare(b.title, 'pl'));
+}
+
+/**
+ * Publikacje z kalendarza rocznego z najbliższych `ahead` dni (od dziś włącznie). Błąd sieci = pusta lista.
+ * Strona pokazuje tylko bieżący rok: sprawdzone 14.12.2026 – `?rok=2027` zwraca tę samą stronę, `/kalendarz-roczny/2027/` to 404.
+ * Na przełomie roku (np. 20.12 + 21 dni) styczeń następnego roku zostaje więc pusty.
+ */
+export async function loadYearCalendar(fetchText, { now = new Date(), ahead = 21 } = {}) {
+  const from = iso(now);
+  const to = iso(new Date(now.getTime() + ahead * 86400_000));
+  const html = await Promise.resolve().then(() => fetchText(YEAR_URL)).catch(() => null);
+  if (!html) return [];
+  return parseYearCalendar(html, now.getUTCFullYear()).filter((x) => x.date >= from && x.date <= to);
 }
 
 /** Ile rdzeni z kalendarium występuje w nazwach zmiennej lub ścieżce działów. */

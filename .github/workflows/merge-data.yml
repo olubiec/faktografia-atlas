@@ -1,0 +1,56 @@
+name: Merge data
+
+# Automatyczne scalanie nocnego PR robota z danymi GUS (gałąź data/nightly → main), zgoda właściciela z 13.12.2026.
+# Scala tylko, gdy: PR jest otwarty, pochodzi od github-actions[bot], gałąź to dokładnie data/nightly,
+# a przebieg CI (uruchomiony przez „Fetch data”) dla OSTATNIEGO commitu PR zakończył się pełnym sukcesem.
+# Inne PR robota (np. „Nowe dane GUS”, robot/nowe-dane-*) nigdy nie są tu scalane.
+# Uruchamia się kilka razy po nocnym pobraniu (Fetch data rusza 01:10 UTC i trwa do ok. 3 h, potem CI ok. 30 min)
+# oraz ręcznie. Każde uruchomienie robi to samo sprawdzenie, więc nic się nie dubluje.
+on:
+  schedule:
+    - cron: '45 2,4,6,9,15 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+  actions: read
+
+concurrency:
+  group: merge-data
+  cancel-in-progress: false
+
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+      BRANCH: data/nightly
+    steps:
+      - name: Scal PR z danymi po zielonym CI
+        shell: bash
+        run: |
+          R="repos/$GITHUB_REPOSITORY"
+          PR="$(gh api "$R/pulls?state=open&head=${GITHUB_REPOSITORY_OWNER}:${BRANCH}" \
+            --jq '.[0] // {} | "\(.number // "") \(.head.sha // "") \(.user.login // "")"')" || true
+          read -r N SHA AUTHOR <<< "$PR" || true
+          if [ -z "$N" ]; then echo "Brak otwartego PR z $BRANCH."; exit 0; fi
+          if [ "$AUTHOR" != "github-actions[bot]" ]; then echo "::warning::PR #$N nie pochodzi od robota – pomijam."; exit 0; fi
+          read -r STATUS CONCL RUN_URL < <(gh api "$R/actions/workflows/ci.yml/runs?head_sha=$SHA&event=workflow_dispatch&per_page=1" \
+            --jq '.workflow_runs[0] // {} | "\(.status // "brak") \(.conclusion // "-") \(.html_url // "-")"') || true
+          echo "PR #$N ($SHA): CI $STATUS $CONCL $RUN_URL"
+          if [ "$STATUS" != "completed" ]; then echo "CI jeszcze nie skończone – sprawdzę przy kolejnym uruchomieniu."; exit 0; fi
+          MARK="merge-data:$SHA"
+          if [ "$CONCL" != "success" ]; then
+            # komentarz tylko raz na commit
+            if ! gh api "$R/issues/$N/comments?per_page=100" --jq '.[].body' | grep -qF "$MARK"; then
+              gh api -X POST "$R/issues/$N/comments" -f body="Automatyczne scalenie wstrzymane: CI na ostatnim commicie zakończone wynikiem „$CONCL” ($RUN_URL). PR można scalić ręcznie po sprawdzeniu. <!-- $MARK -->" >/dev/null || true
+            fi
+            echo "::warning::PR #$N nie scalony: CI $CONCL ($RUN_URL)"
+            exit 0
+          fi
+          gh api -X PUT "$R/pulls/$N/merge" -f merge_method=squash -f sha="$SHA" \
+            -f commit_title="data: aktualizacja wartości wskaźników BDL (#$N)" >/dev/null \
+            || { echo "::warning::GitHub odmówił scalenia PR #$N (konflikt z main albo zmieniony commit)."; exit 0; }
+          echo "PR #$N scalony automatycznie po zielonym CI ($RUN_URL)." | tee -a "$GITHUB_STEP_SUMMARY"

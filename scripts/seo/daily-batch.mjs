@@ -4,6 +4,8 @@
 // Użycie: node scripts/seo/daily-batch.mjs --out-dir <katalog> [--date RRRR-MM-DD] [--done <plik>] [--dry-run]
 // Wynik w katalogu: batch.txt (adresy), issue.md (treść), title.txt (tytuł). Odhaczone adresy (lista dnia i sekcja „Zrobione”): ze zgłoszeń z etykietą
 // seo-dzien (gh issue list; stałe zgłoszenie i ewentualne starsze duplikaty), chyba że podano --done. Błąd IndexNow lub sieci → ::warning::, kod 0 (nigdy czerwony przebieg).
+// Gorące tematy (W40-S05): public/data/calendar.json, config/facts.json (calendarPeaks, trendBoost) i config/indicators.json
+// z repo; do 5 miejsc dla rankingów i stron „Nowe dane” tych tematów. Brak pliku lub błąd → ::warning::, lista bez gorących.
 import { execFile } from 'node:child_process';
 import { appendFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
@@ -23,6 +25,32 @@ async function issueBodies(label) {
   } catch (err) {
     warn(`nie udało się odczytać dotychczasowych zgłoszeń (${err.message}); lista bez odhaczeń.`);
     return [];
+  }
+}
+
+const readJson = async (rel) => JSON.parse(await readFile(path.join(root, rel), 'utf8'));
+
+/** Gorące adresy i zdanie „Na czasie” (hot-pages.ts). Każdy błąd → brak gorących + ostrzeżenie. */
+async function hotPages(vite, urls, date) {
+  try {
+    const hp = await vite.ssrLoadModule('/src/core/seo/hot-pages.ts');
+    const { parsePublicCalendar } = await vite.ssrLoadModule('/src/core/facts/calendar-public.ts');
+    const { matchPublication } = await import('../data/premieres.mjs');
+    const indicators = await readJson('config/indicators.json');
+    const facts = await readJson('config/facts.json');
+    const calendar = parsePublicCalendar(await readJson('public/data/calendar.json'));
+    const topics = hp.hotTopics({
+      now: new Date(`${date}T12:00:00Z`),
+      calendar,
+      peaks: facts.calendarPeaks ?? [],
+      trendBoost: facts.trendBoost ?? {},
+      indicators,
+      matchPlanned: (p) => matchPublication(p, { indicators })?.main ?? [],
+    });
+    return { hp, topics, indicators, hot: hp.hotUrls(topics, urls, indicators) };
+  } catch (err) {
+    warn(`gorące tematy niedostępne (${err.message}); lista bez gorących adresów.`);
+    return null;
   }
 }
 
@@ -58,25 +86,30 @@ async function main() {
     const db = await vite.ssrLoadModule('/src/core/seo/daily-batch.ts');
     const { SITE_URL } = await vite.ssrLoadModule('/src/core/seo/site.ts');
 
-    let urls = [];
+    let lastmod = new Map();
     try {
-      urls = sm.allUrls(await fetchSitemap(SITE_URL, sm.sitemapLocs));
+      lastmod = sm.parseSitemap(await fetchSitemap(SITE_URL, sm.sitemapLocs));
     } catch (err) {
       warn(`nie udało się pobrać mapy strony (${err.message}); lista dnia pusta.`);
     }
+    const urls = [...lastmod.keys()];
     const bodies = args.done ? [await readFile(args.done, 'utf8')] : await issueBodies(db.DAILY_LABEL);
     const done = bodies.flatMap((b) => db.parseCheckedUrls(b));
-    const batch = db.pickDailyBatch({ urls, done, date });
+    const doneDates = db.parseDoneDates(bodies, date);
+    const hot = await hotPages(vite, urls, date);
+    const batch = db.pickDailyBatch({ urls, done, date, hot: hot?.hot ?? [], doneDates, lastmod });
+    const today = new Set(hot ? batch.map((u) => hot.hp.indicatorOfUrl(u, hot.indicators)).filter(Boolean) : []);
+    const note = hot ? hot.hp.hotNote(hot.topics, hot.indicators, today) : '';
 
     const out = args['out-dir'];
     await mkdir(out, { recursive: true });
     await writeFile(path.join(out, 'batch.txt'), batch.join('\n') + (batch.length ? '\n' : ''));
     const doneAll = [...new Set(done)];
-    await writeFile(path.join(out, 'issue.md'), db.renderIssueBody(batch, date, doneAll, process.env.CALENDAR_URL || undefined));
+    await writeFile(path.join(out, 'issue.md'), db.renderIssueBody(batch, date, doneAll, process.env.CALENDAR_URL || undefined, { doneDates, note }));
     await writeFile(path.join(out, 'title.txt'), db.issueTitleUpdated(date));
 
     const bing = args['dry-run'] ? 'dry-run' : await sendIndexNow(batch, SITE_URL);
-    const line = `Lista dnia ${date}: ${batch.length} adresów (w mapie ${urls.length}, odhaczonych ${new Set(done).size}); IndexNow: ${bing}.`;
+    const line = `Lista dnia ${date}: ${batch.length} adresów (w mapie ${urls.length}, odhaczonych ${new Set(done).size}, gorących ${hot?.hot.length ?? 0}); IndexNow: ${bing}.`;
     console.log(line);
     if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `${line}\n`);
   } finally {

@@ -4,9 +4,9 @@ import type { AnomalySource } from '../facts/anomaly-sources';
 import type { FactUnit, Level, NeighbourRing } from '../facts/types';
 import type config from '../../../config/highlights.json';
 
-/** K – na tle kraju, R – rzadkość, M – wobec typowego miejsca, Z – zmiana w 10 lat, S – na tle sąsiadów, W – w województwie, T – typowo, P – profil typowy. */
-export type HighlightType = 'K' | 'R' | 'M' | 'Z' | 'S' | 'W' | 'T' | 'P';
-export const HIGHLIGHT_TYPES: readonly HighlightType[] = ['K', 'R', 'M', 'Z', 'S', 'W', 'T', 'P'];
+/** K – na tle kraju, R – rzadkość, M – wobec typowego miejsca, Z – zmiana w 10 lat, S – na tle sąsiadów, W – w województwie, T – typowo, P – profil typowy, J – jedyne w Polsce (combos.ts). */
+export type HighlightType = 'K' | 'R' | 'M' | 'Z' | 'S' | 'W' | 'T' | 'P' | 'J';
+export const HIGHLIGHT_TYPES: readonly HighlightType[] = ['K', 'R', 'M', 'Z', 'S', 'W', 'T', 'P', 'J'];
 
 export type Dir = 1 | -1;
 
@@ -21,7 +21,31 @@ export type HighlightCompare =
   | { kind: 'S'; dir: Dir; count: number; min: number; max: number }
   | { kind: 'W'; dir: Dir; rank: number; total: number }
   | { kind: 'T'; median: number }
-  | { kind: 'P'; typical: number; of: number };
+  | { kind: 'P'; typical: number; of: number }
+  | ComboCompare;
+
+/** J – jedyne w Polsce (combos.ts): skrajne 5% dwóch niepowiązanych wskaźników, żadna inna jednostka poziomu nie ma obu. */
+export type ComboType = Extract<HighlightType, 'J'>;
+
+/** Porównanie J: dir/second/secondDir = kierunki skrajności obu wskaźników; count z total jednostek ma obie; r = |r| pary. */
+export interface ComboCompare {
+  kind: 'J';
+  dir: Dir;
+  second: string;
+  secondDir: Dir;
+  secondYear: number;
+  secondValue: number;
+  count: number;
+  total: number;
+  r: number;
+}
+
+/** Wyróżnik J: indicatorId/year/value dotyczą pierwszego wskaźnika pary (wybranego K/R miejsca). */
+export interface ComboHighlight extends Omit<Highlight, 'type' | 'indicatorId' | 'compare'> {
+  type: ComboType;
+  indicatorId: string;
+  compare: ComboCompare;
+}
 
 export interface Highlight {
   type: HighlightType;
@@ -74,7 +98,10 @@ export interface HighlightsInput {
 
 /** Wynik: wyróżniki po TERYT i opis użytych wskaźników. */
 export interface HighlightsBuild {
+  /** Pełny zestaw miejsca (4–8, z J) w kolejności kart. */
   byUnit: Map<string, Highlight[]>;
+  /** Wybrane wyróżniki J po TERYT (te same są też w byUnit, który ma ≤ maxCount pozycji razem z J). */
+  combos: Map<string, ComboHighlight[]>;
   meta: Map<string, SourceMeta>;
   /** Rozkład kraju (wskaźnik → poziom → [mediana, p1, p99, 20 przedziałów]) – pasek „Na tle kraju”. */
   dist: Map<string, Partial<Record<Level, DistTuple>>>;

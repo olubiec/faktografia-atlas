@@ -69,6 +69,6 @@ describe('odmiana', () => {
     const z: Highlight = { type: 'Z', indicatorId: 'x', level: 'gmi', year: 2025, value: 7.3, score: 1, compare: { kind: 'Z', dir: -1, fromYear: 2015, fromValue: 8.7, rank: 1, total: 2329, absolute: true } };
     expect(highlightSentence(z, { subject: 'Lesistość', unit: '%' })).toBe('Lesistość: 8,7% w 2015 → 7,3% w 2025 (−1,4 pkt proc.). Największy spadek spośród 2329 gmin w Polsce.');
     const rel: Highlight = { ...z, value: 7251, compare: { kind: 'Z', dir: 1, fromYear: 2015, fromValue: 3849, rank: 34, total: 2329, absolute: false } };
-    expect(highlightSentence(rel, { subject: 'Dochody', unit: 'zł' })).toBe('Dochody: 3849 zł w 2015 → 7251 zł w 2025 (+88%). Większy wzrost ma 33 z 2329 gmin.');
+    expect(highlightSentence(rel, { subject: 'Dochody', unit: 'zł' })).toBe('Dochody: 3849 zł w 2015 → 7251 zł w 2025 (+88%). 34. największy wzrost wśród 2329 gmin.');
   });
 });

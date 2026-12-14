@@ -1,84 +1,81 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
-import indicators from '../../config/indicators.json';
-import profileData from '../fixtures/seo/profile-12.json';
 import unitsData from '../fixtures/seo/units.json';
 import { withShortNames } from '../../src/core/data/load-highlights';
 import type { HighlightsShard } from '../../src/core/highlights/codec';
-import { highlightsSection } from '../../src/core/seo/highlight-page';
-import { pageTitle, unitHeading } from '../../src/core/seo/sentences';
-import { buildUnitPaths, type SlugUnit } from '../../src/core/seo/slug';
-import { buildUnitPage, type PageProfile } from '../../src/core/seo/unit-page';
+import { highlightCards } from '../../src/core/highlights/cards';
+import { highlightsSection, highlightTitle, mainHighlight, placeTitle } from '../../src/core/seo/highlight-page';
+import { unitHeading } from '../../src/core/seo/sentences';
+import type { SlugUnit } from '../../src/core/seo/slug';
 
-// W40-S03: tytuł strony powiatu, miasta i województwa z faktu (nagrany plik wyróżników małopolskiego).
-const shard = withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard);
+// W40-S03: tytuły stron miejsc z faktu – kolejne wyróżniki, krótsze nazwy, miejsce w rankingu (nagrany plik woj. małopolskiego).
 const units = unitsData as SlugUnit[];
-const profile = profileData as unknown as PageProfile;
-const byTeryt = new Map(units.map((u) => [u.teryt, u]));
-// Strony z celu zadania: województwo, powiaty i miasta na prawach powiatu (TERYT 2 i 4 znaki).
-const pages = Object.keys(shard.u).filter((t) => t.length <= 4 && byTeryt.has(t));
+const shard = withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard);
+const teryts = Object.keys(shard.u).sort();
+const heading = (teryt: string) => unitHeading(units.find((u) => u.teryt === teryt)!, units);
 
-/** Tytuły po kolei jak w budowie stron (wspólny zbiór użytych tytułów). */
-function titles(s: HighlightsShard = shard) {
-  const usedTitles = new Set<string>();
-  return pages.map((t) => ({ teryt: t, title: highlightsSection(t, unitHeading(byTeryt.get(t)!, units), { shard: s, usedTitles })?.title ?? null }));
+/** Tytuły wszystkich jednostek pliku po kolei, ze wspólnym zbiorem użytych (jak przy budowie stron). */
+function titles(pick: (teryt: string, used: Set<string>) => string | null): (string | null)[] {
+  const used = new Set<string>();
+  return teryts.map((teryt) => {
+    const t = pick(teryt, used);
+    if (t) used.add(t);
+    return t;
+  });
 }
+const share = (list: (string | null)[]) => list.filter(Boolean).length / list.length;
 
-describe('W40-S03 tytuły stron miejsc z faktu', () => {
-  it('≥ 90% województwa, powiatów i miast ma tytuł z faktu (przed zmianą: 7 z 23, 30%)', () => {
-    const all = titles();
-    expect(pages.length).toBe(23);
-    const fromFact = all.filter((x) => x.title !== null).length;
-    expect(fromFact / all.length).toBeGreaterThanOrEqual(0.9);
+describe('W40-S03 tytuły miejsc z faktu', () => {
+  it('≥ 90% jednostek pliku województwa ma tytuł z faktu (wcześniej sam fakt główny: 95 z 206, teraz 195 z 206)', () => {
+    const before = titles((t, used) => {
+      const main = mainHighlight(highlightCards(shard, t));
+      return main ? highlightTitle(heading(t), shard, main.highlight, used) : null;
+    });
+    const after = titles((t, used) => highlightsSection(t, heading(t), { shard, usedTitles: used })?.title ?? null);
+    expect(share(before)).toBeLessThan(0.9);
+    expect(share(after)).toBeGreaterThanOrEqual(0.9);
+    expect(after.filter(Boolean).length).toBeGreaterThan(before.filter(Boolean).length);
   });
 
-  it('wszystkie tytuły ≤ 65 znaków, różne i zaczynają się od nazwy miejsca', () => {
-    const got = titles().flatMap((x) => (x.title ? [x] : []));
-    for (const x of got) {
-      expect(x.title.length).toBeLessThanOrEqual(65);
-      expect(x.title.startsWith(`${unitHeading(byTeryt.get(x.teryt)!, units)}:`)).toBe(true);
+  it('wszystkie tytuły ≤ 65 znaków, różne w obrębie zbioru i zaczynają się od nazwy miejsca', () => {
+    const list = titles((t, used) => placeTitle(heading(t), shard, highlightCards(shard, t), used));
+    const found = list.filter((t): t is string => t !== null);
+    expect(found.every((t) => t.length <= 65)).toBe(true);
+    expect(new Set(found).size).toBe(found.length);
+    expect(list.filter((t, i) => t !== null && !t.startsWith(`${heading(teryts[i])}: `))).toEqual([]);
+  });
+
+  it('kolejny wyróżnik, gdy tytuł faktu głównego jest już użyty', () => {
+    const cards = highlightCards(shard, '1219053');
+    const first = placeTitle('Gmina Wieliczka', shard, cards)!;
+    const second = placeTitle('Gmina Wieliczka', shard, cards, new Set([first]));
+    expect(second).not.toBeNull();
+    expect(second).not.toBe(first);
+  });
+
+  it('wzór z miejscem w rankingu, gdy jednostka jest w pierwszej dziesiątce, a inne próby są zajęte', () => {
+    const main = mainHighlight(highlightCards(shard, '1219053'))!;
+    const top = { ...main, highlight: { ...main.highlight, compare: { kind: 'K' as const, dir: 1 as const, rank: 3, total: 2477, beyond: 2 } } };
+    const blocked = new Set<string>();
+    let t = placeTitle('Gmina Wieliczka', shard, [top], blocked);
+    while (t && !t.includes('w Polsce –')) {
+      blocked.add(t);
+      t = placeTitle('Gmina Wieliczka', shard, [top], blocked);
     }
-    expect(new Set(got.map((x) => x.title)).size).toBe(got.length);
+    expect(t).toBe(`Gmina Wieliczka: 3. miejsce w Polsce – zwiedzający muzea (${main.highlight.year})`);
+    // Poza dziesiątką (11. miejsce) wzoru nie ma.
+    const far = { ...top, highlight: { ...top.highlight, compare: { ...top.highlight.compare, beyond: 10 } } };
+    blocked.clear();
+    const seen: string[] = [];
+    for (let x = placeTitle('Gmina Wieliczka', shard, [far], blocked); x; x = placeTitle('Gmina Wieliczka', shard, [far], blocked)) {
+      seen.push(x);
+      blocked.add(x);
+    }
+    expect(seen.some((x) => x.includes('miejsce w Polsce –'))).toBe(false);
   });
 
-  it('tytuł już użyty na innej stronie nie wraca – jest kolejny kandydat albo fallback', () => {
-    const first = titles();
-    const used = new Set(first.flatMap((x) => (x.title ? [x.title] : [])));
-    const sec = highlightsSection('1217', unitHeading(byTeryt.get('1217')!, units), { shard, usedTitles: used });
-    expect(sec!.title === null || !first.some((x) => x.title === sec!.title)).toBe(true);
-  });
-
-  it('wzór z miejscem w rankingu jest ostatnią próbą przed null; pierwsza i ostatnia dziesiątka kraju', () => {
-    // Jedyny wyróżnik: K, 3. miejsce w Polsce. Bez krótkiej formy i z długą nazwą → żaden wzór się nie mieści.
-    const long = 'Bardzo długa i techniczna nazwa zmiennej z katalogu GUS bez krótkiej formy';
-    const one: HighlightsShard = { ...shard, ind: [['bx', long, 'szt.', 'x', 'u', 0]], u: { '1217': [['K', 0, 2025, 12, 500, 1, 3, 380, 2]] } };
-    expect(highlightsSection('1217', 'Nowy Sącz', { shard: one })!.title).toBeNull();
-    // Krótka nazwa z title-names.ts: kolejne strony z tym samym faktem dostają kolejnych kandydatów, na końcu wzór z rankingiem.
-    const sequence = (s: HighlightsShard) => {
-      const usedTitles = new Set<string>();
-      const out: string[] = [];
-      for (let t = highlightsSection('1217', 'Nowy Sącz', { shard: s, usedTitles })!.title; t; t = highlightsSection('1217', 'Nowy Sącz', { shard: s, usedTitles })!.title) out.push(t);
-      return out;
-    };
-    const top = sequence({ ...one, ind: [['cars-per-1000', long, 'szt.', 'x', 'u', 0]] });
-    expect(top.at(-1)).toBe('Nowy Sącz: 3. miejsce w Polsce – samochody na 1000 osób (2025)');
-    expect(top).toContain('Nowy Sącz: samochody na 1000 osób – 3. miejsce w Polsce');
-    // Ostatnia dziesiątka: miejsce liczone od góry (380 − 2 = 378).
-    const low = sequence({ ...one, ind: [['cars-per-1000', long, 'szt.', 'x', 'u', 0]], u: { '1217': [['K', 0, 2025, 12, 500, -1, 3, 380, 2]] } });
-    expect(low.at(-1)).toBe('Nowy Sącz: 378. miejsce w Polsce – samochody na 1000 osób (2025)');
-    // Poza dziesiątką (15. miejsce) – bez wzoru z rankingiem.
-    const mid = sequence({ ...one, ind: [['cars-per-1000', long, 'szt.', 'x', 'u', 0]], u: { '1217': [['K', 0, 2025, 12, 500, 1, 15, 380, 14]] } });
-    expect(mid.some((t) => t.includes('(2025)'))).toBe(false);
-  });
-
-  it('jednostka bez żadnego wyróżnika nadal dostaje null, a strona – tytuł z szablonu pageTitle', () => {
-    const none: HighlightsShard = { ...shard, u: { ...shard.u, '1217': [] } };
-    expect(highlightsSection('1217', 'Powiat tatrzański', { shard: none })).toBeNull();
-    const typicalOnly: HighlightsShard = { ...shard, u: { ...shard.u, '1217': [['P', -1, 2025, 0, 100, 5, 7]] } };
-    expect(highlightsSection('1217', 'Powiat tatrzański', { shard: typicalOnly })?.title ?? null).toBeNull();
-    const base = { units, paths: buildUnitPaths(units), indicators };
-    const page = buildUnitPage(byTeryt.get('1217')!, profile, { ...base, highlights: { shard: none } });
-    expect(page.title).toBe(buildUnitPage(byTeryt.get('1217')!, profile, base).title);
-    expect(page.title).toBe(pageTitle(page.h1, null));
+  it('jednostka bez wyróżników nadal dostaje null (fallback pageTitle)', () => {
+    expect(placeTitle('Gmina Nigdzie', shard, [])).toBeNull();
+    expect(highlightsSection('9999999', 'Gmina Nigdzie', { shard })).toBeNull();
   });
 });
