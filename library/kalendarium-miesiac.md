@@ -231,12 +231,12 @@ _poniedziałek_
 
 - ❌ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49397994057)
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49389861954)
-- ✅ Odświeżenie tego kalendarza · 8 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49196721912)
+- ✅ Odświeżenie tego kalendarza · 9 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49196721912)
 - ⚠️ Odświeżenie wzorców zrzutów · 3 przebiegi (✅ 2, ❌ 1) · ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49384065134)
 - ✅ Pobranie danych GUS do mapy · 2 przebiegi · push, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49323640791)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49196694350)
-- ✅ Raport tygodniowy SEO (Search Console) · 1 przebieg · ręcznie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49287754801)
-- ❌ Testy (CI) · 41 przebiegów · pull request, ręcznie, push · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49214631361)
+- ✅ Raport tygodniowy SEO (Search Console) · 2 przebiegi · harmonogram, ręcznie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49287754801)
+- ❌ Testy (CI) · 43 przebiegi · push, pull request, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49214631361)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49390912977)
 
 ### 2026-12-13
@@ -384,7 +384,7 @@ _piątek_
 **📣 Pomysły na media w dniu premiery:**
 
 - Samochody osobowe na 1000 ludności: 1 020,5 na 1000 w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **1 020,5 na 1000** ([mapa](https://faktografia.eu/mapa?i=cars-per-1000&y=2025&u=1432)) · GUS, BDL, 2025
-- Czytelnicy bibliotek publicznych na 1000 ludności: 560,0 na 1000 w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **560,0 na 1000** ([mapa](https://faktografia.eu/mapa?i=library-readers-per-1000&y=2025&u=2210011)) · GUS, BDL, 2025
+- Czytelnicy bibliotek publicznych na 1000 ludności: 6,0 na 1000 w 2025 r. – najniższa wartość z 2 448 gmin w Polsce. — **6,0 na 1000** ([mapa](https://faktografia.eu/mapa?i=library-readers-per-1000&y=2025&u=0225052)) · GUS, BDL, 2025
 - Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **9 518,0 na 10 tys.** ([mapa](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011)) · GUS, BDL, 2025
 - Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **16,6 %** ([mapa](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022)) · GUS, BDL, 2025
 - Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **22,1 %** ([mapa](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430)) · GUS, BDL, 2025
@@ -744,7 +744,7 @@ _czwartek_
 
 **📣 Pomysły na media w dniu premiery:**
 
-- Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **81 629,8 na 1000** ([mapa](https://faktografia.eu/mapa?i=tourist-nights-per-1000&y=2025&u=3208)) · GUS, BDL, 2025
+- Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa wartość z 367 powiatów w Polsce. — **81 629,8 na 1000** ([mapa](https://faktografia.eu/mapa?i=tourist-nights-per-1000&y=2025&u=3208)) · GUS, BDL, 2025
 - Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **36,2 %** ([mapa](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052)) · GUS, BDL, 2025
 - Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **97,1 m²** ([mapa](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013)) · GUS, BDL, 2025
 

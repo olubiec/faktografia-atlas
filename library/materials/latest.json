@@ -122,19 +122,19 @@
       },
       "indicatorId": "library-readers-per-1000",
       "indicatorName": "Czytelnicy bibliotek publicznych na 1000 ludności",
-      "teryt": "2210011",
-      "unitName": "Krynica Morska",
+      "teryt": "0225052",
+      "unitName": "Sulików",
       "year": 2025,
-      "title": "Czytelnicy bibliotek publicznych na 1000 ludności: 560,0 na 1000 w 2025 r. – najwyższa…",
-      "sentence": "Czytelnicy bibliotek publicznych na 1000 ludności: 560,0 na 1000 w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce.",
+      "title": "Czytelnicy bibliotek publicznych na 1000 ludności: 6,0 na 1000 w 2025 r. – najniższa…",
+      "sentence": "Czytelnicy bibliotek publicznych na 1000 ludności: 6,0 na 1000 w 2025 r. – najniższa wartość z 2 448 gmin w Polsce.",
       "value": {
-        "value": 560,
+        "value": 6,
         "unit": "na 1000",
-        "text": "560,0 na 1000"
+        "text": "6,0 na 1000"
       },
       "ranking": {
         "level": "gmi",
-        "compared": 1706,
+        "compared": 1699,
         "top": [
           {
             "rank": 1,
@@ -174,58 +174,56 @@
         ],
         "bottom": [
           {
-            "rank": 1706,
-            "teryt": "3001032",
-            "name": "Chodzież",
-            "value": 0,
-            "text": "0,0 na 1000"
+            "rank": 1699,
+            "teryt": "0225052",
+            "name": "Sulików",
+            "value": 6,
+            "text": "6,0 na 1000"
           },
           {
-            "rank": 1705,
-            "teryt": "2801052",
-            "name": "Górowo Iławeckie",
-            "value": 0,
-            "text": "0,0 na 1000"
+            "rank": 1698,
+            "teryt": "0802052",
+            "name": "Gubin",
+            "value": 7,
+            "text": "7,0 na 1000"
           },
           {
-            "rank": 1704,
-            "teryt": "2209042",
-            "name": "Malbork",
-            "value": 0,
-            "text": "0,0 na 1000"
+            "rank": 1697,
+            "teryt": "2014052",
+            "name": "Zambrów",
+            "value": 8,
+            "text": "8,0 na 1000"
           },
           {
-            "rank": 1703,
-            "teryt": "1420102",
-            "name": "Raciąż",
-            "value": 0,
-            "text": "0,0 na 1000"
+            "rank": 1696,
+            "teryt": "2216042",
+            "name": "Stary Targ",
+            "value": 10,
+            "text": "10,0 na 1000"
           },
           {
-            "rank": 1702,
-            "teryt": "1420092",
-            "name": "Płońsk",
-            "value": 0,
-            "text": "0,0 na 1000"
+            "rank": 1695,
+            "teryt": "3213062",
+            "name": "Sławno",
+            "value": 11,
+            "text": "11,0 na 1000"
           }
         ]
       },
       "context": {
         "average": {
-          "value": 115.48,
-          "text": "115,5 na 1000",
-          "basis": "średnia 1 706 gmin w rankingu"
+          "value": 115.96,
+          "text": "116,0 na 1000",
+          "basis": "średnia 1 699 gmin w rankingu"
         },
-        "change10": "−279,0 na 1000 od 2015 r."
+        "change10": "−34,0 na 1000 od 2015 r."
       },
       "source": {
         "text": "GUS, BDL, 2025",
         "bdlVarId": 60191,
-        "map": "/mapa?i=library-readers-per-1000&y=2025&u=2210011"
+        "map": "/mapa?i=library-readers-per-1000&y=2025&u=0225052"
       },
-      "warnings": [
-        "mała gmina (ok. 1 127 mieszkańców): liczby mogą silnie się wahać"
-      ]
+      "warnings": []
     },
     {
       "kind": "premiere",
@@ -580,7 +578,7 @@
       "unitName": "powiat kołobrzeski",
       "year": 2025,
       "title": "Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa…",
-      "sentence": "Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa wartość z 380 powiatów w Polsce.",
+      "sentence": "Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa wartość z 367 powiatów w Polsce.",
       "value": {
         "value": 81629.81,
         "unit": "na 1000",
@@ -588,7 +586,7 @@
       },
       "ranking": {
         "level": "pow",
-        "compared": 366,
+        "compared": 353,
         "top": [
           {
             "rank": 1,
@@ -628,47 +626,47 @@
         ],
         "bottom": [
           {
-            "rank": 366,
-            "teryt": "2476",
-            "name": "powiat Świętochłowice",
-            "value": 0,
-            "text": "0,0 na 1000"
+            "rank": 353,
+            "teryt": "1437",
+            "name": "powiat żuromiński",
+            "value": 44.83,
+            "text": "44,8 na 1000"
           },
           {
-            "rank": 365,
-            "teryt": "2472",
-            "name": "powiat Ruda Śląska",
-            "value": 0,
-            "text": "0,0 na 1000"
+            "rank": 352,
+            "teryt": "1203",
+            "name": "powiat chrzanowski",
+            "value": 58.66,
+            "text": "58,7 na 1000"
           },
           {
-            "rank": 364,
-            "teryt": "2470",
-            "name": "powiat Mysłowice",
-            "value": 0,
-            "text": "0,0 na 1000"
+            "rank": 351,
+            "teryt": "1436",
+            "name": "powiat zwoleński",
+            "value": 122.92,
+            "text": "122,9 na 1000"
           },
           {
-            "rank": 363,
-            "teryt": "2414",
-            "name": "powiat bieruńsko-lędziński",
-            "value": 0,
-            "text": "0,0 na 1000"
+            "rank": 350,
+            "teryt": "1429",
+            "name": "powiat sokołowski",
+            "value": 125.77,
+            "text": "125,8 na 1000"
           },
           {
-            "rank": 362,
-            "teryt": "2408",
-            "name": "powiat mikołowski",
-            "value": 0,
-            "text": "0,0 na 1000"
+            "rank": 349,
+            "teryt": "0610",
+            "name": "powiat łęczyński",
+            "value": 126.5,
+            "text": "126,5 na 1000"
           }
         ]
       },
       "context": {
         "average": {
-          "value": 2747.71,
-          "text": "2 747,7 na 1000",
-          "basis": "średnia 366 powiatów w rankingu"
+          "value": 2848.9,
+          "text": "2 848,9 na 1000",
+          "basis": "średnia 353 powiatów w rankingu"
         },
         "change10": "+27 556,1 na 1000 od 2015 r."
       },

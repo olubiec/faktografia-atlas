@@ -242,7 +242,6 @@ _i 1223393 więcej_
 | Wysokie Mazowieckie | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479 gmin w Polsce. | [Zobacz na mapie](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102&l=gmi) |
 | powiat chełmski | Wychowanie przedszkolne, dzieci 3–6 lat: 66,2 % w 2025 r. – najniższa wartość z 380 powiatów w Polsce. | [Zobacz na mapie](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=0603&l=pow) |
 | powiat Chełm | Wychowanie przedszkolne, dzieci 3–6 lat: 142,8 % w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. | [Zobacz na mapie](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=0662&l=pow) |
-| kujawsko-pomorskie | Wychowanie przedszkolne, dzieci 3–6 lat: 93,8 % w 2025 r. – najniższa wartość z 16 województw w Polsce. | [Zobacz na mapie](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=04&l=woj) |
 
 ## Tematy na czasie
 
@@ -255,7 +254,7 @@ _i 1223393 więcej_
 | # | Rodzaj | Zdanie | Liczba | Źródło i mapa |
 | --- | --- | --- | --- | --- |
 | 1 | premiera GUS | Samochody osobowe na 1000 ludności: 1 020,5 na 1000 w 2025 r. – najwyższa wartość z 380… | 1 020,5 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=cars-per-1000&y=2025&u=1432) |
-| 2 | premiera GUS | Czytelnicy bibliotek publicznych na 1000 ludności: 560,0 na 1000 w 2025 r. – najwyższa… | 560,0 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=library-readers-per-1000&y=2025&u=2210011) |
+| 2 | premiera GUS | Czytelnicy bibliotek publicznych na 1000 ludności: 6,0 na 1000 w 2025 r. – najniższa… | 6,0 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=library-readers-per-1000&y=2025&u=0225052) |
 | 3 | premiera GUS | Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2… | 9 518,0 na 10 tys. | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011) |
 | 4 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
 | 5 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
