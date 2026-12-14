@@ -33,6 +33,9 @@ export function loadAccount(skipped) {
 const b64url = (v) => Buffer.from(typeof v === 'string' ? v : JSON.stringify(v)).toString('base64url');
 
 /** Token OAuth; zakres domyślnie tylko do odczytu (dotychczasowe wywołania bez zmian). */
+// Każde zapytanie ma limit czasu: zawieszone połączenie kończyło raport po 15 min bez wyniku (W40-S09).
+export const REQUEST_TIMEOUT_MS = 30_000;
+
 export async function accessToken(account, scope = SCOPE_READ) {
   const now = Math.floor(Date.now() / 1000);
   const aud = account.token_uri || 'https://oauth2.googleapis.com/token';
@@ -42,6 +45,7 @@ export async function accessToken(account, scope = SCOPE_READ) {
     method: 'POST',
     headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
     body: new URLSearchParams({ grant_type: 'urn:ietf:params:oauth:grant-type:jwt-bearer', assertion: `${unsigned}.${signature}` }),
+    signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
   });
   if (!res.ok) throw new Error(`token OAuth → HTTP ${res.status}`);
   return (await res.json()).access_token;
@@ -53,6 +57,7 @@ export async function api(token, url, body, method = body ? 'POST' : 'GET') {
     method,
     headers: { Authorization: `Bearer ${token}`, ...(body ? { 'Content-Type': 'application/json' } : {}) },
     body: body ? JSON.stringify(body) : undefined,
+    signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
   });
   if (!res.ok) throw Object.assign(new Error(`${new URL(url).pathname} → HTTP ${res.status}`), { status: res.status });
   const text = await res.text();

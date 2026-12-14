@@ -88,6 +88,17 @@ export async function fetchWithRetry(url, clientId, options = {}) {
   throw new Error(redactSecret(`Nie udało się pobrać ${url}`, clientId));
 }
 
+/**
+ * Lista robota: wskaźniki z config/indicators.json oraz zmienne z biblioteki z rankingiem
+ * (config/seo.json → libraryRankings, D13). Te drugie nie trafiają na mapę ani do profilu.
+ * `only` (zbiór id z --only) zawęża listę; id już obecne w indicators.json się nie dubluje.
+ */
+export function fetchList(indicators, seo, only) {
+  const ids = new Set(indicators.map((i) => i.id));
+  const extra = (seo?.libraryRankings ?? []).filter((r) => !ids.has(r.id));
+  return [...indicators, ...extra].filter((i) => !only || only.has(i.id));
+}
+
 export function getLevelsForIndicator(indicator) {
   const levels = [2, 5];
   if (indicator.minLevel === 'gmi') {
@@ -234,9 +245,9 @@ async function main() {
     ? JSON.parse(await readFile(partsConfigPath, 'utf8'))
     : [];
 
-  const indicators = JSON.parse(await readFile(indicatorsPath, 'utf8')).filter(
-    (i) => !only || only.has(i.id)
-  );
+  const seoPath = path.join(root, 'config/seo.json');
+  const seo = (await exists(seoPath)) ? JSON.parse(await readFile(seoPath, 'utf8')) : {};
+  const indicators = fetchList(JSON.parse(await readFile(indicatorsPath, 'utf8')), seo, only);
 
   await mkdir(outDir, { recursive: true });
 

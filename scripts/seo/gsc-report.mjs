@@ -8,10 +8,12 @@
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { parseArgs } from 'node:util';
-import { SITE, WM, accessToken, api, loadAccount, searchAnalytics } from './gsc-client.mjs';
+import { REQUEST_TIMEOUT_MS, SITE, WM, accessToken, api, loadAccount, searchAnalytics } from './gsc-client.mjs';
 
 // Limit dobowy URL Inspection to 2000 na właściwość; 150 adresów tygodniowo obraca się po całej mapie strony (S15).
 const SAMPLE_SIZE = 150;
+// Budżet czasu na inspekcje (limit zadania w CI to 15 min): po nim raport idzie z tym, co zdążyło (W40-S09).
+const INSPECT_BUDGET_MS = 7 * 60_000;
 const root = path.resolve(import.meta.dirname, '../..');
 const { values: args } = parseArgs({ options: { 'dry-run': { type: 'boolean', default: false }, record: { type: 'string' } } });
 
@@ -24,7 +26,7 @@ async function week(token, range) {
 }
 
 async function sitemapUrls(siteUrl, sitemapLocations) {
-  const get = async (u) => (await fetch(u)).text();
+  const get = async (u) => (await fetch(u, { signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS) })).text();
   const index = await get(`${siteUrl}/sitemap.xml`);
   const locs = sitemapLocations(index);
   if (!index.includes('<sitemapindex')) return locs;
@@ -35,7 +37,13 @@ async function sitemapUrls(siteUrl, sitemapLocations) {
 
 async function inspect(token, urls) {
   const out = [];
+  const deadline = Date.now() + INSPECT_BUDGET_MS;
   for (const url of urls) {
+    if (Date.now() > deadline) {
+      console.log(`::warning::Inspekcje przerwane po ${out.length}/${urls.length} adresach (budżet czasu) – reszta w kolejnym tygodniu.`);
+      break;
+    }
+    if (out.length % 25 === 0) console.log(`Inspekcje: ${out.length}/${urls.length}`);
     try {
       out.push({ url, result: await api(token, 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', { inspectionUrl: url, siteUrl: SITE, languageCode: 'pl' }) });
     } catch (err) {
@@ -51,6 +59,7 @@ async function github(method, route, body) {
     method,
     headers: { Authorization: `Bearer ${process.env.GITHUB_TOKEN}`, Accept: 'application/vnd.github+json', 'Content-Type': 'application/json' },
     body: body ? JSON.stringify(body) : undefined,
+    signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS),
   });
   return res;
 }
@@ -61,6 +70,7 @@ try {
   const core = await vite.ssrLoadModule('/src/core/seo/gsc-report.ts');
   const { SITE_URL } = await vite.ssrLoadModule('/src/core/seo/site.ts');
   const range = core.reportWindow(new Date());
+  console.log('Search Console: pobieranie danych…');
   const token = await accessToken(account);
   const current = await week(token, range.current);
   const previous = await week(token, range.previous);
