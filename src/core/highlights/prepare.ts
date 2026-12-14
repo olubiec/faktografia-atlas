@@ -3,6 +3,7 @@
 import { medianOf, quantile } from '../facts/percentiles';
 import type { Level } from '../facts/types';
 import { windowHasBoundaryChange } from '../facts/boundaries';
+import { isSmallBaseShare } from './quality';
 import { describe } from './sources';
 import type { DistTuple, HighlightSource, HighlightsInput, SourceMeta } from './types';
 
@@ -69,6 +70,8 @@ function prepareOne(src: HighlightSource, meta: SourceMeta, level: Level, lx: Le
     if (typeof v === 'number' && Number.isFinite(v)) at.set(t, v);
   }
   const sorted = [...at.values()].sort((a, b) => a - b);
+  // Odsetek z małej podstawy (W42-H10, quality.ts): 100% z 1 mieszkania to nie fakt – wskaźnik nie jest porównywany na tym poziomie.
+  if (isSmallBaseShare(meta.unit, sorted)) return null;
   const median = medianOf(sorted);
   const nonNegative = sorted[0] >= 0;
   const pct = new Float64Array(lx.ids.length).fill(Number.NaN);

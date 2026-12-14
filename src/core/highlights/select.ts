@@ -5,6 +5,7 @@ import { candidatesFrom, type Candidate } from './candidates';
 import { COMBO, ComboIndex, comboKey, pickCombos, type ComboCandidate } from './combos';
 import { CorrelationCache } from './correlation';
 import { LEVELS, prepareAll, type Prepared } from './prepare';
+import { subjectKey } from './quality';
 import type { ComboHighlight, DistTuple, Highlight, HighlightsBuild, HighlightsConfig, HighlightsInput, SourceMeta } from './types';
 
 const byScore = (a: Candidate, b: Candidate) =>
@@ -15,6 +16,10 @@ interface Limits {
   corr: CorrelationCache;
 }
 
+const keys = new WeakMap<Prepared, string>();
+/** Klucz tematu wskaźnika (quality.ts), liczony raz na wskaźnik × poziom. */
+const keyOf = (p: Prepared): string => keys.get(p) ?? (keys.set(p, subjectKey(p.meta.name, p.meta.unit)).get(p) as string);
+
 /** Czy kandydat mieści się w ograniczeniach; strict = także temat i korelacja (w drugim przebiegu wypełnienia luzujemy). */
 function fits(c: Candidate, picked: readonly Candidate[], lim: Limits, strict: boolean): boolean {
   const th = lim.config.thresholds;
@@ -22,7 +27,8 @@ function fits(c: Candidate, picked: readonly Candidate[], lim: Limits, strict: b
   let catType = 0;
   let type = 0;
   for (const x of picked) {
-    if (x.indicatorId === c.indicatorId) return false;
+    // Ten sam wskaźnik albo ten sam temat innym wskaźnikiem („Dzieci w żłobkach” i „Dzieci objęte opieką w żłobkach”).
+    if (x.indicatorId === c.indicatorId || keyOf(x.p) === keyOf(c.p)) return false;
     if (strict && x.p.meta.topic === c.p.meta.topic) return false;
     if (strict && lim.corr.abs(x.p, c.p) >= th.correlation) return false;
     if (x.p.meta.category === c.p.meta.category) {
@@ -37,7 +43,10 @@ function fits(c: Candidate, picked: readonly Candidate[], lim: Limits, strict: b
 /** Wybór dla jednej jednostki: mocni kandydaci, uczciwość, wypełnienie miękkimi, karta P, potem T. */
 export function selectUnit(all: Candidate[], lim: Limits): Highlight[] {
   const th = lim.config.thresholds;
-  const sorted = [...all].sort(byScore);
+  // Powtórzony temat (W42-H10): zostaje wskaźnik z najnowszym rokiem, starszy nie startuje.
+  const newestOf = new Map<string, number>();
+  for (const c of all) newestOf.set(keyOf(c.p), Math.max(newestOf.get(keyOf(c.p)) ?? 0, c.year));
+  const sorted = all.filter((c) => c.year >= (newestOf.get(keyOf(c.p)) as number)).sort(byScore);
   const strong = sorted.filter((c) => !c.soft && c.score >= th.minScore);
   const picked: Candidate[] = [];
   for (const c of strong) if (picked.length < th.maxCount && fits(c, picked, lim, true)) picked.push(c);
