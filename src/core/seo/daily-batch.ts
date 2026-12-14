@@ -162,23 +162,32 @@ export function parseCheckedUrls(body: string): string[] {
   return [...out];
 }
 
+/** Dzień listy z treści zgłoszenia („Lista na RRRR-MM-DD: …”) albo pusty tekst. */
+const listDayOf = (body: string): string => /^Lista na (\d{4}-\d{2}-\d{2}):/m.exec(body)?.[1] ?? '';
+
 /**
  * Adres → dzień odhaczenia z treści zgłoszeń. Zapis z sekcji „Zrobione” wygrywa (najpóźniejsza data;
  * wpis bez daty = pusty tekst, czyli bardzo dawno). Adres odhaczony tylko na liście dnia dostaje `today`:
- * tego dnia automat przenosi go do „Zrobione”.
+ * tego dnia automat przenosi go do „Zrobione”. Wyjątek: starsze zgłoszenie (duplikat z listą sprzed
+ * najnowszej) daje dzień swojej listy – inaczej data przesuwałaby się co dzień i gorący adres nigdy by nie wrócił.
  */
 export function parseDoneDates(bodies: readonly string[], today: string): Map<string, string> {
   const recorded = new Map<string, string>();
+  const listOnly = new Map<string, string>();
   const order = new Set<string>();
+  const newest = bodies.map(listDayOf).reduce((a, b) => (b > a ? b : a), '');
   for (const body of bodies) {
     const at = body.indexOf(DONE_HEADING);
+    const own = listDayOf(body);
+    const onList = own !== '' && own < newest ? own : today.slice(0, 10);
     for (const m of body.matchAll(CHECKED)) {
       const url = m[1] ?? '';
       const day = m[2] ?? '';
       order.add(url);
       const inDone = at >= 0 && (m.index ?? 0) > at;
       if (inDone || day) recorded.set(url, [recorded.get(url) ?? '', day].sort().at(-1) ?? '');
+      else listOnly.set(url, [listOnly.get(url) ?? '', onList].sort().at(-1) ?? '');
     }
   }
-  return new Map([...order].map((url) => [url, recorded.get(url) ?? today.slice(0, 10)]));
+  return new Map([...order].map((url) => [url, recorded.get(url) ?? listOnly.get(url) ?? today.slice(0, 10)]));
 }

@@ -128,3 +128,22 @@ describe('W40-S05 gorące tematy na liście dnia', () => {
 function dayOf(date: string): number {
   return Math.floor(Date.parse(`${date}T00:00:00Z`) / 86_400_000);
 }
+
+describe('W40-S05 data odhaczenia w starszym zgłoszeniu', () => {
+  it('odhaczenie na liście starszego duplikatu dostaje dzień jego listy, nie dzisiejszy; najnowsza lista – dzisiejszy', () => {
+    const old = renderIssueBody([`${S}/ranking/lesistosc/powiaty`], '2026-12-01').replace('- [ ]', '- [x]');
+    const current = renderIssueBody([`${S}/nowy`], '2026-12-13').replace('- [ ]', '- [x]');
+    const dates = parseDoneDates([current, old], '2026-12-14');
+    expect(dates.get(`${S}/ranking/lesistosc/powiaty`)).toBe('2026-12-01');
+    expect(dates.get(`${S}/nowy`)).toBe('2026-12-14');
+    const back = pickDailyBatch({
+      urls: [`${S}/ranking/lesistosc/powiaty`],
+      date: '2026-12-14',
+      hot: [`${S}/ranking/lesistosc/powiaty`],
+      done: [`${S}/ranking/lesistosc/powiaty`],
+      doneDates: dates,
+      lastmod: new Map([[`${S}/ranking/lesistosc/powiaty`, '2026-12-05']]),
+    });
+    expect(back).toEqual([`${S}/ranking/lesistosc/powiaty`]);
+  });
+});
