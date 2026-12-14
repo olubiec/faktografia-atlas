@@ -19,8 +19,8 @@ test.describe('Udostępnianie z profilu (W2.20 @S19)', () => {
     const profileHeading = page.locator('h2', { hasText: 'Powiat wałecki' });
     await expect(profileHeading).toBeVisible();
 
-    // Verify "Kopiuj link" button exists in footer and functions
-    const copyLinkBtn = page.getByRole('button', { name: 'Kopiuj link' });
+    // Verify "Kopiuj link" button exists in profile footer (main; header has its own since B13) and functions
+    const copyLinkBtn = page.getByRole('main').getByRole('button', { name: 'Kopiuj link' });
     await expect(copyLinkBtn).toBeVisible();
 
     // Track network requests after opening share dialog

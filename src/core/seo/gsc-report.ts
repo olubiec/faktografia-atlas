@@ -146,9 +146,12 @@ const cell = (s: string) => s.replace(/\\/g, '\\\\').replace(/\|/g, '\\|').repla
 const change = (a: number, b: number) => (b === 0 ? '–' : `${a >= b ? '+' : '−'}${Math.round((Math.abs(a - b) / b) * 100)} %`);
 const table = (head: string[], rows: string[][]) =>
   [`| ${head.join(' | ')} |`, `|${head.map(() => '---').join('|')}|`, ...rows.map((r) => `| ${r.map(cell).join(' | ')} |`)].join('\n');
+// Najpierw wyświetlenia, potem kliknięcia: API przy remisie kliknięć (0) zwraca kolejność alfabetyczną (W40-S09).
+const byReach = (rows: NonNullable<GscAnalytics['rows']>) =>
+  [...rows].sort((x, y) => y.impressions - x.impressions || y.clicks - x.clicks);
 const rowsTable = (a: GscAnalytics, label: string) =>
   a.rows?.length
-    ? table([label, 'Kliknięcia', 'Wyświetlenia', 'Śr. pozycja'], a.rows.slice(0, TOP).map((r) => [r.keys?.[0] ?? '', nf.format(r.clicks), nf.format(r.impressions), nf.format(r.position)]))
+    ? table([label, 'Kliknięcia', 'Wyświetlenia', 'Śr. pozycja'], byReach(a.rows).slice(0, TOP).map((r) => [r.keys?.[0] ?? '', nf.format(r.clicks), nf.format(r.impressions), nf.format(r.position)]))
     : 'Brak danych.';
 
 /** Markdown po polsku; pierwsza sekcja to zawsze „Co wymaga działania”. */
