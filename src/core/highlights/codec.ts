@@ -3,6 +3,7 @@
 //   K: kierunek, miejsce, z ilu, ile ściśle dalej · R: kierunek, próg, ile jednostek, z ilu · M: mediana, stosunek
 //   Z: kierunek, rok początku, wartość początku, miejsce, z ilu, różnica(1)/względna(0) · S: kierunek, ilu sąsiadów, min, max
 //   W: kierunek, miejsce, z ilu w województwie · T: mediana · P: ile typowych, z ilu wskaźników
+//   J: kierunek, indeks drugiego wskaźnika w `ind`, jego kierunek, rok, wartość, ile jednostek ma oba, z ilu, |r| × 100
 import type { Level } from '../facts/types';
 import { levelOfTeryt } from './prepare';
 import type { Dir, DistTuple, Highlight, HighlightCompare, HighlightsBuild, HighlightType, SourceMeta } from './types';
@@ -28,8 +29,11 @@ export function roundValue(v: number): number {
   return Number(v.toPrecision(3));
 }
 
-function encodeCompare(c: HighlightCompare): number[] {
+/** idOf: id wskaźnika → indeks w `ind` (drugi wskaźnik J dopisywany do pliku). */
+function encodeCompare(c: HighlightCompare, idOf: (id: string) => number): number[] {
   switch (c.kind) {
+    case 'J':
+      return [c.dir, idOf(c.second), c.secondDir, c.secondYear, roundValue(c.secondValue), c.count, c.total, Math.round(c.r * 100)];
     case 'K':
       return [c.dir, c.rank, c.total, c.beyond];
     case 'W':
@@ -49,9 +53,11 @@ function encodeCompare(c: HighlightCompare): number[] {
   }
 }
 
-function decodeCompare(type: HighlightType, x: number[]): HighlightCompare {
+function decodeCompare(type: HighlightType, x: number[], idAt: (i: number) => string): HighlightCompare {
   const dir = x[0] as Dir;
   switch (type) {
+    case 'J':
+      return { kind: 'J', dir, second: idAt(x[1]), secondDir: x[2] as Dir, secondYear: x[3], secondValue: x[4], count: x[5], total: x[6], r: x[7] / 100 };
     case 'K':
       return { kind: 'K', dir, rank: x[1], total: x[2], beyond: x[3] };
     case 'W':
@@ -71,7 +77,7 @@ function decodeCompare(type: HighlightType, x: number[]): HighlightCompare {
   }
 }
 
-const DIST_TYPES = new Set<HighlightType>(['K', 'R', 'M', 'T']);
+const DIST_TYPES = new Set<HighlightType>(['K', 'R', 'M', 'T', 'J']);
 
 /** Pliki województw z wyniku buildHighlights; `generatedAt` z danych (najnowsze fetchedAt), nie z zegara. */
 export function encodeShards(build: HighlightsBuild, generatedAt: string): Record<string, HighlightsShard> {
@@ -83,20 +89,21 @@ export function encodeShards(build: HighlightsBuild, generatedAt: string): Recor
     const sh = (shards[woj] ??= { v: 2, woj, generatedAt, ind: [], dist: {}, u: {} });
     const idx = index.get(woj) ?? (index.set(woj, new Map()).get(woj) as Map<string, number>);
     const level = levelOfTeryt(t);
-    sh.u[t] = (build.byUnit.get(t) ?? []).map((h) => {
-      let i = -1;
-      if (h.indicatorId !== null) {
-        const m = build.meta.get(h.indicatorId) as SourceMeta;
-        i = idx.get(m.id) ?? -1;
-        if (i < 0) {
-          i = sh.ind.length;
-          sh.ind.push([m.id, m.name, m.unit, m.category, m.valence, m.derived ? 1 : 0]);
-          idx.set(m.id, i);
-        }
-        const d = build.dist.get(m.id)?.[level];
-        if (DIST_TYPES.has(h.type) && d) (sh.dist[level] ??= {})[String(i)] = d;
+    const idOf = (id: string): number => {
+      let i = idx.get(id) ?? -1;
+      if (i < 0) {
+        const m = build.meta.get(id) as SourceMeta;
+        i = sh.ind.length;
+        sh.ind.push([m.id, m.name, m.unit, m.category, m.valence, m.derived ? 1 : 0]);
+        idx.set(id, i);
       }
-      return [h.type, i, h.year, roundValue(h.value), Math.round(h.score * 100), ...encodeCompare(h.compare)];
+      return i;
+    };
+    sh.u[t] = (build.byUnit.get(t) ?? []).map((h) => {
+      const i = h.indicatorId === null ? -1 : idOf(h.indicatorId);
+      const d = h.indicatorId === null ? undefined : build.dist.get(h.indicatorId)?.[level];
+      if (DIST_TYPES.has(h.type) && d) (sh.dist[level] ??= {})[String(i)] = d;
+      return [h.type, i, h.year, roundValue(h.value), Math.round(h.score * 100), ...encodeCompare(h.compare, idOf)];
     });
   }
   return shards;
@@ -117,7 +124,7 @@ export function decodeHighlights(shard: HighlightsShard | null | undefined, tery
       year: Number(e[2]),
       value: Number(e[3]),
       score: Number(e[4]) / 100,
-      compare: decodeCompare(type, e.slice(5) as number[]),
+      compare: decodeCompare(type, e.slice(5) as number[], (x) => shard.ind[x]?.[0] ?? ''),
     };
   });
 }

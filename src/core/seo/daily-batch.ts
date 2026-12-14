@@ -32,6 +32,16 @@ export function priorityOf(url: string): number | null {
   return null;
 }
 
+/** Strona „Nowe dane GUS” wskaźnika: `/nowe-dane/<id>-<rok>`. */
+const NEWS_PAGE = /^\/nowe-dane\/[a-z0-9-]+-\d{4}$/;
+
+/** Czy adres gorącego tematu wolno zgłosić: reguły `priorityOf` (bez gmin) albo strona „Nowe dane”. */
+export function hotAllowed(url: string): boolean {
+  const p = pathOf(url);
+  if (p === '' || /gmin/.test(p)) return false;
+  return priorityOf(url) !== null || NEWS_PAGE.test(p);
+}
+
 /** Numer doby od 1970 (UTC) z daty `RRRR-MM-DD`. */
 function dayNumber(date: string): number {
   const t = Date.parse(`${date.slice(0, 10)}T00:00:00Z`);
@@ -46,21 +56,35 @@ export interface BatchInput {
   /** Dzień `RRRR-MM-DD` (rotacja). */
   date: string;
   limit?: number;
-  /** Adresy „na czasie” (hot-pages.ts), od najgorętszego; brak = dotychczasowa rotacja. */
+  /** Gorące adresy (hot-pages.ts), od najgorętszego; zajmują pierwsze `hotSlots` miejsc. */
   hot?: readonly string[];
-  /** Najwyżej tyle miejsc dla adresów gorących (domyślnie 5). */
   hotSlots?: number;
+  /** Adres → dzień odhaczenia `RRRR-MM-DD` (brak lub pusty = bardzo dawno). */
+  doneDates?: ReadonlyMap<string, string>;
   /** Adres → `lastmod` z mapy strony. */
   lastmod?: ReadonlyMap<string, string>;
-  /** Adres → dzień odhaczenia (`RRRR-MM-DD`; pusty = bardzo dawno). */
-  checkedOn?: ReadonlyMap<string, string>;
 }
 
+/** Domyślna liczba miejsc dla gorących adresów. */
 export const HOT_SLOTS = 5;
 
-/** Grupy priorytetu po kolei, w grupie porcja przesuwa się o `stride` adresów na dobę; bierze do `take` adresów. */
-function rotate(urls: readonly string[], skip: ReadonlySet<string>, date: string, stride: number, take: number): string[] {
-  const seen = new Set<string>();
+/**
+ * Do `limit` adresów na dobę: grupy po kolei od najważniejszej, wewnątrz grupy porcja
+ * przesuwa się o `limit` adresów na dobę (ta sama data = ten sam wynik). Zwraca mniej, gdy lista się kończy.
+ */
+export function pickDailyBatch(input: BatchInput): string[] {
+  const { urls, done = [], date, limit = DAILY_LIMIT, hot = [], hotSlots = HOT_SLOTS } = input;
+  const skip = new Set(done);
+  const inMap = new Set(urls);
+  const first: string[] = [];
+  // odhaczony gorący adres wraca tylko z `lastmod` późniejszym niż dzień odhaczenia
+  const fresh = (u: string) => (input.lastmod?.get(u) ?? '').slice(0, 10) > (input.doneDates?.get(u) ?? '');
+  for (const url of hot) {
+    if (first.length >= Math.min(hotSlots, limit)) break;
+    if (!inMap.has(url) || !hotAllowed(url) || first.includes(url) || (skip.has(url) && !fresh(url))) continue;
+    first.push(url);
+  }
+  const seen = new Set<string>(first);
   const groups = new Map<number, string[]>();
   for (const url of urls) {
     const prio = priorityOf(url);
@@ -71,43 +95,16 @@ function rotate(urls: readonly string[], skip: ReadonlySet<string>, date: string
     groups.set(prio, list);
   }
   const day = dayNumber(date);
-  const out: string[] = [];
+  const out: string[] = [...first];
+  if (out.length >= limit) return out;
   for (const prio of [...groups.keys()].sort((a, b) => a - b)) {
-    if (out.length >= take) break;
     const list = groups.get(prio) ?? [];
-    const start = (day * stride) % list.length;
+    const start = (day * limit) % list.length;
     const rotated = [...list.slice(start), ...list.slice(0, start)];
-    out.push(...rotated.slice(0, take - out.length));
+    out.push(...rotated.slice(0, limit - out.length));
+    if (out.length >= limit) break;
   }
   return out;
-}
-
-/** Odhaczony adres gorący wraca tylko z `lastmod` późniejszym niż dzień odhaczenia. */
-function hotIsBack(url: string, lastmod: ReadonlyMap<string, string>, checkedOn: ReadonlyMap<string, string>): boolean {
-  const mod = (lastmod.get(url) ?? '').slice(0, 10);
-  return mod !== '' && mod > (checkedOn.get(url) ?? '').slice(0, 10);
-}
-
-/**
- * Do `limit` adresów na dobę: najpierw do `hotSlots` adresów „na czasie” (z `hot`), potem grupy po kolei
- * od najważniejszej, wewnątrz grupy porcja przesuwa się o `limit` adresów na dobę (ta sama data = ten sam wynik).
- * Zwraca mniej, gdy lista się kończy.
- */
-export function pickDailyBatch(input: BatchInput): string[] {
-  const { urls, done = [], date, limit = DAILY_LIMIT, hot = [], hotSlots = HOT_SLOTS } = input;
-  const lastmod = input.lastmod ?? new Map<string, string>();
-  const checkedOn = input.checkedOn ?? new Map<string, string>();
-  const skip = new Set(done);
-  const inSitemap = new Set(urls);
-  const picked: string[] = [];
-  for (const url of hot) {
-    if (picked.length >= Math.min(hotSlots, limit)) break;
-    if (!inSitemap.has(url) || picked.includes(url) || /gmin/.test(url)) continue;
-    if (skip.has(url) && !hotIsBack(url, lastmod, checkedOn)) continue;
-    picked.push(url);
-  }
-  const rest = rotate(urls, new Set([...skip, ...picked]), date, limit, limit - picked.length);
-  return [...picked, ...rest];
 }
 
 /** Tytuł zgłoszenia dnia (wariant z jednego dnia, zostaje dla zgodności). */
@@ -119,27 +116,29 @@ export const issueTitleUpdated = (date: string): string => `SEO – do zgłoszen
 /** Nagłówek sekcji z pamięcią odhaczonych adresów. */
 export const DONE_HEADING = '## Zrobione';
 
-export interface IssueExtras {
-  /** Zdanie „Na czasie: …” nad listą (pusty = brak). */
-  hotNote?: string;
-  /** Adres → dzień odhaczenia; w „Zrobione” zapis `- [x] <adres> · RRRR-MM-DD`. */
-  checkedOn?: ReadonlyMap<string, string>;
-}
+/** Wiersz sekcji „Zrobione”: `- [x] <adres> · RRRR-MM-DD` (bez daty, gdy jej nie znamy). */
+const doneLine = (url: string, day?: string) => (day ? `- [x] ${url} · ${day}` : `- [x] ${url}`);
 
 /**
  * Treść stałego zgłoszenia: krótka instrukcja, checklista adresów na dziś i sekcja „Zrobione”
  * (pamięć odhaczonych adresów między dniami; `done` bez duplikatów i bez adresów z dzisiejszej listy).
  */
-export function renderIssueBody(urls: readonly string[], date: string, done: readonly string[] = [], calendarUrl?: string, extras: IssueExtras = {}): string {
+export function renderIssueBody(
+  urls: readonly string[],
+  date: string,
+  done: readonly string[] = [],
+  calendarUrl?: string,
+  extra: { doneDates?: ReadonlyMap<string, string>; note?: string } = {},
+): string {
   const head = [
     ...(calendarUrl ? [`📅 [Kalendarium danych](${calendarUrl})`, ''] : []),
-    ...(extras.hotNote ? [`🔥 ${extras.hotNote}`, ''] : []),
+    ...(extra.note ? [extra.note, ''] : []),
     `Lista na ${date.slice(0, 10)}: ${urls.length} adresów do zgłoszenia w Google.`,
     '',
     'Jak to zrobić (około 5 minut, wystarczy telefon):',
     '1. Otwórz Search Console → Sprawdzanie adresu URL.',
     '2. Wklej adres z listy poniżej i kliknij „Poproś o zindeksowanie”.',
-    '3. Po zrobieniu odznacz kratkę przy tym adresie. Odhaczony adres nie wróci na kolejne listy (strona „na czasie” wróci, gdy dostanie nowe dane).',
+    '3. Po zrobieniu odznacz kratkę przy tym adresie. Odhaczony adres nie wróci na kolejne listy.',
     '',
     'To jedno stałe zgłoszenie: automat codziennie nadpisuje listę. Nieodhaczone adresy wrócą na listę następnego dnia. Bing dostaje te same adresy automatycznie (IndexNow).',
     '',
@@ -147,61 +146,48 @@ export function renderIssueBody(urls: readonly string[], date: string, done: rea
   const today = new Set(urls);
   const doneList = [...new Set(done)].filter((u) => !today.has(u));
   const list = urls.length === 0 ? ['Na dziś nic nie zostało do zgłoszenia.'] : urls.map((u) => `- [ ] ${u}`);
-  const on = (u: string) => {
-    const d = extras.checkedOn?.get(u) ?? '';
-    return ISO_DAY.test(d) ? ` · ${d}` : '';
-  };
-  const memory = doneList.length === 0 ? [] : ['', DONE_HEADING, '', ...doneList.map((u) => `- [x] ${u}${on(u)}`)];
+  const memory = doneList.length === 0 ? [] : ['', DONE_HEADING, '', ...doneList.map((u) => doneLine(u, extra.doneDates?.get(u)))];
   return [...head, ...list, ...memory].join('\n');
 }
 
-const ISO_DAY = /^\d{4}-\d{2}-\d{2}$/;
-const CHECKED = /^\s*[-*]\s+\[[xX]\]\s+(https?:\/\/[^\s·]+)(?:\s+·\s+(\d{4}-\d{2}-\d{2}))?\s*$/gm;
-
 /**
- * Odhaczone adresy (`- [x] https://…`, także duże X, także z dopiskiem ` · RRRR-MM-DD`) z treści zgłoszenia:
- * z listy dnia i z sekcji „Zrobione”, bez duplikatów (kolejność pierwszego wystąpienia); reszta linii jest ignorowana.
+ * Odhaczone adresy (`- [x] https://…`, także duże X) z treści zgłoszenia: z listy dnia i z sekcji „Zrobione”,
+ * bez duplikatów (kolejność pierwszego wystąpienia); reszta linii jest ignorowana.
  */
+const CHECKED = /^\s*[-*]\s+\[[xX]\]\s+(https?:\/\/\S+)(?:\s+·\s+(\d{4}-\d{2}-\d{2}))?\s*$/gm;
+
 export function parseCheckedUrls(body: string): string[] {
   const out = new Set<string>();
   for (const m of body.matchAll(CHECKED)) out.add(m[1] ?? '');
   return [...out];
 }
 
-/**
- * Adres → dzień odhaczenia z treści zgłoszenia. Odhaczony na liście dnia = `today` (dziś automat przenosi go
- * do „Zrobione”); w „Zrobione” data z dopisku, a stary zapis bez daty = pusty tekst (bardzo dawno).
- */
-export function parseCheckedOn(body: string, today: string): Map<string, string> {
-  const cut = body.indexOf(`\n${DONE_HEADING}`);
-  const out = new Map<string, string>();
-  const add = (part: string, inDone: boolean) => {
-    for (const m of part.matchAll(CHECKED)) {
-      const url = m[1] ?? '';
-      const date = m[2] ?? (inDone ? '' : today.slice(0, 10));
-      if (!out.has(url) || date > (out.get(url) ?? '')) out.set(url, date);
-    }
-  };
-  add(cut < 0 ? body : body.slice(0, cut), false);
-  if (cut >= 0) add(body.slice(cut), true);
-  return out;
-}
-
 /** Dzień listy z treści zgłoszenia („Lista na RRRR-MM-DD: …”) albo pusty tekst. */
-const listDateOf = (body: string): string => /^Lista na (\d{4}-\d{2}-\d{2}):/m.exec(body)?.[1] ?? '';
+const listDayOf = (body: string): string => /^Lista na (\d{4}-\d{2}-\d{2}):/m.exec(body)?.[1] ?? '';
 
 /**
- * Daty odhaczeń ze wszystkich zgłoszeń (stałe i stare duplikaty): odhaczenie na liście dostaje `today` tylko
- * w zgłoszeniu z najnowszą listą, w starszych – dzień ich listy (inaczej data przesuwałaby się co dzień). Wygrywa najpóźniejsza.
+ * Adres → dzień odhaczenia z treści zgłoszeń. Zapis z sekcji „Zrobione” wygrywa (najpóźniejsza data;
+ * wpis bez daty = pusty tekst, czyli bardzo dawno). Adres odhaczony tylko na liście dnia dostaje `today`:
+ * tego dnia automat przenosi go do „Zrobione”. Wyjątek: starsze zgłoszenie (duplikat z listą sprzed
+ * najnowszej) daje dzień swojej listy – inaczej data przesuwałaby się co dzień i gorący adres nigdy by nie wrócił.
  */
-export function mergeCheckedOn(bodies: readonly string[], today: string): Map<string, string> {
-  const newest = bodies.map(listDateOf).reduce((a, b) => (b > a ? b : a), '');
-  const out = new Map<string, string>();
+export function parseDoneDates(bodies: readonly string[], today: string): Map<string, string> {
+  const recorded = new Map<string, string>();
+  const listOnly = new Map<string, string>();
+  const order = new Set<string>();
+  const newest = bodies.map(listDayOf).reduce((a, b) => (b > a ? b : a), '');
   for (const body of bodies) {
-    const own = listDateOf(body);
-    for (const [url, d] of parseCheckedOn(body, own !== '' && own === newest ? today : own)) {
-      if (!out.has(url) || d > (out.get(url) ?? '')) out.set(url, d);
+    const at = body.indexOf(DONE_HEADING);
+    const own = listDayOf(body);
+    const onList = own !== '' && own < newest ? own : today.slice(0, 10);
+    for (const m of body.matchAll(CHECKED)) {
+      const url = m[1] ?? '';
+      const day = m[2] ?? '';
+      order.add(url);
+      const inDone = at >= 0 && (m.index ?? 0) > at;
+      if (inDone || day) recorded.set(url, [recorded.get(url) ?? '', day].sort().at(-1) ?? '');
+      else listOnly.set(url, [listOnly.get(url) ?? '', onList].sort().at(-1) ?? '');
     }
   }
-  return out;
+  return new Map([...order].map((url) => [url, recorded.get(url) ?? listOnly.get(url) ?? today.slice(0, 10)]));
 }

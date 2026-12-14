@@ -4,7 +4,8 @@ import type { FactsShard } from '../facts/build';
 import { decodeFact, decodeTwin } from '../facts/codec';
 import { factSentence, factTemplate } from '../facts/sentences';
 import type { SlugUnit } from './slug';
-import { shortIndicatorName, showValue, unitHeading, type IndicatorFact } from './sentences';
+import type { HighlightCardModel } from './highlight-page';
+import { extremeSentence, shortIndicatorName, showValue, unitHeading, type IndicatorFact } from './sentences';
 import type { PageLink, PageProfileItem, UnitPageContext } from './unit-page';
 
 /** Część pliku faktów potrzebna stronie. */
@@ -103,6 +104,46 @@ export function mergeLead(fl: FactLead | null, intro: string | null, rest: [stri
   const used = new Set(fl?.indicatorIds ?? []);
   const others = rest.filter(([, id]) => !id || !used.has(id)).map(([text]) => text);
   return [intro, ...(fl?.sentences ?? []), ...others].filter((s, i, all): s is string => s !== null && all.indexOf(s) === i);
+}
+
+/** Część rankingu na każdym końcu, w której zdanie „Najlepsze/Najsłabsze miejsce w kraju” coś mówi (W41-S11). */
+export const EDGE_SHARE = 0.1;
+type Extreme = (IndicatorFact & { id: string }) | null;
+const atTop = (f: Extreme): f is IndicatorFact & { id: string } => f !== null && f.rank <= f.total * EDGE_SHARE;
+const atBottom = (f: Extreme): f is IndicatorFact & { id: string } => f !== null && f.rank > f.total * (1 - EDGE_SHARE);
+
+/** Ile zdań wyróżników po zdaniu o ludności. */
+const LEAD_HIGHLIGHTS = 2;
+
+/**
+ * `lead` strony z wyróżnikami (W41-S11, KONCEPT-WYROZNIKI §9; bez wyróżników jednostki – mergeLead): zdanie o ludności i najwyżej 2 zdania z najmocniejszych
+ * kart (te same rekordy co sekcja „Co wyróżnia…”), bez karty głównej i jej wskaźnika. Brakujące miejsca uzupełnia
+ * „Najlepsze/Najsłabsze miejsce w kraju”, ale tylko w pierwszych albo ostatnich 10% jednostek poziomu.
+ */
+export function highlightLead(
+  intro: string | null,
+  cards: readonly Pick<HighlightCardModel, 'type' | 'indicatorId' | 'sentence'>[],
+  ext: { best: Extreme; worst: Extreme },
+): string[] {
+  const main = cards.find((c) => c.type !== 'T' && c.type !== 'P' && c.indicatorId !== null);
+  const used = new Set(['population', ...(main?.indicatorId ? [main.indicatorId] : [])]);
+  const picked: string[] = [];
+  for (const c of cards) {
+    if (picked.length >= LEAD_HIGHLIGHTS) break;
+    if (c === main || c.type === 'T' || c.type === 'P' || c.indicatorId === null || used.has(c.indicatorId)) continue;
+    if (c.sentence === main?.sentence || picked.includes(c.sentence)) continue;
+    used.add(c.indicatorId);
+    picked.push(c.sentence);
+  }
+  const fill: [string | null, Extreme][] = [
+    [atTop(ext.best) ? extremeSentence('best', ext.best) : null, ext.best],
+    [atBottom(ext.worst) ? extremeSentence('worst', ext.worst) : null, ext.worst],
+  ];
+  for (const [text, f] of fill) {
+    if (picked.length >= LEAD_HIGHLIGHTS) break;
+    if (text && f && !used.has(f.id)) picked.push(text);
+  }
+  return [intro, ...picked].filter((s): s is string => s !== null);
 }
 
 /** „11 wskaźników”, „3 wskaźniki”. */

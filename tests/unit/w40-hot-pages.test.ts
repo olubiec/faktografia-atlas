@@ -1,200 +1,149 @@
 import { describe, expect, it } from 'vitest';
-import { mergeCheckedOn, parseCheckedOn, parseCheckedUrls, pickDailyBatch, renderIssueBody } from '../../src/core/seo/daily-batch';
-import { hotNote, hotSignals, hotTopics, hotUrls, type HotInput } from '../../src/core/seo/hot-pages';
-import { rankingPath } from '../../src/core/seo/ranking-page';
-import { matchPublication } from '../../scripts/data/premieres.mjs';
+import { parseCheckedUrls, parseDoneDates, pickDailyBatch, renderIssueBody } from '../../src/core/seo/daily-batch';
+import { hotNote, hotTopics, hotUrls, type HotInput } from '../../src/core/seo/hot-pages';
+import type { PublicCalendar } from '../../src/core/facts/calendar-public';
 
 const S = 'https://faktografia.eu';
-const NOW = new Date('2026-12-14T06:00:00Z');
-const TODAY = '2026-12-14';
-
-// Wycinek config/indicators.json (id, nazwa, opis, grupa jak w repo).
 const indicators = [
-  { id: 'population', name: 'Ludność ogółem', group: 'Ludność', description: 'Liczba ludności zamieszkującej daną jednostkę na koniec roku.' },
-  { id: 'density', name: 'Gęstość zaludnienia (os./km²)', group: 'Ludność', description: 'Liczba mieszkańców na 1 km² powierzchni.' },
-  { id: 'unemployment-rate', name: 'Stopa bezrobocia rejestrowanego (%)', group: 'Praca', description: 'Udział zarejestrowanych bezrobotnych w liczbie ludności aktywnej zawodowo.' },
-  { id: 'forest-cover', name: 'Lesistość (%)', group: 'Środowisko', description: 'Udział powierzchni lasów w powierzchni ogólnej.' },
+  { id: 'population', name: 'Ludność ogółem', group: 'Ludność' },
+  { id: 'median-age', name: 'Mediana wieku', group: 'Ludność' },
+  { id: 'unemployment-rate', name: 'Stopa bezrobocia rejestrowanego (%)', group: 'Praca' },
+  { id: 'forest-cover', name: 'Lesistość (%)', group: 'Środowisko' },
 ];
-const url = (p: string) => `${S}${p}`;
-const rank = (id: string, level: 'woj' | 'pow' | 'gmi') => url(rankingPath({ name: indicators.find((i) => i.id === id)?.name ?? '' }, level));
-const many = (prefix: string, n: number) => Array.from({ length: n }, (_, i) => url(`${prefix}${i}`));
-
-// Mapa strony: dużo stron o mniejszym numerze priorytetu niż rankingi.
+const many = (prefix: string, n: number) => Array.from({ length: n }, (_, i) => `${S}${prefix}${i}`);
+// mapa strony: dużo stron ważniejszych (główna, województwa, powiaty) i rankingi wskaźników
 const sitemap = [
-  url('/'),
-  url('/mapa'),
+  `${S}/`,
   ...many('/wojewodztwo/w', 16),
   ...many('/powiat/p', 30),
-  ...['population', 'density', 'unemployment-rate', 'forest-cover'].flatMap((id) => [rank(id, 'woj'), rank(id, 'pow'), rank(id, 'gmi')]),
-  url('/nowe-dane/unemployment-rate-2025'),
-  url('/nowe-dane/b1548709-2025'),
+  `${S}/ranking/ludnosc-ogolem/wojewodztwa`,
+  `${S}/ranking/ludnosc-ogolem/powiaty`,
+  `${S}/ranking/ludnosc-ogolem/gminy`,
+  `${S}/ranking/mediana-wieku/wojewodztwa`,
+  `${S}/ranking/mediana-wieku/powiaty`,
+  `${S}/ranking/stopa-bezrobocia-rejestrowanego/wojewodztwa`,
+  `${S}/ranking/stopa-bezrobocia-rejestrowanego/powiaty`,
+  `${S}/ranking/stopa-bezrobocia-rejestrowanego/gminy`,
+  `${S}/ranking/stopa-bezrobocia-rejestrowanego/gminy/mazowieckie`,
+  `${S}/nowe-dane/unemployment-rate-2025`,
+  `${S}/ranking/lesistosc/wojewodztwa`,
+  `${S}/ranking/lesistosc/powiaty`,
 ];
-const empty = { planned: [], done: [] };
-const base: HotInput = { now: NOW, calendar: empty, peaks: [], trendBoost: {}, indicators };
-const matchPlanned = (p: { date: string; title: string; href: string }) => matchPublication(p, { indicators })?.main ?? [];
-const daily = (input: Partial<HotInput>, extra: Partial<Parameters<typeof pickDailyBatch>[0]> = {}) =>
-  pickDailyBatch({ urls: sitemap, date: TODAY, hot: hotUrls(hotTopics({ ...base, ...input }), sitemap, indicators), ...extra });
+const empty: PublicCalendar = { planned: [], done: [] };
+const base = (over: Partial<HotInput>): HotInput => ({ now: new Date('2026-12-14T12:00:00Z'), calendar: empty, peaks: [], trendBoost: {}, indicators, ...over });
+const isRanking = (id: string) => (u: string) => u.includes(`/ranking/${id}/`);
 
-describe('W40-S05 premiera GUS', () => {
-  it('premiera sprzed 3 dni → ranking wskaźnika jest pierwszy, przed województwami i powiatami', () => {
-    const calendar = { planned: [], done: [{ date: '2026-12-11', name: 'Stopa bezrobocia', id: 'unemployment-rate', year: 2025 }] };
-    const r = daily({ calendar });
-    expect(r.slice(0, 3).sort()).toEqual([url('/nowe-dane/unemployment-rate-2025'), rank('unemployment-rate', 'pow'), rank('unemployment-rate', 'woj')].sort());
-    // sama mapa rankingów (bez strony „Nowe dane”): ranking pierwszy
-    const urls = sitemap.filter((u) => !u.includes('/nowe-dane/'));
-    const topics = hotTopics({ ...base, calendar });
-    expect(pickDailyBatch({ urls, date: TODAY, hot: hotUrls(topics, urls, indicators) })[0]).toBe(rank('unemployment-rate', 'pow'));
+describe('W40-S05 gorące tematy na liście dnia', () => {
+  it('premiera sprzed 3 dni → ranking tego wskaźnika jest pierwszy, przed ważniejszymi grupami', () => {
+    const calendar = { planned: [], done: [{ date: '2026-12-11', name: 'Lesistość', id: 'forest-cover', year: 2025 }, { date: '2026-12-11', name: 'x', id: 'b123', year: 2025 }] };
+    const topics = hotTopics(base({ calendar }));
+    expect(topics).toEqual([{ indicatorId: 'forest-cover', score: 3, reason: [{ kind: 'premiera', date: '2026-12-11' }] }]);
+    const hot = hotUrls(topics, sitemap, indicators);
+    const batch = pickDailyBatch({ urls: sitemap, date: '2026-12-14', hot });
+    expect(batch[0]).toMatch(/\/ranking\/lesistosc\//);
+    expect(batch).toHaveLength(10);
+    expect(batch.filter(isRanking('lesistosc'))).toHaveLength(2);
     // bez gorących pierwsza jest strona główna
-    expect(pickDailyBatch({ urls: sitemap, date: TODAY })[0]).toBe(url('/'));
+    expect(pickDailyBatch({ urls: sitemap, date: '2026-12-14' })[0]).toBe(`${S}/`);
+    // premiera sprzed 10 dni już nie jest gorąca
+    expect(hotTopics(base({ calendar: { planned: [], done: [{ date: '2026-12-04', name: 'L', id: 'forest-cover', year: 2025 }] } }))).toEqual([]);
   });
-
-  it('premiera sprzed 10 dni i zmienna biblioteki bez rankingu nie są gorące', () => {
-    const calendar = {
-      planned: [],
-      done: [
-        { date: '2026-12-04', name: 'Stopa bezrobocia', id: 'unemployment-rate', year: 2025 },
-        { date: '2026-12-13', name: 'zmienna biblioteki', id: 'b1548709', year: 2025 },
-      ],
-    };
-    expect(hotTopics({ ...base, calendar })).toEqual([]);
-  });
-});
-
-describe('W40-S05 zapowiedź GUS (dopasowanie jak w kalendarium)', () => {
-  const planned = (date: string) => ({ date, title: 'Bezrobocie rejestrowane w Polsce – stopa bezrobocia', href: 'https://stat.gov.pl/x' });
 
   it('zapowiedź za 10 dni → ranking na liście; za 30 dni → nie', () => {
-    const soon = daily({ calendar: { planned: [planned('2026-12-24')], done: [] }, matchPlanned });
-    expect(soon).toContain(rank('unemployment-rate', 'pow'));
-    expect(soon.indexOf(rank('unemployment-rate', 'pow'))).toBeLessThan(5);
-    const late = daily({ calendar: { planned: [planned('2027-01-13')], done: [] }, matchPlanned });
-    expect(late).not.toContain(rank('unemployment-rate', 'pow'));
-    expect(late).toEqual(pickDailyBatch({ urls: sitemap, date: TODAY }));
+    const matchPlanned = (p: { title: string }) => (/bezrobocie/i.test(p.title) ? ['unemployment-rate'] : []);
+    const planned = (date: string) => ({ planned: [{ date, title: 'Bezrobocie rejestrowane', href: 'https://stat.gov.pl/x' }, { date, title: 'Pogłowie świń', href: 'https://stat.gov.pl/y' }], done: [] });
+    const soon = hotTopics(base({ calendar: planned('2026-12-24'), matchPlanned }));
+    expect(soon.map((t) => [t.indicatorId, t.score])).toEqual([['unemployment-rate', 2]]);
+    const hot = hotUrls(soon, sitemap, indicators);
+    expect(hot).toContain(`${S}/nowe-dane/unemployment-rate-2025`);
+    const batch = pickDailyBatch({ urls: sitemap, date: '2026-12-14', hot });
+    expect(batch.some(isRanking('stopa-bezrobocia-rejestrowanego'))).toBe(true);
+    const late = hotTopics(base({ calendar: planned('2027-01-13'), matchPlanned }));
+    expect(late).toEqual([]);
+    expect(pickDailyBatch({ urls: sitemap, date: '2026-12-14', hot: hotUrls(late, sitemap, indicators) }).some(isRanking('stopa-bezrobocia-rejestrowanego'))).toBe(false);
   });
 
-  it('zapowiedź bez dopasowania jest pomijana', () => {
-    const calendar = { planned: [{ date: '2026-12-20', title: 'Koniunktura w handlu', href: 'https://stat.gov.pl/y' }], done: [] };
-    expect(hotTopics({ ...base, calendar, matchPlanned })).toEqual([]);
-  });
-});
-
-describe('W40-S05 szczyt i trend', () => {
-  const peaks = [{ date: '01-03', group: 'Ludność', label: 'Szczyt ludności' }];
-
-  it('szczyt za 20 dni → rankingi grupy na liście; najwyżej hotSlots gorących, reszta z rotacji (razem ≤ 10)', () => {
-    const r = daily({ peaks });
-    const hot = r.filter((u) => u.includes('/ranking/'));
-    expect(hot.length).toBe(4); // ludność i gęstość: woj + pow (gminy odpadają)
-    expect(r.slice(0, 4).every((u) => u.includes('/ranking/'))).toBe(true);
-    expect(r.length).toBe(10);
-    const two = daily({ peaks }, { hotSlots: 2 });
-    expect(two.filter((u) => u.includes('/ranking/')).length).toBe(2);
-    expect(two.length).toBe(10);
-    expect(two.slice(2).every((u) => !u.includes('/ranking/'))).toBe(true);
+  it('szczyt za 20 dni → rankingi grupy; najwyżej hotSlots gorących, reszta z rotacji (razem ≤ 10)', () => {
+    const peaks = [{ date: '01-03', group: 'Ludność', label: 'Szczyt ludności' }];
+    const topics = hotTopics(base({ peaks, trendBoost: { Praca: 1.3, Transport: 1 } }));
+    expect(topics.map((t) => t.indicatorId).sort()).toEqual(['median-age', 'population', 'unemployment-rate']);
+    const hot = hotUrls(topics, sitemap, indicators);
+    expect(hot.filter(isRanking('ludnosc-ogolem'))).toHaveLength(2);
+    const batch = pickDailyBatch({ urls: sitemap, date: '2026-12-14', hot, hotSlots: 3 });
+    expect(batch.length).toBeLessThanOrEqual(10);
+    expect(batch).toHaveLength(10);
+    expect(batch.slice(0, 3).every((u) => hot.includes(u))).toBe(true);
+    expect(batch.slice(3).filter((u) => hot.includes(u))).toEqual([]);
+    expect(batch[3]).toBe(`${S}/`);
+    expect(pickDailyBatch({ urls: sitemap, date: '2026-12-14', hot }).slice(0, 5).every((u) => hot.includes(u))).toBe(true);
+    // szczyt za 40 dni nie jest gorący
+    expect(hotTopics(base({ peaks: [{ date: '01-23', group: 'Ludność', label: 'x' }] }))).toEqual([]);
+    expect(hotNote(topics, indicators)).toMatch(/^Na czasie: .*ludność – szczyt 03\.01/);
   });
 
-  it('szczyt za 40 dni nie jest gorący; trend > 1 daje grupę, trend = 1 nic', () => {
-    expect(hotTopics({ ...base, peaks: [{ date: '01-23', group: 'Ludność', label: 'x' }] })).toEqual([]);
-    expect(hotTopics({ ...base, trendBoost: { Środowisko: 1.3, Praca: 1 } }).map((t) => t.indicatorId)).toEqual(['forest-cover']);
+  it('odhaczony gorący adres wraca tylko z lastmod późniejszym niż data odhaczenia', () => {
+    const url = `${S}/ranking/lesistosc/wojewodztwa`;
+    const hot = [url];
+    const done = [url];
+    const doneDates = new Map([[url, '2026-12-10']]);
+    const pick = (lm: string) => pickDailyBatch({ urls: sitemap, date: '2026-12-14', hot, done, doneDates, lastmod: new Map([[url, lm]]) });
+    expect(pick('2026-12-12T08:00:00Z')).toContain(url);
+    expect(pick('2026-12-12T08:00:00Z')[0]).toBe(url);
+    expect(pick('2026-12-10')).not.toContain(url);
+    expect(pick('2026-12-01')).not.toContain(url);
+    expect(pickDailyBatch({ urls: sitemap, date: '2026-12-14', hot, done, doneDates })).not.toContain(url);
+    // wpis bez daty = odhaczony bardzo dawno
+    expect(pickDailyBatch({ urls: sitemap, date: '2026-12-14', hot, done, lastmod: new Map([[url, '2026-01-01']]) })).toContain(url);
   });
 
-  it('punkty z różnych powodów się sumują, kolejność od najgorętszego', () => {
-    const calendar = { planned: [], done: [{ date: '2026-12-12', name: 'Ludność', id: 'population', year: 2025 }] };
-    const topics = hotTopics({ ...base, calendar, peaks, trendBoost: { Ludność: 1.2 } });
-    expect(topics[0]).toMatchObject({ indicatorId: 'population', reason: 'premiera', score: 5 });
-    expect(topics[1]).toMatchObject({ indicatorId: 'density', score: 2 });
-  });
-
-  it('opis po polsku nad listą mówi, dlaczego adresy są na czasie', () => {
-    const calendar = { planned: [], done: [{ date: '2026-12-12', name: 'Ludność', id: 'unemployment-rate', year: 2025 }] };
-    const note = hotNote(hotSignals({ ...base, calendar, peaks }));
-    expect(note).toBe('Na czasie: Stopa bezrobocia rejestrowanego (%) – dane GUS 12.12; Ludność – szczyt 03.01');
-    const body = renderIssueBody([rank('population', 'pow')], TODAY, [], undefined, { hotNote: note });
-    expect(body.indexOf(note)).toBeGreaterThanOrEqual(0);
-    expect(body.indexOf(note)).toBeLessThan(body.indexOf(`- [ ] ${rank('population', 'pow')}`));
-    expect(hotNote([])).toBe('');
-  });
-});
-
-describe('W40-S05 odhaczone gorące adresy', () => {
-  const peaks = [{ date: '01-03', group: 'Ludność', label: 'x' }];
-  const ticked = rank('population', 'pow');
-
-  it('wraca tylko z lastmod późniejszym niż data odhaczenia', () => {
-    const checkedOn = new Map([[ticked, '2026-12-10']]);
-    const back = daily({ peaks }, { done: [ticked], checkedOn, lastmod: new Map([[ticked, '2026-12-12T03:00:00Z']]) });
-    expect(back).toContain(ticked);
-    const same = daily({ peaks }, { done: [ticked], checkedOn, lastmod: new Map([[ticked, '2026-12-10']]) });
-    expect(same).not.toContain(ticked);
-    const older = daily({ peaks }, { done: [ticked], checkedOn, lastmod: new Map([[ticked, '2026-11-01']]) });
-    expect(older).not.toContain(ticked);
-  });
-
-  it('wpis bez daty = odhaczony bardzo dawno; zwykła rotacja nadal pomija odhaczone', () => {
-    const back = daily({ peaks }, { done: [ticked], lastmod: new Map([[ticked, '2020-01-01']]) });
-    expect(back).toContain(ticked);
-    const r = pickDailyBatch({ urls: sitemap, date: TODAY, done: [url('/')], lastmod: new Map([[url('/'), '2026-12-13']]) });
-    expect(r).not.toContain(url('/'));
-  });
-});
-
-describe('W40-S05 bez gorących wynik jak dotąd', () => {
-  it.each(['2026-11-29', '2026-12-14', '2027-03-01'])('dla %s ten sam wynik z hot = [] i bez hot', (date) => {
-    const urls = [...sitemap].reverse();
-    const plain = pickDailyBatch({ urls, date, done: [url('/mapa')] });
-    expect(plain.length).toBe(10);
-    expect(pickDailyBatch({ urls, date, done: [url('/mapa')], hot: [] })).toEqual(plain);
-    expect(pickDailyBatch({ urls, date, done: [url('/mapa')], hot: [], checkedOn: new Map(), lastmod: new Map() })).toEqual(plain);
-  });
-
-  it('rotacja nie zmieniła się: kolejne dni przesuwają porcję powiatów o 10', () => {
-    const urls = many('/powiat/p', 30);
-    const startOf = (date: string) => ((Date.parse(`${date}T00:00:00Z`) / 86_400_000) * 10) % 30;
-    for (const date of ['2026-11-29', '2026-11-30', '2026-12-01']) {
-      const s = startOf(date);
-      expect(pickDailyBatch({ urls, date })).toEqual(urls.slice(s, s + 10));
+  it('bez hot pickDailyBatch daje ten sam wynik co dziś (3 daty)', () => {
+    for (const date of ['2026-11-29', '2026-12-14', '2027-03-01']) {
+      const now = pickDailyBatch({ urls: sitemap, date, done: [`${S}/`] });
+      expect(pickDailyBatch({ urls: sitemap, date, done: [`${S}/`], hot: [] })).toEqual(now);
+      expect(now[0]).toBe(`${S}/wojewodztwo/w${(dayOf(date) * 10) % 16}`);
     }
   });
-});
 
-describe('W40-S05 zapis daty odhaczenia', () => {
-  it('parseCheckedUrls czyta zapis z datą i stary bez daty', () => {
-    const body = [`- [x] ${S}/a · 2026-12-13`, `- [x] ${S}/b`, `- [ ] ${S}/c · 2026-12-13`].join('\n');
-    expect(parseCheckedUrls(body)).toEqual([`${S}/a`, `${S}/b`]);
+  it('parseCheckedUrls czyta zapis z datą i bez daty; Zrobione dostaje datę przeniesienia', () => {
+    const body = ['- [x] https://faktografia.eu/a · 2026-12-13', '', '## Zrobione', '', '- [x] https://faktografia.eu/b', '- [x] https://faktografia.eu/c · 2026-12-01'].join('\n');
+    expect(parseCheckedUrls(body)).toEqual([`${S}/a`, `${S}/b`, `${S}/c`]);
+    const dates = parseDoneDates([body, `- [x] ${S}/d`, `## Zrobione\n- [x] ${S}/c · 2026-12-05`], '2026-12-14');
+    expect(Object.fromEntries(dates)).toEqual({ [`${S}/a`]: '2026-12-13', [`${S}/b`]: '', [`${S}/c`]: '2026-12-05', [`${S}/d`]: '2026-12-14' });
+    const out = renderIssueBody([], '2026-12-14', [...dates.keys()], undefined, { doneDates: dates, note: 'Na czasie: praca – dane GUS 11.12' });
+    expect(out).toContain(`- [x] ${S}/d · 2026-12-14`);
+    expect(out).toMatch(new RegExp(`- \\[x\\] ${S}/b$`, 'm'));
+    expect(out.indexOf('Na czasie: praca')).toBeLessThan(out.indexOf('Lista na'));
+    expect(parseCheckedUrls(out).sort()).toEqual([`${S}/a`, `${S}/b`, `${S}/c`, `${S}/d`]);
   });
 
-  it('Zrobione zapisuje datę; odhaczony na liście dnia dostaje dzisiejszą, stary wpis zostaje bez daty', () => {
-    const body = [`- [x] ${S}/nowy`, '- [ ] https://faktografia.eu/x', '', '## Zrobione', '', `- [x] ${S}/a · 2026-12-01`, `- [x] ${S}/stary`].join('\n');
-    const on = parseCheckedOn(body, TODAY);
-    expect(on).toEqual(new Map([[`${S}/nowy`, TODAY], [`${S}/a`, '2026-12-01'], [`${S}/stary`, '']]));
-    const next = renderIssueBody([`${S}/x`], TODAY, parseCheckedUrls(body), undefined, { checkedOn: on });
-    expect(next).toContain(`- [x] ${S}/nowy · ${TODAY}`);
-    expect(next).toContain(`- [x] ${S}/a · 2026-12-01`);
-    expect(next).toMatch(new RegExp(`- \\[x\\] ${S}/stary$`, 'm'));
-    expect(parseCheckedOn(next, '2026-12-20').get(`${S}/nowy`)).toBe(TODAY);
-  });
-});
-
-describe('W40-S05 gminy nigdy', () => {
-  it('ranking gmin nie trafia na listę, nawet gdy temat jest gorący', () => {
-    const calendar = { planned: [], done: [{ date: '2026-12-13', name: 'Lesistość', id: 'forest-cover', year: 2025 }] };
-    const topics = hotTopics({ ...base, calendar });
+  it('adres gminy (/ranking/…/gminy) nie trafia na listę, nawet gdy temat jest gorący', () => {
+    const topics = hotTopics(base({ trendBoost: { Praca: 1.5 } }));
     const hot = hotUrls(topics, sitemap, indicators);
-    expect(hot).not.toContain(rank('forest-cover', 'gmi'));
-    const forced = pickDailyBatch({ urls: sitemap, date: TODAY, hot: [rank('forest-cover', 'gmi'), ...hot] });
-    expect(forced).not.toContain(rank('forest-cover', 'gmi'));
+    expect(hot.some((u) => /gmin/.test(u))).toBe(false);
+    const forced = pickDailyBatch({ urls: sitemap, date: '2026-12-14', hot: [`${S}/ranking/stopa-bezrobocia-rejestrowanego/gminy`, ...hot], limit: 1000 });
     expect(forced.some((u) => /gmin/.test(u))).toBe(false);
-    expect(forced[0]).toBe(rank('forest-cover', 'pow'));
   });
 });
 
-describe('W40-S05 daty odhaczeń z kilku zgłoszeń', () => {
-  it('stare zamknięte zgłoszenie nie przesuwa daty na dziś; najnowsza lista dostaje dzisiejszą', () => {
-    const old = renderIssueBody([`${S}/a`], '2026-11-20').replace(`- [ ] ${S}/a`, `- [x] ${S}/a`);
-    const panel = renderIssueBody([`${S}/b`], '2026-12-13').replace(`- [ ] ${S}/b`, `- [x] ${S}/b`);
-    const on = mergeCheckedOn([panel, old], TODAY);
-    expect(on.get(`${S}/a`)).toBe('2026-11-20');
-    expect(on.get(`${S}/b`)).toBe(TODAY);
-    expect(mergeCheckedOn([panel, old], '2026-12-20').get(`${S}/a`)).toBe('2026-11-20');
+function dayOf(date: string): number {
+  return Math.floor(Date.parse(`${date}T00:00:00Z`) / 86_400_000);
+}
+
+describe('W40-S05 data odhaczenia w starszym zgłoszeniu', () => {
+  it('odhaczenie na liście starszego duplikatu dostaje dzień jego listy, nie dzisiejszy; najnowsza lista – dzisiejszy', () => {
+    const old = renderIssueBody([`${S}/ranking/lesistosc/powiaty`], '2026-12-01').replace('- [ ]', '- [x]');
+    const current = renderIssueBody([`${S}/nowy`], '2026-12-13').replace('- [ ]', '- [x]');
+    const dates = parseDoneDates([current, old], '2026-12-14');
+    expect(dates.get(`${S}/ranking/lesistosc/powiaty`)).toBe('2026-12-01');
+    expect(dates.get(`${S}/nowy`)).toBe('2026-12-14');
+    const back = pickDailyBatch({
+      urls: [`${S}/ranking/lesistosc/powiaty`],
+      date: '2026-12-14',
+      hot: [`${S}/ranking/lesistosc/powiaty`],
+      done: [`${S}/ranking/lesistosc/powiaty`],
+      doneDates: dates,
+      lastmod: new Map([[`${S}/ranking/lesistosc/powiaty`, '2026-12-05']]),
+    });
+    expect(back).toEqual([`${S}/ranking/lesistosc/powiaty`]);
   });
 });

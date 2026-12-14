@@ -8,6 +8,8 @@ export interface HighlightCard {
   highlight: Highlight;
   /** Etykieta typu na karcie („Na tle kraju”, „Zmiana w 10 lat”…). */
   label: string;
+  /** Krótka nazwa wskaźnika – tytuł karty, żeby duża liczba miała podmiot (pusta dla karty P). */
+  subject: string;
   sentence: string;
   number: string;
   source: string;
@@ -25,6 +27,7 @@ const LABELS: Record<HighlightType, string> = {
   W: 'W województwie',
   T: 'Typowo',
   P: 'Profil typowy',
+  J: 'Jedyne w Polsce',
 };
 
 const M_LABEL = { gmi: 'Wobec typowej gminy', pow: 'Wobec typowego powiatu', woj: 'Wobec typowego województwa' } as const;
@@ -39,10 +42,13 @@ export function highlightCards(shard: HighlightsShard | null | undefined, teryt:
   return decodeHighlights(shard, teryt).map((h) => {
     const ind = indicatorOf(shard, h.indicatorId);
     const unit = ind?.[2] ?? '';
-    const sentence = highlightSentence(h, { subject: ind?.[1] ?? '', unit, name: names?.get(teryt), wojName: names?.get(teryt.slice(0, 2)) });
+    const two = h.compare.kind === 'J' ? indicatorOf(shard, h.compare.second) : null;
+    const second = two ? { subject: two[1], unit: two[2] } : undefined;
+    const sentence = highlightSentence(h, { subject: ind?.[1] ?? '', unit, name: names?.get(teryt), wojName: names?.get(teryt.slice(0, 2)), second });
     return {
       highlight: h,
       label: typeLabel(h),
+      subject: ind?.[1] ?? '',
       sentence,
       number: highlightNumber(h, unit),
       source: highlightSource(h, unit),
