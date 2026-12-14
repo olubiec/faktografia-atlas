@@ -14,7 +14,7 @@ import {
 } from './library-lib.mjs';
 import { sectionOf, sortQueueByPriority, summarizeBySection, priorityScore } from './library-priority.mjs';
 import { fetchHtml, loadCalendar, calendarHits } from './gus-calendar.mjs';
-import { factsFromValues, findPremieres, premiereVariableIds, prependPremieres, updateLedger, waitingIds } from './premieres.mjs';
+import { factsFromValues, findPremieres, loadPlannedPremieres, premiereVariableIds, prependPremieres, updateLedger, waitingIds } from './premieres.mjs';
 import {
   fetchLevels, filterInScope, isStale, levelKey, loadScope, missingLevels, probeUrlFor, scopeReason, variableName, yearsOf,
 } from './library-scope.mjs';
@@ -260,6 +260,8 @@ async function applyPremieres(cal, catalog, config, state) {
   const waiting = waitingIds(await readJson('calendar.json', null));
   config.premiereIds = [...new Set([...fresh, ...waiting])].slice(0, max);
   stats.premieres = premieres.length;
+  // Zapowiedzi z kalendarza rocznego GUS (W40-S06) → „Wkrótce” na /nowe-dane; nie zmieniają kolejki pobierania.
+  premieres = [...premieres, ...(await loadPlannedPremieres(fetchHtml, { indicators, variables }))];
   await writeLedger(catalog, state);
 }
 

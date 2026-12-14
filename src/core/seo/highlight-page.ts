@@ -9,7 +9,7 @@ import { indicatorOf, type HighlightsShard } from '../highlights/codec';
 import { changeText, levelWords, valueText } from '../highlights/sentences';
 import type { Highlight } from '../highlights/types';
 import { TITLE_MAX } from './audit';
-import { escapeAttr as attr, escapeHtml as text } from './html';
+import { similarUnits } from './highlight-index';
 import { titleIndicatorName } from './title-names';
 
 export interface HighlightsContext {
@@ -166,31 +166,6 @@ export function highlightDescription(heading: string, cards: readonly HighlightC
   return options.find((d) => d.length >= 120 && d.length <= 160) ?? null;
 }
 
-/** Indeks faktów głównych wszystkich województw: klucz → TERYT-y (kolejność plików). */
-export function buildMainIndex(shards: readonly HighlightsShard[]): Map<string, string[]> {
-  const index = new Map<string, string[]>();
-  for (const shard of shards) {
-    for (const teryt of Object.keys(shard.u)) {
-      const main = mainHighlight(highlightCards(shard, teryt));
-      if (!main) continue;
-      const key = mainKey(main.highlight);
-      index.set(key, [...(index.get(key) ?? []), teryt]);
-    }
-  }
-  return index;
-}
-
-/** Do 3 jednostek tego samego poziomu z tym samym faktem głównym: najpierw to samo województwo, tylko istniejące adresy. */
-export function similarUnits(teryt: string, key: string, ctx: HighlightsContext): { teryt: string; path: string }[] {
-  const pool = (ctx.index?.get(key) ?? []).filter((t) => t !== teryt && t.length === teryt.length && ctx.pathByTeryt?.get(t));
-  const ordered = [...pool.filter((t) => t.startsWith(teryt.slice(0, 2))), ...pool.filter((t) => !t.startsWith(teryt.slice(0, 2)))];
-  const ownPath = ctx.pathByTeryt?.get(teryt);
-  return ordered
-    .map((t) => ({ teryt: t, path: ctx.pathByTeryt?.get(t) as string }))
-    .filter((x) => x.path !== ownPath)
-    .slice(0, 3);
-}
-
 /** Sekcja wyróżników strony miejsca; null, gdy jednostka nie ma wyróżników w pliku. */
 export function highlightsSection(teryt: string, heading: string, ctx: HighlightsContext): HighlightsSection | null {
   const cards = highlightCards(ctx.shard, teryt, ctx.names);
@@ -231,24 +206,5 @@ export function highlightsSection(teryt: string, heading: string, ctx: Highlight
   };
 }
 
-// HTML sekcji (wywoływany z page-template.ts): te same klasy co reszta szablonu strony miejsca, każdy tekst przez escape.
-const LINK = 'inline-flex min-h-[44px] items-center text-tusz underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-tusz';
-const link = (href: string, label: string) => `<a href="${attr(href)}" class="${LINK}">${text(label)}</a>`;
-
-/** „Gmina Wieliczka” → „gminę Wieliczka” (nagłówek „Co wyróżnia …”). */
-export const accusative = (h1: string) =>
-  h1.replace(/^Gmina( miejska| wiejska| miejsko-wiejska)? /u, (_, k: string | undefined) => `gminę${k ? k.replace(/a$/u, 'ą') : ''} `).replace(/^(Powiat|Województwo) /u, (m) => m.toLowerCase());
-
-/** `<section>` „Co wyróżnia {nazwa}” z kartami jako `<article>` i „Podobne pod względem…”. */
-export function highlightsHtml(section: HighlightsSection, h1: string, similar: readonly { name: string; path: string }[]): string {
-  const cards = section.cards.map(
-    (c) => `<article class="mt-3 border border-linia px-4 py-2"><h3 class="font-bold">${text(c.heading)}</h3>
-<p class="mt-2 text-xl font-extrabold break-words">${text(c.number)}</p><p class="mt-2 max-w-prose">${text(c.sentence)}</p>
-<p class="mt-2 text-sm text-olowek">${text(`${c.label}. ${c.source}`)}</p>${c.ranking ? `<p>${link(c.ranking, 'Pełny ranking')}</p>` : ''}</article>`,
-  );
-  const more = similar.length && section.topic
-    ? `<h3 class="mt-6 font-bold">${text(`Podobne pod względem: ${lowerFirst(section.topic)}`)}</h3><ul class="mt-3 flex flex-wrap gap-x-6">${similar.map((l) => `<li>${link(l.path, l.name)}</li>`).join('')}</ul>`
-    : '';
-  return `<section aria-labelledby="wyrozniki" class="mt-12 md:mt-16"><h2 id="wyrozniki" class="text-xl font-bold text-tusz">${text(`Co wyróżnia ${accusative(h1)}`)}</h2>
-${cards.join('\n')}${more}</section>`;
-}
+export { accusative, highlightsHtml } from './highlight-html';
+export { buildMainIndex, similarUnits } from './highlight-index';
