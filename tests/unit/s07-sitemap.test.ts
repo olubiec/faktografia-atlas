@@ -39,7 +39,8 @@ function expectWellFormed(xml: string, root: 'urlset' | 'sitemapindex') {
 
 describe('S07 config/seo.json (D7)', () => {
   it('gminy są na razie poza indeksem', () => {
-    expect(seo).toEqual({ indexGminy: false });
+    // W41-S11 (D13): config/seo.json ma też listę rankingów zmiennych z biblioteki; indexGminy bez zmian.
+    expect(seo).toEqual({ indexGminy: false, libraryRankings: [expect.objectContaining({ id: 'b60572' })] });
   });
 
   it('isIndexed: gmina tylko przy indexGminy, reszta wg indexable', () => {
