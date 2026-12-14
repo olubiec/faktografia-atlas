@@ -15,6 +15,21 @@ Dokument dla właściciela i dla sesji Claude, jedno źródło prawdy o SEO. Rut
 | Zapytania | długie pytania: „w którym województwie według gus-u przeciętna powierzchnia użytkowa mieszkania jest największa?” (243 wyświetlenia), „gus stopa bezrobocia powiaty” | pytanie o **mieszkanie**; nasza strona mówi o powierzchni **na osobę** (inny wskaźnik GUS) |
 | Indeks (z kodu) | 477 adresów w mapie strony: 396 miejsc, 41 rankingów, 34 tematy i zestawienia, 6 stałych | 2413 stron gmin, 340 rankingów gmin w województwach i 608 dalszych stron zestawień ma `noindex` |
 
+### 1a. Aktualizacja 14.12.2026 (raport tygodniowy #778, 5–11.12 vs 28.11–4.12)
+
+| Miara | Ten tydzień | Poprzedni |
+|---|---|---|
+| Kliknięcia | 31 | 22 |
+| Wyświetlenia | 3359 | 1313 |
+| Średnia pozycja | 10,2 | 14,6 |
+
+- Strona nr 1 (ranking powierzchni **na osobę**, województwa) jest na pozycji 4,8, ale CTR to 0,9%: pytanie dotyczy powierzchni **mieszkania** (60572). Ranking 60572 → W41-S11.
+- Strony miast są pytane o podstawy: „<miasto> liczba mieszkańców”, „<miasto> jaki powiat”, „<miasto> województwo” (pozycje 35–95). Opis zaczynał się od faktu niezwiązanego z pytaniem → D19, W40-S03.
+- „bezrobocie w województwach” – pozycja 52, choć ranking istnieje (tytuł urzędowy „Stopa bezrobocia rejestrowanego”) → W40-S10.
+- Indeks (Search Console, 14.12): 281 stron z `noindex` – celowo (gminy D7/D10, dalsze strony list); 114 „wykryta – niezindeksowana” (młoda domena, mało linków z zewnątrz).
+- Bing Webmaster Tools (14.12): 3 wyświetlenia, 0 cytowań w Copilocie; Bing nie znał mapy strony – właściciel dodał `sitemap.xml` ręcznie 14.12. Słabe linki przychodzące (zalecenie Bing).
+- Raport tygodniowy nie powstawał 30.11 i 7.12 (przekroczony limit 15 min) – naprawione w W40-S09 (#779).
+
 **Wnioski:**
 1. **Ludzie i asystenci AI pytają pełnymi zdaniami** „w którym województwie / gdzie najwięcej / według GUS”. Wygrywa strona, która w pierwszym zdaniu podaje liczbę, jednostkę, rok i źródło. Nasze opisy dziś tego nie robią: pierwszy wariant z liderem jest za długi i odpada, więc Google pokazuje „Miejsca, wartości i mediana”.
 2. **Działają rankingi, a nie strony miejsc.** Strony powiatów nie linkują do rankingów. 214 z 380 stron powiatów i miast ma tytuł z szablonu „– ludność, bezrobocie, dochody (2025)”.
@@ -88,13 +103,14 @@ D1–D10 obowiązują dalej. D11–D17 są nowe w v2: domyślnie przyjęte, a te
 | D16 | Dane do pobrania i osadzenia | Na każdym rankingu CSV (CC BY 4.0) i PNG mapy z podpisem „faktografia.eu”, kod do osadzenia (`<img>` z linkiem). `Dataset.distribution` wskazuje CSV. | Dziennikarze i nauczyciele biorą dane z linkiem; to magnes na wzmianki (§6). |
 | D17 | Nowe źródła spoza obecnego spisu: **zatwierdzone przez właściciela 13.12.2026** (najpierw sprawdzenie źródeł) | Mediana ceny 1 m² mieszkań (BDL, powiaty) i miesięczne bezrobocie w powiatach (komunikaty GUS). Najpierw sprawdzenie w BDL i stat.gov.pl, potem robot. | Ceny mieszkań to temat o największym popycie bez dobrej odpowiedzi. Miesięczne dane dają świeżość. |
 | D18 | Automat „na czasie” (decyzja właściciela 13.12.2026) | Indeksowanie i pozycjonowanie idą za kalendarzem: premiery GUS (wyszły w ostatnich 7 dniach), zapowiedzi z **Kalendarza rocznego GUS** (`stat.gov.pl/kalendarz-roczny`, daty na cały rok, sprawdzone 13.12.2026; POTWIERDZONE), coroczne szczyty popytu (Dzień Ziemi, PIT, matury, wakacje, Wszystkich Świętych…) i tematy rosnące w Search Console. Strony takiego tematu dostają do 5 z 10 miejsc na liście dnia i w IndexNow **do 4 tygodni przed szczytem**. Na stronach-hubach pojawia się blok „Na czasie”, a ranking odpowiada na pytanie „kiedy nowe dane GUS”. Bez sztucznego odświeżania dat: `lastmod` zmienia się tylko przy nowych liczbach. | Google potrzebuje tygodni na ponowne odczytanie strony. Kto zgłosi ją przed szczytem, jest w wynikach, gdy ludzie zaczynają pytać. |
+| D19 | Strony miast i powiatów: najpierw podstawy (decyzja właściciela 14.12.2026, dane z #778) | Tytuł „<Nazwa> – <N> tys. mieszkańców, woj. <x> (GUS <rok>)”, opis: liczba mieszkańców, status (miasto na prawach powiatu / powiat w woj.), potem najmocniejszy wyróżnik jednostki. Rankingi: potoczna nazwa tematu bez skrótów, rok i „GUS” w tytule (slugi bez zmian). Zmienia kierunek W40-S03 (tytuł z faktu). | Ludzie pytają o liczbę mieszkańców i przynależność; spełnia D11, drugim zdaniem zostaje wyróżnik (brak masowej treści z szablonu). |
 
 ## 4. Plan (fale; numery W pilnuje `docs/FALE.md`)
 
 | Fala | Zadania | Cel | Warunek startu |
 |---|---|---|---|
-| **S-6 „Odpowiedź w pierwszym zdaniu” + „Na czasie”** | W39-S01 opis rankingu z liderem · W40-S02 pytania i odpowiedzi na rankingu (D12) · W40-S03 tytuły stron miejsc bez szablonu zastępczego · W40-S04 linki ze stron miejsc do rankingów · W40-S05 lista dnia i IndexNow: gorące najpierw (D18) · W40-S06 zapowiedzi z kalendarza rocznego GUS · W40-S07 kalendarz popytu (20 dat) · W41-S08 blok „Na czasie” i „kiedy nowe dane” (POMYSLY) | CTR 1,2% → ≥ 3%, pozycja 11 → ≤ 8 na stronach rankingów | od razu (W39), W40 po scaleniu W39 |
-| **S-7 „Więcej tematów z popytem”** | rankingi 9 zmiennych z biblioteki (D13, najpierw 60572 – powierzchnia 1 mieszkania) · zestawienia zmian (D14) · 20 stron-wyjaśnień (D15) | nowe zapytania: mieszkania, zamożność (PIT), wyludnianie, urodzenia, usługi | D13 zatwierdzone 13.12.2026 |
+| **S-6 „Odpowiedź w pierwszym zdaniu” + „Na czasie”** | W39-S01 opis rankingu z liderem · W40-S02 pytania i odpowiedzi na rankingu (D12) · W40-S03 tytuły i opisy miejsc: najpierw liczba mieszkańców i województwo (D19) · W40-S09 naprawa raportu tygodniowego (#779) · W40-S10 tytuły rankingów słowami z wyszukiwarki (D19) · W40-S04 linki ze stron miejsc do rankingów · W40-S05 lista dnia i IndexNow: gorące najpierw (D18) · W40-S06 zapowiedzi z kalendarza rocznego GUS · W40-S07 kalendarz popytu (20 dat) · W41-S08 blok „Na czasie” i „kiedy nowe dane” (POMYSLY) | CTR 1,2% → ≥ 3%, pozycja 11 → ≤ 8 na stronach rankingów | od razu (W39), W40 po scaleniu W39 |
+| **S-7 „Więcej tematów z popytem”** | rankingi 9 zmiennych z biblioteki (D13, najpierw 60572 – powierzchnia 1 mieszkania: W41-S11) · zestawienia zmian (D14) · 20 stron-wyjaśnień (D15) | nowe zapytania: mieszkania, zamożność (PIT), wyludnianie, urodzenia, usługi | D13 zatwierdzone 13.12.2026 |
 | **S-8 „Magnes na linki”** | CSV + PNG mapy + kod do osadzenia (D16) · obrazek OG z mapą dla rankingów · coroczny raport „Polska lokalna 2025 w 20 mapach” (jedna strona) | wzmianki w mediach lokalnych, edukacji i AI | po S-6 |
 | **S-9 „Świeżość i głębia”** | gminy do indeksu partiami (D10: najpierw > 10 tys. mieszkańców) · mediana ceny 1 m² w powiatach i miesięczne bezrobocie (D17) · kalendarz publikacji GUS → strona aktualizowana w dniu danych | długi ogon „gmina + wskaźnik”, świeże tematy z newsów | gminy: raport indeksowania powiatów ≥ 80% (D7); D17 zatwierdzone 13.12.2026 |
 
