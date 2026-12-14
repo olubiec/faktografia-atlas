@@ -131,12 +131,16 @@ export function crumbNav(crumbs: PageLink[]): string {
 const cell = (v: string | null, extra = '') =>
   `<td class="border-b border-linia px-3 py-2 align-top ${extra}">${v === null ? '–' : text(v)}</td>`;
 
-function table(rows: readonly PageRow[], h1: string): string {
+/** W40-S04: adres istniejącej strony rankingu wskaźnika na danym poziomie albo null (build-pages.mjs). */
+export type RankingOf = (indicatorId: string, level: SlugUnit['level']) => string | null;
+function table(rows: readonly PageRow[], h1: string, level: SlugUnit['level'], rankingOf?: RankingOf): string {
   if (rows.length === 0) return '';
+  // Nazwa wskaźnika: link do rankingu na poziomie strony tylko, gdy ta strona rankingu istnieje; inaczej tekst.
+  const name = (r: PageRow, href = rankingOf?.(r.indicatorId, level)) => (href ? a(href, r.name) : text(r.name));
   const th = (label: string) => `<th scope="col" class="border-b border-tusz px-3 py-2 text-left align-bottom font-bold">${label}</th>`;
   const body = rows.map(
     (r) =>
-      `<tr><th scope="row" class="border-b border-linia px-3 py-2 text-left align-top font-normal">${text(r.name)}${
+      `<tr><th scope="row" class="border-b border-linia px-3 py-2 text-left align-top font-normal">${name(r)}${
         r.fromParent ? ' <span class="text-olowek">(dane jednostki nadrzędnej)</span>' : ''
       }</th>${cell(r.value, 'font-mono tabular-nums whitespace-nowrap')}${cell(String(r.year), 'font-mono tabular-nums')}${cell(r.rankVoivodeship)}${cell(r.rankNational)}${cell(r.change10 ?? r.change5)}</tr>`,
   );
@@ -197,14 +201,14 @@ ${footer(dataDate(doc.lastmod))}
 `;
 }
 
-/** Pełny dokument HTML strony miejsca. Bez skryptu aplikacji: tylko theme-init.js i JSON-LD. */
-export function renderUnitPage(model: RenderModel, assets: PageAssets): string {
+/** Pełny dokument HTML strony miejsca (bez skryptu aplikacji); `rankingOf` (W40-S04) – linki tabeli do rankingów. */
+export function renderUnitPage(model: RenderModel, assets: PageAssets, rankingOf?: RankingOf): string {
   const crumbs = breadcrumbs(model);
   const main = `${crumbNav(crumbs)}
 <h1 class="mt-6 text-3xl md:text-4xl font-extrabold leading-tight break-words">${text(model.h1)}</h1>
 ${model.lead.map((s) => `<p class="mt-4 max-w-prose">${text(s)}</p>`).join('\n')}
 ${mapButton(mapLink(model.teryt, model.level), 'Otwórz na mapie')}
-${model.highlights ? `${highlightsHtml(model.highlights, model.h1, valid(model.highlights.similarLinks))}\n` : ''}${table(model.rows, model.h1)}
+${model.highlights ? `${highlightsHtml(model.highlights, model.h1, valid(model.highlights.similarLinks))}\n` : ''}${table(model.rows, model.h1, model.level, rankingOf)}
 ${localitiesSection(model.localities)}
 ${linkSection('podrzedne', model.level === 'woj' ? 'Powiaty i miasta' : 'Gminy', model.links.children)}
 ${linkSection('okolica', AROUND_TITLE[model.level], model.links.around ?? [])}
