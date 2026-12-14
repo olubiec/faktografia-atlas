@@ -136,11 +136,11 @@ const cell = (v: string | null, extra = '') =>
 
 function table(rows: readonly PageRow[], h1: string, level: SlugUnit['level'], rankingOf?: RankingOf): string {
   if (rows.length === 0) return '';
-  const rowName = (r: PageRow, href = rankingOf?.(r.indicatorId, level)) => (href ? a(href, r.name) : text(r.name)); // W40-S04
+  const name = (r: PageRow, href = rankingOf?.(r.indicatorId, level)) => (href ? a(href, r.name) : text(r.name));
   const th = (label: string) => `<th scope="col" class="border-b border-tusz px-3 py-2 text-left align-bottom font-bold">${label}</th>`;
   const body = rows.map(
     (r) =>
-      `<tr><th scope="row" class="border-b border-linia px-3 py-2 text-left align-top font-normal">${rowName(r)}${
+      `<tr><th scope="row" class="border-b border-linia px-3 py-2 text-left align-top font-normal">${name(r)}${
         r.fromParent ? ' <span class="text-olowek">(dane jednostki nadrzędnej)</span>' : ''
       }</th>${cell(r.value, 'font-mono tabular-nums whitespace-nowrap')}${cell(String(r.year), 'font-mono tabular-nums')}${cell(r.rankVoivodeship)}${cell(r.rankNational)}${cell(r.change10 ?? r.change5)}</tr>`,
   );
@@ -201,7 +201,7 @@ ${footer(dataDate(doc.lastmod))}
 `;
 }
 
-/** Pełny dokument HTML strony miejsca. Bez skryptu aplikacji: tylko theme-init.js i JSON-LD. `rankingOf`: linki z tabeli do rankingów. */
+/** Pełny dokument HTML strony miejsca (bez skryptu aplikacji); `rankingOf` (W40-S04) – linki tabeli do rankingów. */
 export function renderUnitPage(model: RenderModel, assets: PageAssets, rankingOf?: RankingOf): string {
   const crumbs = breadcrumbs(model);
   const main = `${crumbNav(crumbs)}

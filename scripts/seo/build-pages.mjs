@@ -185,6 +185,7 @@ try {
           localities: unit.level === 'gmi' ? localityNames(teryt) : undefined,
         },
         { css },
+        // W40-S04: nazwa wskaźnika w tabeli → ranking na poziomie strony (tylko istniejące strony rankingów).
         rankingOf,
       );
       const bytes = Buffer.byteLength(html, 'utf8');

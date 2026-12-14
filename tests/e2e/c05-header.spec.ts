@@ -52,8 +52,9 @@ for (const width of SIZES) {
         }
       }
       const logo = await header.locator('img[alt="Faktografia"]').boundingBox();
-      expect(logo!.height).toBeGreaterThanOrEqual(width < 768 ? 28 : 36);
-      expect(logo!.height).toBeLessThanOrEqual(width < 768 ? 32 : 40);
+      // STYL §4: logo 40 px na telefonie, 48 px na komputerze.
+      expect(logo!.height).toBeGreaterThanOrEqual(width < 768 ? 36 : 44);
+      expect(logo!.height).toBeLessThanOrEqual(width < 768 ? 40 : 48);
       expect(await page.evaluate(() => document.documentElement.scrollWidth <= window.innerWidth)).toBe(true);
     });
   });
