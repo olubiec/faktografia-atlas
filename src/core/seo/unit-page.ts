@@ -6,6 +6,7 @@ import type { Indicator } from '../profile/profile';
 import { isCityCounty } from '../units/label';
 import { extremes, factLead, highlightLead, mergeLead, type PageFacts, type TwinLink } from './fact-lead';
 import { highlightsSection, type HighlightsContext, type HighlightsSection } from './highlight-page';
+import { placeBasics } from './place-basics';
 import type { UnitPaths, SlugUnit } from './slug';
 import {
   changeSince,
@@ -152,11 +153,8 @@ function pageLinks(unit: SlugUnit, profile: PageProfile, ctx: UnitPageContext): 
     neighbours = others.slice(start, start + LINKS_NEIGHBOURS);
   }
 
-  return {
-    parents,
-    children: children.map(link),
-    neighbours: neighbours.flatMap((t) => (byTeryt.has(t) ? [link(byTeryt.get(t)!)] : [])),
-  };
+  const near = neighbours.flatMap((t) => (byTeryt.has(t) ? [link(byTeryt.get(t)!)] : []));
+  return { parents, children: children.map(link), neighbours: near };
 }
 
 /** Buduje model strony jednostki. Gmina miasta na prawach powiatu daje ten sam model co powiat. */
@@ -173,7 +171,9 @@ export function buildUnitPage(unitIn: SlugUnit, profile: PageProfile, ctx: UnitP
   const pop = get('population');
   const { best, worst } = extremes(items, ctx);
   const fl = ctx.facts ? factLead(unit, ctx.facts, ctx) : null;
-  const hl = ctx.highlights ? highlightsSection(unit.teryt, heading, { pathByTeryt: ctx.paths.pathByTeryt, ...ctx.highlights }) : null;
+  // D19: najpierw podstawy (ludność, rodzaj, województwo); tytuł z faktu zostaje dla gmin i jako zapas.
+  const basics = ctx.highlights && pop ? placeBasics(unit, heading, { value: pop.value!, year: pop.year! }, ctx.units, ctx.highlights.usedTitles) : null;
+  const hl = ctx.highlights ? highlightsSection(unit.teryt, heading, { pathByTeryt: ctx.paths.pathByTeryt, ...ctx.highlights, ...(basics?.title ? { usedTitles: undefined } : {}) }) : null;
   const intro = populationSentence(kind, bareName, pop ? { value: pop.value!, year: pop.year!, before: valueBefore(profile, pop, 10) } : null);
   const lead = hl ? highlightLead(intro, hl.cards, { best, worst }) : mergeLead(fl, intro, [
     [populationRankSentence(kind, voiv?.name ?? '', {
@@ -204,8 +204,8 @@ export function buildUnitPage(unitIn: SlugUnit, profile: PageProfile, ctx: UnitP
   return {
     teryt: unit.teryt,
     path: ctx.paths.pathByTeryt.get(unit.teryt) ?? '',
-    title: hl?.title ?? pageTitle(heading, year),
-    description: hl?.description ?? pageDescription(heading, year, parts),
+    title: basics?.title ?? hl?.title ?? pageTitle(heading, year),
+    description: (hl && basics?.description(hl.cards)) || (hl?.description ?? pageDescription(heading, year, parts)),
     h1: heading,
     kind,
     lead,
