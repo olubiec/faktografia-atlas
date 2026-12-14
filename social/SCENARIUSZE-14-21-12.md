@@ -1,5 +1,7 @@
 # Scenariusze 14–21 grudnia: 24 rolki gotowe do renderu
 
+> **NIEAKTUALNE (14.12 wieczorem).** Zrobione według starych zasad z `main`: stary głos, tempo 1,08, „Dane: GUS”, `#faktografia`, godziny 13:00 i 21:00. Obowiązuje `PLAN-15-21-12.md` (zgodny z `USTALENIA.md` i `FORMAT.md`). Rolek T01–T24 nie publikujemy.
+
 Do planu `PLAN-14-21-12.md`: tam jest, **kiedy** i **dlaczego**, tutaj **co dokładnie** mówi lektor, co widać na ekranie i co wpisujesz w opis. Liczby sprawdzone 13.12 w `public/data` (rok 2025); przed renderem i tak potwierdź główną liczbę każdej rolki w BDL (`BRIEF.md`, checklista).
 
 **Pliki dla generatora:** `rolki/14-21-12/T01…T24-*.json`, po jednym na rolkę, w formacie z `PRODUKCJA.md` §4. Generator sam bierze liczby z danych. W tabelach niżej liczby pod mapą są przeliczone tylko do podglądu.

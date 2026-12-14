@@ -1,0 +1,82 @@
+{
+  "nr": "N17",
+  "slug": "sucha-beskidzka-czyta",
+  "format": "F3 / B",
+  "publikacja": "pt 18.12, 17:30",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Sucha Beskidzka.",
+  "wskaznik": "library-readers-per-1000",
+  "przedzialy": [
+    70,
+    100,
+    150,
+    250
+  ],
+  "podtytul": "Czytelnicy bibliotek publicznych na 1000 mieszkańców, gminy, 2025",
+  "teza": [
+    "Małe miasto,",
+    "które czyta"
+  ],
+  "dlugosc": [
+    25,
+    45
+  ],
+  "sceny": [
+    {
+      "kamera": "1215021",
+      "zakresl": "1215021",
+      "liczba": {
+        "teryt": "1215021",
+        "podpis": "czytelników na 1000 mieszkańców · typowa gmina: 105"
+      },
+      "lektor": "Sucha Beskidzka. Małe miasto, a czytelników bibliotek ma na mieszkańca więcej niż Kraków."
+    },
+    {
+      "lektor": "Ponad pięćset na tysiąc mieszkańców. W Krakowie trzystu dwudziestu sześciu, a w typowej gminie nieco ponad stu.",
+      "napis": "Ponad 500 na tysiąc mieszkańców. W Krakowie 326, a w typowej gminie nieco ponad 100."
+    },
+    {
+      "lektor": "Dwadzieścia lat temu było ich tu niecałe trzysta.",
+      "napis": "20 lat temu było ich tu niecałe 300."
+    },
+    {
+      "kamera": [
+        "2210011",
+        "1207011"
+      ],
+      "etykiety": [
+        "2210011",
+        "1207011"
+      ],
+      "zakresl": "2210011",
+      "liczba": {
+        "teryt": "2210011",
+        "podpis": "czytelników na 1000 mieszkańców, {nazwa}"
+      },
+      "lektor": "Więcej ma tylko Krynica Morska. Trzecia jest Limanowa, też w Małopolsce, prawie pięćset.",
+      "napis": "Więcej ma tylko Krynica Morska. Trzecia jest Limanowa, też w Małopolsce, prawie 500."
+    },
+    {
+      "kamera": "1215021",
+      "zakresl": "1215021",
+      "teza": [
+        "Dlaczego?"
+      ],
+      "lektor": "Dane nie mówią, dlaczego. Możliwe, że do tutejszej biblioteki zapisują się też ludzie z okolicznych wsi."
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "teza": [
+        "A u ciebie?"
+      ],
+      "lektor": "A ile osób w twojej rodzinie ma kartę biblioteczną?"
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}
