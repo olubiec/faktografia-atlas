@@ -10,6 +10,7 @@ import { changeText, levelWords, valueText } from '../highlights/sentences';
 import type { Highlight } from '../highlights/types';
 import { TITLE_MAX } from './audit';
 import { escapeAttr as attr, escapeHtml as text } from './html';
+import { titleIndicatorName } from './title-names';
 
 export interface HighlightsContext {
   /** Plik wyróżników województwa (z krótkimi nazwami – withShortNames). */
@@ -80,8 +81,8 @@ export const mainHighlight = (cards: readonly HighlightCard[]): HighlightCard | 
   cards.find((c) => c.highlight.type !== 'T' && c.highlight.type !== 'P' && c.highlight.indicatorId !== null) ?? null;
 
 /** Kandydaci na tytuł od najdłuższego; null, gdy szablon wymaga krótkiej formy, której nie ma. */
-function titleCandidates(heading: string, shard: HighlightsShard, h: Highlight): string[] {
-  const subject = lowerFirst(subjectOf(shard, h));
+function titleCandidates(heading: string, shard: HighlightsShard, h: Highlight, name = subjectOf(shard, h)): string[] {
+  const subject = lowerFirst(name);
   const unit = unitOf(shard, h);
   const phrase = h.indicatorId ? PHRASES[h.indicatorId] : undefined;
   const w = levelWords(h.level);
@@ -112,6 +113,40 @@ function titleCandidates(heading: string, shard: HighlightsShard, h: Highlight):
 /** Tytuł ≤ 65 znaków z faktu głównego; null = fallback `pageTitle` (brak krótkiej formy, za długi, powtórzony). */
 export function highlightTitle(heading: string, shard: HighlightsShard, h: Highlight, used?: ReadonlySet<string>): string | null {
   return titleCandidates(heading, shard, h).find((t) => t.length <= TITLE_MAX && !used?.has(t)) ?? null;
+}
+
+/** Krótsza nazwa tematu do tytułu (titleIndicatorName); null, gdy nie jest krótsza od nazwy z pliku. */
+function shorterName(shard: HighlightsShard, h: Highlight): string | null {
+  const ind = indicatorOf(shard, h.indicatorId);
+  if (!ind) return null;
+  const short = titleIndicatorName({ id: ind[0], name: ind[1], unit: ind[2] });
+  return short.length < ind[1].length ? short : null;
+}
+
+/** „<Nazwa>: <N>. miejsce w Polsce – <krótka nazwa> (<rok>)” – tylko fakt K z pierwszej lub ostatniej dziesiątki kraju. */
+function rankTitle(heading: string, shard: HighlightsShard, h: Highlight): string | null {
+  const c = h.compare;
+  if (c.kind !== 'K' || c.beyond + 1 > RANK_TOP) return null;
+  const place = c.dir === 1 ? c.beyond + 1 : c.total - c.beyond;
+  return `${heading}: ${place}. miejsce w Polsce – ${lowerFirst(shorterName(shard, h) ?? subjectOf(shard, h))} (${h.year})`;
+}
+const RANK_TOP = 10;
+
+/**
+ * Tytuł strony miejsca z faktów (S03): fakt główny, potem kolejne wyróżniki, potem krótsze nazwy wskaźników,
+ * na końcu miejsce w rankingu kraju. Każda próba ≤ 65 znaków i nieużyta; null = fallback `pageTitle`.
+ */
+export function placeTitle(heading: string, shard: HighlightsShard, cards: readonly HighlightCard[], used?: ReadonlySet<string>): string | null {
+  const facts = cards.map((c) => c.highlight).filter((h) => h.type !== 'T' && h.type !== 'P' && h.indicatorId !== null);
+  const tries = [
+    ...facts.flatMap((h) => titleCandidates(heading, shard, h)),
+    ...facts.flatMap((h) => {
+      const short = shorterName(shard, h);
+      return short ? titleCandidates(heading, shard, h, short) : [];
+    }),
+    ...facts.flatMap((h) => rankTitle(heading, shard, h) ?? []),
+  ];
+  return tries.find((t) => t.length <= TITLE_MAX && !used?.has(t)) ?? null;
 }
 
 /** Początek zdania wyróżnika do roku włącznie („Temat: wartość (2025).”), bez porównania (do opisu). */
@@ -161,7 +196,7 @@ export function highlightsSection(teryt: string, heading: string, ctx: Highlight
   const cards = highlightCards(ctx.shard, teryt, ctx.names);
   if (cards.length === 0) return null;
   const main = mainHighlight(cards);
-  const title = main ? highlightTitle(heading, ctx.shard, main.highlight, ctx.usedTitles) : null;
+  const title = main ? placeTitle(heading, ctx.shard, cards, ctx.usedTitles) : null;
   if (title) ctx.usedTitles?.add(title);
   const models = cards.map((c): HighlightCardModel => {
     const h = c.highlight;
