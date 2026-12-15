@@ -239,7 +239,6 @@ _wtorek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ✅ Mnożniki tematów z Search Console · 1 przebieg · harmonogram · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49420019018)
 - ⚠️ Odświeżenie tego kalendarza · 498 przebiegów (✅ 366, ❌ 132) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493385835)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49492598441)
 - ❌ Testy (CI) · 2 przebiegi · push, pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493239471)
