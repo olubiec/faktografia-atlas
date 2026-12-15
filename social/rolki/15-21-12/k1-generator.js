@@ -43,12 +43,12 @@ h1 .l{white-space:nowrap}
 section>.duza{position:absolute;left:0;width:1080px;top:760px;text-align:center}
 .podpis{position:absolute;left:100px;width:880px;text-align:center;top:1130px;font-size:44px;color:${K.olowek};line-height:1.2}
 .kosz{position:absolute;left:0;width:1080px;top:640px;display:flex;flex-direction:column;align-items:center;gap:10px}
-.kosz .duza{font-size:200px}.kosz .m{color:${K.olowek}}.strz{font-size:120px;font-weight:800;color:${K.korekta};line-height:1}
+.kosz .duza{font-size:200px}.kosz .m{color:${K.olowek}}.strz{font-size:120px;font-weight:800;color:${K.olowek};line-height:1}
 .kosz~.podpis{top:1260px}
 .sl{position:absolute;left:80px;width:920px;top:620px;display:flex;flex-direction:column;gap:56px}
 .et{display:flex;justify-content:space-between;align-items:baseline;font-size:46px;font-weight:700;margin-bottom:12px}
 .et b{font-size:64px;font-weight:800;font-variant-numeric:tabular-nums}
-.tor{height:44px;background:#E2E7E4}
+.tor{height:44px;background:${K.arkusz};box-shadow:inset 0 0 0 2px ${K.linia}}
 .tor i{display:block;height:44px;background:${K.tusz};width:0}
 .tor i.neg{background:${K.korekta}}
 .tekst{position:absolute;left:80px;width:920px;top:700px;font-size:68px;font-weight:700;line-height:1.2;text-align:center;display:flex;flex-direction:column;gap:40px}

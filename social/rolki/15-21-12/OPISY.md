@@ -94,7 +94,7 @@ Cisna w Bieszczadach: lasy to ponad 88% powierzchni. W typowej gminie 22%. Ile l
 Lokalizacja: Cisna
 
 ## K1 · wt 15.12, 12:30 · Inflacja za listopad (liczba dnia, 50 s)
-**Opis:** Ceny w listopadzie: 3,1% więcej niż rok temu. Co podrożało najbardziej?
+**Opis:** O ile w listopadzie podrożały zakupy w Polsce? A co u ciebie podrożało najbardziej?
 **Hasztagi:** #inflacja #ceny #ciekawostki #polska #mapa
 **Lokalizacja:** brak
-**Liczby:** z komunikatu GUS z 15.12.2026 (3,1% r/r, październik 3,5%, m/m −0,2%, usługi +5,3%, towary +2,3%, alkohol i tytoń +6,6%, mieszkanie i energia +5,8%, żywność +0,3%, odzież −3,4%). Wideo: bez mapy, szablon `k1-generator.js`.
+**Liczby:** z komunikatu GUS z 15.12.2026 (3,1% r/r, październik 3,5%, m/m −0,2%, usługi +5,3%, towary +2,3%, alkohol i tytoń +6,6%, mieszkanie i energia +5,8%, żywność +0,3%, odzież −3,4%). Wideo: bez mapy, szablon `k1-generator.js`. Sprawdzone z komunikatem 15.12 (2. wersja filmu: podpis „listopad 2026” zamiast daty komunikatu, neutralna strzałka, „Żywność i napoje” jak w GUS, opis bez głównej liczby; nagranie lektora bez zmian).
