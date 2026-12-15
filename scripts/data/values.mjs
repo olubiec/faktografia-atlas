@@ -37,6 +37,9 @@ export function toIndicatorValues(indicator, pages, units, fetchedAt) {
     }
   }
 
+  // Przesunięcie wartości (np. indeks cen „rok poprzedni = 100” → zmiana w %: valueOffset -100)
+  const offset = typeof indicator === 'object' && Number.isFinite(indicator?.valueOffset) ? indicator.valueOffset : 0;
+
   let skippedCount = 0;
   const terytValuesMap = new Map();
   const yearsSet = new Set();
@@ -67,7 +70,7 @@ export function toIndicatorValues(indicator, pages, units, fetchedAt) {
               const val = (v.val === null || v.val === undefined || Number.isNaN(Number(v.val)) || (v.attrId !== undefined && v.attrId !== 1 && Number(v.val) === 0))
                 ? null
                 : Number(v.val);
-              yearMap.set(yr, val);
+              yearMap.set(yr, val === null || offset === 0 ? val : Math.round((val + offset) * 100) / 100);
             }
           }
         }

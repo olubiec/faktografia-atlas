@@ -100,6 +100,8 @@ export function fetchList(indicators, seo, only) {
 }
 
 export function getLevelsForIndicator(indicator) {
+  // Dane tylko wojewódzkie (np. inflacja): powiatów i gmin w BDL nie ma
+  if (indicator.minLevel === 'woj') return [2];
   const levels = [2, 5];
   if (indicator.minLevel === 'gmi') {
     levels.push(6);

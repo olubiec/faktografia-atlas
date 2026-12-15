@@ -200,5 +200,53 @@
     "higherIsBetter": null,
     "minLevel": "pow",
     "footnote": "rejestracje flot leasingowych zawyżają niektóre miasta"
+  },
+  {
+    "id": "inflation",
+    "bdlVarId": 217230,
+    "name": "Inflacja – wzrost cen rok do roku (%)",
+    "unit": "%",
+    "description": "O ile procent w ciągu roku wzrosły średnio ceny towarów i usług konsumpcyjnych (rok poprzedni = 100).",
+    "group": "Pieniądze",
+    "higherIsBetter": false,
+    "minLevel": "woj",
+    "footnote": "dane tylko dla województw",
+    "valueOffset": -100
+  },
+  {
+    "id": "inflation-food",
+    "bdlVarId": 217231,
+    "name": "Wzrost cen żywności rok do roku (%)",
+    "unit": "%",
+    "description": "O ile procent w ciągu roku wzrosły ceny żywności i napojów bezalkoholowych.",
+    "group": "Pieniądze",
+    "higherIsBetter": false,
+    "minLevel": "woj",
+    "footnote": "dane tylko dla województw",
+    "valueOffset": -100
+  },
+  {
+    "id": "inflation-housing",
+    "bdlVarId": 217234,
+    "name": "Wzrost cen mieszkania i energii rok do roku (%)",
+    "unit": "%",
+    "description": "O ile procent w ciągu roku wzrosły koszty mieszkania: czynsze, opłaty, energia, ogrzewanie.",
+    "group": "Pieniądze",
+    "higherIsBetter": false,
+    "minLevel": "woj",
+    "footnote": "dane tylko dla województw",
+    "valueOffset": -100
+  },
+  {
+    "id": "inflation-transport",
+    "bdlVarId": 217236,
+    "name": "Wzrost cen transportu rok do roku (%)",
+    "unit": "%",
+    "description": "O ile procent w ciągu roku wzrosły ceny transportu: paliwa, bilety, zakup i serwis aut.",
+    "group": "Pieniądze",
+    "higherIsBetter": false,
+    "minLevel": "woj",
+    "footnote": "dane tylko dla województw",
+    "valueOffset": -100
   }
 ]
