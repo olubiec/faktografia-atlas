@@ -19,6 +19,10 @@ const COMPACT: Readonly<Record<string, string>> = {
   'library-readers-per-1000': 'Czytelnicy bibliotek na 1000',
   'tourist-nights-per-1000': 'Noclegi turystów na 1000 osób',
   'cars-per-1000': 'Samochody na 1000 osób',
+  inflation: 'Inflacja rok do roku',
+  'inflation-food': 'Wzrost cen żywności',
+  'inflation-housing': 'Wzrost cen mieszkania',
+  'inflation-transport': 'Wzrost cen transportu',
 };
 
 /** Nazwa do tytułu: krótka z listy, a gdy jej brak – nazwa bez dopisku jednostki. */

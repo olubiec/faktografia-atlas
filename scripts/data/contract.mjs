@@ -52,8 +52,9 @@ export function checkValuesFile(json, indicator, units) {
     errors.push('Pole values musi być obiektem.');
   } else {
     const validTeryts = new Set(units.map((u) => String(u?.teryt)));
+    // Zmiany (saldo, przyrost, wzrost cen – wskaźnik z valueOffset) mogą spaść poniżej zera.
     const allowsNegatives =
-      indicator.id === 'natural-increase' || indicator.id === 'migration-balance';
+      indicator.id === 'natural-increase' || indicator.id === 'migration-balance' || Number.isFinite(indicator.valueOffset);
 
     for (const [teryt, valArr] of Object.entries(json.values)) {
       if (!validTeryts.has(teryt)) {

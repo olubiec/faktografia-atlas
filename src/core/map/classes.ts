@@ -1,5 +1,5 @@
 import { adjustTail, guardRatio } from './tail-gate';
-import { calibrateBreaks, cleanBreaks, divergingToken } from './calibrate';
+import { calibrateBreaks, classCounts, cleanBreaks, divergingToken } from './calibrate';
 import { divergingBreaks } from './diverging';
 
 export { cleanBreaks } from './calibrate';
@@ -36,7 +36,22 @@ export function computeBreaks(
 
 /** Progi legendy dla mapy i kart: kwantyle, 5 klas, skalibrowane (jeden automat dla całej strony). */
 export function legendBreaks(values: (number | null | undefined)[], n = 5): number[] {
-  return computeBreaks(values, 'quantile', n, { nice: true });
+  const valid = values.filter((v): v is number => typeof v === 'number' && !Number.isNaN(v));
+  return dropEmptyClasses(valid, computeBreaks(values, 'quantile', n, { nice: true }));
+}
+
+/**
+ * Mało jednostek z wieloma remisami (np. 16 województw, inflacja z dokładnością do 0,1):
+ * zaokrąglony próg może wypaść między dwie równe wartości i zostawić pustą klasę.
+ * Pustą klasę łączymy z sąsiednią – legenda ma wtedy mniej klas, ale każda coś pokazuje.
+ */
+function dropEmptyClasses(valid: number[], breaks: number[]): number[] {
+  if (valid.length === 0) return breaks;
+  let b = breaks;
+  for (let empty = classCounts(valid, b).indexOf(0); empty !== -1 && b.length > 0; empty = classCounts(valid, b).indexOf(0)) {
+    b = b.filter((_, i) => i !== Math.min(empty, b.length - 1));
+  }
+  return b;
 }
 
 /**

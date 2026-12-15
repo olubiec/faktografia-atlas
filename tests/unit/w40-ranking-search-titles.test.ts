@@ -63,9 +63,9 @@ describe('W40-S10 tytuły rankingów słowami z wyszukiwarki', () => {
     expect(jobs.title).toBe(`Bezrobocie w gminach, woj. małopolskie ${jobs.year} – ranking GUS`);
   });
 
-  it('380 stron: tytuły ≤ 65 znaków i różne; z nazwą potoczną: tytuł = H1, rok, „GUS”, bez skrótów', () => {
-    expect(pages).toHaveLength(380);
-    expect(new Set(pages.map((p) => p.title)).size).toBe(380);
+  it('384 strony: tytuły ≤ 65 znaków i różne; z nazwą potoczną: tytuł = H1, rok, „GUS”, bez skrótów', () => {
+    expect(pages).toHaveLength(384);
+    expect(new Set(pages.map((p) => p.title)).size).toBe(384);
     const everyday = pages.filter((p) => searchTopic(p.spec.indicatorId) !== null);
     expect(everyday.length).toBeGreaterThanOrEqual(17 * 19);
     for (const p of pages) expect(p.title.length).toBeLessThanOrEqual(65);

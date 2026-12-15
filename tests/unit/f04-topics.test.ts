@@ -201,7 +201,7 @@ describe('F04 linki i dane strukturalne', () => {
 });
 
 describe('F04 krótsze tytuły rankingów (ostrzeżenia S08)', () => {
-  it('wszystkie 380 tytułów rankingów ≤ 65 znaków i unikalne', () => {
+  it('wszystkie 384 tytuły rankingów ≤ 65 znaków i unikalne', () => {
     const all = seoUnits as SlugUnit[];
     const rctx: RankingContext = {
       units: all,
@@ -220,7 +220,7 @@ describe('F04 krótsze tytuły rankingów (ostrzeżenia S08)', () => {
     const pages = rankingSpecs(indicators, all).map((s) => buildRankingPage(s, v(s.indicatorId), rctx));
     const long = pages.filter((p) => p.title.length > 65).map((p) => p.title);
     expect(long).toEqual([]);
-    expect(new Set(pages.map((p) => p.title)).size).toBe(380);
+    expect(new Set(pages.map((p) => p.title)).size).toBe(384);
     // H1 zostaje pełny.
     expect(pages.find((p) => p.spec.indicatorId === 'library-readers-per-1000')!.h1).toContain('Czytelnicy bibliotek publicznych na 1000 ludności');
   });

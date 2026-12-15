@@ -1,6 +1,7 @@
 // Model stron rankingów wskaźników (S10, docs/SEO.md §2 pkt 3, D7, D8). Czyste funkcje, bez Reacta.
 // Kolejność i miejsca liczy rankUnits (src/core/ranking) – ta sama logika co ranking na mapie.
 // Zdania ze stałych szablonów; każda liczba pochodzi z public/data/values/<id>.json.
+import { mainRankingLevels } from './ranking-levels';
 import type { IndicatorValues } from '../profile/profile';
 import { rankUnits, type RankedUnit } from '../ranking/ranking';
 import type { Unit } from '../units/types';
@@ -181,7 +182,6 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
   : [`${short}: ranking ${gen} ${where}. GUS nie podaje tego wskaźnika dla ${gen} – zobacz ranking powiatów.`];
   let description = pick(descriptions, DESC_MAX).slice(0, DESC_MAX);
   if (description.length < DESC_MIN) description = `${description} Źródło: GUS, Bank Danych Lokalnych.`;
-
   const ex = ctx.explanations.find((e) => e.indicatorId === ind.id) ?? (lib && libraryExplanation(lib));
   const national = (level: RankingLevel): PageLink => ({ teryt: '', name: LEVELS[level].label, path: rankingPath(ind, level) });
   const voivLinks = ctx.units.filter((v) => v.level === 'woj' && v.teryt !== voiv?.teryt)
@@ -192,7 +192,7 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
         { id: 'inne', title: 'Ranking gmin w innych województwach', links: voivLinks },
       ]
     : [
-        { id: 'ten-sam', title: 'Ten sam wskaźnik', links: (lib ? libraryLevels(lib) : (['woj', 'pow', 'gmi'] as const)).filter((l) => l !== spec.level).map(national) },
+        { id: 'ten-sam', title: 'Ten sam wskaźnik', links: (lib ? libraryLevels(lib) : mainRankingLevels(ind)).filter((l) => l !== spec.level).map(national) },
         ...(spec.level === 'gmi' ? [{ id: 'wojewodztwa', title: 'Ranking gmin w województwach', links: voivLinks }] : []),
       ];
   const seeAlso = voiv ? [] : seeAlsoTargets(ind.id, spec.level, ctx.library ?? [], ctx.indicators).map((t) => ({ teryt: '', name: `${t.topic} – ${LEVELS[spec.level].label.toLowerCase()}`, path: rankingPath(t.ind, spec.level) }));

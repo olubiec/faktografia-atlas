@@ -28,6 +28,10 @@ const TOPICS: Readonly<Record<string, string>> = {
   'preschool-3-6': 'Dzieci w przedszkolach',
   'tourist-nights-per-1000': 'Noclegi turystów',
   'cars-per-1000': 'Samochody na 1000 osób',
+  inflation: 'Inflacja',
+  'inflation-food': 'Wzrost cen żywności',
+  'inflation-housing': 'Wzrost cen mieszkania',
+  'inflation-transport': 'Wzrost cen transportu',
 };
 
 /** Potoczna nazwa tematu albo null (zostaje dotychczasowy wzór tytułu). */

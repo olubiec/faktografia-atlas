@@ -16,10 +16,10 @@ const available = JSON.parse(
 ) as AvailableFile;
 
 describe('rejestr wskaźników (QC602)', () => {
-  it('20 głównych + 5 z biblioteki = 25, b101 istnieje', () => {
+  it('24 głównych + 5 z biblioteki = 29, b101 istnieje', () => {
     const r = buildRegistry(main, available);
-    expect(main).toHaveLength(20);
-    expect(r.all).toHaveLength(25);
+    expect(main).toHaveLength(24);
+    expect(r.all).toHaveLength(29);
     expect(r.library).toHaveLength(5);
     expect(r.byId.get('b101')).toBeDefined();
   });
@@ -41,16 +41,16 @@ describe('rejestr wskaźników (QC602)', () => {
     expect(i.unit).toBe('osoba');
   });
 
-  it('brak duplikatów id, najpierw 20 głównych, biblioteka po nazwie', () => {
+  it('brak duplikatów id, najpierw 24 główne, biblioteka po nazwie', () => {
     const r = buildRegistry(main, available);
     expect(new Set(r.all.map((i) => i.id)).size).toBe(r.all.length);
-    expect(r.all.slice(0, 20).map((i) => i.id)).toEqual(main.map((i) => i.id));
+    expect(r.all.slice(0, 24).map((i) => i.id)).toEqual(main.map((i) => i.id));
     const names = r.library.map((i) => i.name);
     expect(names).toEqual([...names].sort((a, b) => a.localeCompare(b, 'pl')));
   });
 
   it('available == null → tylko główne', () => {
-    expect(buildRegistry(main, null).all).toHaveLength(20);
+    expect(buildRegistry(main, null).all).toHaveLength(24);
   });
 
   it('uszkodzone wpisy pomijane, reszta zostaje', () => {
@@ -64,7 +64,7 @@ describe('rejestr wskaźników (QC602)', () => {
       ],
     };
     const r = buildRegistry(main, broken);
-    expect(r.all).toHaveLength(25);
+    expect(r.all).toHaveLength(29);
     expect(r.byId.has('b999')).toBe(false);
     expect(r.byId.has('b998')).toBe(false);
   });

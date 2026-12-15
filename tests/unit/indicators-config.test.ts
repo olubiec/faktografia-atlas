@@ -26,11 +26,11 @@ describe('config/indicators.json (CC6.3b, CC6.3c-1)', () => {
     expect(() => JSON.parse(content)).not.toThrow();
   });
 
-  it('zawiera dokładnie 20 wskaźników zgodnych ze schematem Indicator Zod', () => {
+  it('zawiera dokładnie 24 wskaźniki zgodnych ze schematem Indicator Zod', () => {
     const raw = JSON.parse(fs.readFileSync(INDICATORS_CONFIG_PATH, 'utf8'));
     const parsed = indicatorsListSchema.parse(raw);
 
-    expect(parsed).toHaveLength(20);
+    expect(parsed).toHaveLength(24);
   });
 
   it('wszystkie id są unikalne i bdlVarId są liczbami', () => {
@@ -39,7 +39,7 @@ describe('config/indicators.json (CC6.3b, CC6.3c-1)', () => {
 
     const ids = parsed.map((i) => i.id);
     const uniqueIds = new Set(ids);
-    expect(uniqueIds.size).toBe(20);
+    expect(uniqueIds.size).toBe(24);
 
     for (const item of parsed) {
       expect(typeof item.bdlVarId).toBe('number');
@@ -47,7 +47,7 @@ describe('config/indicators.json (CC6.3b, CC6.3c-1)', () => {
     }
   });
 
-  it('zawiera oczekiwane identyfikatory 20 wskaźników', () => {
+  it('zawiera oczekiwane identyfikatory 24 wskaźników', () => {
     const raw = JSON.parse(fs.readFileSync(INDICATORS_CONFIG_PATH, 'utf8'));
     const parsed = indicatorsListSchema.parse(raw);
     const ids = new Set(parsed.map((i) => i.id));
@@ -73,6 +73,10 @@ describe('config/indicators.json (CC6.3b, CC6.3c-1)', () => {
       'library-readers-per-1000',
       'tourist-nights-per-1000',
       'cars-per-1000',
+      'inflation',
+      'inflation-food',
+      'inflation-housing',
+      'inflation-transport',
     ];
 
     for (const expectedId of expectedIds) {

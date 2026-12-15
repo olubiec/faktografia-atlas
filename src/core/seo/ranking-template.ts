@@ -1,5 +1,6 @@
 // Statyczne dokumenty HTML rankingów (S10) i ich mapa strony. Ten sam szkielet co strony miejsc (page-template).
 // Tabela ma klasy na <table> (warianty [&_td]), żeby 200–300 wierszy mieściło się w budżecie wagi strony.
+import { mainRankingLevels } from './ranking-levels';
 import type { Feature } from 'geojson';
 import type { IndicatorValues } from '../profile/profile';
 import { escapeAttr as attr, escapeHtml as text } from './html';
@@ -21,13 +22,13 @@ export const TABLE =
   '[&_a]:inline-flex [&_a]:min-h-[44px] [&_a]:items-center [&_a]:underline [&_a]:underline-offset-4 ' +
   '[&_td:first-child]:font-mono [&_td:first-child]:tabular-nums [&_td:last-child]:font-mono [&_td:last-child]:tabular-nums [&_td:last-child]:whitespace-nowrap';
 
-/** Wszystkie rankingi: 3 poziomy na wskaźnik + ranking gmin w każdym województwie; zmienne z biblioteki tylko do `minLevel`, w Polsce. */
-export function rankingSpecs(indicators: RankingContext['indicators'], units: readonly SlugUnit[], library: readonly LibraryRanking[] = []): RankingSpec[] {
+/** Wszystkie rankingi: 3 poziomy na wskaźnik (wskaźnik tylko wojewódzki – 1) + ranking gmin w każdym województwie; zmienne z biblioteki tylko do `minLevel`, w Polsce. */
+export function rankingSpecs(indicators: readonly (RankingContext['indicators'][number] & { minLevel?: string })[], units: readonly SlugUnit[], library: readonly LibraryRanking[] = []): RankingSpec[] {
   const voivodeships = units.filter((u) => u.level === 'woj');
   return [
     ...indicators.flatMap((ind) => [
-      ...(['woj', 'pow', 'gmi'] as const).map((level) => ({ indicatorId: ind.id, level, voivodeship: null, path: rankingPath(ind, level) })),
-      ...voivodeships.map((v) => ({ indicatorId: ind.id, level: 'gmi' as const, voivodeship: v.teryt, path: rankingPath(ind, 'gmi', v) })),
+      ...mainRankingLevels(ind).map((level) => ({ indicatorId: ind.id, level, voivodeship: null, path: rankingPath(ind, level) })),
+      ...(ind.minLevel === 'woj' ? [] : voivodeships).map((v) => ({ indicatorId: ind.id, level: 'gmi' as const, voivodeship: v.teryt, path: rankingPath(ind, 'gmi', v) })),
     ]),
     ...library.flatMap((lib) => libraryLevels(lib).map((level) => ({ indicatorId: lib.id, level, voivodeship: null, path: rankingPath(lib, level) }))),
   ];
@@ -118,11 +119,11 @@ ${page.related.map((r) => linkList(r.id, r.title, r.links)).join('\n')}`;
   return renderDocument({ ...page, ld: [datasetLd(page), breadcrumbLd(page.crumbs)] }, main, assets);
 }
 
-type IndexIndicator = RankingContext['indicators'][number];
+type IndexIndicator = RankingContext['indicators'][number] & { minLevel?: string };
 
 /** Sekcja „Rankingi”: każdy wskaźnik z linkami do rankingu województw, powiatów i gmin (spis `/ranking`, `/miejsca`). */
 export function rankingIndexSection(indicators: readonly IndexIndicator[], headingId = 'rankingi', library: readonly LibraryRanking[] = []): string {
-  const all = [...indicators.map((ind) => ({ ind, levels: ['woj', 'pow', 'gmi'] as const })), ...library.map((ind) => ({ ind, levels: libraryLevels(ind) }))];
+  const all = [...indicators.map((ind) => ({ ind, levels: mainRankingLevels(ind) })), ...library.map((ind) => ({ ind, levels: libraryLevels(ind) }))];
   const items = all.map(
     ({ ind, levels }) =>
       `<li class="mt-2"><span class="font-bold">${text(shortIndicatorName(ind.name, ind.unit))}</span><span class="flex flex-wrap gap-x-6">${levels
@@ -202,7 +203,6 @@ export function buildRankingSite(
 
 export const RANKING_SITEMAP = 'sitemap-rankingi.xml';
 const xml = (s: string) => s.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
-
 /** `sitemap-rankingi.xml`: tylko strony indeksowane, `lastmod` = dzień pobrania danych. */
 export function rankingSitemap(pages: readonly Pick<BuiltRankingPage, 'path' | 'indexable' | 'lastmod'>[]): string {
   const rows = pages

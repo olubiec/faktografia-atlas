@@ -1,5 +1,6 @@
 // Model strony tematu `/temat/<grupa>` (W26-F04, docs/KONCEPT-ODKRYCIA.md §7a pkt 1):
 // co mierzymy (z linkami do rankingów), najwyżej i najniżej wśród powiatów, 3 najsilniejsze fakty, zestawienia.
+import { mainRankingLevels } from './ranking-levels';
 import { referenceIndex } from '../facts/lists';
 import { factSentence } from '../facts/sentences';
 import type { Fact } from '../facts/types';
@@ -101,7 +102,7 @@ export function buildTopicPage(topic: Topic, all: readonly Topic[], facts: reado
   const names = topic.indicators.map((i) => shortIndicatorName(i.name, i.unit));
   const indicators = topic.indicators.map((ind) => {
     const about = ctx.explanations.find((e) => e.indicatorId === ind.id)?.short ?? null;
-    const rankings = (['woj', 'pow', 'gmi'] as const).map((l) => ({ teryt: '', name: `Ranking ${LEVELS[l].gen}`, path: rankingPath(ind, l) }));
+    const rankings = mainRankingLevels(ind).map((l) => ({ teryt: '', name: `Ranking ${LEVELS[l].gen}`, path: rankingPath(ind, l) }));
     return { id: ind.id, name: shortIndicatorName(ind.name, ind.unit), about, rankings, ...extremes(ctx, ind.id, ind.unit) };
   });
   const years = indicators.map((i) => i.year).filter((y): y is number => y !== null);

@@ -80,7 +80,8 @@ describe('S06 zdania i tabela', () => {
   it('przy braku danych zdanie się pomija (bez „brak danych”)', () => {
     const p = page(POOR);
     for (const text of [...p.lead, p.description]) expect(text).not.toContain('brak danych');
-    expect(p.rows).toHaveLength(5);
+    // 5 wskaźników z danymi gminy + 4 wskaźniki inflacji z województwa (GUS podaje je tylko dla województw).
+    expect(p.rows).toHaveLength(9);
   });
 
   it('wiersze w kolejności z config/indicators.json, z miejscem w województwie i w Polsce', () => {

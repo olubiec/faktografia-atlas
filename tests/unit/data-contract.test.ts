@@ -154,6 +154,12 @@ describe('checkValuesFile — testy jednostkowe na danych syntetycznych z błęd
     expect(errors.length).toBeGreaterThan(0);
   });
 
+  it('zezwala na ujemne wartości dla zmian cen (wskaźnik z valueOffset, np. inflacja)', () => {
+    const inflation = { ...dummyIndicator, id: 'inflation', valueOffset: -100 } as Indicator;
+    const json = { ...validJson, indicatorId: 'inflation', values: { ...validJson.values, '0201011': [3.6, -0.5, 4.2] } };
+    expect(checkValuesFile(json, inflation, dummyUnits)).toEqual([]);
+  });
+
   it('zezwala na ujemne wartości dla natural-increase i migration-balance', () => {
     const naturalIncreaseIndicator: Indicator = {
       ...dummyIndicator,

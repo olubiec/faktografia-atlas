@@ -160,6 +160,38 @@
    "world": null,
    "funFact": null,
    "definitionUrl": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/1125,pojecie.html"
+  },
+  {
+   "indicatorId": "inflation",
+   "short": "O ile procent średnio podrożały w ciągu roku zakupy: jedzenie, rachunki, paliwo, usługi – w porównaniu z rokiem wcześniej.",
+   "howToRead": "To średnia dla typowego koszyka zakupów, więc Twoje wydatki mogły podrożeć bardziej albo mniej. GUS podaje to tylko dla województw. Wynik ujemny oznacza spadek cen.",
+   "world": null,
+   "funFact": null,
+   "definitionUrl": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/"
+  },
+  {
+   "indicatorId": "inflation-food",
+   "short": "O ile procent w ciągu roku podrożały żywność i napoje bezalkoholowe w porównaniu z rokiem wcześniej.",
+   "howToRead": "Jedzenie to duża część wydatków, szczególnie w domach o niższych dochodach, więc ten wzrost odczuwa się mocniej niż średnią. GUS podaje to tylko dla województw. Wynik ujemny oznacza spadek cen.",
+   "world": null,
+   "funFact": null,
+   "definitionUrl": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/"
+  },
+  {
+   "indicatorId": "inflation-housing",
+   "short": "O ile procent w ciągu roku wzrosły koszty mieszkania: czynsz, opłaty, prąd, gaz i ogrzewanie.",
+   "howToRead": "Na wynik mocno wpływają ceny energii i decyzje o taryfach, dlatego bywa zupełnie inny niż inflacja ogółem. GUS podaje to tylko dla województw. Wynik ujemny oznacza spadek cen.",
+   "world": null,
+   "funFact": null,
+   "definitionUrl": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/"
+  },
+  {
+   "indicatorId": "inflation-transport",
+   "short": "O ile procent w ciągu roku podrożał transport: paliwo, bilety, zakup i naprawa samochodów.",
+   "howToRead": "Największy wpływ mają ceny paliw, więc wynik szybko rośnie i spada razem z cenami ropy. GUS podaje to tylko dla województw. Wynik ujemny oznacza spadek cen.",
+   "world": null,
+   "funFact": null,
+   "definitionUrl": "https://stat.gov.pl/metainformacje/slownik-pojec/pojecia-stosowane-w-statystyce-publicznej/"
   }
  ]
 }

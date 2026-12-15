@@ -70,12 +70,20 @@ const lastValue = (p: RankingPage) => (p.bottom.at(-1) ?? p.top.at(-1))!;
 const num = (v: string) => Number(v.replace(/[^\d,−-]/g, '').replace(',', '.').replace('−', '-'));
 
 describe('S10 adresy rankingów', () => {
-  it('380 unikalnych adresów: 60 krajowych i 320 rankingów gmin w województwach', () => {
-    expect(specs).toHaveLength(380);
-    expect(new Set(specs.map((s) => s.path)).size).toBe(380);
-    expect(specs.filter((s) => s.voivodeship === null)).toHaveLength(60);
+  it('384 unikalne adresy: 64 krajowe (wskaźnik tylko wojewódzki – 1) i 320 rankingów gmin w województwach', () => {
+    expect(specs).toHaveLength(384);
+    expect(new Set(specs.map((s) => s.path)).size).toBe(384);
+    expect(specs.filter((s) => s.voivodeship === null)).toHaveLength(64);
     expect(specs.filter((s) => s.voivodeship !== null)).toHaveLength(320);
     for (const s of specs) expect(s.path).toMatch(/^\/ranking\/[a-z0-9-]+\/(wojewodztwa|powiaty|gminy)(\/[a-z0-9-]+)?$/);
+  });
+
+  it('wskaźnik tylko wojewódzki (inflacja): jeden ranking województw, bez powiatów, gmin i linków do nich', () => {
+    const inflation = specs.filter((s) => s.indicatorId === 'inflation');
+    expect(inflation.map((s) => [s.level, s.voivodeship])).toEqual([['woj', null]]);
+    const section = rankingIndexSection(indicators);
+    expect(section).toContain(`href="${inflation[0]!.path}"`);
+    expect(section).not.toContain(inflation[0]!.path.replace(/wojewodztwa$/, 'powiaty'));
   });
 
   it('slug wskaźnika bez jednostki, unikalny dla 20 wskaźników', () => {
@@ -92,9 +100,9 @@ describe('S10 adresy rankingów', () => {
 describe('S10 model strony', () => {
   const pages = specs.map((s) => buildRankingPage(s, allValues[s.indicatorId]!, ctx()));
 
-  it('tytuły i opisy są unikalne na 380 stronach', () => {
-    expect(new Set(pages.map((p) => p.title)).size).toBe(380);
-    expect(new Set(pages.map((p) => p.description)).size).toBe(380);
+  it('tytuły i opisy są unikalne na 384 stronach', () => {
+    expect(new Set(pages.map((p) => p.title)).size).toBe(384);
+    expect(new Set(pages.map((p) => p.description)).size).toBe(384);
     for (const p of pages) expect(p.description.length).toBeLessThanOrEqual(160);
   });
 
@@ -209,7 +217,7 @@ describe('S10 dokument HTML', () => {
 
   it('cała witryna rankingów przechodzi audyt S08, mapa strony ma tylko strony indeksowane', () => {
     const site = buildRankingSite(allValues, ctx(), ASSETS);
-    expect(site).toHaveLength(381);
+    expect(site).toHaveLength(385);
     const known = ['/', '/mapa', ...paths.terytByPath.keys()];
     const sitemap = rankingSitemap(site);
     const urls = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map((m) => m[1]!);
@@ -219,11 +227,11 @@ describe('S10 dokument HTML', () => {
     expect(errors).toEqual([]);
   });
 
-  it('indeks sitemap.xml dostaje wpis sitemap-rankingi.xml; sekcja „Rankingi” linkuje 60 rankingów', () => {
+  it('indeks sitemap.xml dostaje wpis sitemap-rankingi.xml; sekcja „Rankingi” linkuje 64 rankingi', () => {
     const index = '<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="x">\n</sitemapindex>\n';
     const out = withSitemapEntry(index, 'sitemap-rankingi.xml', '2026-11-17T10:00:00.000Z');
     expect(out).toContain('<loc>https://faktografia.eu/sitemap-rankingi.xml</loc><lastmod>2026-11-17</lastmod>');
     const section = rankingIndexSection(indicators);
-    expect(section.match(/href="\/ranking\//g)).toHaveLength(60);
+    expect(section.match(/href="\/ranking\//g)).toHaveLength(64);
   });
 });

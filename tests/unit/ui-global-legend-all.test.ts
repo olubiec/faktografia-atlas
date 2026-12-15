@@ -1,6 +1,6 @@
 import { readdirSync, readFileSync } from 'node:fs';
 import { describe, expect, test } from 'vitest';
-import { classCounts } from '../../src/core/map/calibrate';
+import { classCounts, ZERO_EDGE } from '../../src/core/map/calibrate';
 import { legendBreaks } from '../../src/core/map/classes';
 
 type Values = { years: number[]; values: Record<string, (number | null)[]> };
@@ -36,7 +36,8 @@ describe('UI-GLOBAL 1/2: progi legendy każdego wskaźnika, poziomu i roku', () 
       const tag = `${c.id} ${c.level} ${c.year}: ${b.join(', ')}`;
       if (b.length === 0) bad.push(`puste ${tag}`);
       else if (!b.every((x, i) => i === 0 || x > b[i - 1])) bad.push(`nierosnące ${tag}`);
-      else if (b.length >= 3 && b[b.length - 2] > 0 && b[b.length - 1] / b[b.length - 2] > 2.5) bad.push(`ogon ${tag}`);
+      // Klasa „0” (górna granica ZERO_EDGE, np. inflacja transportu 2023) to nie ogon – iloraz liczymy tylko od progów > ZERO_EDGE.
+      else if (b.length >= 3 && b[b.length - 2] > ZERO_EDGE && b[b.length - 1] / b[b.length - 2] > 2.5) bad.push(`ogon ${tag}`);
     }
     expect(bad).toEqual([]);
   });
