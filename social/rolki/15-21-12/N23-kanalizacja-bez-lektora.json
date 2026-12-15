@@ -1,0 +1,42 @@
+{
+  "nr": "N23",
+  "slug": "kanalizacja-bez-lektora",
+  "format": "F9",
+  "publikacja": "nd 20.12, 12:30",
+  "poziom": "powiat",
+  "rok": 2025,
+  "tytul": "Kanalizacja w powiatach.",
+  "wskaznik": "sewerage-share",
+  "przedzialy": [30, 55, 75, 90],
+  "podtytul": "Mieszkańcy korzystający z kanalizacji, %, powiaty, 2025",
+  "teza": ["Gdzie nie ma", "kanalizacji?"],
+  "dlugosc": [12, 30],
+  "bezLektora": true,
+  "sceny": [
+    {"kamera": "polska", "czas": 3, "napis": "Gdzie nie ma kanalizacji?"},
+    {
+      "kamera": "1015",
+      "zakresl": "1015",
+      "czas": 5,
+      "liczba": {"teryt": "1015", "podpis": "mieszkańców ma kanalizację, powiat skierniewicki", "zaokraglenie": 0, "przyrostek": "%"},
+      "teza": ["Powiat skierniewicki"],
+      "napis": "Powiat skierniewicki: kanalizację ma 17% mieszkańców."
+    },
+    {
+      "kamera": "0620",
+      "zakresl": "0620",
+      "czas": 4,
+      "liczba": {"teryt": "0620", "podpis": "mieszkańców ma kanalizację, powiat zamojski", "zaokraglenie": 0, "przyrostek": "%"},
+      "teza": ["Powiat zamojski"],
+      "napis": "Powiat zamojski: 21%."
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "czas": 4,
+      "teza": ["Typowy powiat"],
+      "napis": "W typowym powiecie: 67%."
+    },
+    {"czas": 3, "teza": ["A u ciebie?"], "napis": "A jak jest u ciebie?"}
+  ]
+}

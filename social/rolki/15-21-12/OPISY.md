@@ -64,3 +64,21 @@ Lokalizacja: Wysokie Mazowieckie
 Gdzie w Polsce turyści nocują najczęściej? Nie w Tatrach. A gdzie ty jeździsz na wakacje?
 #kolobrzeg #wakacje #ciekawostki #polska #mapa
 Lokalizacja: Kołobrzeg
+
+---
+
+**śr 16.12, 12:30 · N21 Karpacz (quiz)**
+W której gminie w Polsce jest najwięcej firm w przeliczeniu na mieszkańców? Zgadnij przed końcem.
+#firmy #zgadnij #ciekawostki #polska #mapa
+Lokalizacja: brak (zdradza odpowiedź). Odpowiedź nie trafia do opisu ani do przypiętego komentarza.
+
+**pt 18.12, 20:00 · N22 Lutowiska**
+Gdzie w Polsce jest najmniej ludzi na kilometr kwadratowy? Gmina Lutowiska w Bieszczadach. A u ciebie?
+#bieszczady #gestoscludnosci #ciekawostki #polska #mapa
+Lokalizacja: Lutowiska
+
+**nd 20.12, 12:30 · N23 Kanalizacja (bez lektora)**
+W którym powiecie najmniej ludzi ma kanalizację? A u ciebie?
+#kanalizacja #infrastruktura #ciekawostki #polska #mapa
+Lokalizacja: brak
+Dźwięk: dodać w aplikacji z biblioteki TikToka (film jest cichy).
