@@ -82,3 +82,13 @@ W którym powiecie najmniej ludzi ma kanalizację? A u ciebie?
 #kanalizacja #infrastruktura #ciekawostki #polska #mapa
 Lokalizacja: brak
 Dźwięk: dodać w aplikacji z biblioteki TikToka (film jest cichy).
+
+## N24 – sob 19.12, 20:00 – Kleszczów, najbogatsza gmina
+Kleszczów: ponad 35 tys. zł dochodów na mieszkańca. W typowej gminie ok. 9 tys. Ile ma twoja gmina?
+#dochody #budzet #ciekawostki #polska #mapa
+Lokalizacja: Kleszczów
+
+## N25 – REZERWA – Cisna, najbardziej leśna gmina
+Cisna w Bieszczadach: lasy to ponad 88% powierzchni. W typowej gminie 22%. Ile lasu jest u ciebie?
+#lasy #bieszczady #ciekawostki #polska #mapa
+Lokalizacja: Cisna
