@@ -239,7 +239,7 @@ _wtorek_
 
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49419812102)
 - ✅ Mnożniki tematów z Search Console · 1 przebieg · harmonogram · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49420019018)
-- ⚠️ Odświeżenie tego kalendarza · 493 przebiegi (✅ 362, ❌ 131) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493385835)
+- ⚠️ Odświeżenie tego kalendarza · 494 przebiegi (✅ 363, ❌ 131) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493385835)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49492598441)
 - ❌ Testy (CI) · 2 przebiegi · push, pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493239471)
 - ✅ Wysyłka mapy strony do Google · 2 przebiegi · status, ręcznie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493273169)
@@ -283,10 +283,9 @@ _poniedziałek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ❌ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49397994057)
 - ✅ Odświeżenie tego kalendarza · 3 przebiegi · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49398067506)
 - ✅ Raport tygodniowy SEO (Search Console) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49412089999)
-- ❌ Testy (CI) · 4 przebiegi · push, pull request, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49398017352)
+- ❌ Testy (CI) · 3 przebiegi · push, pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49398027658)
 
 ### 2026-12-13
 
