@@ -215,9 +215,9 @@ _wtorek_
 
 - ✅ zrobione:
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+  - 02:10 · Pobranie danych GUS do mapy
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - 🕐 jeszcze nie było przebiegu:
-  - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
   - 05:17 · Kontrola strony na produkcji
@@ -239,7 +239,8 @@ _wtorek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ⚠️ Odświeżenie tego kalendarza · 500 przebiegów (✅ 373, ❌ 127) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49494149137)
+- ⚠️ Odświeżenie tego kalendarza · 499 przebiegów (✅ 373, ❌ 126) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49494600418)
+- ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49637564759)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49498314347)
 
 ### 2026-12-14
