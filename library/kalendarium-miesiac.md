@@ -239,10 +239,9 @@ _wtorek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ⚠️ Odświeżenie tego kalendarza · 498 przebiegów (✅ 366, ❌ 132) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493385835)
+- ⚠️ Odświeżenie tego kalendarza · 499 przebiegów (✅ 367, ❌ 132) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493385835)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49498314347)
-- ❌ Testy (CI) · 1 przebieg · push · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493275971)
-- ✅ Wysyłka mapy strony do Google · 2 przebiegi · status, ręcznie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493273169)
+- ✅ Wysyłka mapy strony do Google · 1 przebieg · status · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493691319)
 
 ### 2026-12-14
 
