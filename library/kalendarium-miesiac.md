@@ -235,7 +235,7 @@ _wtorek_
 
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49419812102)
 - ✅ Mnożniki tematów z Search Console · 1 przebieg · harmonogram · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49420019018)
-- ⚠️ Odświeżenie tego kalendarza · 464 przebiegi (✅ 336, ❌ 128) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493385835)
+- ⚠️ Odświeżenie tego kalendarza · 466 przebiegów (✅ 337, ❌ 129) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493385835)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49492598441)
 - ❌ Testy (CI) · 2 przebiegi · push, pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493239471)
 - ✅ Wysyłka mapy strony do Google · 2 przebiegi · status, ręcznie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49493273169)
@@ -267,6 +267,7 @@ _poniedziałek_
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 06:47 · Mnożniki tematów z Search Console
 - ↪ przeniesione z 2026-12-13 (tam się nie wykonały):
+  - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
   - Zgłoszenie adresów do wyszukiwarek (IndexNow)
@@ -280,10 +281,10 @@ _poniedziałek_
 
 - ❌ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49397994057)
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49389861954)
-- ✅ Odświeżenie tego kalendarza · 10 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49196721912)
+- ✅ Odświeżenie tego kalendarza · 9 przebiegów · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49198433288)
 - ⚠️ Odświeżenie wzorców zrzutów · 3 przebiegi (✅ 2, ❌ 1) · ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49384065134)
 - ✅ Pobranie danych GUS do mapy · 2 przebiegi · push, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49323640791)
-- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49196694350)
+- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49198329269)
 - ✅ Raport tygodniowy SEO (Search Console) · 2 przebiegi · harmonogram, ręcznie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49287754801)
 - ❌ Testy (CI) · 43 przebiegi · push, pull request, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49214631361)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49390912977)
@@ -294,9 +295,8 @@ _niedziela_
 
 **🤖 Nasze działania tego dnia:**
 
-- ✅ zrobione:
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
 - ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
@@ -315,10 +315,6 @@ _niedziela_
   - Wysyłka mapy strony do Google
   - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
-
-**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
-
-- ✅ Odświeżenie tego kalendarza · 2 przebiegi · harmonogram, po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49159384931)
 
 ### 2026-12-12
 
