@@ -12,108 +12,108 @@ _Odświeża robot (2026-12-15). Treść jest podmieniana automatycznie; nie edyt
 
 | Od kiedy | Zmienna (publikacja) |
 | --- | --- |
-| od 2026-11-30 | porady lekarzy podstawowej opieki zdrowotnej – ogółem ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | porady w poradniach stomatologicznych – ogółem ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | porady lekarzy podstawowej opieki zdrowotnej – przychodnie podległe samorządowi terytorialnemu ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | porady w poradniach stomatologicznych – przychodnie podległe samorządowi terytorialnemu ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | służby medycyny pracy ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | niepubliczne ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | publiczne ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | praktyki lekarskie na wsi ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | przychodnie ogółem ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | ludność na 1 placówkę biblioteczną (łącznie z punktami bibliotecznymi ujętymi zgodnie z siedzibą jednostki macierzystej) ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | ludność na 1 placówkę biblioteczną (łącznie z punktami bibliotecznymi ujętymi zgodnie z siedzibą jednostki macierzystej) ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | jednostki wykreślone z rejestru REGON na 10 tys. ludności ([Nakłady inwestycyjne oraz środki trwałe w gospodarce narodowej w 2025 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/srodki-trwale/naklady-inwestycyjne-oraz-srodki-trwale-w-gospodarce-narodowej-w-2025-r-,2,9.html)) |
-| od 2026-11-30 | jednostki wykreślone z rejestru REGON na 10 tys. ludności ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | jednostki wykreślone z rejestru REGON na 10 tys. ludności ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności ([Nakłady inwestycyjne oraz środki trwałe w gospodarce narodowej w 2025 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/srodki-trwale/naklady-inwestycyjne-oraz-srodki-trwale-w-gospodarce-narodowej-w-2025-r-,2,9.html)) |
-| od 2026-11-30 | jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | podmioty wpisane do rejestru REGON na 10 tys. ludności ([Nakłady inwestycyjne oraz środki trwałe w gospodarce narodowej w 2025 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/srodki-trwale/naklady-inwestycyjne-oraz-srodki-trwale-w-gospodarce-narodowej-w-2025-r-,2,9.html)) |
-| od 2026-11-30 | podmioty wpisane do rejestru REGON na 10 tys. ludności ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | podmioty wpisane do rejestru REGON na 10 tys. ludności ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym ([Produkcja wyrobów przemysłowych w latach 2021–2025](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-wyrobow-przemyslowych-w-latach-20212025,14,8.html)) |
-| od 2026-11-30 | w wieku poprodukcyjnym ([Rachunki leśne w Polsce w 2024 r.](/obszary-tematyczne/rolnictwo-lesnictwo/lesnictwo/rachunki-lesne-w-polsce-w-2024-r-,2,9.html)) |
-| od 2026-11-30 | w wieku produkcyjnym ([Rachunki leśne w Polsce w 2024 r.](/obszary-tematyczne/rolnictwo-lesnictwo/lesnictwo/rachunki-lesne-w-polsce-w-2024-r-,2,9.html)) |
-| od 2026-11-30 | w wieku przedprodukcyjnym ([Produkcja wyrobów przemysłowych w latach 2021–2025](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-wyrobow-przemyslowych-w-latach-20212025,14,8.html)) |
-| od 2026-11-30 | w wieku przedprodukcyjnym ([Rachunki leśne w Polsce w 2024 r.](/obszary-tematyczne/rolnictwo-lesnictwo/lesnictwo/rachunki-lesne-w-polsce-w-2024-r-,2,9.html)) |
-| od 2026-11-30 | przeciętna powierzchnia użytkowa 1 mieszkania ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | przeciętna powierzchnia użytkowa mieszkania na 1 osobę ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | ludność na aptekę ogólnodostępną ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | porady ogółem – przychodnie podległe samorządowi terytorialnemu ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – ogółem ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – ogółem ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – dochody własne ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – dochody własne ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – dochody własne - dochody podatkowe ustalone i pobierane na podstawie odrębnych ustaw ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – dochody własne - dochody podatkowe ustalone i pobierane na podstawie odrębnych ustaw ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | ogółem – kanalizacja ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | ogółem – sieć gazowa ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | ogółem – sieć kanalizacyjna ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | ogółem – sieć wodociągowa ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | ogółem ([Rachunki leśne w Polsce w 2024 r.](/obszary-tematyczne/rolnictwo-lesnictwo/lesnictwo/rachunki-lesne-w-polsce-w-2024-r-,2,9.html)) |
-| od 2026-11-30 | ogółem ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | mężczyźni ([Rachunki leśne w Polsce w 2024 r.](/obszary-tematyczne/rolnictwo-lesnictwo/lesnictwo/rachunki-lesne-w-polsce-w-2024-r-,2,9.html)) |
-| od 2026-11-30 | mężczyźni ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | kobiety ([Rachunki leśne w Polsce w 2024 r.](/obszary-tematyczne/rolnictwo-lesnictwo/lesnictwo/rachunki-lesne-w-polsce-w-2024-r-,2,9.html)) |
-| od 2026-11-30 | kobiety ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | lesistość w % ([Obrót nieruchomościami w 2025 r.](/obszary-tematyczne/infrastruktura-komunalna-nieruchomosci/nieruchomosci-budynki-infrastruktura-komunalna/obrot-nieruchomosciami-w-2025-r-,4,23.html)) |
-| od 2026-11-30 | lesistość w % ([Rachunki leśne w Polsce w 2024 r.](/obszary-tematyczne/rolnictwo-lesnictwo/lesnictwo/rachunki-lesne-w-polsce-w-2024-r-,2,9.html)) |
-| od 2026-11-30 | lesistość w % ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | farmaceuci (pracujący w aptekach) ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | apteki ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | farmaceuci ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | ogółem – woda z wodociągów – na 1 korzystającego ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym ([Nakłady inwestycyjne oraz środki trwałe w gospodarce narodowej w 2025 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/srodki-trwale/naklady-inwestycyjne-oraz-srodki-trwale-w-gospodarce-narodowej-w-2025-r-,2,9.html)) |
-| od 2026-11-30 | osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym ([Rachunki leśne w Polsce w 2024 r.](/obszary-tematyczne/rolnictwo-lesnictwo/lesnictwo/rachunki-lesne-w-polsce-w-2024-r-,2,9.html)) |
-| od 2026-11-30 | osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | ogółem ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców ([Szybki szacunek wskaźnika cen towarów i usług konsumpcyjnych w listopadzie 2026 r.](/obszary-tematyczne/ceny-handel/wskazniki-cen/szybki-szacunek-wskaznika-cen-towarow-i-uslug-konsumpcyjnych-w-listopadzie-2026-r-,21,47.html)) |
-| od 2026-11-30 | fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców ([Nakłady inwestycyjne oraz środki trwałe w gospodarce narodowej w 2025 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/srodki-trwale/naklady-inwestycyjne-oraz-srodki-trwale-w-gospodarce-narodowej-w-2025-r-,2,9.html)) |
-| od 2026-11-30 | fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | istniejące - stan w dniu 31 grudnia ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | zlikwidowane - w ciągu roku ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | odpady komunalne zebrane podczas likwidacji dzikich wysypisk - w ciągu roku ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | powierzchnia istniejących - stan w dniu 31 grudnia ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | kluby dziecięce ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | dzieci w wieku 0 lat (łącznie z oddziałami i klubami dziecięcymi) ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | dzieci w wieku 1 lat (łącznie z oddziałami i klubami dziecięcymi) ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | dzieci w wieku 4 lat i więcej (łącznie z oddziałami i klubami dziecięcymi) ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | żłobki ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | dzieci w wieku 2 lat (łącznie z oddziałami i klubami dziecięcymi) ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | sektor publiczny ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | sektor publiczny ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym ([Nakłady inwestycyjne oraz środki trwałe w gospodarce narodowej w 2025 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/srodki-trwale/naklady-inwestycyjne-oraz-srodki-trwale-w-gospodarce-narodowej-w-2025-r-,2,9.html)) |
-| od 2026-11-30 | podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | przychodnie na 10 tys. ludności ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | dzikie wysypiska na 100 km2 powierzchni ogółem ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | gminy łącznie z miastami na prawach powiatu ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | miasta na prawach powiatu ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | dzieci objęte opieką w żłobkach – ogółem ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | odsetek dzieci objętych opieką w żłobkach – ogółem ([Ochrona środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ochrona-srodowiska-2026,1,27.html)) |
-| od 2026-11-30 | podmioty na 1000 mieszkańców w wieku produkcyjnym ([Nakłady inwestycyjne oraz środki trwałe w gospodarce narodowej w 2025 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/srodki-trwale/naklady-inwestycyjne-oraz-srodki-trwale-w-gospodarce-narodowej-w-2025-r-,2,9.html)) |
-| od 2026-11-30 | podmioty na 1000 mieszkańców w wieku produkcyjnym ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | podmioty na 1000 mieszkańców w wieku produkcyjnym ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | obiekty przystosowane dla użytkowników niewidzących i słabowidzących ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
-| od 2026-11-30 | fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców ([Szybki szacunek wskaźnika cen towarów i usług konsumpcyjnych w listopadzie 2026 r.](/obszary-tematyczne/ceny-handel/wskazniki-cen/szybki-szacunek-wskaznika-cen-towarow-i-uslug-konsumpcyjnych-w-listopadzie-2026-r-,21,47.html)) |
-| od 2026-11-30 | fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców ([Nakłady inwestycyjne oraz środki trwałe w gospodarce narodowej w 2025 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/srodki-trwale/naklady-inwestycyjne-oraz-srodki-trwale-w-gospodarce-narodowej-w-2025-r-,2,9.html)) |
-| od 2026-11-30 | fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców ([Wypadki przy pracy w 2025 r.](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2025-r-,4,19.html)) |
-| od 2026-11-30 | fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców ([Gospodarka paliwowo-energetyczna w latach 2024 i 2025](/obszary-tematyczne/srodowisko-energia/energia/gospodarka-paliwowo-energetyczna-w-latach-2024-i-2025,4,21.html)) |
+| od 2026-12-01 | niepubliczne ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | publiczne ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | w wieku poprodukcyjnym ([Rolnictwo w 2025 r.](/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)) |
+| od 2026-12-01 | w wieku produkcyjnym ([Rolnictwo w 2025 r.](/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)) |
+| od 2026-12-01 | w wieku przedprodukcyjnym ([Rolnictwo w 2025 r.](/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)) |
+| od 2026-12-01 | przeciętna powierzchnia użytkowa 1 mieszkania ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | przeciętna powierzchnia użytkowa 1 mieszkania ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | przeciętna powierzchnia użytkowa mieszkania na 1 osobę ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | przeciętna powierzchnia użytkowa mieszkania na 1 osobę ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | ogółem – mieszkania ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | dzieci ([Charakterystyka ustawicznego szkolenia zawodowego w przedsiębiorstwach w Polsce w 2025 r. (wyniki wstępne)](/obszary-tematyczne/edukacja/edukacja/charakterystyka-ustawicznego-szkolenia-zawodowego-w-przedsiebiorstwach-w-polsce-w-2025-r-wyniki-wstepne,19,2.html)) |
+| od 2026-12-01 | ogółem ([Charakterystyka ustawicznego szkolenia zawodowego w przedsiębiorstwach w Polsce w 2025 r. (wyniki wstępne)](/obszary-tematyczne/edukacja/edukacja/charakterystyka-ustawicznego-szkolenia-zawodowego-w-przedsiebiorstwach-w-polsce-w-2025-r-wyniki-wstepne,19,2.html)) |
+| od 2026-12-01 | lesistość w % ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | miejsca ([Charakterystyka ustawicznego szkolenia zawodowego w przedsiębiorstwach w Polsce w 2025 r. (wyniki wstępne)](/obszary-tematyczne/edukacja/edukacja/charakterystyka-ustawicznego-szkolenia-zawodowego-w-przedsiebiorstwach-w-polsce-w-2025-r-wyniki-wstepne,19,2.html)) |
+| od 2026-12-01 | ogółem – woda z wodociągów – na 1 korzystającego ([Rolnictwo w 2025 r.](/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)) |
+| od 2026-12-01 | osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym ([Charakterystyka ustawicznego szkolenia zawodowego w przedsiębiorstwach w Polsce w 2025 r. (wyniki wstępne)](/obszary-tematyczne/edukacja/edukacja/charakterystyka-ustawicznego-szkolenia-zawodowego-w-przedsiebiorstwach-w-polsce-w-2025-r-wyniki-wstepne,19,2.html)) |
+| od 2026-12-01 | osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym ([Rolnictwo w 2025 r.](/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)) |
+| od 2026-12-01 | ogółem ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | istniejące - stan w dniu 31 grudnia ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | zlikwidowane - w ciągu roku ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | odpady komunalne zebrane podczas likwidacji dzikich wysypisk - w ciągu roku ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | powierzchnia istniejących - stan w dniu 31 grudnia ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | dzieci w wieku 0 lat (łącznie z oddziałami i klubami dziecięcymi) ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | dzieci w wieku 1 lat (łącznie z oddziałami i klubami dziecięcymi) ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | dzieci w wieku 4 lat i więcej (łącznie z oddziałami i klubami dziecięcymi) ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | dzieci w wieku 2 lat (łącznie z oddziałami i klubami dziecięcymi) ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | sektor publiczny ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | sektor prywatny ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | ogółem ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym ([Rolnictwo w 2025 r.](/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)) |
+| od 2026-12-01 | dzikie wysypiska na 100 km2 powierzchni ogółem ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | gminy łącznie z miastami na prawach powiatu ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | miasta na prawach powiatu ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | szkoły ponadgimnazjalne zawodowe ([Charakterystyka ustawicznego szkolenia zawodowego w przedsiębiorstwach w Polsce w 2025 r. (wyniki wstępne)](/obszary-tematyczne/edukacja/edukacja/charakterystyka-ustawicznego-szkolenia-zawodowego-w-przedsiebiorstwach-w-polsce-w-2025-r-wyniki-wstepne,19,2.html)) |
+| od 2026-12-01 | mieszkania na 1000 mieszkańców ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | podmioty na 1000 mieszkańców w wieku produkcyjnym ([Rolnictwo w 2025 r.](/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)) |
+| od 2026-12-01 | z gospodarstw domowych ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | osoby fizyczne prowadzące działalność gospodarczą na 1000 ludności ([Charakterystyka ustawicznego szkolenia zawodowego w przedsiębiorstwach w Polsce w 2025 r. (wyniki wstępne)](/obszary-tematyczne/edukacja/edukacja/charakterystyka-ustawicznego-szkolenia-zawodowego-w-przedsiebiorstwach-w-polsce-w-2025-r-wyniki-wstepne,19,2.html)) |
+| od 2026-12-01 | osoby fizyczne prowadzące działalność gospodarczą na 1000 ludności ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-5 lat ([Charakterystyka ustawicznego szkolenia zawodowego w przedsiębiorstwach w Polsce w 2025 r. (wyniki wstępne)](/obszary-tematyczne/edukacja/edukacja/charakterystyka-ustawicznego-szkolenia-zawodowego-w-przedsiebiorstwach-w-polsce-w-2025-r-wyniki-wstepne,19,2.html)) |
+| od 2026-12-01 | dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego ([Charakterystyka ustawicznego szkolenia zawodowego w przedsiębiorstwach w Polsce w 2025 r. (wyniki wstępne)](/obszary-tematyczne/edukacja/edukacja/charakterystyka-ustawicznego-szkolenia-zawodowego-w-przedsiebiorstwach-w-polsce-w-2025-r-wyniki-wstepne,19,2.html)) |
+| od 2026-12-01 | absolwenci zasadniczych szkół zawodowych w ogólnej liczbie absolwentów szkół ponadgimnazjalnych ([Charakterystyka ustawicznego szkolenia zawodowego w przedsiębiorstwach w Polsce w 2025 r. (wyniki wstępne)](/obszary-tematyczne/edukacja/edukacja/charakterystyka-ustawicznego-szkolenia-zawodowego-w-przedsiebiorstwach-w-polsce-w-2025-r-wyniki-wstepne,19,2.html)) |
+| od 2026-12-01 | absolwenci zasadniczych szkół zawodowych oraz techników w ogólnej liczbie absolwentów szkół ponadgimnazjalnych i ponadpodstawowych ([Charakterystyka ustawicznego szkolenia zawodowego w przedsiębiorstwach w Polsce w 2025 r. (wyniki wstępne)](/obszary-tematyczne/edukacja/edukacja/charakterystyka-ustawicznego-szkolenia-zawodowego-w-przedsiebiorstwach-w-polsce-w-2025-r-wyniki-wstepne,19,2.html)) |
+| od 2026-12-01 | papier i tektura, metale, szkło i tworzywa sztuczne ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | udział podmiotów wyrejestrowanych w ogólnej liczbie podmiotów wpisanych do rejestru REGON ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | udział nowo zarejestrowanych podmiotów sektora przetwórstwa rolno-spożywczego w ogólnej liczbie nowo zarejestrowanych podmiotów ogółem ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | udział nowo zarejestrowanych podmiotów sektora kreatywnego w liczbie nowo zarejestrowanych podmiotów ogółem ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | udział nowo zarejestrowanych podmiotów sektora medycznego w liczbie nowo zarejestrowanych podmiotów ogółem ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | dzieci w oddziałach żłobkowych stan w dniu 31 grudnia ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | dzieci przebywające w ciągu roku w oddziałach żłobkowych ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | miejsca w oddziałach żłobkowych ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | przeciętna liczba izb w 1 mieszkaniu ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | przeciętna liczba osób na 1 mieszkanie ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | przeciętna liczba osób na 1 izbę ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | ogółem – kanalizacja ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | ogółem – wodociąg ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | odpady komunalne wytworzone przez jednego mieszkańca ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | ogółem ([Rolnictwo w 2025 r.](/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)) |
+| od 2026-12-01 | 0 - 9 ([Rolnictwo w 2025 r.](/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)) |
+| od 2026-12-01 | 10 - 49 ([Rolnictwo w 2025 r.](/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)) |
+| od 2026-12-01 | 50 - 249 ([Rolnictwo w 2025 r.](/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)) |
+| od 2026-12-01 | 250 - 999 ([Rolnictwo w 2025 r.](/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)) |
+| od 2026-12-01 | 1000 i więcej ([Rolnictwo w 2025 r.](/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)) |
+| od 2026-12-01 | ogółem ([Rolnictwo w 2025 r.](/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)) |
+| od 2026-12-01 | miejsca w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | mieszkania oddane do użytkowania na 1000 ludności ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | mieszkania oddane do użytkowania na 10 tys. ludności ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | mieszkania oddane do użytkowania na 1000 zawartych małżeństw ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | powierzchnia użytkowa mieszkań oddanych do użytkowania na 1000 ludności ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | nowe budynki mieszkalne na 1000 ludności ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | udział mieszkań oddanych do użytkowania w nowych budynkach jednorodzinnych w łącznej liczbie mieszkań oddanych do użytkowania w nowych budynkach mieszkalnych ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | udział mieszkań oddanych do użytkowania w nowych budynkach jednorodzinnych w łącznej liczbie mieszkań oddanych do użytkowania w nowych budynkach mieszkalnych ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | udział mieszkań oddanych do użytkowania w nowych budynkach wielorodzinnych w łącznej liczbie mieszkań oddanych do użytkowania w nowych budynkach mieszkalnych ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | udział mieszkań oddanych do użytkowania w nowych budynkach wielorodzinnych w łącznej liczbie mieszkań oddanych do użytkowania w nowych budynkach mieszkalnych ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | średnia trzyletnia liczby mieszkań oddanych do użytkowania ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | średnia trzyletnia liczby mieszkań oddanych do użytkowania na 1000 ludności ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | ogółem – mieszkania ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | ogółem – powierzchnia użytkowa mieszkań ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | indywidualne – mieszkania ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | indywidualne – powierzchnia użytkowa mieszkań ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | spółdzielcze – mieszkania ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | spółdzielcze – powierzchnia użytkowa mieszkań ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | przeznaczone na sprzedaż lub wynajem – mieszkania ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | przeznaczone na sprzedaż lub wynajem – powierzchnia użytkowa mieszkań ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | komunalne – mieszkania ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | komunalne – powierzchnia użytkowa mieszkań ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | społeczne czynszowe – mieszkania ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | społeczne czynszowe – powierzchnia użytkowa mieszkań ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | zakładowe – mieszkania ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | zakładowe – powierzchnia użytkowa mieszkań ([Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)) |
+| od 2026-12-01 | zdarzenia wymagające udziału jednostek ochrony przeciwpożarowej na 1000 ludności ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
+| od 2026-12-01 | pożary przypadające na 1000 ludności ([Rocznik Statystyczny Leśnictwa ​2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)) |
 
-_i 1645 więcej_
+_i 1272 więcej_
 
 ## Pobrane
 
@@ -125,108 +125,108 @@ _i 1645 więcej_
 
 | Data | Zmienna | Powód |
 | --- | --- | --- |
-| 2026-12-11 | gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-11 | mieszkania uzyskane do dyspozycji | poza wytycznymi biblioteki |
-| 2026-12-11 | mieszkania rozdysponowane ogółem | poza wytycznymi biblioteki |
-| 2026-12-11 | mieszkania rozdysponowane na inne cele niż mieszkalne | poza wytycznymi biblioteki |
-| 2026-12-11 | w sekcji A – ogółem | poza wytycznymi biblioteki |
-| 2026-12-11 | w sekcji A – sektor publiczny | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1261 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1262 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1263 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1264 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1265 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1266 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1267 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1268 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1269 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1270 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1271 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1272 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1273 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1274 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1275 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1276 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1277 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1278 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1279 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1280 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1281 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1282 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1283 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1284 | poza wytycznymi biblioteki |
-| 2026-12-11 | w sekcji I – sektor prywatny | poza wytycznymi biblioteki |
-| 2026-12-11 | w sekcji J – ogółem | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1287 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1288 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1289 | poza wytycznymi biblioteki |
-| 2026-12-11 | w sekcji K – sektor publiczny | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1291 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1292 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1293 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1294 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1295 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1296 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1297 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1298 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1299 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1300 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1301 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1302 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1303 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1304 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1305 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1306 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1307 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1308 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1309 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1478 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1571 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1580 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1599 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1600 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1601 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1602 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1634 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1635 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1636 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1671 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1682 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1683 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1684 | poza wytycznymi biblioteki |
-| 2026-12-11 | zmienna 1685 | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – ogółem – ogółem | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – poniżej 15 lat (urodzeni: 13.06.1981r.-12.06.1996r.) – ogółem | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – 15 lat i więcej (urodzeni przed 13.06.1981r.) – ogółem | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – średnie ogólnokształcące | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – podstawowe ukończone | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – podstawowe nieukończone i bez wykształcenia | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – ogółem – mężczyźni | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – ogółem – kobiety | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – poniżej 15 lat (urodzeni: 13.06.1981r.-12.06.1996r.) – mężczyźni | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – poniżej 15 lat (urodzeni: 13.06.1981r.-12.06.1996r.) – kobiety | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – 15 lat i więcej (urodzeni przed 13.06.1981r.) – mężczyźni | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – 15 lat i więcej (urodzeni przed 13.06.1981r.) – kobiety | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – policealne | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – średnie zawodowe | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – zasadnicze zawodowe | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – wyższe | poza wytycznymi biblioteki |
-| 2026-12-11 | wyłącznie w gospodarstwie – na działce rolnej – mężczyźni | poza wytycznymi biblioteki |
-| 2026-12-11 | wyłącznie w gospodarstwie – na działce rolnej – kobiety | poza wytycznymi biblioteki |
-| 2026-12-11 | głównie w gospodarstwie – na działce rolnej – mężczyźni | poza wytycznymi biblioteki |
-| 2026-12-11 | głównie w gospodarstwie – na działce rolnej – kobiety | poza wytycznymi biblioteki |
-| 2026-12-11 | głównie poza gospodarstwem – na działce rolnej – mężczyźni | poza wytycznymi biblioteki |
-| 2026-12-11 | głównie poza gospodarstwem – na działce rolnej – kobiety | poza wytycznymi biblioteki |
-| 2026-12-11 | wyłącznie poza gospodarstwem – na działce rolnej – mężczyźni | poza wytycznymi biblioteki |
-| 2026-12-11 | wyłącznie poza gospodarstwem – na działce rolnej – kobiety | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – utrzymujący się wyłącznie z pracy w swoim gospodarstwie rolnym (działce) | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – utrzymujący się wyłącznie z pracy w swoim gospodarstwie rolnym (działce) | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem gospodarstwa rolnego ponad 1 ha – utrzymujący się wyłącznie z jednego źródła dochodu z pracy poza swoim gospodarstwem (działką) | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – utrzymujący się wyłącznie z jednego źródła dochodu z pracy poza swoim gospodarstwem (działką) | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – utrzymujący się wyłącznie z niezarobkowych źródeł dochodów | poza wytycznymi biblioteki |
-| 2026-12-11 | z użytkownikiem działki do 1 ha – utrzymujący się z dwóch źródeł dochodów głównie z pracy w swoim gospodarstwie rolnym | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60023 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60028 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60041 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60046 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60066 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60069 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60072 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60073 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60085 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60090 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60097 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60105 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60111 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60120 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60128 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60132 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60137 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60145 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60160 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60162 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60174 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60180 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60185 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 60186 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64081 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64083 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64085 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64087 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64089 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64091 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64093 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64095 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64097 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64099 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64101 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64103 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64105 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64107 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64141 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64142 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64143 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64144 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64145 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64146 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64147 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64148 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64149 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64150 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64151 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64152 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64153 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64154 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64155 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64156 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64157 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64158 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64159 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64160 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64161 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64162 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64163 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64164 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64165 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64166 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64167 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64168 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64169 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64170 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64189 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64190 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64191 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64192 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64193 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64194 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64195 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64196 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64197 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64198 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64199 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64200 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64201 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64202 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64203 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64204 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64205 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64206 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64207 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64208 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64209 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64210 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64211 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64212 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64213 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64214 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64215 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64216 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64217 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64218 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64219 | poza wytycznymi biblioteki |
+| 2026-12-14 | zmienna 64220 | poza wytycznymi biblioteki |
 
-_i 1223393 więcej_
+_i 1230587 więcej_
 
 ## Wdrożone (na stronie)
 
