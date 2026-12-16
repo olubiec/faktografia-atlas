@@ -19,9 +19,9 @@ _Odświeża robot (2026-12-16). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|   | [**1**](#2026-12-01)<br>⏳ | [**2**](#2026-12-02)<br>⏳⚠️ | [**3**](#2026-12-03)<br>⏳⚠️ | [**4**](#2026-12-04)<br>⏳⚠️ | [**5**](#2026-12-05)<br>⚠️ | [**6**](#2026-12-06)<br>⚠️ |
+|   | [**1**](#2026-12-01)<br> | [**2**](#2026-12-02)<br>⏳⚠️ | [**3**](#2026-12-03)<br>⏳⚠️ | [**4**](#2026-12-04)<br>⏳⚠️ | [**5**](#2026-12-05)<br>⚠️ | [**6**](#2026-12-06)<br>⚠️ |
 | [**7**](#2026-12-07)<br>⏳⚠️ | [**8**](#2026-12-08)<br>⏳⚠️ | [**9**](#2026-12-09)<br>⚠️ | [**10**](#2026-12-10)<br>⏳📣⚠️ | [**11**](#2026-12-11)<br>⏳📣⚠️ | [**12**](#2026-12-12)<br>⚠️ | [**13**](#2026-12-13)<br>⚠️ |
-| [**14**](#2026-12-14)<br>⚠️ | [**15**](#2026-12-15)<br>⚠️ | [**16**](#2026-12-16)<br>🤖 | 17 | 18 | 19 | 20 |
+| [**14**](#2026-12-14)<br>⚠️ | [**15**](#2026-12-15)<br>⏳⚠️ | [**16**](#2026-12-16)<br>🤖 | 17 | 18 | 19 | 20 |
 | [**21**](#2026-12-21)<br>🤖 | 22 | 23 | 24 | 25 | 26 | 27 |
 | [**28**](#2026-12-28)<br>🤖 | 29 | 30 | 31 |   |   |   |
 
@@ -237,13 +237,127 @@ _środa_
 - ❌ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49685899936)
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49682566676)
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49693957576)
-- ⚠️ Odświeżenie tego kalendarza · 190 przebiegów (✅ 164, ❌ 26) · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49683236773)
-- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49721603806)
+- ⚠️ Odświeżenie tego kalendarza · 193 przebiegi (✅ 165, ❌ 28) · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49683236773)
+- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49721603806)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49683198660)
 
 ### 2026-12-15
 
 _wtorek_
+
+**GUS publikuje:** [Ekonomiczne aspekty ochrony środowiska 2026](https://stat.gov.pl/obszary-tematyczne/srodowisko-energia/srodowisko/ekonomiczne-aspekty-ochrony-srodowiska-2026,14,8.html)
+
+<details><summary>⏳ 118 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳  farmaceuci (2026-12-15)
+- ⏳ apteki (2026-12-15)
+- ⏳ beneficjenci środowiskowej pomocy społecznej na 10 tys. ludności (2026-12-15)
+- ⏳ biodegradowalne (2026-12-15)
+- ⏳ dzieci objęte opieką w żłobkach – ogółem (2026-12-15)
+- ⏳ dzieci przebywające w ciągu roku w klubach dziecięcych (2026-12-15)
+- ⏳ dzieci przebywające w ciągu roku w oddziałach żłobkowych (2026-12-15)
+- ⏳ dzieci przebywające w ciągu roku w żłobkach (2026-12-15)
+- ⏳ dzieci w klubach dziecięcych stan w dniu 31 grudnia (2026-12-15)
+- ⏳ dzieci w oddziałach żłobkowych stan w dniu 31 grudnia (2026-12-15)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-5 lat (2026-12-15)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-6 lat (2026-12-15)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 6 lat (2026-12-15)
+- ⏳ dzieci w wieku 0 lat (łącznie z klubami dziecięcymi) (2026-12-15)
+- ⏳ dzieci w wieku 0 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-15)
+- ⏳ dzieci w wieku 1 lat (łącznie z klubami dziecięcymi) (2026-12-15)
+- ⏳ dzieci w wieku 1 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-15)
+- ⏳ dzieci w wieku 2 lat (łącznie z klubami dziecięcymi) (2026-12-15)
+- ⏳ dzieci w wieku 2 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-15)
+- ⏳ dzieci w wieku 3 lat (łącznie z klubami dziecięcymi) (2026-12-15)
+- ⏳ dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-15)
+- ⏳ dzieci w wieku 4 lat i więcej (łącznie z klubami dziecięcymi) (2026-12-15)
+- ⏳ dzieci w wieku 4 lat i więcej (łącznie z oddziałami i klubami dziecięcymi) (2026-12-15)
+- ⏳ dzieci w żłobkach stan w dniu 31 grudnia (2026-12-15)
+- ⏳ dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-15)
+- ⏳ dzikie wysypiska na 100 km2 powierzchni ogółem (2026-12-15)
+- ⏳ farmaceuci (pracujący w aptekach) (2026-12-15)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych (2026-12-15)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych (2026-12-15)
+- ⏳ gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem (2026-12-15)
+- ⏳ istniejące - stan w dniu 31 grudnia (2026-12-15)
+- ⏳ kluby dziecięce (2026-12-15)
+- ⏳ koszty gospodarki odpadami (2026-12-15)
+- ⏳ kwoty świadczeń Dobry Start wypłacone w roku (2026-12-15)
+- ⏳ liczba dzieci (i osób uczących się), na które wypłacono świadczenia Dobry Start w roku (2026-12-15)
+- ⏳ liczba dzieci, na które rodziny otrzymują świadczenie (2026-12-15)
+- ⏳ liczba osób pobierających świadczenie z funduszu alimentacyjnego (średniomiesięczna) (2026-12-15)
+- ⏳ liczba osób, którym przyznano zasiłek rodzinny (średniomiesięczna) (2026-12-15)
+- ⏳ liczba średniomiesięcznie wypłaconych świadczeń opiekuńczych (2026-12-15)
+- ⏳ liczba średniomiesięcznie wypłaconych świadczeń pielęgnacyjnych (2026-12-15)
+- … i 78 kolejnych
+
+</details>
+
+**GUS publikuje:** [Obroty towarowe handlu zagranicznego ogółem i według krajów w styczniu-październiku 2026 r.](https://stat.gov.pl/obszary-tematyczne/ceny-handel/handel/obroty-towarowe-handlu-zagranicznego-ogolem-i-wedlug-krajow-w-styczniu-pazdzierniku-2026-r-,1,171.html)
+
+<details><summary>⏳ 8 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-15)
+- ⏳ przeciętna miesięczna liczba rodzin otrzymujących świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-15)
+- ⏳ saldo migracji na 1000 ludności – ogółem (2026-12-15)
+- ⏳ saldo migracji ogółem – ogółem (2026-12-15)
+- ⏳ saldo migracji wewnętrznych na 1000 ludności – ogółem (2026-12-15)
+- ⏳ saldo migracji zagranicznych na 1000 ludności – ogółem (2026-12-15)
+- ⏳ spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności (2026-12-15)
+- ⏳ styczeń – mediana wieku – ogółem (2026-12-15)
+
+</details>
+
+**GUS publikuje:** [Produkcja usług we wrześniu 2026 r.](https://stat.gov.pl/obszary-tematyczne/ceny-handel/handel/produkcja-uslug-we-wrzesniu-2026-r-,23,21.html)
+
+<details><summary>⏳ 6 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ liczba nowych budynków handlowo-usługowych oddanych do użytkowania na 1000 ludności (2026-12-15)
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym (2026-12-15)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-12-15)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-12-15)
+- ⏳ podmioty gospodarcze w usługach wyższego rzędu (sekcje J-R) na 1000 ludności (2026-12-15)
+- ⏳ w wieku przedprodukcyjnym (2026-12-15)
+
+</details>
+
+**GUS publikuje:** [Wskaźniki cen towarów i usług konsumpcyjnych w listopadzie 2026 r.](https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-w-listopadzie-2026-r-,2,181.html)
+
+<details><summary>⏳ 31 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ boiska do gier małych na 10 tys. ludności (2026-12-15)
+- ⏳ boiska do gier wielkich na 10 tys. ludności (2026-12-15)
+- ⏳ boiska uniwersalne (wielozadaniowe) na 10 tys. ludności (2026-12-15)
+- ⏳ budynki handlowo-usługowe (PKOB 123) (2026-12-15)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców (2026-12-15)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców (2026-12-15)
+- ⏳ hale i sale sportowe na 10 tys. ludności (2026-12-15)
+- ⏳ korty tenisowe otwarte i kryte na 10 tys. ludności (2026-12-15)
+- ⏳ liczba nowych budynków handlowo-usługowych oddanych do użytkowania na 1000 ludności (2026-12-15)
+- ⏳ liczba osób pobierających świadczenie z funduszu alimentacyjnego (średniomiesięczna) (2026-12-15)
+- ⏳ lodowiska sztucznie mrożone niezadaszone oraz kryte na 10 tys. ludności (2026-12-15)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-12-15)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-12-15)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-12-15)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-12-15)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 10 tys. mieszkańców (2026-12-15)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 1000 mieszkańców (2026-12-15)
+- ⏳ obiekty sportowe ogółem przypadające na 10 tys. ludności (2026-12-15)
+- ⏳ odsetek obiektów rekreacyjno-sportowych posiadających dostęp do miejsc parkingowych (2026-12-15)
+- ⏳ odsetek obiektów rekreacyjno-sportowych posiadających homologację (2026-12-15)
+- ⏳ pływalnie sportowe otwarte i kryte, aquaparki na 10 tys. ludności (2026-12-15)
+- ⏳ podmioty gospodarcze w usługach wyższego rzędu (sekcje J-R) na 1000 ludności (2026-12-15)
+- ⏳ siłownie zewnętrzne na 10 tys. ludności (2026-12-15)
+- ⏳ skateparki na 10 tys. ludności (2026-12-15)
+- ⏳ stadiony przypadające na 10 tys. ludności (2026-12-15)
+- ⏳ strzelnice na 10 tys. ludności (2026-12-15)
+- ⏳ średniomiesięczne wydatki na świadczenia z funduszu alimentacyjnego w przeliczeniu na 1 świadczeniobiorcę (2026-12-15)
+- ⏳ udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej (2026-12-15)
+- ⏳ wskaźnik świadczenia usług odbioru odpadów komunalnych z nieruchomości niezamieszkanych (2026-12-15)
+- ⏳ wskaźnik świadczenia usług odbioru odpadów komunalnych z nieruchomości zamieszkanych (2026-12-15)
+- ⏳ wydatki na świadczenia z funduszu alimentacyjnego (średniomiesięczne) (2026-12-15)
+
+</details>
 
 **🤖 Nasze działania tego dnia:**
 
@@ -274,7 +388,7 @@ _wtorek_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49660105453)
-- ⚠️ Odświeżenie tego kalendarza · 308 przebiegów (✅ 268, ❌ 40) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49533897414)
+- ⚠️ Odświeżenie tego kalendarza · 306 przebiegów (✅ 266, ❌ 40) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49533897414)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49637564759)
 
 ### 2026-12-14
@@ -1424,152 +1538,29 @@ _wtorek_
 
 **GUS publikuje:** [Cena 1 m2 powierzchni użytkowej budynku mieszkalnego oddanego do użytkowania](https://stat.gov.pl/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/cena-1-m2-powierzchni-uzytkowej-budynku-mieszkalnego-oddanego-do-uzytkowania,8,4.html)
 
-<details><summary>⏳ 62 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
 
-- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-01)
-- ⏳ budynki mieszkalne ogółem (PKOB 11) (2026-12-01)
-- ⏳ budynki mieszkalne wielorodzinne (PKOB 1122) (2026-12-01)
-- ⏳ budynki niemieszkalne ogółem (PKOB 12) (2026-12-01)
-- ⏳ indywidualne – mieszkania (2026-12-01)
-- ⏳ indywidualne – powierzchnia użytkowa mieszkań (2026-12-01)
-- ⏳ komunalne – mieszkania (2026-12-01)
-- ⏳ komunalne – powierzchnia użytkowa mieszkań (2026-12-01)
-- ⏳ liczba nowych budynków biurowych oddanych do użytkowania na 1000 ludności (2026-12-01)
-- ⏳ liczba nowych budynków handlowo-usługowych oddanych do użytkowania na 1000 ludności (2026-12-01)
-- ⏳ liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-01)
-- ⏳ liczba nowych budynków niemieszkalnych oddanych do użytkowania na 1000 ludności (2026-12-01)
-- ⏳ liczba nowych budynków oddanych do użytkowania na 1000 ludności (2026-12-01)
-- ⏳ liczba nowych budynków przemysłowych i magazynowych oddanych do użytkowania na 1000 ludności (2026-12-01)
-- ⏳ liczba nowych budynków transportu i łączności oddanych do użytkowania na 1000 ludności (2026-12-01)
-- ⏳ liczba nowych hoteli i budynków zakwaterowania turystycznego oddanych do użytkowania na 1000 ludności (2026-12-01)
-- ⏳ liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności (2026-12-01)
-- ⏳ mieszkania oddane do użytkowania na 10 tys. ludności (2026-12-01)
-- ⏳ mieszkania oddane do użytkowania na 1000 ludności (2026-12-01)
-- ⏳ mieszkania oddane do użytkowania na 1000 zawartych małżeństw (2026-12-01)
-- ⏳ nowe budynki mieszkalne na 1000 ludności (2026-12-01)
-- ⏳ ogółem – centralne ogrzewanie (2026-12-01)
-- ⏳ ogółem – centralne ogrzewanie z sieci (2026-12-01)
-- ⏳ ogółem – ciepła woda dostarczana z elektrociepłowni, ciepłowni lub kotłowni osiedlowej (2026-12-01)
-- ⏳ ogółem – gaz z sieci (2026-12-01)
-- ⏳ ogółem – inny rodzaj ogrzewania (indywidualnego) (2026-12-01)
-- ⏳ ogółem – kanalizacja (2026-12-01)
-- ⏳ ogółem – kanalizacja lokalna (2026-12-01)
-- ⏳ ogółem – kanalizacja z sieci (2026-12-01)
-- ⏳ ogółem – kocioł/piec dwu- lub więcej paliwowy (2026-12-01)
-- ⏳ ogółem – kocioł/piec na biopaliwa (2026-12-01)
-- ⏳ ogółem – kocioł/piec na energię elektryczną (2026-12-01)
-- ⏳ ogółem – kocioł/piec na paliwo ciekłe (2026-12-01)
-- ⏳ ogółem – kocioł/piec na paliwo gazowe (2026-12-01)
-- ⏳ ogółem – kocioł/piec na paliwo stałe (2026-12-01)
-- ⏳ ogółem – mieszkania (2026-12-01)
-- ⏳ ogółem – powierzchnia użytkowa mieszkań (2026-12-01)
-- ⏳ ogółem – wodociąg (2026-12-01)
-- ⏳ ogółem – wodociąg lokalny (2026-12-01)
-- ⏳ ogółem – wodociąg z sieci (2026-12-01)
-- … i 22 kolejnych
 
 </details>
 
 **GUS publikuje:** [Charakterystyka ustawicznego szkolenia zawodowego w przedsiębiorstwach w Polsce w 2025 r. (wyniki wstępne)](https://stat.gov.pl/obszary-tematyczne/edukacja/edukacja/charakterystyka-ustawicznego-szkolenia-zawodowego-w-przedsiebiorstwach-w-polsce-w-2025-r-wyniki-wstepne,19,2.html)
 
-<details><summary>⏳ 22 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
 
-- ⏳ absolwenci zasadniczych szkół zawodowych oraz techników w ogólnej liczbie absolwentów szkół ponadgimnazjalnych i ponadpodstawowych (2026-12-01)
-- ⏳ absolwenci zasadniczych szkół zawodowych w ogólnej liczbie absolwentów szkół ponadgimnazjalnych (2026-12-01)
-- ⏳ dzieci (2026-12-01)
-- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-5 lat (2026-12-01)
-- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-6 lat (2026-12-01)
-- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 6 lat (2026-12-01)
-- ⏳ dzieci w wieku 3-5 lat przypadająca na jedną placówkę wychowania przedszkolnego (2026-12-01)
-- ⏳ dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego (2026-12-01)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-12-01)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-12-01)
-- ⏳ miejsca (2026-12-01)
-- ⏳ miejsca w przedszkolach na 1000 dzieci w grupie wieku 3-6 lat (2026-12-01)
-- ⏳ odsetek dzieci objętych wychowaniem przedszkolnym – ogółem – dzieci w wieku 3 - 6 lat (2026-12-01)
-- ⏳ ogółem (2026-12-01)
-- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 10 tys. mieszkańców (2026-12-01)
-- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym (2026-12-01)
-- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym (2026-12-01)
-- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 1000 ludności (2026-12-01)
-- ⏳ osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON (2026-12-01)
-- ⏳ szkoły ponadgimnazjalne zawodowe (2026-12-01)
-- ⏳ udział osób fizycznych prowadzących działalność gospodarczą w liczbie podmiotów gospodarki narodowej ogółem (2026-12-01)
-- ⏳ udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym (2026-12-01)
 
 </details>
 
 **GUS publikuje:** [Rocznik Statystyczny Leśnictwa ​2026](https://stat.gov.pl/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-lesnictwa-2026,13,9.html)
 
-<details><summary>⏳ 107 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
 
-- ⏳ alarmy fałszywe na 1000 ludności (2026-12-01)
-- ⏳ beneficjenci środowiskowej pomocy społecznej na 10 tys. ludności (2026-12-01)
-- ⏳ biodegradowalne (2026-12-01)
-- ⏳ dzieci przebywające w ciągu roku w oddziałach żłobkowych (2026-12-01)
-- ⏳ dzieci w oddziałach żłobkowych stan w dniu 31 grudnia (2026-12-01)
-- ⏳ dzieci w wieku 0 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-01)
-- ⏳ dzieci w wieku 1 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-01)
-- ⏳ dzieci w wieku 2 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-01)
-- ⏳ dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-01)
-- ⏳ dzieci w wieku 4 lat i więcej (łącznie z oddziałami i klubami dziecięcymi) (2026-12-01)
-- ⏳ dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-01)
-- ⏳ dzikie wysypiska na 100 km2 powierzchni ogółem (2026-12-01)
-- ⏳ gminy łącznie z miastami na prawach powiatu (2026-12-01)
-- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych (2026-12-01)
-- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych (2026-12-01)
-- ⏳ gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem (2026-12-01)
-- ⏳ istniejące - stan w dniu 31 grudnia (2026-12-01)
-- ⏳ koszty gospodarki odpadami (2026-12-01)
-- ⏳ lesistość w % (2026-12-01)
-- ⏳ liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności (2026-12-01)
-- ⏳ liczba osób, którym przyznano zasiłek rodzinny (średniomiesięczna) (2026-12-01)
-- ⏳ liczba średniomiesięcznie wypłaconych świadczeń opiekuńczych (2026-12-01)
-- ⏳ liczba średniomiesięcznie wypłaconych świadczeń pielęgnacyjnych (2026-12-01)
-- ⏳ ludność w wieku produkcyjnym (stan na 30 czerwca) (2026-12-01)
-- ⏳ ludność w wieku uprawniającym do zasiłku rodzinnego (wiek: 0-23 lat - stan na 30 czerwca) (2026-12-01)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-12-01)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-12-01)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-12-01)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-12-01)
-- ⏳ miasta na prawach powiatu (2026-12-01)
-- ⏳ miejsca w oddziałach żłobkowych (2026-12-01)
-- ⏳ miejsca w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-01)
-- ⏳ miejscowe zagrożenia na 1000 ludności (2026-12-01)
-- ⏳ mieszkania na 1000 mieszkańców (2026-12-01)
-- ⏳ niepubliczne (2026-12-01)
-- ⏳ nowo zarejestrowane podmioty gospodarki narodowej w sektorze prywatnym na 10 tys. mieszkańców (2026-12-01)
-- ⏳ odpady komunalne wytworzone przez jednego mieszkańca (2026-12-01)
-- ⏳ odpady komunalne zebrane podczas likwidacji dzikich wysypisk - w ciągu roku (2026-12-01)
-- ⏳ ogólnodostępne obiekty kulturalne, budynki o charakterze edukacyjnym, budynki szpitali i zakładów opieki medycznej oraz budynki kultury fizycznej (PKOB 126) (2026-12-01)
-- ⏳ ogółem (2026-12-01)
-- … i 67 kolejnych
 
 </details>
 
 **GUS publikuje:** [Rolnictwo w 2025 r.](https://stat.gov.pl/obszary-tematyczne/rolnictwo-lesnictwo/rolnictwo/rolnictwo-w-2025-r-,3,23.html)
 
-<details><summary>⏳ 19 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
 
-- ⏳ 0 - 9 (2026-12-01)
-- ⏳ 10 - 49 (2026-12-01)
-- ⏳ 1000 i więcej (2026-12-01)
-- ⏳ 250 - 999 (2026-12-01)
-- ⏳ 50 - 249 (2026-12-01)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-12-01)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-12-01)
-- ⏳ ogółem (2026-12-01)
-- ⏳ ogółem (2026-12-01)
-- ⏳ ogółem – woda z wodociągów – na 1 korzystającego (2026-12-01)
-- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym (2026-12-01)
-- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym (2026-12-01)
-- ⏳ podmioty na 1000 mieszkańców w wieku produkcyjnym (2026-12-01)
-- ⏳ podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym (2026-12-01)
-- ⏳ spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności (2026-12-01)
-- ⏳ udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym (2026-12-01)
-- ⏳ w wieku poprodukcyjnym (2026-12-01)
-- ⏳ w wieku produkcyjnym (2026-12-01)
-- ⏳ w wieku przedprodukcyjnym (2026-12-01)
 
 </details>
 
