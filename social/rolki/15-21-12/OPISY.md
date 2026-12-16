@@ -43,13 +43,13 @@ Każdy film ma te same pola. Kolejność według dnia publikacji.
 
 ## śr 16.12
 
-**12:30 · T06 Bezrobocie w powiatach** (przesunięte z wt 15.12, 21:00)
-- **Tytuł (YouTube Shorts):** Gdzie w Polsce jest najniższe bezrobocie?
-- **Opis:** Gdzie w Polsce jest najniższe bezrobocie? Nie w Warszawie. A jak jest w twoim powiecie?
-- **Hasztagi:** #bezrobocie #praca #ciekawostki #polska #mapa
-- **Lokalizacja:** Poznań
-- **Przypięty komentarz:** Napisz swój powiat, sprawdzę.
-- **Okładka:** klatka „Najniższe bezrobocie w Polsce”.
+**12:30 · N21 Karpacz (quiz)**
+- **Tytuł (YouTube Shorts):** Zgadnij gminę: najwięcej firm na mieszkańca
+- **Opis:** W której gminie w Polsce jest najwięcej firm w przeliczeniu na mieszkańców? Zgadnij przed końcem.
+- **Hasztagi:** #firmy #zgadnij #ciekawostki #polska #mapa
+- **Lokalizacja:** brak (zdradza odpowiedź)
+- **Przypięty komentarz:** Napisz swoją gminę, sprawdzę. (Bez odpowiedzi na zagadkę.)
+- **Okładka:** klatka „Zgadnij gminę” (bez nazwy, bo to quiz).
 
 **17:30 · N12 Krynica Morska**
 - **Tytuł (YouTube Shorts):** Najmniejsza gmina w Polsce
@@ -69,13 +69,7 @@ Każdy film ma te same pola. Kolejność według dnia publikacji.
 
 ## czw 17.12
 
-**12:30 · N21 Karpacz (quiz)** (przesunięte ze śr 16.12; K2 o bezrobociu odpada, bo temat był dzień wcześniej)
-- **Tytuł (YouTube Shorts):** Zgadnij gminę: najwięcej firm na mieszkańca
-- **Opis:** W której gminie w Polsce jest najwięcej firm w przeliczeniu na mieszkańców? Zgadnij przed końcem.
-- **Hasztagi:** #firmy #zgadnij #ciekawostki #polska #mapa
-- **Lokalizacja:** brak (zdradza odpowiedź)
-- **Przypięty komentarz:** Napisz swoją gminę, sprawdzę. (Bez odpowiedzi na zagadkę.)
-- **Okładka:** klatka „Zgadnij gminę” (bez nazwy, bo to quiz).
+**12:30 · K2 Bezrobocie w powiatach** – opis po komunikacie GUS (nagranie w dniu publikacji).
 
 **17:30 · N14 Poznań i Łódź**
 - **Tytuł (YouTube Shorts):** Poznań czy Łódź: gdzie więcej czytelników?
