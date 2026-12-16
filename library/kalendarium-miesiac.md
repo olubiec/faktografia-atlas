@@ -388,7 +388,7 @@ _wtorek_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49660105453)
-- ⚠️ Odświeżenie tego kalendarza · 112 przebiegów (✅ 93, ❌ 19) · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49596344607)
+- ⚠️ Odświeżenie tego kalendarza · 111 przebiegów (✅ 92, ❌ 19) · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49596344607)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/49637564759)
 
 ### 2026-12-14
