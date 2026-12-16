@@ -6,7 +6,9 @@ _Odświeża robot (2026-12-16). Treść jest podmieniana automatycznie; nie edyt
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| — | | |
+| 2026-12-16 | [Społeczeństwo informacyjne w Polsce w 2026 r.](/obszary-tematyczne/nauka-i-technika-spoleczenstwo-informacyjne/spoleczenstwo-informacyjne/spoleczenstwo-informacyjne-w-polsce-w-2026-r-,1,20.html) | pobierzemy: 40942 zmienne biblioteki |
+| 2026-12-16 | [Nakłady i wyniki przemysłu – 1-3 kwartał 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/naklady-i-wyniki-przemyslu-1-3-kwartal-2026-r-,4,64.html) | pobierzemy: 89708 zmiennych biblioteki |
+| 2026-12-16 | [Świadczenia ochrony socjalnej w 2024 r.](/obszary-tematyczne/warunki-zycia/ubostwo-pomoc-spoleczna/swiadczenia-ochrony-socjalnej-w-2024-r-,29,4.html) | pobierzemy: 18633 zmienne biblioteki |
 
 ## Czeka na BDL
 
@@ -113,7 +115,7 @@ _Odświeża robot (2026-12-16). Treść jest podmieniana automatycznie; nie edyt
 | od 2026-12-03 | ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym ([Wskaźniki cen producentów usług związanych z obsługą działalności gospodarczej w 3 kwartale 2026 r.](/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-producentow-uslug-zwiazanych-z-obsluga-dzialalnosci-gospodarczej-w-3-kwartale-2026-r-,17,27.html)) |
 | od 2026-12-03 | ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym ([Wskaźniki zielonej gospodarki w Polsce 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/wskazniki-zielonej-gospodarki-w-polsce-2026,10,5.html)) |
 
-_i 1225 więcej_
+_i 1612 więcej_
 
 ## Pobrane
 
@@ -125,108 +127,108 @@ _i 1225 więcej_
 
 | Data | Zmienna | Powód |
 | --- | --- | --- |
-| 2026-12-15 | pracownicy usług i sprzedawcy | poza wytycznymi biblioteki |
-| 2026-12-15 | w wieku przedprodukcyjnym – ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | w wieku przedprodukcyjnym – mężczyźni | poza wytycznymi biblioteki |
-| 2026-12-15 | w wieku przedprodukcyjnym – kobiety | poza wytycznymi biblioteki |
-| 2026-12-15 | w wieku produkcyjnym – ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | w wieku produkcyjnym – mężczyźni | poza wytycznymi biblioteki |
-| 2026-12-15 | w wieku produkcyjnym – kobiety | poza wytycznymi biblioteki |
-| 2026-12-15 | w wieku poprodukcyjnym – ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | w wieku poprodukcyjnym – mężczyźni | poza wytycznymi biblioteki |
-| 2026-12-15 | w wieku poprodukcyjnym – kobiety | poza wytycznymi biblioteki |
-| 2026-12-15 | mechaniczne | poza wytycznymi biblioteki |
-| 2026-12-15 | mechaniczno-chemiczne | poza wytycznymi biblioteki |
-| 2026-12-15 | biologiczne | poza wytycznymi biblioteki |
-| 2026-12-15 | z podwyższonym usuwaniem biogenów | poza wytycznymi biblioteki |
-| 2026-12-15 | mechaniczne | poza wytycznymi biblioteki |
-| 2026-12-15 | mechaniczno-chemiczne | poza wytycznymi biblioteki |
-| 2026-12-15 | biologiczne | poza wytycznymi biblioteki |
-| 2026-12-15 | z podwyższonym usuwaniem biogenów | poza wytycznymi biblioteki |
-| 2026-12-15 | ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | mechaniczne | poza wytycznymi biblioteki |
-| 2026-12-15 | biologiczne | poza wytycznymi biblioteki |
-| 2026-12-15 | z podwyższonym usuwaniem biogenów | poza wytycznymi biblioteki |
-| 2026-12-15 | ścieki wymagające oczyszczenia ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | ścieki oczyszczane razem | poza wytycznymi biblioteki |
-| 2026-12-15 | ścieki oczyszczane mechanicznie | poza wytycznymi biblioteki |
-| 2026-12-15 | ścieki oczyszczane biologicznie | poza wytycznymi biblioteki |
-| 2026-12-15 | ścieki nieoczyszczane | poza wytycznymi biblioteki |
-| 2026-12-15 | oczyszczalnie – mechaniczne | poza wytycznymi biblioteki |
-| 2026-12-15 | oczyszczalnie – chemiczne | poza wytycznymi biblioteki |
-| 2026-12-15 | oczyszczalnie – biologiczne | poza wytycznymi biblioteki |
-| 2026-12-15 | przepustowość projektowa oczyszczalni – mechaniczne | poza wytycznymi biblioteki |
-| 2026-12-15 | przepustowość projektowa oczyszczalni – chemiczne | poza wytycznymi biblioteki |
-| 2026-12-15 | przepustowość projektowa oczyszczalni – biologiczne | poza wytycznymi biblioteki |
-| 2026-12-15 | budynki | poza wytycznymi biblioteki |
-| 2026-12-15 | mieszkania | poza wytycznymi biblioteki |
-| 2026-12-15 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
-| 2026-12-15 | zasoby zarządzane przez gminę stanowiące własność gminy | poza wytycznymi biblioteki |
-| 2026-12-15 | zasoby zarządzane przez gminę stanowiące własność osób fizycznych | poza wytycznymi biblioteki |
-| 2026-12-15 | zasoby zarządzane przez inne jednostki stanowiące własność gminy | poza wytycznymi biblioteki |
-| 2026-12-15 | szkoły artystyczne I stopnia – ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | szkoły artystyczne II stopnia – ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | licea ogólnokształcące dla młodzieży ze specjalnymi – sale gimnastyczne – ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | licea ogólnokształcące dla młodzieży ze specjalnymi – sale gimnastyczne – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
-| 2026-12-15 | licea ogólnokształcące dla młodzieży ze specjalnymi – sale gimnastyczne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-15 | licea ogólnokształcące dla młodzieży ze specjalnymi – sale gimnastyczne – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
-| 2026-12-15 | licea ogólnokształcące dla młodzieży bez specjalnych – sale gimnastyczne – ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | licea ogólnokształcące dla młodzieży bez specjalnych – sale gimnastyczne – prowadzone przez organy samorządowe | poza wytycznymi biblioteki |
-| 2026-12-15 | licea ogólnokształcące dla młodzieży bez specjalnych – sale gimnastyczne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-15 | licea ogólnokształcące dla młodzieży bez specjalnych – sale gimnastyczne – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
-| 2026-12-15 | sale gimnastyczne | poza wytycznymi biblioteki |
-| 2026-12-15 | szpitale ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | oddziały szpitalne i zamiejscowe oddziały szpitalne | poza wytycznymi biblioteki |
-| 2026-12-15 | łóżka rzeczywiste ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | leczeni bez ruchu międzyoddziałowego | poza wytycznymi biblioteki |
-| 2026-12-15 | liczba dni pobytu pacjentów (osobodni) | poza wytycznymi biblioteki |
-| 2026-12-15 | przychodnie ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | przychodnie rejonowe | poza wytycznymi biblioteki |
-| 2026-12-15 | przychodnie specjalistyczne | poza wytycznymi biblioteki |
-| 2026-12-15 | przychodnie służby medycyny pracy | poza wytycznymi biblioteki |
-| 2026-12-15 | przychodnie spółdzielni | poza wytycznymi biblioteki |
-| 2026-12-15 | ośrodki zdrowia ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | ośrodki zdrowia gminne | poza wytycznymi biblioteki |
-| 2026-12-15 | przychodnie akademickie | poza wytycznymi biblioteki |
-| 2026-12-15 | przychodnie przemysłowej służby zdrowia | poza wytycznymi biblioteki |
-| 2026-12-15 | przychodnie ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | przychodnie rejonowe | poza wytycznymi biblioteki |
-| 2026-12-15 | przychodnie specjalistyczne | poza wytycznymi biblioteki |
-| 2026-12-15 | ośrodki zdrowia ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | ośrodki zdrowia gminne | poza wytycznymi biblioteki |
-| 2026-12-15 | przychodnie akademickie | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1204 | poza wytycznymi biblioteki |
-| 2026-12-15 | przychodnie rejonowe | poza wytycznymi biblioteki |
-| 2026-12-15 | przychodnie specjalistyczne | poza wytycznymi biblioteki |
-| 2026-12-15 | ośrodki zdrowia ogółem | poza wytycznymi biblioteki |
-| 2026-12-15 | ośrodki zdrowia gminne | poza wytycznymi biblioteki |
-| 2026-12-15 | ogółem – apteki | poza wytycznymi biblioteki |
-| 2026-12-15 | prywatne – apteki | poza wytycznymi biblioteki |
-| 2026-12-15 | ogółem – farmaceuci (pracujący w aptekach) | poza wytycznymi biblioteki |
-| 2026-12-15 | prywatne – farmaceuci (pracujący w aptekach) | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1213 | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1214 | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1215 | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1216 | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1217 | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1218 | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1219 | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1220 | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1221 | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1222 | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1223 | poza wytycznymi biblioteki |
-| 2026-12-15 | dzieci przebywające w ciągu roku (łącznie z oddziałami) | poza wytycznymi biblioteki |
-| 2026-12-15 | dzieci wypisane (łącznie z oddziałami) | poza wytycznymi biblioteki |
-| 2026-12-15 | dom lub zakład | poza wytycznymi biblioteki |
-| 2026-12-15 | oddział lub filia | poza wytycznymi biblioteki |
-| 2026-12-15 | miejsca (łącznie z filiami) | poza wytycznymi biblioteki |
-| 2026-12-15 | pacjenci | poza wytycznymi biblioteki |
-| 2026-12-15 | w sekcji A – sektor publiczny | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1263 | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1266 | poza wytycznymi biblioteki |
-| 2026-12-15 | zmienna 1269 | poza wytycznymi biblioteki |
+| 2026-12-16 | w wieku przedprodukcyjnym – ogółem | poza wytycznymi biblioteki |
+| 2026-12-16 | w wieku przedprodukcyjnym – mężczyźni | poza wytycznymi biblioteki |
+| 2026-12-16 | w wieku przedprodukcyjnym – kobiety | poza wytycznymi biblioteki |
+| 2026-12-16 | w wieku produkcyjnym – ogółem | poza wytycznymi biblioteki |
+| 2026-12-16 | w wieku produkcyjnym – mężczyźni | poza wytycznymi biblioteki |
+| 2026-12-16 | w wieku produkcyjnym – kobiety | poza wytycznymi biblioteki |
+| 2026-12-16 | w wieku poprodukcyjnym – ogółem | poza wytycznymi biblioteki |
+| 2026-12-16 | w wieku poprodukcyjnym – mężczyźni | poza wytycznymi biblioteki |
+| 2026-12-16 | w wieku poprodukcyjnym – kobiety | poza wytycznymi biblioteki |
+| 2026-12-16 | powierzchnia użytków rolnych – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-16 | grunty orne – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-16 | sady – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-16 | łąki – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-16 | pastwiska – gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-16 | gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-16 | gospodarstwa indywidualne | poza wytycznymi biblioteki |
+| 2026-12-16 | ścieki wymagające oczyszczenia ogółem | poza wytycznymi biblioteki |
+| 2026-12-16 | ścieki oczyszczane razem | poza wytycznymi biblioteki |
+| 2026-12-16 | ścieki oczyszczane mechanicznie | poza wytycznymi biblioteki |
+| 2026-12-16 | ścieki oczyszczane biologicznie | poza wytycznymi biblioteki |
+| 2026-12-16 | ścieki nieoczyszczane | poza wytycznymi biblioteki |
+| 2026-12-16 | oczyszczalnie – mechaniczne | poza wytycznymi biblioteki |
+| 2026-12-16 | oczyszczalnie – chemiczne | poza wytycznymi biblioteki |
+| 2026-12-16 | oczyszczalnie – biologiczne | poza wytycznymi biblioteki |
+| 2026-12-16 | przepustowość projektowa oczyszczalni – mechaniczne | poza wytycznymi biblioteki |
+| 2026-12-16 | przepustowość projektowa oczyszczalni – chemiczne | poza wytycznymi biblioteki |
+| 2026-12-16 | przepustowość projektowa oczyszczalni – biologiczne | poza wytycznymi biblioteki |
+| 2026-12-16 | ogółem | poza wytycznymi biblioteki |
+| 2026-12-16 | zasoby gminne (komunalne) – mieszkania | poza wytycznymi biblioteki |
+| 2026-12-16 | zasoby gminne (komunalne) – izby | poza wytycznymi biblioteki |
+| 2026-12-16 | zasoby gminne (komunalne) – powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
+| 2026-12-16 | budynki | poza wytycznymi biblioteki |
+| 2026-12-16 | budynki | poza wytycznymi biblioteki |
+| 2026-12-16 | mieszkania | poza wytycznymi biblioteki |
+| 2026-12-16 | mieszkania | poza wytycznymi biblioteki |
+| 2026-12-16 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
+| 2026-12-16 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
+| 2026-12-16 | mieszkania | poza wytycznymi biblioteki |
+| 2026-12-16 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
+| 2026-12-16 | zasoby zarządzane przez gminę stanowiące własność gminy | poza wytycznymi biblioteki |
+| 2026-12-16 | zasoby zarządzane przez gminę stanowiące własność osób fizycznych | poza wytycznymi biblioteki |
+| 2026-12-16 | zasoby zarządzane przez inne jednostki stanowiące własność gminy | poza wytycznymi biblioteki |
+| 2026-12-16 | mieszkania uzyskane do dyspozycji | poza wytycznymi biblioteki |
+| 2026-12-16 | mieszkania rozdysponowane ogółem | poza wytycznymi biblioteki |
+| 2026-12-16 | mieszkania rozdysponowane na inne cele niż mieszkalne | poza wytycznymi biblioteki |
+| 2026-12-16 | remonty kapitalne – budynki | poza wytycznymi biblioteki |
+| 2026-12-16 | remonty kapitalne – mieszkania | poza wytycznymi biblioteki |
+| 2026-12-16 | roboty remontowe – budynki | poza wytycznymi biblioteki |
+| 2026-12-16 | roboty remontowe – mieszkania | poza wytycznymi biblioteki |
+| 2026-12-16 | budynki – ogółem | poza wytycznymi biblioteki |
+| 2026-12-16 | budynki – wodociąg | poza wytycznymi biblioteki |
+| 2026-12-16 | budynki – kanalizacja | poza wytycznymi biblioteki |
+| 2026-12-16 | budynki – centralne ogrzewanie | poza wytycznymi biblioteki |
+| 2026-12-16 | budynki – ciepła woda | poza wytycznymi biblioteki |
+| 2026-12-16 | budynki – gaz sieciowy | poza wytycznymi biblioteki |
+| 2026-12-16 | mieszkania, których remont bezpośrednio dotyczył – ogółem | poza wytycznymi biblioteki |
+| 2026-12-16 | mieszkania, których remont bezpośrednio dotyczył – wodociąg | poza wytycznymi biblioteki |
+| 2026-12-16 | mieszkania, których remont bezpośrednio dotyczył – kanalizacja | poza wytycznymi biblioteki |
+| 2026-12-16 | mieszkania, których remont bezpośrednio dotyczył – centralne ogrzewanie | poza wytycznymi biblioteki |
+| 2026-12-16 | mieszkania, których remont bezpośrednio dotyczył – ciepła woda | poza wytycznymi biblioteki |
+| 2026-12-16 | mieszkania, których remont bezpośrednio dotyczył – gaz sieciowy | poza wytycznymi biblioteki |
+| 2026-12-16 | długość czynnej sieci rozdzielczej | poza wytycznymi biblioteki |
+| 2026-12-16 | przyłącza prowadzące do budynków mieszkalnych i zbiorowego zamieszkania | poza wytycznymi biblioteki |
+| 2026-12-16 | woda dostarczona gospodarstwom domowym | poza wytycznymi biblioteki |
+| 2026-12-16 | ludność korzystająca z sieci wodociągowej w miastach | poza wytycznymi biblioteki |
+| 2026-12-16 | mieszkania w budynkach mieszkalnych nowo dołączonych do sieci wodociągowej | poza wytycznymi biblioteki |
+| 2026-12-16 | długość czynnej sieci kanalizacyjnej | poza wytycznymi biblioteki |
+| 2026-12-16 | przyłącza prowadzące do budynków mieszkalnych i zbiorowego zamieszkania | poza wytycznymi biblioteki |
+| 2026-12-16 | ludność korzystająca z sieci kanalizacyjnej w miastach | poza wytycznymi biblioteki |
+| 2026-12-16 | ścieki oczyszczane odprowadzone | poza wytycznymi biblioteki |
+| 2026-12-16 | mieszkania w budynkach mieszkalnych nowo dołączonych do sieci kanalizacyjnej | poza wytycznymi biblioteki |
+| 2026-12-16 | długość czynnej sieci rozdzielczej | poza wytycznymi biblioteki |
+| 2026-12-16 | czynne przyłącza do budynków ogółem (mieszkalnych i niemieszkalnych) | poza wytycznymi biblioteki |
+| 2026-12-16 | odbiorcy gazu (gospodarstwa domowe) | poza wytycznymi biblioteki |
+| 2026-12-16 | odbiorcy gazu (gospodarstwa domowe) ogrzewający mieszkania gazem | poza wytycznymi biblioteki |
+| 2026-12-16 | zużycie gazu w tys.m3 | poza wytycznymi biblioteki |
+| 2026-12-16 | odbiorcy energii elektrycznej | poza wytycznymi biblioteki |
+| 2026-12-16 | zużycie energii elektrycznej | poza wytycznymi biblioteki |
+| 2026-12-16 | roczne wpływy z opłaty targowej na targowiskach stałych i sezonowych ogółem | poza wytycznymi biblioteki |
+| 2026-12-16 | przedszkola bez specjalnych – nauczyciele pełnozatrudnieni – ogółem | poza wytycznymi biblioteki |
+| 2026-12-16 | przedszkola bez specjalnych – nauczyciele pełnozatrudnieni – prowadzone przez organy samorządu terytorialnego | poza wytycznymi biblioteki |
+| 2026-12-16 | przedszkola specjalne – nauczyciele pełnozatrudnieni – ogółem | poza wytycznymi biblioteki |
+| 2026-12-16 | przedszkola specjalne – nauczyciele pełnozatrudnieni – prowadzone przez organy samorządu terytorialnego | poza wytycznymi biblioteki |
+| 2026-12-16 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – ogółem – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-16 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – pomieszczenia szkolne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-16 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – oddziały w szkołach – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-16 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – nauczyciele pełnozatrudnieni – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-16 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – nauczyciele pełnozatrudnieni – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
+| 2026-12-16 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – uczniowie – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-16 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – absolwenci – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-16 | szkoły podstawowe specjalne dla dzieci i młodzieży – ogółem – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-16 | szkoły podstawowe specjalne dla dzieci i młodzieży – pomieszczenia szkolne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-16 | szkoły podstawowe specjalne dla dzieci i młodzieży – nauczyciele pełnozatrudnieni – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-16 | szkoły podstawowe specjalne dla dzieci i młodzieży – nauczyciele pełnozatrudnieni – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
+| 2026-12-16 | szkoły podstawowe specjalne dla dzieci i młodzieży – uczniowie – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-16 | szkoły podstawowe specjalne dla dzieci i młodzieży – absolwenci – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-16 | licea ogólnokształcące dla młodzieży ze specjalnymi – ogółem – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-16 | licea ogólnokształcące dla młodzieży ze specjalnymi – pomieszczenia szkolne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-16 | licea ogólnokształcące dla młodzieży ze specjalnymi – sale lekcyjne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-16 | licea ogólnokształcące dla młodzieży ze specjalnymi – sale gimnastyczne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
 
-_i 1276480 więcej_
+_i 1425376 więcej_
 
 ## Wdrożone (na stronie)
 
