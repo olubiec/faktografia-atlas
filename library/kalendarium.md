@@ -1,6 +1,6 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-15). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-16). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
@@ -238,10 +238,7 @@ _i 1230587 więcej_
 
 | Jednostka | Fakt | Mapa |
 | --- | --- | --- |
-| Podkowa Leśna | Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | [Zobacz na mapie](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021&l=gmi) |
-| Wysokie Mazowieckie | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479 gmin w Polsce. | [Zobacz na mapie](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102&l=gmi) |
-| powiat chełmski | Wychowanie przedszkolne, dzieci 3–6 lat: 66,2 % w 2025 r. – najniższa wartość z 380 powiatów w Polsce. | [Zobacz na mapie](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=0603&l=pow) |
-| powiat Chełm | Wychowanie przedszkolne, dzieci 3–6 lat: 142,8 % w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. | [Zobacz na mapie](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=0662&l=pow) |
+| — | | |
 
 ## Tematy na czasie
 
