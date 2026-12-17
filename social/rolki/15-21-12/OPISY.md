@@ -1,4 +1,4 @@
-# Opisy i hashtagi – rolki 15–21.12
+# Opisy i hashtagi – rolki 15–22.12
 
 Zasady (`FORMAT.md` §8, `USTALENIA.md` §4):
 - pierwsza linijka to pytanie z nazwą miejsca, bez odpowiedzi i bez głównej liczby;
@@ -41,7 +41,7 @@ Każdy film ma te same pola. Kolejność według dnia publikacji.
 - **Przypięty komentarz:** Napisz swoją gminę, sprawdzę.
 - **Okładka:** klatka „Tu przeprowadza się najwięcej ludzi”.
 
-## śr 16.12
+## czw 17.12
 
 **12:30 · N21 Karpacz (quiz)**
 - **Tytuł (YouTube Shorts):** Zgadnij gminę: najwięcej firm na mieszkańca
@@ -67,7 +67,7 @@ Każdy film ma te same pola. Kolejność według dnia publikacji.
 - **Przypięty komentarz:** Napisz swój powiat, sprawdzę.
 - **Okładka:** klatka „Więcej aut niż ludzi”.
 
-## czw 17.12
+## pt 18.12
 
 **12:30 · K2 Bezrobocie w powiatach** – opis po komunikacie GUS (nagranie w dniu publikacji).
 
@@ -87,7 +87,7 @@ Każdy film ma te same pola. Kolejność według dnia publikacji.
 - **Przypięty komentarz:** Napisz swoją gminę, sprawdzę.
 - **Okładka:** klatka „Najmniej seniorów w Polsce”.
 
-## pt 18.12
+## sob 19.12
 
 **12:30 · N16 Sopot (bez lektora)**
 - **Tytuł (YouTube Shorts):** Najstarszy powiat w Polsce
@@ -114,7 +114,7 @@ Każdy film ma te same pola. Kolejność według dnia publikacji.
 - **Przypięty komentarz:** Napisz swoją gminę, sprawdzę.
 - **Okładka:** klatka „Najpustsza gmina w Polsce”.
 
-## sob 19.12
+## nd 20.12
 
 **12:30 · N18 Zgadnij (quiz)**
 - **Tytuł (YouTube Shorts):** Zgadnij gminę: najwięcej metrów na osobę
@@ -140,7 +140,7 @@ Każdy film ma te same pola. Kolejność według dnia publikacji.
 - **Przypięty komentarz:** Napisz swoją gminę, sprawdzę.
 - **Okładka:** klatka „Najbogatsza gmina w Polsce”.
 
-## nd 20.12
+## pn 21.12
 
 **12:30 · N23 Kanalizacja (bez lektora)**
 - **Tytuł (YouTube Shorts):** Gdzie w Polsce nie ma kanalizacji?
@@ -161,7 +161,7 @@ Każdy film ma te same pola. Kolejność według dnia publikacji.
 
 **20:00 · kontynuacja najlepszego filmu tygodnia** – opis po decyzji (wyniki z 48 h).
 
-## pn 21.12
+## wt 22.12
 
 **12:30 · K3 Płace** i **20:00 · K4 Budownictwo** – opisy po komunikatach GUS.
 **17:30 · slot A** – opis razem z filmem (prośba z komentarzy).
