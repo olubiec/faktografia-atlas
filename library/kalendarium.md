@@ -1,14 +1,12 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-16). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-17). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| 2026-12-16 | [Społeczeństwo informacyjne w Polsce w 2026 r.](/obszary-tematyczne/nauka-i-technika-spoleczenstwo-informacyjne/spoleczenstwo-informacyjne/spoleczenstwo-informacyjne-w-polsce-w-2026-r-,1,20.html) | pobierzemy: 40942 zmienne biblioteki |
-| 2026-12-16 | [Nakłady i wyniki przemysłu – 1-3 kwartał 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/naklady-i-wyniki-przemyslu-1-3-kwartal-2026-r-,4,64.html) | pobierzemy: 89708 zmiennych biblioteki |
-| 2026-12-16 | [Świadczenia ochrony socjalnej w 2024 r.](/obszary-tematyczne/warunki-zycia/ubostwo-pomoc-spoleczna/swiadczenia-ochrony-socjalnej-w-2024-r-,29,4.html) | pobierzemy: 18633 zmienne biblioteki |
+| — | | |
 
 ## Czeka na BDL
 
