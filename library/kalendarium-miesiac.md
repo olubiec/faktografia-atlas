@@ -237,7 +237,7 @@ _czwartek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ❌ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50039806472)
+- ❌ Biblioteka zmiennych BDL: kolejne pobrania · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50039806472)
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50036769555)
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50046998913)
 - ✅ Merge data · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50014667064)
