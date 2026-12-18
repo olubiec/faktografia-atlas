@@ -1,6 +1,6 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-17). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-18). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
@@ -255,6 +255,6 @@ _i 1425376 więcej_
 | 3 | premiera GUS | Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2… | 9 518,0 na 10 tys. | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011) |
 | 4 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
 | 5 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
-| 6 | premiera GUS | Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa… | 81 629,8 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=tourist-nights-per-1000&y=2025&u=3208) |
-| 7 | premiera GUS | Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 36,2 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052) |
-| 8 | premiera GUS | Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2… | 97,1 m² | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013) |
+| 6 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479… | 211,3 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021) |
+| 7 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479… | 20,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102) |
+| 8 | skrajność | Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) –… | 19 213 zł | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=income-per-capita&y=2025&u=0407042) |
