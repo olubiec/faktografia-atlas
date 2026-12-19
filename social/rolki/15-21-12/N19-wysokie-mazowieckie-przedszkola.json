@@ -25,7 +25,12 @@
   "sceny": [
     {
       "kamera": "polska",
-      "lektor": "Jak to możliwe, że w przedszkolach jest więcej dzieci, niż mieszka w mieście?"
+      "lektor": "Jak to możliwe, że w przedszkolach jest więcej dzieci, niż mieszka w mieście?",
+      "wycinek": [
+        0,
+        4.37
+      ],
+      "pauza": 1.5
     },
     {
       "kamera": [
@@ -42,7 +47,11 @@
         "podpis": "przedszkolaków na 100 dzieci w wieku 3–6 lat, miasto"
       },
       "lektor": "Wysokie Mazowieckie na Podlasiu. Na sto dzieci w wieku od trzech do sześciu lat w przedszkolach jest tu sto siedemdziesiąt troje.",
-      "napis": "Wysokie Mazowieckie na Podlasiu. Na 100 dzieci w wieku 3–6 lat w przedszkolach jest tu 173."
+      "napis": "Wysokie Mazowieckie na Podlasiu. Na 100 dzieci w wieku 3–6 lat w przedszkolach jest tu 173.",
+      "wycinek": [
+        4.37,
+        12.22
+      ]
     },
     {
       "zakresl": "2013102",
@@ -51,13 +60,21 @@
         "podpis": "na 100 dzieci, gmina wiejska · najmniej w Polsce"
       },
       "lektor": "A w gminie wiejskiej o tej samej nazwie, tuż obok, tylko dwadzieścia na sto. Najmniej w Polsce.",
-      "napis": "A w gminie wiejskiej o tej samej nazwie, tuż obok, tylko 20 na 100. Najmniej w Polsce."
+      "napis": "A w gminie wiejskiej o tej samej nazwie, tuż obok, tylko 20 na 100. Najmniej w Polsce.",
+      "wycinek": [
+        12.22,
+        18.4
+      ]
     },
     {
       "teza": [
         "Dlaczego?"
       ],
-      "lektor": "Najpewniej dzieci ze wsi chodzą do przedszkola w mieście i tam są liczone."
+      "lektor": "Najpewniej dzieci ze wsi chodzą do przedszkola w mieście i tam są liczone.",
+      "wycinek": [
+        18.4,
+        22.53
+      ]
     },
     {
       "kamera": "1405021",
@@ -68,7 +85,11 @@
         "podpis": "na 100 dzieci, {nazwa}"
       },
       "lektor": "Podobnie w Podkowie Leśnej, ponad dwieście na sto. W typowej gminie prawie dziewięćdziesiąt.",
-      "napis": "Podobnie w Podkowie Leśnej, ponad 200 na 100. W typowej gminie prawie 90."
+      "napis": "Podobnie w Podkowie Leśnej, ponad 200 na 100. W typowej gminie prawie 90.",
+      "wycinek": [
+        22.53,
+        28.1
+      ]
     },
     {
       "kamera": "polska",
@@ -76,7 +97,11 @@
       "teza": [
         "A u ciebie?"
       ],
-      "lektor": "Twoje dziecko chodzi do przedszkola w swojej gminie czy w sąsiedniej?"
+      "lektor": "Twoje dziecko chodzi do przedszkola w swojej gminie czy w sąsiedniej?",
+      "wycinek": [
+        28.1,
+        31.87
+      ]
     }
   ],
   "glos": {

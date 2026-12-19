@@ -31,17 +31,30 @@
         "3064",
         "1061"
       ],
-      "lektor": "Gdzie więcej ludzi chodzi do biblioteki: w Poznaniu czy w Łodzi?"
+      "lektor": "Gdzie więcej ludzi chodzi do biblioteki: w Poznaniu czy w Łodzi?",
+      "wycinek": [
+        0,
+        3.89
+      ],
+      "zagadka": true,
+      "pauza": 3
     },
     {
-      "kamera": "1061",
+      "kamera": [
+        "3064",
+        "1061"
+      ],
       "zakresl": "1061",
       "liczba": {
         "teryt": "1061",
         "podpis": "czytelników na 1000 mieszkańców, Łódź"
       },
       "lektor": "W Łodzi. Dwustu dziesięciu czytelników na tysiąc mieszkańców.",
-      "napis": "W Łodzi. 210 czytelników na tysiąc mieszkańców."
+      "napis": "W Łodzi. 210 czytelników na tysiąc mieszkańców.",
+      "wycinek": [
+        3.89,
+        8.12
+      ]
     },
     {
       "kamera": "3064",
@@ -51,7 +64,11 @@
         "podpis": "czytelników na 1000 mieszkańców, Poznań"
       },
       "lektor": "W Poznaniu stu dwudziestu dziewięciu. W typowym powiecie stu szesnastu.",
-      "napis": "W Poznaniu 129. W typowym powiecie 116."
+      "napis": "W Poznaniu 129. W typowym powiecie 116.",
+      "wycinek": [
+        8.12,
+        12.81
+      ]
     },
     {
       "kamera": [
@@ -66,16 +83,28 @@
       "teza": [
         "Kiedyś odwrotnie"
       ],
-      "lektor": "A dwadzieścia lat temu było odwrotnie: więcej czytelników miał Poznań."
+      "lektor": "A dwadzieścia lat temu było odwrotnie: więcej czytelników miał Poznań.",
+      "wycinek": [
+        12.81,
+        17.26
+      ]
     },
     {
-      "lektor": "Od tego czasu w Poznaniu ubyło ich prawie o jedną trzecią, a w Łodzi przybyło."
+      "lektor": "Od tego czasu w Poznaniu ubyło ich prawie o jedną trzecią, a w Łodzi przybyło.",
+      "wycinek": [
+        17.26,
+        22.2
+      ]
     },
     {
       "teza": [
         "Dlaczego?"
       ],
-      "lektor": "Dane nie mówią, dlaczego. A ty masz kartę biblioteczną? Napisz, z jakiego miasta."
+      "lektor": "Dane nie mówią, dlaczego. A ty masz kartę biblioteczną? Napisz, z jakiego miasta.",
+      "wycinek": [
+        22.2,
+        27.72
+      ]
     }
   ],
   "glos": {

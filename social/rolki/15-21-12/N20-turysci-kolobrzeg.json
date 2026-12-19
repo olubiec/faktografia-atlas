@@ -25,7 +25,13 @@
   "sceny": [
     {
       "kamera": "polska",
-      "lektor": "Gdzie w Polsce turyści nocują najczęściej? Nie w Tatrach."
+      "lektor": "Gdzie w Polsce turyści nocują najczęściej? Nie w Tatrach.",
+      "wycinek": [
+        0,
+        4.01
+      ],
+      "zagadka": true,
+      "pauza": 3
     },
     {
       "kamera": "3208",
@@ -35,11 +41,19 @@
         "podpis": "noclegów turystów na 1000 mieszkańców, {nazwa}"
       },
       "lektor": "W powiecie kołobrzeskim. Ponad osiemdziesiąt jeden tysięcy noclegów na tysiąc mieszkańców w ciągu roku.",
-      "napis": "W powiecie kołobrzeskim. Ponad 81 tysięcy noclegów na tysiąc mieszkańców w ciągu roku."
+      "napis": "W powiecie kołobrzeskim. Ponad 81 tysięcy noclegów na tysiąc mieszkańców w ciągu roku.",
+      "wycinek": [
+        4.01,
+        10.41
+      ]
     },
     {
       "lektor": "Czyli ponad osiemdziesiąt nocy turystów na każdego mieszkańca.",
-      "napis": "Czyli ponad 80 nocy turystów na każdego mieszkańca."
+      "napis": "Czyli ponad 80 nocy turystów na każdego mieszkańca.",
+      "wycinek": [
+        10.41,
+        14.17
+      ]
     },
     {
       "kamera": [
@@ -56,7 +70,11 @@
         "podpis": "noclegów na 1000 mieszkańców, {nazwa}"
       },
       "lektor": "Tatry są drugie, ponad sześćdziesiąt trzy tysiące. Trzecie Karkonosze.",
-      "napis": "Tatry są drugie, ponad 63 tysiące. Trzecie Karkonosze."
+      "napis": "Tatry są drugie, ponad 63 tysiące. Trzecie Karkonosze.",
+      "wycinek": [
+        14.17,
+        19.15
+      ]
     },
     {
       "kamera": "3208",
@@ -64,7 +82,11 @@
       "teza": [
         "Kiedyś mniej"
       ],
-      "lektor": "Dwadzieścia lat temu w kołobrzeskim noclegów było ponad dwa razy mniej."
+      "lektor": "Dwadzieścia lat temu w kołobrzeskim noclegów było ponad dwa razy mniej.",
+      "wycinek": [
+        19.15,
+        23.4
+      ]
     },
     {
       "kamera": "polska",
@@ -72,7 +94,11 @@
       "teza": [
         "A u ciebie?"
       ],
-      "lektor": "W typowym powiecie wypada mniej niż jeden nocleg na mieszkańca. A gdzie ty jeździsz na wakacje?"
+      "lektor": "W typowym powiecie wypada mniej niż jeden nocleg na mieszkańca. A gdzie ty jeździsz na wakacje?",
+      "wycinek": [
+        23.4,
+        29.39
+      ]
     }
   ],
   "glos": {

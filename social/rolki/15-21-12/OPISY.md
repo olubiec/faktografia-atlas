@@ -50,14 +50,13 @@ Każdy film ma te same pola. Kolejność według dnia publikacji.
 
 ## nd 20.12
 
-**12:30 · N16 Sopot (bez lektora)**
+**12:30 · N16 Sopot**
 - **Tytuł (YouTube Shorts):** Najstarszy powiat w Polsce
 - **Opis:** Który powiat w Polsce jest najstarszy? A ilu seniorów jest u ciebie?
 - **Hasztagi:** #sopot #seniorzy #ciekawostki #polska #mapa
 - **Lokalizacja:** Sopot
 - **Przypięty komentarz:** Napisz swój powiat, sprawdzę.
 - **Okładka:** klatka „Najstarszy powiat w Polsce?”.
-- **Dźwięk:** dodać w aplikacji z biblioteki TikToka (film jest cichy).
 
 **15:00 · N19 Wysokie Mazowieckie**
 - **Tytuł (YouTube Shorts):** Więcej przedszkolaków niż dzieci?
@@ -75,14 +74,13 @@ Każdy film ma te same pola. Kolejność według dnia publikacji.
 - **Przypięty komentarz:** Napisz swój powiat, sprawdzę.
 - **Okładka:** klatka „Tu turyści nocują najczęściej”.
 
-**20:00 · N23 Kanalizacja (bez lektora)**
+**20:00 · N23 Kanalizacja**
 - **Tytuł (YouTube Shorts):** Gdzie w Polsce nie ma kanalizacji?
 - **Opis:** W którym powiecie w Polsce najmniej ludzi ma kanalizację? A jak jest u ciebie?
 - **Hasztagi:** #kanalizacja #infrastruktura #ciekawostki #polska #mapa
 - **Lokalizacja:** brak
 - **Przypięty komentarz:** Napisz swój powiat, sprawdzę.
 - **Okładka:** klatka „Gdzie nie ma kanalizacji?”.
-- **Dźwięk:** dodać w aplikacji z biblioteki TikToka (film jest cichy).
 
 ## Rezerwa
 
