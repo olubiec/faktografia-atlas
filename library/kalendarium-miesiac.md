@@ -241,7 +241,7 @@ _sobota_
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50479167533)
 - ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50466141522)
 - ✅ npm_and_yarn in /. - Update #1802931264 · 1 przebieg · dynamic · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50499262668)
-- ⚠️ Odświeżenie tego kalendarza · 356 przebiegów (✅ 283, ❌ 73) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50448992117)
+- ⚠️ Odświeżenie tego kalendarza · 357 przebiegów (✅ 284, ❌ 73) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50448992117)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50452648837)
 - ✅ Wysyłka mapy strony do Google · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50479089345)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50474114893)
@@ -283,7 +283,7 @@ _piątek_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ❌ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50385058261)
-- ⚠️ Odświeżenie tego kalendarza · 140 przebiegów (✅ 117, ❌ 23) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50335277460)
+- ⚠️ Odświeżenie tego kalendarza · 139 przebiegów (✅ 116, ❌ 23) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50335277460)
 - ⚠️ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi (✅ 1, ❌ 1) · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50341166079)
 
 ### 2026-12-17
