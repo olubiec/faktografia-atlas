@@ -225,6 +225,7 @@ _sobota_
 - 🕐 jeszcze nie było przebiegu:
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
 - ↪ przeniesione z 2026-12-18 (tam się nie wykonały):
+  - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
   - Zgłoszenie adresów do wyszukiwarek (IndexNow)
@@ -261,9 +262,8 @@ _piątek_
 
 **🤖 Nasze działania tego dnia:**
 
-- ✅ zrobione:
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
 - ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
@@ -282,10 +282,6 @@ _piątek_
   - Wysyłka mapy strony do Google
   - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
-
-**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
-
-- ✅ Odświeżenie tego kalendarza · 1 przebieg · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50400679667)
 
 ### 2026-12-17
 
