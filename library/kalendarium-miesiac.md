@@ -213,8 +213,9 @@ _sobota_
 
 **🤖 Nasze działania tego dnia:**
 
-- 🕐 jeszcze nie było przebiegu:
+- ✅ zrobione:
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+- 🕐 jeszcze nie było przebiegu:
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
@@ -225,6 +226,10 @@ _sobota_
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-18 (tam się nie wykonały):
   - Biblioteka zmiennych BDL: kolejne pobrania
+
+**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
+
+- ✅ Odświeżenie tego kalendarza · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50448643612)
 
 **📣 Pomysły na media w dniu premiery:**
 
@@ -266,7 +271,7 @@ _piątek_
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50276852890)
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50287338070)
 - ✅ Merge data · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50260060772)
-- ⚠️ Odświeżenie tego kalendarza · 501 przebiegów (✅ 418, ❌ 83) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50237590617)
+- ⚠️ Odświeżenie tego kalendarza · 499 przebiegów (✅ 417, ❌ 82) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50237852708)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50240540938)
 - ⚠️ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi (✅ 1, ❌ 1) · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50341166079)
 - ✅ Wysyłka mapy strony do Google · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50287231766)
