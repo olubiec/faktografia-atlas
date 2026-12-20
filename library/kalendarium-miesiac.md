@@ -213,8 +213,9 @@ _niedziela_
 
 **🤖 Nasze działania tego dnia:**
 
-- 🕐 jeszcze nie było przebiegu:
+- ✅ zrobione:
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+- 🕐 jeszcze nie było przebiegu:
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
@@ -225,6 +226,10 @@ _niedziela_
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-19 (tam się nie wykonały):
   - Biblioteka zmiennych BDL: kolejne pobrania
+
+**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
+
+- ✅ Odświeżenie tego kalendarza · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50584882662)
 
 **📣 Pomysły na media w dniu premiery:**
 
@@ -268,7 +273,7 @@ _sobota_
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50479167533)
 - ✅ Merge data · 3 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50466141522)
 - ✅ npm_and_yarn in /. - Update #1802931264 · 1 przebieg · dynamic · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50499262668)
-- ⚠️ Odświeżenie tego kalendarza · 497 przebiegów (✅ 416, ❌ 81) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50451985595)
+- ⚠️ Odświeżenie tego kalendarza · 495 przebiegów (✅ 415, ❌ 80) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50452142731)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50452648837)
 - ⚠️ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi (✅ 1, ❌ 1) · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50507182915)
 - ❌ Testy (CI) · 1 przebieg · pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50499966759)
