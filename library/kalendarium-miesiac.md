@@ -225,6 +225,7 @@ _niedziela_
 - 🕐 jeszcze nie było przebiegu:
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
 - ↪ przeniesione z 2026-12-19 (tam się nie wykonały):
+  - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
   - Zgłoszenie adresów do wyszukiwarek (IndexNow)
@@ -240,7 +241,7 @@ _niedziela_
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50611408544)
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50617519875)
 - ✅ Merge data · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50603496896)
-- ⚠️ Odświeżenie tego kalendarza · 497 przebiegów (✅ 409, ❌ 88) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50585263188)
+- ⚠️ Odświeżenie tego kalendarza · 498 przebiegów (✅ 409, ❌ 89) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50585263188)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50589958817)
 - ⚠️ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi (✅ 1, ❌ 1) · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50647710084)
 - ❌ Testy (CI) · 2 przebiegi · pull request, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50595565730)
@@ -259,9 +260,8 @@ _sobota_
 
 **🤖 Nasze działania tego dnia:**
 
-- ✅ zrobione:
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
 - ❌ nie wykonano (limit, błąd albo brak uruchomienia):
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
@@ -280,10 +280,6 @@ _sobota_
   - Wysyłka mapy strony do Google
   - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
-
-**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
-
-- ✅ Odświeżenie tego kalendarza · 1 przebieg · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50543705497)
 
 ### 2026-12-18
 
