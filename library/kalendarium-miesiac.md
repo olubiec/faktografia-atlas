@@ -1,6 +1,6 @@
 # Kalendarium: miesiąc po miesiącu
 
-_Odświeża robot (2026-12-20). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
+_Odświeża robot (2026-12-21). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
 
 ✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media · 🤖 nasze działania (zrobione / tygodniowe) · ⚠️ coś się nie wykonało
 
@@ -19,10 +19,10 @@ _Odświeża robot (2026-12-20). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|   | [**1**](#2026-12-01)<br> | [**2**](#2026-12-02)<br>⏳ | [**3**](#2026-12-03)<br>⏳ | [**4**](#2026-12-04)<br>⏳ | 5 | [**6**](#2026-12-06)<br>⚠️ |
+|   | [**1**](#2026-12-01)<br> | [**2**](#2026-12-02)<br>⏳ | [**3**](#2026-12-03)<br>⏳ | [**4**](#2026-12-04)<br>⏳ | 5 | 6 |
 | [**7**](#2026-12-07)<br>⏳⚠️ | [**8**](#2026-12-08)<br>⏳⚠️ | [**9**](#2026-12-09)<br>⚠️ | [**10**](#2026-12-10)<br>⏳⚠️ | [**11**](#2026-12-11)<br>⏳⚠️ | [**12**](#2026-12-12)<br>⚠️ | [**13**](#2026-12-13)<br>⚠️ |
-| [**14**](#2026-12-14)<br>⚠️ | [**15**](#2026-12-15)<br>⏳⚠️ | [**16**](#2026-12-16)<br>⏳⚠️ | [**17**](#2026-12-17)<br>⚠️ | [**18**](#2026-12-18)<br>⚠️ | [**19**](#2026-12-19)<br>⚠️ | [**20**](#2026-12-20)<br>📣🤖 |
-| [**21**](#2026-12-21)<br>🤖 | 22 | 23 | 24 | 25 | 26 | 27 |
+| [**14**](#2026-12-14)<br>⚠️ | [**15**](#2026-12-15)<br>⏳⚠️ | [**16**](#2026-12-16)<br>⏳⚠️ | [**17**](#2026-12-17)<br>⚠️ | [**18**](#2026-12-18)<br>⚠️ | [**19**](#2026-12-19)<br>⚠️ | [**20**](#2026-12-20)<br>⚠️ |
+| [**21**](#2026-12-21)<br>📣🤖 | 22 | 23 | 24 | 25 | 26 | 27 |
 | [**28**](#2026-12-28)<br>🤖 | 29 | 30 | 31 |   |   |   |
 
 ### styczeń 2027
@@ -202,10 +202,28 @@ _poniedziałek_
 
 _poniedziałek_
 
-**🤖 Nasze zaplanowane działania (tygodniowe):**
+**🤖 Nasze działania tego dnia:**
 
-- 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
+- 🕐 jeszcze nie było przebiegu:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+  - 02:10 · Pobranie danych GUS do mapy
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
+  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
+  - 05:17 · Kontrola strony na produkcji
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+  - 06:17 · Raport tygodniowy SEO (Search Console)
+  - 06:41 · Wysyłka mapy strony do Google
+  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
+  - 06:47 · Mnożniki tematów z Search Console
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+- ↪ przeniesione z 2026-12-20 (tam się nie wykonały):
+  - Biblioteka zmiennych BDL: kolejne pobrania
+
+**📣 Pomysły na media w dniu premiery:**
+
+- Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **211,3 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021)) · GUS, BDL, 2025
+- Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479 gmin w Polsce. — **20,1 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102)) · GUS, BDL, 2025
+- Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) – największy wzrost z 1 731 gmin w Polsce. — **19 213 zł** ([mapa](https://faktografia.eu/mapa?i=income-per-capita&y=2025&u=0407042)) · GUS, BDL, 2025
 
 ### 2026-12-20
 
@@ -222,7 +240,7 @@ _niedziela_
   - 06:41 · Wysyłka mapy strony do Google
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-- 🕐 jeszcze nie było przebiegu:
+- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
 - ↪ przeniesione z 2026-12-19 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
@@ -241,18 +259,12 @@ _niedziela_
 - ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50611408544)
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50617519875)
 - ✅ Merge data · 3 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50603496896)
-- ⚠️ Odświeżenie tego kalendarza · 499 przebiegów (✅ 419, ❌ 80) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50588091985)
+- ⚠️ Odświeżenie tego kalendarza · 500 przebiegów (✅ 420, ❌ 80) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50588091985)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50589958817)
 - ⚠️ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi (✅ 1, ❌ 1) · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50647710084)
 - ❌ Testy (CI) · 2 przebiegi · pull request, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50595565730)
 - ✅ Wysyłka mapy strony do Google · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50617301405)
 - ✅ Zgłoszenie adresów do wyszukiwarek (IndexNow) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50611706592)
-
-**📣 Pomysły na media w dniu premiery:**
-
-- Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **211,3 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021)) · GUS, BDL, 2025
-- Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479 gmin w Polsce. — **20,1 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102)) · GUS, BDL, 2025
-- Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) – największy wzrost z 1 731 gmin w Polsce. — **19 213 zł** ([mapa](https://faktografia.eu/mapa?i=income-per-capita&y=2025&u=0407042)) · GUS, BDL, 2025
 
 ### 2026-12-19
 
@@ -1303,33 +1315,6 @@ _poniedziałek_
   - 06:41 · Wysyłka mapy strony do Google
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 06:47 · Mnożniki tematów z Search Console
-  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-- ↪ przeniesione z 2026-12-06 (tam się nie wykonały):
-  - Odświeżenie tego kalendarza
-  - Pobranie danych GUS do mapy
-  - Merge data
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
-  - Biblioteka zmiennych BDL: kolejne pobrania
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-  - Premiery GUS z dnia: sprawdzenie i pobranie
-
-### 2026-12-06
-
-_niedziela_
-
-**🤖 Nasze działania tego dnia:**
-
-- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
-  - 02:10 · Pobranie danych GUS do mapy
-  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
-  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-04

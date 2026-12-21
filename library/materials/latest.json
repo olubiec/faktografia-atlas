@@ -1,909 +1,326 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-21",
   "items": [
     {
-      "kind": "premiere",
-      "premiere": {
-        "title": "Miesięczna informacja o podmiotach gospodarki narodowej w rejestrze REGON - listopad 2026",
-        "href": "/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/zmiany-strukturalne-grup-podmiotow/miesieczna-informacja-o-podmiotach-gospodarki-narodowej-w-rejestrze-regon-listopad-2026,4,119.html",
-        "date": "2026-12-11"
-      },
-      "indicatorId": "cars-per-1000",
-      "indicatorName": "Samochody osobowe na 1000 ludności",
-      "teryt": "1432",
-      "unitName": "powiat warszawski zachodni",
+      "kind": "extreme",
+      "indicatorId": "preschool-3-6",
+      "indicatorName": "Wychowanie przedszkolne, dzieci 3–6 lat (%)",
+      "teryt": "1405021",
+      "unitName": "Podkowa Leśna",
       "year": 2025,
-      "title": "Samochody osobowe na 1000 ludności: 1 020,5 na 1000 w 2025 r. – najwyższa wartość z 380…",
-      "sentence": "Samochody osobowe na 1000 ludności: 1 020,5 na 1000 w 2025 r. – najwyższa wartość z 380 powiatów w Polsce.",
+      "title": "Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479…",
+      "sentence": "Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce.",
       "value": {
-        "value": 1020.5,
-        "unit": "na 1000",
-        "text": "1 020,5 na 1000"
-      },
-      "ranking": {
-        "level": "pow",
-        "compared": 366,
-        "top": [
-          {
-            "rank": 1,
-            "teryt": "1432",
-            "name": "powiat warszawski zachodni",
-            "value": 1020.5,
-            "text": "1 020,5 na 1000"
-          },
-          {
-            "rank": 2,
-            "teryt": "1862",
-            "name": "powiat Przemyśl",
-            "value": 892.7,
-            "text": "892,7 na 1000"
-          },
-          {
-            "rank": 3,
-            "teryt": "1414",
-            "name": "powiat nowodworski",
-            "value": 839.3,
-            "text": "839,3 na 1000"
-          },
-          {
-            "rank": 4,
-            "teryt": "1410",
-            "name": "powiat łosicki",
-            "value": 835.2,
-            "text": "835,2 na 1000"
-          },
-          {
-            "rank": 5,
-            "teryt": "0212",
-            "name": "powiat lwówecki",
-            "value": 827.9,
-            "text": "827,9 na 1000"
-          }
-        ],
-        "bottom": [
-          {
-            "rank": 366,
-            "teryt": "0265",
-            "name": "powiat Wałbrzych",
-            "value": 475.7,
-            "text": "475,7 na 1000"
-          },
-          {
-            "rank": 365,
-            "teryt": "2805",
-            "name": "powiat ełcki",
-            "value": 476.4,
-            "text": "476,4 na 1000"
-          },
-          {
-            "rank": 364,
-            "teryt": "2463",
-            "name": "powiat Chorzów",
-            "value": 480.3,
-            "text": "480,3 na 1000"
-          },
-          {
-            "rank": 363,
-            "teryt": "0462",
-            "name": "powiat Grudziądz",
-            "value": 492.1,
-            "text": "492,1 na 1000"
-          },
-          {
-            "rank": 362,
-            "teryt": "2462",
-            "name": "powiat Bytom",
-            "value": 496.7,
-            "text": "496,7 na 1000"
-          }
-        ]
-      },
-      "context": {
-        "average": {
-          "value": 658.12,
-          "text": "658,1 na 1000",
-          "basis": "średnia 366 powiatów w rankingu"
-        },
-        "change10": "+327,0 na 1000 od 2015 r."
-      },
-      "source": {
-        "text": "GUS, BDL, 2025",
-        "bdlVarId": 60533,
-        "map": "/mapa?i=cars-per-1000&y=2025&u=1432"
-      },
-      "warnings": []
-    },
-    {
-      "kind": "premiere",
-      "premiere": {
-        "title": "Miesięczna informacja o podmiotach gospodarki narodowej w rejestrze REGON - listopad 2026",
-        "href": "/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/zmiany-strukturalne-grup-podmiotow/miesieczna-informacja-o-podmiotach-gospodarki-narodowej-w-rejestrze-regon-listopad-2026,4,119.html",
-        "date": "2026-12-11"
-      },
-      "indicatorId": "library-readers-per-1000",
-      "indicatorName": "Czytelnicy bibliotek publicznych na 1000 ludności",
-      "teryt": "0225052",
-      "unitName": "Sulików",
-      "year": 2025,
-      "title": "Czytelnicy bibliotek publicznych na 1000 ludności: 6,0 na 1000 w 2025 r. – najniższa…",
-      "sentence": "Czytelnicy bibliotek publicznych na 1000 ludności: 6,0 na 1000 w 2025 r. – najniższa wartość z 2 448 gmin w Polsce.",
-      "value": {
-        "value": 6,
-        "unit": "na 1000",
-        "text": "6,0 na 1000"
+        "value": 211.3,
+        "unit": "%",
+        "text": "211,3 %"
       },
       "ranking": {
         "level": "gmi",
-        "compared": 1699,
+        "compared": 1706,
         "top": [
           {
             "rank": 1,
-            "teryt": "1215021",
-            "name": "Sucha Beskidzka",
-            "value": 507,
-            "text": "507,0 na 1000"
+            "teryt": "2013011",
+            "name": "Wysokie Mazowieckie",
+            "value": 173.3,
+            "text": "173,3 %"
           },
           {
             "rank": 2,
-            "teryt": "1207011",
-            "name": "Limanowa",
-            "value": 497,
-            "text": "497,0 na 1000"
+            "teryt": "0618011",
+            "name": "Tomaszów Lubelski",
+            "value": 167.6,
+            "text": "167,6 %"
           },
           {
             "rank": 3,
             "teryt": "1210011",
             "name": "Grybów",
-            "value": 438,
-            "text": "438,0 na 1000"
+            "value": 162.8,
+            "text": "162,8 %"
           },
           {
             "rank": 4,
-            "teryt": "1427011",
-            "name": "Sierpc",
-            "value": 421,
-            "text": "421,0 na 1000"
+            "teryt": "0615011",
+            "name": "Radzyń Podlaski",
+            "value": 159.1,
+            "text": "159,1 %"
           },
           {
             "rank": 5,
-            "teryt": "1017012",
-            "name": "Biała",
-            "value": 390,
-            "text": "390,0 na 1000"
-          }
-        ],
-        "bottom": [
-          {
-            "rank": 1699,
-            "teryt": "0225052",
-            "name": "Sulików",
-            "value": 6,
-            "text": "6,0 na 1000"
-          },
-          {
-            "rank": 1698,
-            "teryt": "0802052",
-            "name": "Gubin",
-            "value": 7,
-            "text": "7,0 na 1000"
-          },
-          {
-            "rank": 1697,
-            "teryt": "2014052",
-            "name": "Zambrów",
-            "value": 8,
-            "text": "8,0 na 1000"
-          },
-          {
-            "rank": 1696,
-            "teryt": "2216042",
-            "name": "Stary Targ",
-            "value": 10,
-            "text": "10,0 na 1000"
-          },
-          {
-            "rank": 1695,
-            "teryt": "3213062",
-            "name": "Sławno",
-            "value": 11,
-            "text": "11,0 na 1000"
-          }
-        ]
-      },
-      "context": {
-        "average": {
-          "value": 115.96,
-          "text": "116,0 na 1000",
-          "basis": "średnia 1 699 gmin w rankingu"
-        },
-        "change10": "−34,0 na 1000 od 2015 r."
-      },
-      "source": {
-        "text": "GUS, BDL, 2025",
-        "bdlVarId": 60191,
-        "map": "/mapa?i=library-readers-per-1000&y=2025&u=0225052"
-      },
-      "warnings": []
-    },
-    {
-      "kind": "premiere",
-      "premiere": {
-        "title": "Miesięczna informacja o podmiotach gospodarki narodowej w rejestrze REGON - listopad 2026",
-        "href": "/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/zmiany-strukturalne-grup-podmiotow/miesieczna-informacja-o-podmiotach-gospodarki-narodowej-w-rejestrze-regon-listopad-2026,4,119.html",
-        "date": "2026-12-11"
-      },
-      "indicatorId": "regon-per-10k",
-      "indicatorName": "Podmioty REGON na 10 tys. ludności",
-      "teryt": "0206011",
-      "unitName": "Karpacz",
-      "year": 2025,
-      "title": "Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2…",
-      "sentence": "Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce.",
-      "value": {
-        "value": 9518,
-        "unit": "na 10 tys.",
-        "text": "9 518,0 na 10 tys."
-      },
-      "ranking": {
-        "level": "gmi",
-        "compared": 1706,
-        "top": [
-          {
-            "rank": 1,
-            "teryt": "3207043",
-            "name": "Międzyzdroje",
-            "value": 3250,
-            "text": "3 250,0 na 10 tys."
-          },
-          {
-            "rank": 2,
-            "teryt": "1465011",
-            "name": "Warszawa",
-            "value": 3209,
-            "text": "3 209,0 na 10 tys."
-          },
-          {
-            "rank": 3,
-            "teryt": "1418032",
-            "name": "Lesznowola",
-            "value": 3083,
-            "text": "3 083,0 na 10 tys."
-          },
-          {
-            "rank": 4,
-            "teryt": "1217011",
-            "name": "Zakopane",
-            "value": 2713,
-            "text": "2 713,0 na 10 tys."
-          },
-          {
-            "rank": 5,
-            "teryt": "0206041",
-            "name": "Szklarska Poręba",
-            "value": 2635,
-            "text": "2 635,0 na 10 tys."
+            "teryt": "1805011",
+            "name": "Jasło",
+            "value": 152.6,
+            "text": "152,6 %"
           }
         ],
         "bottom": [
           {
             "rank": 1706,
-            "teryt": "1420043",
-            "name": "Czerwińsk nad Wisłą",
-            "value": 522,
-            "text": "522,0 na 10 tys."
+            "teryt": "2013102",
+            "name": "Wysokie Mazowieckie",
+            "value": 20.1,
+            "text": "20,1 %"
           },
           {
             "rank": 1705,
-            "teryt": "1804032",
-            "name": "Chłopice",
-            "value": 533,
-            "text": "533,0 na 10 tys."
+            "teryt": "2802022",
+            "name": "Braniewo",
+            "value": 22.5,
+            "text": "22,5 %"
           },
           {
             "rank": 1704,
-            "teryt": "1804073",
-            "name": "Pruchnik",
-            "value": 541,
-            "text": "541,0 na 10 tys."
+            "teryt": "2209042",
+            "name": "Malbork",
+            "value": 28.1,
+            "text": "28,1 %"
           },
           {
             "rank": 1703,
-            "teryt": "0603153",
-            "name": "Rejowiec",
-            "value": 561,
-            "text": "561,0 na 10 tys."
+            "teryt": "3201022",
+            "name": "Białogard",
+            "value": 31,
+            "text": "31,0 %"
           },
           {
             "rank": 1702,
-            "teryt": "2801052",
-            "name": "Górowo Iławeckie",
-            "value": 578,
-            "text": "578,0 na 10 tys."
+            "teryt": "1021022",
+            "name": "Brzeziny",
+            "value": 36.2,
+            "text": "36,2 %"
           }
         ]
       },
       "context": {
         "average": {
-          "value": 1134.57,
-          "text": "1 134,6 na 10 tys.",
-          "basis": "średnia 1 706 gmin w rankingu"
-        },
-        "change10": "+1 564,0 na 10 tys. od 2015 r."
-      },
-      "source": {
-        "text": "GUS, BDL, 2025",
-        "bdlVarId": 60530,
-        "map": "/mapa?i=regon-per-10k&y=2025&u=0206011"
-      },
-      "warnings": [
-        "mała gmina (ok. 4 090 mieszkańców): liczby mogą silnie się wahać"
-      ]
-    },
-    {
-      "kind": "premiere",
-      "premiere": {
-        "title": "Miesięczna informacja o podmiotach gospodarki narodowej w rejestrze REGON - listopad 2026",
-        "href": "/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/zmiany-strukturalne-grup-podmiotow/miesieczna-informacja-o-podmiotach-gospodarki-narodowej-w-rejestrze-regon-listopad-2026,4,119.html",
-        "date": "2026-12-11"
-      },
-      "indicatorId": "unemployed-share-working-age",
-      "indicatorName": "Udział bezrobotnych w ludności w wieku produkcyjnym (%)",
-      "teryt": "1821022",
-      "unitName": "Cisna",
-      "year": 2025,
-      "title": "Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa…",
-      "sentence": "Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce.",
-      "value": {
-        "value": 16.6,
-        "unit": "%",
-        "text": "16,6 %"
-      },
-      "ranking": {
-        "level": "gmi",
-        "compared": 1706,
-        "top": [
-          {
-            "rank": 1,
-            "teryt": "1430012",
-            "name": "Chlewiska",
-            "value": 14.4,
-            "text": "14,4 %"
-          },
-          {
-            "rank": 2,
-            "teryt": "2801052",
-            "name": "Górowo Iławeckie",
-            "value": 13.6,
-            "text": "13,6 %"
-          },
-          {
-            "rank": 3,
-            "teryt": "0606043",
-            "name": "Izbica",
-            "value": 13.1,
-            "text": "13,1 %"
-          },
-          {
-            "rank": 4,
-            "teryt": "2606023",
-            "name": "Iwaniska",
-            "value": 12.9,
-            "text": "12,9 %"
-          },
-          {
-            "rank": 5,
-            "teryt": "3201043",
-            "name": "Tychowo",
-            "value": 12.8,
-            "text": "12,8 %"
-          }
-        ],
-        "bottom": [
-          {
-            "rank": 1706,
-            "teryt": "3021062",
-            "name": "Kleszczewo",
-            "value": 0.7,
-            "text": "0,7 %"
-          },
-          {
-            "rank": 1705,
-            "teryt": "3021052",
-            "name": "Dopiewo",
-            "value": 0.7,
-            "text": "0,7 %"
-          },
-          {
-            "rank": 1704,
-            "teryt": "3021132",
-            "name": "Rokietnica",
-            "value": 0.8,
-            "text": "0,8 %"
-          },
-          {
-            "rank": 1703,
-            "teryt": "3021093",
-            "name": "Kórnik",
-            "value": 0.8,
-            "text": "0,8 %"
-          },
-          {
-            "rank": 1702,
-            "teryt": "3021072",
-            "name": "Komorniki",
-            "value": 0.8,
-            "text": "0,8 %"
-          }
-        ]
-      },
-      "context": {
-        "average": {
-          "value": 4.62,
-          "text": "4,6 %",
-          "basis": "średnia 1 706 gmin w rankingu"
-        },
-        "change10": "−0,9 pkt proc. od 2015 r."
-      },
-      "source": {
-        "text": "GUS, BDL, 2025",
-        "bdlVarId": 79214,
-        "map": "/mapa?i=unemployed-share-working-age&y=2025&u=1821022"
-      },
-      "warnings": [
-        "mała gmina (ok. 1 669 mieszkańców): liczby mogą silnie się wahać"
-      ]
-    },
-    {
-      "kind": "premiere",
-      "premiere": {
-        "title": "Miesięczna informacja o podmiotach gospodarki narodowej w rejestrze REGON - listopad 2026",
-        "href": "/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/zmiany-strukturalne-grup-podmiotow/miesieczna-informacja-o-podmiotach-gospodarki-narodowej-w-rejestrze-regon-listopad-2026,4,119.html",
-        "date": "2026-12-11"
-      },
-      "indicatorId": "unemployment-rate",
-      "indicatorName": "Stopa bezrobocia rejestrowanego (%)",
-      "teryt": "1430",
-      "unitName": "powiat szydłowiecki",
-      "year": 2025,
-      "title": "Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w…",
-      "sentence": "Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w Polsce.",
-      "value": {
-        "value": 22.1,
-        "unit": "%",
-        "text": "22,1 %"
-      },
-      "ranking": {
-        "level": "pow",
-        "compared": 366,
-        "top": [
-          {
-            "rank": 1,
-            "teryt": "1430",
-            "name": "powiat szydłowiecki",
-            "value": 22.1,
-            "text": "22,1 %"
-          },
-          {
-            "rank": 2,
-            "teryt": "1802",
-            "name": "powiat brzozowski",
-            "value": 20.5,
-            "text": "20,5 %"
-          },
-          {
-            "rank": 3,
-            "teryt": "1821",
-            "name": "powiat leski",
-            "value": 19.7,
-            "text": "19,7 %"
-          },
-          {
-            "rank": 4,
-            "teryt": "1423",
-            "name": "powiat przysuski",
-            "value": 18.3,
-            "text": "18,3 %"
-          },
-          {
-            "rank": 5,
-            "teryt": "0619",
-            "name": "powiat włodawski",
-            "value": 17.8,
-            "text": "17,8 %"
-          }
-        ],
-        "bottom": [
-          {
-            "rank": 366,
-            "teryt": "3021",
-            "name": "powiat poznański",
-            "value": 1.2,
-            "text": "1,2 %"
-          },
-          {
-            "rank": 365,
-            "teryt": "3064",
-            "name": "powiat Poznań",
-            "value": 1.4,
-            "text": "1,4 %"
-          },
-          {
-            "rank": 364,
-            "teryt": "2469",
-            "name": "powiat Katowice",
-            "value": 1.5,
-            "text": "1,5 %"
-          },
-          {
-            "rank": 363,
-            "teryt": "1465",
-            "name": "powiat Warszawa",
-            "value": 1.5,
-            "text": "1,5 %"
-          },
-          {
-            "rank": 362,
-            "teryt": "3008",
-            "name": "powiat kępiński",
-            "value": 1.6,
-            "text": "1,6 %"
-          }
-        ]
-      },
-      "context": {
-        "average": {
-          "value": 7.99,
-          "text": "8,0 %",
-          "basis": "średnia 366 powiatów w rankingu"
-        },
-        "change10": "−8,7 pkt proc. od 2015 r."
-      },
-      "source": {
-        "text": "GUS, BDL, 2025",
-        "bdlVarId": 461691,
-        "map": "/mapa?i=unemployment-rate&y=2025&u=1430"
-      },
-      "warnings": []
-    },
-    {
-      "kind": "premiere",
-      "premiere": {
-        "title": "Walory turystyczne w powiatach i ich otoczeniu w 2025 r.",
-        "href": "/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html",
-        "date": "2026-12-10"
-      },
-      "indicatorId": "tourist-nights-per-1000",
-      "indicatorName": "Noclegi udzielone turystom na 1000 ludności",
-      "teryt": "3208",
-      "unitName": "powiat kołobrzeski",
-      "year": 2025,
-      "title": "Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa…",
-      "sentence": "Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa wartość z 367 powiatów w Polsce.",
-      "value": {
-        "value": 81629.81,
-        "unit": "na 1000",
-        "text": "81 629,8 na 1000"
-      },
-      "ranking": {
-        "level": "pow",
-        "compared": 353,
-        "top": [
-          {
-            "rank": 1,
-            "teryt": "3208",
-            "name": "powiat kołobrzeski",
-            "value": 81629.81,
-            "text": "81 629,8 na 1000"
-          },
-          {
-            "rank": 2,
-            "teryt": "1217",
-            "name": "powiat tatrzański",
-            "value": 63739.08,
-            "text": "63 739,1 na 1000"
-          },
-          {
-            "rank": 3,
-            "teryt": "0206",
-            "name": "powiat karkonoski",
-            "value": 60969.67,
-            "text": "60 969,7 na 1000"
-          },
-          {
-            "rank": 4,
-            "teryt": "3263",
-            "name": "powiat Świnoujście",
-            "value": 55260.64,
-            "text": "55 260,6 na 1000"
-          },
-          {
-            "rank": 5,
-            "teryt": "3207",
-            "name": "powiat kamieński",
-            "value": 51557.91,
-            "text": "51 557,9 na 1000"
-          }
-        ],
-        "bottom": [
-          {
-            "rank": 353,
-            "teryt": "1437",
-            "name": "powiat żuromiński",
-            "value": 44.83,
-            "text": "44,8 na 1000"
-          },
-          {
-            "rank": 352,
-            "teryt": "1203",
-            "name": "powiat chrzanowski",
-            "value": 58.66,
-            "text": "58,7 na 1000"
-          },
-          {
-            "rank": 351,
-            "teryt": "1436",
-            "name": "powiat zwoleński",
-            "value": 122.92,
-            "text": "122,9 na 1000"
-          },
-          {
-            "rank": 350,
-            "teryt": "1429",
-            "name": "powiat sokołowski",
-            "value": 125.77,
-            "text": "125,8 na 1000"
-          },
-          {
-            "rank": 349,
-            "teryt": "0610",
-            "name": "powiat łęczyński",
-            "value": 126.5,
-            "text": "126,5 na 1000"
-          }
-        ]
-      },
-      "context": {
-        "average": {
-          "value": 2848.9,
-          "text": "2 848,9 na 1000",
-          "basis": "średnia 353 powiatów w rankingu"
-        },
-        "change10": "+27 556,1 na 1000 od 2015 r."
-      },
-      "source": {
-        "text": "GUS, BDL, 2025",
-        "bdlVarId": 60298,
-        "map": "/mapa?i=tourist-nights-per-1000&y=2025&u=3208"
-      },
-      "warnings": []
-    },
-    {
-      "kind": "premiere",
-      "premiere": {
-        "title": "Przedsiębiorstwa aktywne w 3 kwartale 2026 r.",
-        "href": "/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/przedsiebiorstwa-aktywne-w-3-kwartale-2026-r-,42,8.html",
-        "date": "2026-12-10"
-      },
-      "indicatorId": "share-65plus",
-      "indicatorName": "Udział ludności 65+ (%)",
-      "teryt": "2005052",
-      "unitName": "Dubicze Cerkiewne",
-      "year": 2025,
-      "title": "Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce.",
-      "sentence": "Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce.",
-      "value": {
-        "value": 36.2,
-        "unit": "%",
-        "text": "36,2 %"
-      },
-      "ranking": {
-        "level": "gmi",
-        "compared": 1706,
-        "top": [
-          {
-            "rank": 1,
-            "teryt": "0401021",
-            "name": "Ciechocinek",
-            "value": 32.1,
-            "text": "32,1 %"
-          },
-          {
-            "rank": 2,
-            "teryt": "2610011",
-            "name": "Skarżysko-Kamienna",
-            "value": 30.3,
-            "text": "30,3 %"
-          },
-          {
-            "rank": 3,
-            "teryt": "0208051",
-            "name": "Polanica-Zdrój",
-            "value": 30,
-            "text": "30,0 %"
-          },
-          {
-            "rank": 4,
-            "teryt": "2607011",
-            "name": "Ostrowiec Świętokrzyski",
-            "value": 29.5,
-            "text": "29,5 %"
-          },
-          {
-            "rank": 5,
-            "teryt": "2611011",
-            "name": "Starachowice",
-            "value": 29.2,
-            "text": "29,2 %"
-          }
-        ],
-        "bottom": [
-          {
-            "rank": 1706,
-            "teryt": "3021062",
-            "name": "Kleszczewo",
-            "value": 9.7,
-            "text": "9,7 %"
-          },
-          {
-            "rank": 1705,
-            "teryt": "3021072",
-            "name": "Komorniki",
-            "value": 10.5,
-            "text": "10,5 %"
-          },
-          {
-            "rank": 1704,
-            "teryt": "1418032",
-            "name": "Lesznowola",
-            "value": 10.6,
-            "text": "10,6 %"
-          },
-          {
-            "rank": 1703,
-            "teryt": "2215102",
-            "name": "Wejherowo",
-            "value": 10.9,
-            "text": "10,9 %"
-          },
-          {
-            "rank": 1702,
-            "teryt": "3021052",
-            "name": "Dopiewo",
-            "value": 11,
-            "text": "11,0 %"
-          }
-        ]
-      },
-      "context": {
-        "average": {
-          "value": 19.91,
-          "text": "19,9 %",
-          "basis": "średnia 1 706 gmin w rankingu"
-        },
-        "change10": "−3,3 pkt proc. od 2015 r."
-      },
-      "source": {
-        "text": "GUS, BDL, 2025",
-        "bdlVarId": 634989,
-        "map": "/mapa?i=share-65plus&y=2025&u=2005052"
-      },
-      "warnings": [
-        "mała gmina (ok. 1 261 mieszkańców): liczby mogą silnie się wahać"
-      ]
-    },
-    {
-      "kind": "premiere",
-      "premiere": {
-        "title": "Budownictwo w 1-3 kwartale 2026 r.",
-        "href": "/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html",
-        "date": "2026-12-10"
-      },
-      "indicatorId": "dwelling-area-per-person",
-      "indicatorName": "Przeciętna pow. użytkowa mieszkania na osobę (m²)",
-      "teryt": "3207013",
-      "unitName": "Dziwnów",
-      "year": 2025,
-      "title": "Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2…",
-      "sentence": "Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce.",
-      "value": {
-        "value": 97.1,
-        "unit": "m²",
-        "text": "97,1 m²"
-      },
-      "ranking": {
-        "level": "gmi",
-        "compared": 1706,
-        "top": [
-          {
-            "rank": 1,
-            "teryt": "3207043",
-            "name": "Międzyzdroje",
-            "value": 66.3,
-            "text": "66,3 m²"
-          },
-          {
-            "rank": 2,
-            "teryt": "1421052",
-            "name": "Nadarzyn",
-            "value": 56.5,
-            "text": "56,5 m²"
-          },
-          {
-            "rank": 3,
-            "teryt": "0206041",
-            "name": "Szklarska Poręba",
-            "value": 56.1,
-            "text": "56,1 m²"
-          },
-          {
-            "rank": 4,
-            "teryt": "2403031",
-            "name": "Wisła",
-            "value": 54.1,
-            "text": "54,1 m²"
-          },
-          {
-            "rank": 5,
-            "teryt": "1418023",
-            "name": "Konstancin-Jeziorna",
-            "value": 53.9,
-            "text": "53,9 m²"
-          }
-        ],
-        "bottom": [
-          {
-            "rank": 1706,
-            "teryt": "2811032",
-            "name": "Kozłowo",
-            "value": 23.1,
-            "text": "23,1 m²"
-          },
-          {
-            "rank": 1705,
-            "teryt": "2216042",
-            "name": "Stary Targ",
-            "value": 23.1,
-            "text": "23,1 m²"
-          },
-          {
-            "rank": 1704,
-            "teryt": "2207022",
-            "name": "Gardeja",
-            "value": 23.1,
-            "text": "23,1 m²"
-          },
-          {
-            "rank": 1703,
-            "teryt": "2212042",
-            "name": "Główczyce",
-            "value": 23.6,
-            "text": "23,6 m²"
-          },
-          {
-            "rank": 1702,
-            "teryt": "2807063",
-            "name": "Susz",
-            "value": 23.7,
-            "text": "23,7 m²"
-          }
-        ]
-      },
-      "context": {
-        "average": {
-          "value": 32.53,
-          "text": "32,5 m²",
+          "value": 91.47,
+          "text": "91,5 %",
           "basis": "średnia 1 706 gmin w rankingu"
         }
       },
       "source": {
         "text": "GUS, BDL, 2025",
-        "bdlVarId": 60573,
-        "map": "/mapa?i=dwelling-area-per-person&y=2025&u=3207013"
+        "bdlVarId": 1617169,
+        "map": "/mapa?i=preschool-3-6&y=2025&u=1405021"
       },
       "warnings": [
-        "mała gmina (ok. 3 488 mieszkańców): liczby mogą silnie się wahać",
-        "zmiana granic w ostatnich 10 latach: nie porównuj ze starszymi latami"
+        "mała gmina (ok. 3 708 mieszkańców): liczby mogą silnie się wahać"
       ]
+    },
+    {
+      "kind": "extreme",
+      "indicatorId": "preschool-3-6",
+      "indicatorName": "Wychowanie przedszkolne, dzieci 3–6 lat (%)",
+      "teryt": "2013102",
+      "unitName": "Wysokie Mazowieckie",
+      "year": 2025,
+      "title": "Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479…",
+      "sentence": "Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479 gmin w Polsce.",
+      "value": {
+        "value": 20.1,
+        "unit": "%",
+        "text": "20,1 %"
+      },
+      "ranking": {
+        "level": "gmi",
+        "compared": 1706,
+        "top": [
+          {
+            "rank": 1,
+            "teryt": "2013011",
+            "name": "Wysokie Mazowieckie",
+            "value": 173.3,
+            "text": "173,3 %"
+          },
+          {
+            "rank": 2,
+            "teryt": "0618011",
+            "name": "Tomaszów Lubelski",
+            "value": 167.6,
+            "text": "167,6 %"
+          },
+          {
+            "rank": 3,
+            "teryt": "1210011",
+            "name": "Grybów",
+            "value": 162.8,
+            "text": "162,8 %"
+          },
+          {
+            "rank": 4,
+            "teryt": "0615011",
+            "name": "Radzyń Podlaski",
+            "value": 159.1,
+            "text": "159,1 %"
+          },
+          {
+            "rank": 5,
+            "teryt": "1805011",
+            "name": "Jasło",
+            "value": 152.6,
+            "text": "152,6 %"
+          }
+        ],
+        "bottom": [
+          {
+            "rank": 1706,
+            "teryt": "2013102",
+            "name": "Wysokie Mazowieckie",
+            "value": 20.1,
+            "text": "20,1 %"
+          },
+          {
+            "rank": 1705,
+            "teryt": "2802022",
+            "name": "Braniewo",
+            "value": 22.5,
+            "text": "22,5 %"
+          },
+          {
+            "rank": 1704,
+            "teryt": "2209042",
+            "name": "Malbork",
+            "value": 28.1,
+            "text": "28,1 %"
+          },
+          {
+            "rank": 1703,
+            "teryt": "3201022",
+            "name": "Białogard",
+            "value": 31,
+            "text": "31,0 %"
+          },
+          {
+            "rank": 1702,
+            "teryt": "1021022",
+            "name": "Brzeziny",
+            "value": 36.2,
+            "text": "36,2 %"
+          }
+        ]
+      },
+      "context": {
+        "average": {
+          "value": 91.47,
+          "text": "91,5 %",
+          "basis": "średnia 1 706 gmin w rankingu"
+        }
+      },
+      "source": {
+        "text": "GUS, BDL, 2025",
+        "bdlVarId": 1617169,
+        "map": "/mapa?i=preschool-3-6&y=2025&u=2013102"
+      },
+      "warnings": []
+    },
+    {
+      "kind": "extreme",
+      "indicatorId": "income-per-capita",
+      "indicatorName": "Dochody budżetu gminy na mieszkańca (zł)",
+      "teryt": "0407042",
+      "unitName": "Inowrocław",
+      "year": 2025,
+      "title": "Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) –…",
+      "sentence": "Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) – największy wzrost z 1 731 gmin w Polsce.",
+      "value": {
+        "value": 19212.77,
+        "unit": "zł",
+        "text": "19 213 zł"
+      },
+      "ranking": {
+        "level": "gmi",
+        "compared": 1706,
+        "top": [
+          {
+            "rank": 1,
+            "teryt": "0208083",
+            "name": "Lądek-Zdrój",
+            "value": 21715.25,
+            "text": "21 715 zł"
+          },
+          {
+            "rank": 2,
+            "teryt": "0216032",
+            "name": "Grębocice",
+            "value": 19923.43,
+            "text": "19 923 zł"
+          },
+          {
+            "rank": 3,
+            "teryt": "3207043",
+            "name": "Międzyzdroje",
+            "value": 19903.39,
+            "text": "19 903 zł"
+          },
+          {
+            "rank": 4,
+            "teryt": "0407042",
+            "name": "Inowrocław",
+            "value": 19212.77,
+            "text": "19 213 zł"
+          },
+          {
+            "rank": 5,
+            "teryt": "1821052",
+            "name": "Solina",
+            "value": 17719.3,
+            "text": "17 719 zł"
+          }
+        ],
+        "bottom": [
+          {
+            "rank": 1706,
+            "teryt": "2416011",
+            "name": "Poręba",
+            "value": 5989.86,
+            "text": "5 990 zł"
+          },
+          {
+            "rank": 1705,
+            "teryt": "0607011",
+            "name": "Kraśnik",
+            "value": 6073.85,
+            "text": "6 074 zł"
+          },
+          {
+            "rank": 1704,
+            "teryt": "1805042",
+            "name": "Jasło",
+            "value": 6107.12,
+            "text": "6 107 zł"
+          },
+          {
+            "rank": 1703,
+            "teryt": "0603032",
+            "name": "Chełm",
+            "value": 6128.97,
+            "text": "6 129 zł"
+          },
+          {
+            "rank": 1702,
+            "teryt": "0212013",
+            "name": "Gryfów Śląski",
+            "value": 6216.52,
+            "text": "6 217 zł"
+          }
+        ]
+      },
+      "context": {
+        "average": {
+          "value": 8890.88,
+          "text": "8 891 zł",
+          "basis": "średnia 1 706 gmin w rankingu"
+        },
+        "change10": "+433,1% od 2015 r."
+      },
+      "source": {
+        "text": "GUS, BDL, 2025",
+        "bdlVarId": 76973,
+        "map": "/mapa?i=income-per-capita&y=2025&u=0407042"
+      },
+      "warnings": []
     }
   ]
 }
