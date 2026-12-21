@@ -35,10 +35,36 @@
     {
       "kamera": "24",
       "zagadka": true,
-      "lektor": "Zgadnij które. Podpowiedź: Śląsk. Masz trzy sekundy. Trzy. dwa. jeden.",
+      "lektor": "Zgadnij które. Podpowiedź: Śląsk. Masz trzy sekundy.",
       "wycinek": [
         6.0,
+        9.6
+      ]
+    },
+    {
+      "kamera": "24",
+      "zagadka": true,
+      "lektor": "Trzy. dwa. jeden.",
+      "wycinek": [
+        9.6,
         12.6
+      ]
+    },
+    {
+      "zakresl": "2462011",
+      "teza": [
+        "Bytom"
+      ],
+      "liczba": {
+        "teryt": "2462011",
+        "rok": 2002,
+        "podpis": "mieszkańców w 2002 roku, {nazwa}"
+      },
+      "napis": "Bytom.",
+      "lektor": "Bytom.",
+      "wycinek": [
+        12.6,
+        13.23
       ]
     },
     {
@@ -52,10 +78,10 @@
         "rok": 2002,
         "podpis": "mieszkańców w 2002 roku, {nazwa}"
       },
-      "napis": "Bytom. W 2002 roku ponad 192 tysiące ludzi.",
-      "lektor": "Bytom. W dwa tysiące drugim roku ponad sto dziewięćdziesiąt dwa tysiące ludzi.",
+      "napis": "W 2002 roku ponad 192 tysiące ludzi.",
+      "lektor": "W dwa tysiące drugim roku ponad sto dziewięćdziesiąt dwa tysiące ludzi.",
       "wycinek": [
-        12.6,
+        13.23,
         17.52
       ]
     },

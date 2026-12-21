@@ -43,10 +43,36 @@
     },
     {
       "zagadka": true,
-      "lektor": "Podpowiedź: Kaszuby. Masz trzy sekundy. Trzy. dwa. jeden.",
+      "lektor": "Podpowiedź: Kaszuby. Masz trzy sekundy.",
       "wycinek": [
         7.88,
+        11.0
+      ]
+    },
+    {
+      "zagadka": true,
+      "lektor": "Trzy. dwa. jeden.",
+      "wycinek": [
+        11.0,
         14.02
+      ]
+    },
+    {
+      "zakresl": "2205042",
+      "teza": [
+        "Sierakowice"
+      ],
+      "liczba": {
+        "teryt": "2205042",
+        "zaokraglenie": 1,
+        "przyrostek": "",
+        "podpis": "urodzeń więcej niż zgonów, na 1000 osób"
+      },
+      "napis": "Sierakowice.",
+      "lektor": "Sierakowice.",
+      "wycinek": [
+        14.02,
+        15.05
       ]
     },
     {
@@ -61,10 +87,10 @@
         "przyrostek": "",
         "podpis": "urodzeń więcej niż zgonów, na 1000 osób"
       },
-      "napis": "Sierakowice. Na 1000 mieszkańców rodzi się prawie 7 dzieci więcej, niż umiera osób.",
-      "lektor": "Sierakowice. Na tysiąc mieszkańców rodzi się prawie siedem dzieci więcej, niż umiera osób.",
+      "napis": "Na 1000 mieszkańców rodzi się prawie 7 dzieci więcej, niż umiera osób.",
+      "lektor": "Na tysiąc mieszkańców rodzi się prawie siedem dzieci więcej, niż umiera osób.",
       "wycinek": [
-        14.02,
+        15.05,
         19.92
       ]
     },

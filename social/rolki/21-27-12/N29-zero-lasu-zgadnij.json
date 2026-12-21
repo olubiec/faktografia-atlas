@@ -16,7 +16,7 @@
   "podtytul": "Lesistość, % powierzchni, gminy, 2025",
   "teza": [
     "0% lasu.",
-    "Zgadnij, gdzie"
+    "Zgadnij te gminy"
   ],
   "dlugosc": [
     25,
@@ -35,9 +35,17 @@
     },
     {
       "zagadka": true,
-      "lektor": "Zgadnij, gdzie są. Podpowiedź: to prawie same miasta. Masz trzy sekundy. Trzy. dwa. jeden.",
+      "lektor": "Zgadnij, gdzie są. Podpowiedź: to prawie same miasta. Masz trzy sekundy.",
       "wycinek": [
         3.9,
+        8.83
+      ]
+    },
+    {
+      "zagadka": true,
+      "lektor": "Trzy. dwa. jeden.",
+      "wycinek": [
+        8.83,
         11.78
       ]
     },
