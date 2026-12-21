@@ -223,7 +223,7 @@ _poniedziałek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ⚠️ Odświeżenie tego kalendarza · 74 przebiegi (✅ 41, ❌ 33) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50738703449)
+- ⚠️ Odświeżenie tego kalendarza · 75 przebiegów (✅ 42, ❌ 33) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50738703449)
 
 **📣 Pomysły na media w dniu premiery:**
 
