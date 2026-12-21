@@ -1,0 +1,118 @@
+{
+  "nr": "K3",
+  "slug": "place-listopad",
+  "format": "F4 / K",
+  "publikacja": "pn 21.12, 17:30",
+  "data": "Listopad 2026",
+  "sceny": [
+    {
+      "typ": "liczba",
+      "teza": [
+        "Nowa średnia pensja"
+      ],
+      "liczba": "9 597",
+      "podpis": "zł brutto, przeciętna pensja w firmach, listopad 2026",
+      "start": 0.0,
+      "lektor": "Dziewięć tysięcy pięćset dziewięćdziesiąt siedem złotych brutto. Tyle wynosi nowa średnia pensja w firmach.",
+      "napis": "9597 złotych brutto. Tyle wynosi nowa średnia pensja w firmach."
+    },
+    {
+      "typ": "tekst",
+      "teza": [
+        "Nowa średnia pensja"
+      ],
+      "linie": [
+        "Większość ludzi",
+        "tyle nie dostaje"
+      ],
+      "start": 6.48,
+      "lektor": "Ale większość ludzi tyle nie dostaje."
+    },
+    {
+      "typ": "slupki",
+      "teza": [
+        "Prawie 6% więcej"
+      ],
+      "slupki": [
+        {
+          "nazwa": "listopad 2025",
+          "tekst": "9 078 zł",
+          "v": 9078
+        },
+        {
+          "nazwa": "listopad 2026",
+          "tekst": "9 597 zł",
+          "v": 9597
+        }
+      ],
+      "podpis": "+5,7% rok do roku",
+      "start": 8.68,
+      "lektor": "Rok temu było dziewięć tysięcy siedemdziesiąt osiem. Czyli prawie sześć procent więcej.",
+      "napis": "Rok temu było 9078. Czyli prawie 6% więcej."
+    },
+    {
+      "typ": "liczba",
+      "teza": [
+        "Na rękę"
+      ],
+      "liczba": "6 870",
+      "podpis": "zł netto, w przybliżeniu (umowa o pracę)",
+      "start": 14.2,
+      "lektor": "Na rękę to około sześciu tysięcy ośmiuset siedemdziesięciu złotych.",
+      "napis": "Na rękę to około 6870 złotych."
+    },
+    {
+      "typ": "slupki",
+      "teza": [
+        "Pensje rosną",
+        "szybciej niż ceny"
+      ],
+      "slupki": [
+        {
+          "nazwa": "Pensje",
+          "tekst": "+5,7%",
+          "v": 5.7
+        },
+        {
+          "nazwa": "Ceny",
+          "tekst": "+3,1%",
+          "v": 3.1
+        }
+      ],
+      "podpis": "rok do roku, listopad 2026",
+      "start": 18.32,
+      "lektor": "Pensje rosną szybciej niż ceny, więc za wypłatę kupisz trochę więcej niż rok temu."
+    },
+    {
+      "typ": "tekst",
+      "teza": [
+        "Dlaczego większość",
+        "jest poniżej?"
+      ],
+      "linie": [
+        "Kilka bardzo",
+        "wysokich pensji",
+        "ciągnie średnią w górę"
+      ],
+      "start": 23.28,
+      "lektor": "Jedno z wyjaśnień, czemu większość jest poniżej: kilka bardzo wysokich pensji ciągnie średnią w górę."
+    },
+    {
+      "typ": "tekst",
+      "teza": [
+        "A ty?"
+      ],
+      "linie": [
+        "Jesteś powyżej",
+        "czy poniżej?"
+      ],
+      "start": 29.72,
+      "lektor": "Jesteś powyżej czy poniżej? Napisz."
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

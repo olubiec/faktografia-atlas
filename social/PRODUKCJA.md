@@ -15,6 +15,8 @@ Cel: **każdą rolkę robimy z gotowych części**. Nowa rolka = nowy brief i no
 **Wniosek:** ElevenLabs + generator + aplikacje platform wystarczą. Muzyki nie generujemy – dźwięk dodajemy w aplikacji (`PLATFORMY.md` §2). Canva jest dodatkiem do relacji i grafik profilu. Nie kupujemy niczego więcej, dopóki średni czas oglądania nie przekroczy 40% (`WYNIKI.md`).
 
 ## 2. Generator – brakujące ogniwo (do zrobienia raz)
+**21.12:** jedyne narzędzie do renderu to `olubiec/rolki` (gałąź `claude/zagadka-odliczanie`). Instrukcja: `README.md` na górze tego folderu. Filmy zrobione innym rendererem nie idą do publikacji.
+
 **Stan (30.11, wieczór):** ✅ generator przebudowany na wygląd strony (jak pierwsza rolka) i sprawdzony na rolce 01 – prywatne repo `faktografia-rolki` (instrukcja w jego `README.md`). Nie może być w tym repo (AGENTS.md).
 
 Jak działa:

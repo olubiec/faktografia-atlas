@@ -1,0 +1,149 @@
+{
+  "nr": "N29",
+  "slug": "zero-lasu-zgadnij",
+  "format": "F7 / E",
+  "publikacja": "sob 26.12, 20:00",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Lesistość.",
+  "wskaznik": "forest-cover",
+  "przedzialy": [
+    10,
+    20,
+    30,
+    40
+  ],
+  "podtytul": "Lesistość, % powierzchni, gminy, 2025",
+  "teza": [
+    "0% lasu.",
+    "Zgadnij, gdzie"
+  ],
+  "dlugosc": [
+    25,
+    45
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "zagadka": true,
+      "napis": "0% lasu. Tyle ma 17 gmin w Polsce.",
+      "lektor": "Zero procent lasu. Tyle ma siedemnaście gmin w Polsce.",
+      "wycinek": [
+        0.0,
+        3.9
+      ]
+    },
+    {
+      "zagadka": true,
+      "lektor": "Zgadnij, gdzie są. Podpowiedź: to prawie same miasta. Masz trzy sekundy. Trzy. dwa. jeden.",
+      "wycinek": [
+        3.9,
+        11.78
+      ]
+    },
+    {
+      "teza": [
+        "Inowrocław, Malbork,",
+        "Piastów, Sandomierz"
+      ],
+      "liczba": {
+        "tekst": "0%",
+        "v": 0,
+        "podpis": "lasu, m.in. w tych miastach"
+      },
+      "lektor": "Między innymi Inowrocław, Malbork, Piastów i Sandomierz.",
+      "wycinek": [
+        11.78,
+        16.13
+      ]
+    },
+    {
+      "kamera": [
+        "2204072",
+        "2804032"
+      ],
+      "zakresl": "2204072",
+      "teza": [
+        "Są też trzy wsie"
+      ],
+      "liczba": {
+        "tekst": "0%",
+        "v": 0,
+        "podpis": "lasu w Suchym Dębie i Gronowie Elbląskim"
+      },
+      "lektor": "Są też trzy wsie, w tym Suchy Dąb i Gronowo Elbląskie na Żuławach.",
+      "wycinek": [
+        16.13,
+        20.77
+      ]
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "teza": [
+        "Typowa gmina: 22%"
+      ],
+      "liczba": {
+        "tekst": "22%",
+        "v": 22,
+        "podpis": "lasu w typowej gminie"
+      },
+      "napis": "W typowej gminie las to 22%.",
+      "lektor": "W typowej gminie las to dwadzieścia dwa procent.",
+      "wycinek": [
+        20.77,
+        23.84
+      ]
+    },
+    {
+      "kamera": "1821022",
+      "zakresl": "1821022",
+      "teza": [
+        "Cisna: 88%"
+      ],
+      "liczba": {
+        "teryt": "1821022",
+        "przyrostek": "%",
+        "podpis": "lasu, gmina {nazwa}"
+      },
+      "napis": "W Cisnej, którą pokazałem w Wigilię, 88.",
+      "lektor": "W Cisnej, którą pokazałem w Wigilię, osiemdziesiąt osiem.",
+      "wycinek": [
+        23.84,
+        27.81
+      ]
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "kamera": [
+        "2204072",
+        "2804032"
+      ],
+      "zakresl": null,
+      "liczba": null,
+      "lektor": "Jedno z wyjaśnień: miasta są zabudowane, a Żuławy to płaska, żyzna ziemia, więc od wieków są tam pola.",
+      "wycinek": [
+        27.81,
+        34.94
+      ]
+    },
+    {
+      "teza": [
+        "A u ciebie?"
+      ],
+      "kamera": "polska",
+      "lektor": "Ile lasu jest u ciebie? Napisz.",
+      "wycinek": [
+        34.94,
+        36.99
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

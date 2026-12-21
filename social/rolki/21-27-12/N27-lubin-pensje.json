@@ -1,0 +1,176 @@
+{
+  "nr": "N27",
+  "slug": "lubin-pensje",
+  "format": "F3 / B",
+  "publikacja": "wt 22.12, 20:00",
+  "poziom": "powiat",
+  "rok": 2025,
+  "tytul": "Przeciętne wynagrodzenie brutto.",
+  "wskaznik": "avg-wage",
+  "przedzialy": [
+    7700,
+    8000,
+    8600,
+    10000
+  ],
+  "podtytul": "Przeciętne wynagrodzenie brutto, zł, powiaty, 2025",
+  "teza": [
+    "Najwyższe pensje?",
+    "Nie w Warszawie"
+  ],
+  "dlugosc": [
+    25,
+    45
+  ],
+  "sceny": [
+    {
+      "kamera": "0211",
+      "zakresl": "0211",
+      "liczba": {
+        "teryt": "0211",
+        "podpis": "zł brutto, średnia pensja, {nazwa}"
+      },
+      "napis": "Prawie 15 tysięcy złotych średniej pensji.",
+      "lektor": "Prawie piętnaście tysięcy złotych średniej pensji.",
+      "wycinek": [
+        0.0,
+        3.05
+      ]
+    },
+    {
+      "lektor": "I to nie jest Warszawa.",
+      "wycinek": [
+        3.05,
+        4.44
+      ]
+    },
+    {
+      "lektor": "To powiat lubiński na Dolnym Śląsku.",
+      "wycinek": [
+        4.44,
+        6.84
+      ]
+    },
+    {
+      "kamera": "2467",
+      "zakresl": "2467",
+      "liczba": {
+        "teryt": "2467",
+        "podpis": "zł brutto, {nazwa}"
+      },
+      "napis": "Na drugim miejscu Jastrzębie-Zdrój: prawie 13 tysięcy.",
+      "lektor": "Na drugim miejscu Jastrzębie-Zdrój: prawie trzynaście tysięcy.",
+      "wycinek": [
+        6.84,
+        10.84
+      ]
+    },
+    {
+      "kamera": "1465",
+      "zakresl": "1465",
+      "liczba": {
+        "teryt": "1465",
+        "podpis": "zł brutto, {nazwa}"
+      },
+      "napis": "Warszawa dopiero na trzecim: niecałe 12.",
+      "lektor": "Warszawa dopiero na trzecim: niecałe dwanaście.",
+      "wycinek": [
+        10.84,
+        14.01
+      ]
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "liczba": {
+        "tekst": "8 100",
+        "v": 8100,
+        "podpis": "zł brutto w typowym powiecie"
+      },
+      "napis": "W typowym powiecie 8100.",
+      "lektor": "W typowym powiecie osiem tysięcy sto.",
+      "wycinek": [
+        14.01,
+        16.74
+      ]
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "kamera": [
+        "0211",
+        "2467"
+      ],
+      "etykiety": [
+        "0211",
+        "2467"
+      ],
+      "liczba": null,
+      "lektor": "Jedno z wyjaśnień: kopalnie. Pod Lubinem miedź, w Jastrzębiu węgiel.",
+      "wycinek": [
+        16.74,
+        21.36
+      ]
+    },
+    {
+      "lektor": "Dobrze płatna praca w kopalni podnosi średnią całego powiatu.",
+      "wycinek": [
+        21.36,
+        25.2
+      ]
+    },
+    {
+      "teza": [
+        "Na samym dole"
+      ],
+      "kamera": "3012",
+      "zakresl": "3012",
+      "etykiety": [],
+      "liczba": {
+        "teryt": "3012",
+        "podpis": "zł brutto, {nazwa}"
+      },
+      "napis": "Na samym dole powiat krotoszyński: niecałe 6,5 tysiąca.",
+      "lektor": "Na samym dole powiat krotoszyński: niecałe sześć i pół tysiąca.",
+      "wycinek": [
+        25.2,
+        29.68
+      ]
+    },
+    {
+      "liczba": {
+        "iloraz": [
+          "0211",
+          "3012"
+        ],
+        "zaokraglenie": 1,
+        "podpis": "tyle razy więcej w powiecie lubińskim"
+      },
+      "napis": "Ponad 2 razy mniej.",
+      "lektor": "Ponad dwa razy mniej.",
+      "wycinek": [
+        29.68,
+        31.54
+      ]
+    },
+    {
+      "teza": [
+        "A u ciebie?"
+      ],
+      "kamera": "polska",
+      "zakresl": null,
+      "liczba": null,
+      "lektor": "Ile średnio zarabia się u ciebie? Napisz powiat.",
+      "wycinek": [
+        31.54,
+        34.51
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

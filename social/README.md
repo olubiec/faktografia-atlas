@@ -1,5 +1,12 @@
 # Social media – Faktografia (od 30.11.2026)
 
+> **Filmy renderujemy TYLKO generatorem z repo [`olubiec/rolki`](https://github.com/olubiec/rolki)** (decyzja 21.12, po tym, jak filmy na 21–27.12 zrobiono najpierw własnym skryptem: ciemne tło, inny krój, napisy w obrazie – do kosza). Żadnych własnych rendererów (PIL, ffmpeg-owe nakładki, Canva). Najnowsza wersja generatora jest na gałęzi `claude/zagadka-odliczanie` (zawiera ciągłe nagranie, brak źródła na ekranie, odliczanie w zagadce i szablon `src/k1.js` dla liczby dnia bez mapy); `main` tego repo jest starszy.
+> - Klon obok tego repo: `git clone https://github.com/olubiec/rolki ../rolki && git -C ../rolki checkout claude/zagadka-odliczanie`
+> - Film z mapą: `node src/render.js ../faktografia-atlas/social/rolki/<tydzień>/<NN-nazwa>.json --lektor <nagranie.mp3> [--podglad] [--kadry 3,9,15] [--wyjscie DIR]`
+> - Liczba dnia GUS bez mapy (F4): `node src/k1.js <plik.json> [--podglad]`, nagranie w `wyjscie/<nr>-<slug>/lektor.mp3`
+> - Sceny dzielimy polem `wycinek` z czasami słów nagrania (wycinki ciągłe = dźwięk bez cięć). Wzór: `rolki/15-21-12/` i `rolki/21-27-12/`.
+> - Zanim cokolwiek nagrasz lub wyrenderujesz, przeczytaj `PLAN-15-21-12.md` (głos, generator, opisy) i `ROLKA.md` §3–§5 (wygląd).
+
 **Jedno zdanie:** pokazujemy **odkrycia, nie tematy** – każda rolka to jedna teza, jedna liczba z GUS i jedna mapa, napisana na ekranie od pierwszej klatki.
 
 Ten folder zastępuje wszystkie wcześniejsze wytyczne (stary format „mała analiza”, 53 s, „Mapa tygodnia”, „Gmina na życzenie”). **Wygląd i sposób mówienia pierwszej rolki zostają** (decyzja 30.11 wieczór, `ROLKA.md`): rolka wygląda jak strona. Stare pliki są tylko w historii git (do commita `c601543`). **Gdy coś poza tym folderem mówi inaczej, obowiązuje ten folder.**
