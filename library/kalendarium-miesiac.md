@@ -277,7 +277,7 @@ _niedziela_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ❌ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50674673840)
-- ⚠️ Odświeżenie tego kalendarza · 27 przebiegów (✅ 21, ❌ 6) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50671287424)
+- ⚠️ Odświeżenie tego kalendarza · 26 przebiegów (✅ 21, ❌ 5) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50675751145)
 
 ### 2026-12-19
 
