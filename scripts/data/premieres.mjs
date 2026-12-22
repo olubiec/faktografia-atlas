@@ -128,6 +128,21 @@ export function updateLedger(prev, { today, premieres, factsOf }) {
   return { updated: today, entries };
 }
 
+/** Powody odrzucenia, których nie zapisujemy w księdze (zmienna i tak nigdy nie trafi do biblioteki). */
+export const DROPPED_REASONS = new Set(['poza-wytycznymi']);
+
+/**
+ * Księga do zapisu na gałęzi data/library: bez zmiennych odrzuconych jako „poza wytycznymi”.
+ * Ogólne publikacje łapią dziesiątki tysięcy zmiennych katalogu (99% wpisów księgi), przez co plik przekroczył
+ * limit GitHuba 100 MB i push robota był odrzucany. Takie zmienne są w stanie końcowym, nikt ich nie czyta
+ * (tablica, strona, fakty) – przy następnym przebiegu wracają z publikacji i znów od razu wypadają.
+ */
+export function compactLedger(ledger) {
+  if (!ledger) return ledger;
+  const keep = (v) => !(v.state === 'rejected' && DROPPED_REASONS.has(v.reason));
+  return { ...ledger, entries: (ledger.entries ?? []).map((e) => ({ ...e, library: (e.library ?? []).filter(keep) })) };
+}
+
 const normTitle = (t) => String(t ?? '').replace(/\u200b/g, '').replace(/\s+/g, ' ').trim().toLocaleLowerCase('pl');
 const sameTitle = (e, p) => e.date === p.date && normTitle(e.title) === normTitle(p.title);
 

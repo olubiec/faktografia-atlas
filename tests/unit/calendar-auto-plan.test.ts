@@ -99,11 +99,14 @@ describe('Kalendarz: wyzwalanie po robotach (bez pętli)', () => {
     expect(board.runTargets).not.toContain('CI');
     expect(board.runTargets).not.toContain('Update snapshots');
   });
-  it('wskazuje wszystkie istniejące roboty (i tylko istniejące)', () => {
-    const names = all.map((w) => w.name as string);
-    for (const t of board.runTargets) expect(names).toContain(t);
-    const expected = names.filter((n) => !['Calendar board', ...EVENT_ONLY].includes(n)).sort();
-    expect([...board.runTargets].sort()).toEqual(expected);
+  it('nie startuje po innych robotach (bez workflow_run – dawniej pętla przez statusy Vercel)', () => {
+    expect(board.runTargets).toEqual([]);
+    expect(readFileSync(`${DIR}/calendar-board.yml`, 'utf8')).not.toMatch(/^\s*workflow_run:/m);
+  });
+  it('żaden workflow nie startuje po innym (workflow_run) – bez łańcuchów i pętli', () => {
+    for (const f of readdirSync(DIR).filter((x) => x.endsWith('.yml'))) {
+      expect(`${f}:${readFileSync(`${DIR}/${f}`, 'utf8')}`).not.toMatch(/^\s*workflow_run:/m);
+    }
   });
   it('ma cron co 6 godzin', () => {
     expect(board.crons.map(expandCron)[0]?.hours).toEqual([0, 6, 12, 18]);

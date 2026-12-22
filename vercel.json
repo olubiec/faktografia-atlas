@@ -1,5 +1,10 @@
 {
   "trailingSlash": false,
+  "git": {
+    "deploymentEnabled": {
+      "data/*": false
+    }
+  },
   "headers": [
     {
       "source": "/(.*)",

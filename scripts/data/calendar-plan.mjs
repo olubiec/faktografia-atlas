@@ -3,7 +3,8 @@
 // Czyste funkcje: bez zegara i sieci. `runs` = [{ wf, date, ok, at?, url?, event?, conclusion? }] (zapisuje je calendar-board.yml).
 import { buildPlan, loadWorkflows, toPoland } from './calendar-workflows.mjs';
 
-/** Mapa „nazwa workflowu → tytuł po ludzku”. Workflow bez wpisu dostaje tytuł z własnego `name:`. */
+/** Mapa „nazwa workflowu → tytuł po ludzku”. Workflow bez wpisu dostaje tytuł z własnego `name:`.
+ * Nazwy usuniętych lub scalonych workflowów zostają: tablica pokazuje przebiegi z ostatnich 14 dni. */
 export const OWN_TITLES = {
   'Fetch data': 'Pobranie danych GUS do mapy',
   'Fetch library': 'Biblioteka zmiennych BDL: kolejne pobrania',
@@ -12,6 +13,7 @@ export const OWN_TITLES = {
   'BDL record': 'Nagranie odpowiedzi BDL (ręcznie)',
   'SEO – IndexNow': 'Zgłoszenie adresów do wyszukiwarek (IndexNow)',
   'SEO – kontrola produkcji': 'Kontrola strony na produkcji',
+  'SEO – co dzień': 'SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)',
   'SEO – lista dnia': 'Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)',
   'SEO – wysyłka mapy do Google': 'Wysyłka mapy strony do Google',
   'SEO – raport tygodniowy': 'Raport tygodniowy SEO (Search Console)',

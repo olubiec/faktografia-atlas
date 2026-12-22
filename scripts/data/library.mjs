@@ -14,7 +14,7 @@ import {
 } from './library-lib.mjs';
 import { sectionOf, sortQueueByPriority, summarizeBySection, priorityScore } from './library-priority.mjs';
 import { fetchHtml, loadCalendar, calendarHits } from './gus-calendar.mjs';
-import { factsFromValues, findPremieres, loadPlannedPremieres, premiereVariableIds, prependPremieres, updateLedger, waitingIds } from './premieres.mjs';
+import { compactLedger, factsFromValues, findPremieres, loadPlannedPremieres, premiereVariableIds, prependPremieres, updateLedger, waitingIds } from './premieres.mjs';
 import {
   fetchLevels, filterInScope, isStale, levelKey, loadScope, missingLevels, probeUrlFor, scopeReason, variableName, yearsOf,
 } from './library-scope.mjs';
@@ -277,7 +277,8 @@ async function writeLedger(catalog, state) {
     const values = reason ? null : await readJson(`values/${id}.json`, null);
     facts[id] = { reason, doneOn: state.done[id] ?? null, ...(values ? factsFromValues(values, { unit: v.unit, name: variableName(v) }) : { lastYear: null, niche: false }) };
   }
-  await writeJson('calendar.json', updateLedger(prev, { today: today(), premieres, factsOf: (id) => facts[id] }));
+  // compactLedger: bez zmiennych „poza wytycznymi” (inaczej plik > 100 MB, limit GitHuba).
+  await writeJson('calendar.json', compactLedger(updateLedger(prev, { today: today(), premieres, factsOf: (id) => facts[id] })));
 }
 
 // Podgląd: ile i jakie zmienne weszłyby do tego przebiegu (bez zapytań do API).

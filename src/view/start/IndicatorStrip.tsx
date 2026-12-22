@@ -28,19 +28,30 @@ export interface IndicatorStripProps {
  * Zaznaczona pozycja ma grubą kreskę korekty (jedyny czerwony element sekcji) i po wyborze ustawia się na środku.
  * Pozycje poza ekranem nie są rysowane przez przeglądarkę (content-visibility), więc tysiące wskaźników nie spowalniają strony.
  */
+/** Odstęp na brzegu paska = połowa paska minus połowa zakładki (w-40); od md pasek zaczyna się od lewej jak dotąd. */
+const SPACER = 'w-[calc(50%-var(--spacing)*20)] shrink-0 md:hidden';
+
 export function IndicatorStrip({ size, itemAt, active, onSelect, panelId, idBase }: IndicatorStripProps) {
   const tabs = useRef(new Map<number, HTMLButtonElement>());
   const list = useRef<HTMLDivElement>(null);
-  const first = useRef(true);
+  // Czy zmiana zaznaczenia przyszła od użytkownika (kliknięcie, klawiatura).
+  const byUser = useRef(false);
 
-  // Wybrana pozycja wjeżdża na środek (przy pierwszym rysowaniu bez animacji).
+  // Wybrana pozycja wjeżdża na środek. Animacja tylko po wyborze użytkownika: zmiana bez jego ruchu
+  // (pierwsze rysowanie, los zmieniony po dojściu zestawień) ustawia pasek od razu – inaczej sąsiednie
+  // zakładki chwilę stoją ucięte do kilku pikseli (pole dotykowe < 44 px).
   useEffect(() => {
     const box = list.current;
     const el = tabs.current.get(active);
     if (!box || !el) return;
-    box.scrollTo({ left: el.offsetLeft - (box.clientWidth - el.offsetWidth) / 2, behavior: first.current ? 'auto' : scrollBehavior() });
-    first.current = false;
+    box.scrollTo({ left: el.offsetLeft - (box.clientWidth - el.offsetWidth) / 2, behavior: byUser.current ? scrollBehavior() : 'auto' });
+    byUser.current = false;
   }, [active, size]);
+
+  const pick = (index: number) => {
+    byUser.current = true;
+    onSelect(index);
+  };
 
   // Kółko myszy porusza paskiem w poziomie; na krańcach oddajemy je stronie. Nasłuch natywny, bo musi móc zatrzymać przewijanie strony.
   useEffect(() => {
@@ -62,7 +73,7 @@ export function IndicatorStrip({ size, itemAt, active, onSelect, panelId, idBase
     const to = e.key === 'Home' ? 0 : e.key === 'End' ? size - 1 : step ? wrapIndex(k + step, size) : -1;
     if (to < 0) return;
     e.preventDefault();
-    onSelect(to);
+    pick(to);
     // Fokus przechodzi na nowo zaznaczoną zakładkę po jej narysowaniu.
     window.requestAnimationFrame(() => tabs.current.get(to)?.focus());
   };
@@ -75,6 +86,9 @@ export function IndicatorStrip({ size, itemAt, active, onSelect, panelId, idBase
       data-slot="indicator-strip"
       className="relative flex min-w-0 touch-pan-x overflow-x-auto overflow-y-hidden overscroll-x-contain border-b border-linia [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
     >
+      {/* Na telefonie odstęp pół paska po obu stronach: pierwsza i ostatnia zakładka też stają na środku,
+          a sąsiad zawsze widać w ≥ 44 px (bez niego przy pierwszej pozycji trzecia zakładka była ucięta do ~38 px). */}
+      <div aria-hidden="true" className={SPACER} />
       {Array.from({ length: size }, (_, index) => {
         const it = itemAt(index);
         const on = index === active;
@@ -93,7 +107,7 @@ export function IndicatorStrip({ size, itemAt, active, onSelect, panelId, idBase
             aria-posinset={index + 1}
             aria-setsize={size}
             tabIndex={on ? 0 : -1}
-            onClick={() => onSelect(index)}
+            onClick={() => pick(index)}
             onKeyDown={(e) => onKey(e, index)}
             className={`flex h-20 w-40 shrink-0 cursor-pointer items-end border-b-4 px-3 py-2 text-left text-sm leading-tight [contain-intrinsic-size:10rem_5rem] [content-visibility:auto] focus-visible:outline-2 focus-visible:outline-tusz ${on ? 'border-korekta font-bold text-tusz' : 'border-transparent text-olowek hover:text-tusz'}`}
           >
@@ -102,6 +116,7 @@ export function IndicatorStrip({ size, itemAt, active, onSelect, panelId, idBase
           </button>
         );
       })}
+      <div aria-hidden="true" className={SPACER} />
     </div>
   );
 }
