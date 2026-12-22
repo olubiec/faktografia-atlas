@@ -5,7 +5,6 @@ import indicatorsData from '../../config/indicators.json' with { type: 'json' };
 import fixture from '../fixtures/catalog/search-queries.json' with { type: 'json' };
 import { buildCatalogTree } from '../../src/core/catalog/tree';
 import { DataMenuBody } from '../../src/view/data-menu/DataMenu';
-import { SheetIndicatorPicker } from '../../src/view/main/SheetIndicatorPicker';
 import type { AvailableFile } from '../../src/core/indicators/registry';
 import type { Indicator } from '../../src/core/profile/profile';
 
@@ -91,32 +90,5 @@ describe('B06 – DataMenu layout="stack" (telefon)', () => {
       expect(buttons.length).toBeGreaterThan(0);
       expect(buttons.every((b) => b.includes('min-h-[44px]'))).toBe(true);
     }
-  });
-});
-
-describe('B06 – wybór danych w arkuszu telefonu (SheetIndicatorPicker)', () => {
-  const current = INDICATORS[0]!;
-  const render = (defaultOpen?: boolean) =>
-    renderToString(<SheetIndicatorPicker indicator={current} onSelect={noop} defaultOpen={defaultOpen} />).replace(/<!-- -->/g, '');
-
-  it('domyślnie pokazuje menu danych w układzie stack z szukajką i działami', () => {
-    const out = render();
-    expect(out).toContain('data-layout="stack"');
-    expect(out).toContain('data-menu-search');
-    expect(out).toContain('aria-expanded="true"');
-    expect(out).toContain(current.name);
-  });
-
-  it('zwinięty pokazuje tylko nazwę wskaźnika; nie ma „Moich wskaźników” ani „Zamów”', () => {
-    const out = render(false);
-    expect(out).not.toContain('data-layout');
-    expect(out).toContain('aria-expanded="false"');
-    expect(out).not.toMatch(/Moje wskaźniki|zamów/i);
-  });
-
-  it('przyciski paska mają min. 44 px', () => {
-    const buttons = render(false).match(/<button[^>]*>/g) ?? [];
-    expect(buttons.length).toBe(2);
-    expect(buttons.every((b) => b.includes('min-h-[44px]'))).toBe(true);
   });
 });

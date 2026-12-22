@@ -3,7 +3,6 @@ import { resolve } from 'node:path';
 import { describe, expect, it } from 'vitest';
 import indicators from '../../config/indicators.json';
 import partsConfig from '../../config/parts.json';
-import { isPartsIndicator, partsIndicatorIds } from '../../src/core/parts/allowed';
 
 describe('parts-allowed', () => {
   it('config/parts.json ma dokładnie 14 id i brak duplikatów', () => {
@@ -25,15 +24,8 @@ describe('parts-allowed', () => {
     expect(partsConfig).not.toContain('spending-per-capita');
   });
 
-  it('isPartsIndicator działa poprawnie', () => {
-    expect(isPartsIndicator('population')).toBe(true);
-    expect(isPartsIndicator('avg-wage')).toBe(false);
-  });
-
-  it('partsIndicatorIds zwraca pełną tablicę 14 id', () => {
-    const ids = partsIndicatorIds();
-    expect(ids).toHaveLength(14);
-    expect(ids).toEqual([
+  it('config/parts.json zawiera pełną listę 14 id w ustalonej kolejności', () => {
+    expect(partsConfig).toEqual([
       'population',
       'density',
       'median-age',

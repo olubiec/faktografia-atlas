@@ -20,8 +20,6 @@ describe('UI-GLOBAL 3: poziomy bez danych we wszystkich przełącznikach', () =>
 
 describe('UI-GLOBAL 4: przewijanie wybieraków bez przewijania tła', () => {
   for (const f of [
-    'src/view/controls/IndicatorPicker.tsx',
-    'src/view/main/SheetIndicatorPicker.tsx',
     'src/view/profile/AddIndicatorWindow.tsx',
     'src/view/profile/ProfileIndicatorList.tsx',
     'src/view/search/SearchDialog.tsx',
@@ -41,7 +39,6 @@ describe('UI-GLOBAL 6: nazwy jednostek w listach nigdy nie są skracane', () => 
   for (const f of [
     'src/view/ranking/RankingBars.tsx',
     'src/view/profile/ProfileChildren.tsx',
-    'src/view/start/StartLists.tsx',
     'src/view/profile/CompareMaps.tsx',
     'src/view/profile/ProfileCompare.tsx',
     'src/view/profile/ProfileCompareTable.tsx',
@@ -53,8 +50,7 @@ describe('UI-GLOBAL 6: nazwy jednostek w listach nigdy nie są skracane', () => 
     });
   }
 
-  test('lista jednostek podrzędnych i lista startowa pokazują wartość pod nazwą', () => {
+  test('lista jednostek podrzędnych pokazuje wartość pod nazwą', () => {
     expect(src('src/view/profile/ProfileChildren.tsx')).toContain('flex-col items-start');
-    expect(src('src/view/start/StartLists.tsx')).toContain('flex-col');
   });
 });

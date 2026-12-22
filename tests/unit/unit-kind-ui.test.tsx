@@ -2,7 +2,6 @@ import { describe, expect, it } from 'vitest';
 import { renderToStaticMarkup } from 'react-dom/server';
 import { MemoryRouter } from 'react-router';
 import { UnitKindsGlossary } from '@/view/pages/UnitKindsGlossary';
-import { UnitKindHint } from '@/view/profile/UnitKindHint';
 import { UnitKindInfo } from '@/view/profile/UnitKindInfo';
 import { UNIT_KINDS } from '@/core/units/kinds';
 
@@ -15,12 +14,6 @@ describe('słownik jednostek w interfejsie', () => {
   });
 
   const szczecin = { teryt: '3262', bdlId: null, name: 'powiat Szczecin', level: 'pow', parent: '32', bbox: [0, 0, 0, 0], centroid: [0, 0] } as const;
-
-  it('linijka pod nazwą pokazuje rodzaj i krótką definicję', () => {
-    const html = renderToStaticMarkup(<UnitKindHint unit={szczecin} />);
-    expect(html).toContain('Miasto na prawach powiatu');
-    expect(html).toContain('miasto i powiat w jednym');
-  });
 
   it('znak „?” jest takim samym przyciskiem jak przy wskaźnikach: 44 px, dostępna nazwa', () => {
     const html = renderToStaticMarkup(

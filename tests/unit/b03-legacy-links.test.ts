@@ -1,6 +1,5 @@
 import { describe, expect, it } from 'vitest';
 import { legacyRedirect } from '../../src/core/url/legacy-links';
-import { START_PAIRS, START_PLACES } from '../../src/core/start/examples';
 
 // B03: stare linki `/?u=…` prowadzą na `/mapa` z tym samym zapisem; goły `/` to ekran startowy.
 describe('legacyRedirect (B03)', () => {
@@ -35,17 +34,5 @@ describe('legacyRedirect (B03)', () => {
     expect(target).not.toBeNull();
     const url = new URL(target!, 'https://x.test');
     expect(legacyRedirect(url.pathname, url.search)).toBeNull();
-  });
-});
-
-describe('przykłady ekranu startowego (B03)', () => {
-  it('ma 6 miejsc i 6 par, wszystkie linki prowadzą na /mapa', () => {
-    expect(START_PLACES).toHaveLength(6);
-    expect(START_PAIRS).toHaveLength(6);
-    for (const p of START_PLACES) expect(p.href).toBe(`/mapa?u=${p.teryt}`);
-    for (const p of START_PAIRS) expect(p.href).toBe(`/mapa?c=${p.teryt1},${p.teryt2}`);
-  });
-  it('kody TERYT są tekstem', () => {
-    for (const p of START_PLACES) expect(typeof p.teryt).toBe('string');
   });
 });
