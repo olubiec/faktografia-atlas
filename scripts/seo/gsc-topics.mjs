@@ -1,7 +1,7 @@
 // Mnożniki tematów z Search Console (W26-F06, docs/KONCEPT-ODKRYCIA.md §7a–§7b).
 // Wyświetlenia zapytań z 7 dni vs poprzednie 7 → temat ze słownika config/topic-keywords.json →
 // config/facts.json → trendBoost (1,0–1,5). Zmienia tylko kolejność istniejących faktów; zapis trafia
-// do PR robota (workflow gsc-trend-boost.yml), nic nie jest publikowane bez człowieka.
+// do PR robota (workflow seo-weekly.yml, zadanie trend), nic nie jest publikowane bez człowieka.
 // Sekret GSC_SERVICE_ACCOUNT – tylko ze zmiennej środowiska, nigdy w logu (gsc-client.mjs).
 //
 // Użycie: node scripts/seo/gsc-topics.mjs [--write]

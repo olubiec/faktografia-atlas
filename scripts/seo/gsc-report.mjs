@@ -129,9 +129,14 @@ try {
   } else {
     // etykieta `seo` – utworzenie, jeśli jej nie ma (422 = już istnieje)
     await github('POST', '/labels', { name: 'seo', color: '1d76db', description: 'Raporty SEO (S12)' });
-    const res = await github('POST', '/issues', { title, body: markdown, labels: ['seo'] });
-    if (!res.ok) throw new Error(`utworzenie zgłoszenia → HTTP ${res.status}`);
-    console.log(`Zgłoszenie: ${(await res.json()).html_url}`);
+    // Bez duplikatów: otwarte zgłoszenie z tym samym tygodniem (np. ponowne uruchomienie) dostaje nową treść.
+    const list = await github('GET', '/issues?labels=seo&state=open&per_page=100');
+    const same = list.ok ? (await list.json()).find((i) => i.title === title && !i.pull_request) : null;
+    const res = same
+      ? await github('PATCH', `/issues/${same.number}`, { body: markdown })
+      : await github('POST', '/issues', { title, body: markdown, labels: ['seo'] });
+    if (!res.ok) throw new Error(`${same ? 'aktualizacja' : 'utworzenie'} zgłoszenia → HTTP ${res.status}`);
+    console.log(`Zgłoszenie${same ? ' (zaktualizowane)' : ''}: ${(await res.json()).html_url}`);
   }
 } finally {
   await vite.close();

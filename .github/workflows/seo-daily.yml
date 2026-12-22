@@ -1,0 +1,211 @@
+name: SEO – co dzień
+
+# Jeden plik zamiast czterech (dawniej seo-indexnow, seo-live-check, seo-sitemap-submit, seo-daily-list).
+# Każde zadanie działa niezależnie (błąd jednego nie zatrzymuje pozostałych):
+# - indexnow (S11): nowe i zmienione adresy z mapy strony → IndexNow (Bing). Stary stan mapy = artefakt
+#   `sitemap-snapshot` z poprzedniego udanego przebiegu. Błąd sieci lub odmowa = ostrzeżenie. Klucz IndexNow jest publiczny.
+# - live-check (S16): strażnik treści produkcji (obce skrypty, ukryte linki, noindex, robots.txt, mapa strony).
+#   Problem = jedno otwarte zgłoszenie „SEO – alarm” (etykieta seo-alert); brak problemów = zgłoszenie zamykane.
+# - sitemap (S14): wysyłka mapy strony do Search Console. Także po udanym wdrożeniu produkcji: Vercel zgłasza je
+#   jako status commita („Vercel”) na main. Statusy z innych gałęzi są pomijane (gałęzie data/* Vercel nie buduje: vercel.json).
+# - daily-list (S18): do 10 priorytetowych adresów → IndexNow i JEDNO stałe zgłoszenie z etykietą seo-dzien
+#   (panel z etykietą kalendarium, przypinany ręcznie). Odhaczone adresy nie wracają.
+# Sekret GSC_SERVICE_ACCOUNT trafia tylko do zmiennej środowiska kroku skryptu. Brak sekretu = komunikat, zielony przebieg.
+on:
+  schedule:
+    - cron: '17 4 * * *'
+  status:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  indexnow:
+    if: github.event_name != 'status'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    # actions: read – pobranie artefaktu z poprzedniego przebiegu (tylko odczyt).
+    permissions:
+      contents: read
+      actions: read
+    concurrency:
+      group: seo-indexnow
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      # Szukamy najnowszego przebiegu z artefaktem (najpierw ten plik, potem dawny seo-indexnow.yml).
+      - name: Pobierz migawkę mapy strony z poprzedniego przebiegu
+        run: |
+          mkdir -p indexnow-snapshot/old
+          for WF in seo-daily.yml seo-indexnow.yml; do
+            for RUN_ID in $(gh run list --repo "$GITHUB_REPOSITORY" --workflow "$WF" \
+              --limit 50 --json databaseId -q '.[].databaseId' 2>/dev/null || true); do
+              if gh run download "$RUN_ID" --repo "$GITHUB_REPOSITORY" -n sitemap-snapshot -D indexnow-snapshot/old 2>/dev/null; then
+                echo "Migawka z przebiegu $RUN_ID ($WF)."
+                break 2
+              fi
+            done
+          done
+          [ -f indexnow-snapshot/old/sitemap-snapshot.xml ] || echo "Brak migawki – zapiszę stan bazowy."
+
+      - name: Wyślij zmienione adresy do IndexNow
+        run: node scripts/seo/indexnow.mjs --old indexnow-snapshot/old/sitemap-snapshot.xml --out indexnow-snapshot/new/sitemap-snapshot.xml
+
+      - name: Zapisz migawkę dla następnego przebiegu
+        uses: actions/upload-artifact@v7
+        with:
+          name: sitemap-snapshot
+          path: indexnow-snapshot/new/sitemap-snapshot.xml
+          retention-days: 90
+          if-no-files-found: ignore
+
+  live-check:
+    if: github.event_name != 'status'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: read
+      issues: write
+    concurrency:
+      group: seo-live-check
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ALERT_TITLE: SEO – alarm
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Sprawdź produkcję
+        id: guard
+        run: |
+          set +e
+          node scripts/seo/content-guard.mjs --live https://faktografia.eu --report "$RUNNER_TEMP/report.md" | tee "$RUNNER_TEMP/guard.log"
+          echo "code=${PIPESTATUS[0]}" >> "$GITHUB_OUTPUT"
+
+      - name: Zgłoszenie seo-alert
+        env:
+          GUARD_CODE: ${{ steps.guard.outputs.code }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          gh label create seo-alert --color B60205 --description "Alarm strażnika SEO" --repo "$GITHUB_REPOSITORY" 2>/dev/null || true
+          NUM=$(gh issue list --repo "$GITHUB_REPOSITORY" --label seo-alert --state open --limit 1 --json number -q '.[0].number // empty')
+          if [ "$GUARD_CODE" = "1" ]; then
+            { echo "Strażnik treści znalazł problemy na produkcji ($(date -u +%F)). Przebieg: $RUN_URL"; echo; cat "$RUNNER_TEMP/report.md"; } > "$RUNNER_TEMP/body.md"
+            if [ -n "$NUM" ]; then
+              gh issue comment "$NUM" --repo "$GITHUB_REPOSITORY" --body-file "$RUNNER_TEMP/body.md"
+            else
+              gh issue create --repo "$GITHUB_REPOSITORY" --title "$ALERT_TITLE" --label seo-alert --body-file "$RUNNER_TEMP/body.md"
+            fi
+            exit 1
+          fi
+          if [ "$GUARD_CODE" = "0" ] && [ -n "$NUM" ] && ! grep -q '::warning::' "$RUNNER_TEMP/guard.log"; then
+            gh issue close "$NUM" --repo "$GITHUB_REPOSITORY" --comment "Strażnik treści: produkcja bez uwag ($(date -u +%F)). Przebieg: $RUN_URL"
+          fi
+
+  sitemap:
+    # status: tylko udane wdrożenie Vercel na main; statusy z innych gałęzi są pomijane.
+    if: >-
+      github.event_name != 'status' ||
+      (github.event.state == 'success' && github.event.context == 'Vercel' &&
+       contains(github.event.branches.*.name, 'main'))
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    concurrency:
+      group: seo-sitemap-submit
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Wyślij mapę strony do Search Console
+        env:
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+        run: node scripts/seo/gsc-submit-sitemap.mjs
+
+  daily-list:
+    if: github.event_name != 'status'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    # issues: write – zgłoszenie seo-dzien (tworzenie, edycja, zamykanie duplikatów).
+    permissions:
+      contents: read
+      issues: write
+    concurrency:
+      group: seo-daily-list
+      cancel-in-progress: false
+    env:
+      GH_TOKEN: ${{ github.token }}
+      LABEL: seo-dzien
+      PANEL_LABEL: kalendarium
+      CALENDAR_URL: https://github.com/${{ github.repository }}/blob/data/library/library/kalendarium.md
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: pnpm/action-setup@v6
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - name: Wylicz listę dnia i wyślij do IndexNow
+        run: node scripts/seo/daily-batch.mjs --out-dir "$RUNNER_TEMP/daily"
+
+      - name: Zgłoszenie z listą dnia (jedno stałe, nadpisywane)
+        run: |
+          gh label create "$LABEL" --color 0E8A16 --description "Lista dnia do Search Console" --repo "$GITHUB_REPOSITORY" 2>/dev/null || true
+          TITLE=$(cat "$RUNNER_TEMP/daily/title.txt")
+          # otwarte zgłoszenia seo-dzien, od najnowszego; najnowsze zostaje, reszta to duplikaty
+          # panel = już przypięte zgłoszenie z etykietą kalendarium (najstarsze); jego treść to link do kalendarium + lista SEO
+          OPEN=$(gh issue list --repo "$GITHUB_REPOSITORY" --label "$LABEL" --state open --limit 100 --json number -q '.[].number')
+          KEEP=$(gh issue list --repo "$GITHUB_REPOSITORY" --label "$PANEL_LABEL" --state open --limit 100 --json number -q 'sort_by(.number) | .[0].number // empty')
+          if [ -n "$KEEP" ]; then gh issue edit "$KEEP" --repo "$GITHUB_REPOSITORY" --add-label "$LABEL"; OPEN=$(printf '%s\n%s' "$KEEP" "$OPEN" | awk 'NF && !s[$0]++'); fi
+          if [ -z "$KEEP" ]; then
+            if [ ! -s "$RUNNER_TEMP/daily/batch.txt" ]; then
+              echo "::warning::Lista dnia jest pusta (wszystko odhaczone albo brak mapy strony) i nie ma zgłoszenia – nic nie zakładam."
+              exit 0
+            fi
+            URL=$(gh issue create --repo "$GITHUB_REPOSITORY" --title "$TITLE" --label "$LABEL" --body-file "$RUNNER_TEMP/daily/issue.md")
+            echo "Utworzono stałe zgłoszenie: $URL (przypnij je ręcznie: ⋯ → Pin issue)."
+            exit 0
+          fi
+          # odhaczone adresy ze wszystkich zgłoszeń zebrał już skrypt (też ze starszych duplikatów) i zapisał w issue.md
+          gh issue edit "$KEEP" --repo "$GITHUB_REPOSITORY" --title "$TITLE" --body-file "$RUNNER_TEMP/daily/issue.md"
+          echo "Zaktualizowano zgłoszenie #$KEEP."
+          for N in $(echo "$OPEN" | tail -n +2); do
+            gh issue close "$N" --repo "$GITHUB_REPOSITORY" --comment "Lista SEO jest teraz w przypiętym panelu #$KEEP. Odhaczone adresy zostały przeniesione." || true
+          done
