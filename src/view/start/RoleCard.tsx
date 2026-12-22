@@ -1,4 +1,4 @@
-// Karta roli panelu „{Gmina} na tle Polski” (W33-O07, docs/KONCEPT-ODKRYCIA-V2.md §3).
+// Karta roli panelu „{Gmina} na tle Polski” (W33-O07, docs/CIEKAWOSTKI.md §B3).
 import { ArrowDownCircle, ArrowUpCircle, GraphUp, StatsUpSquare, WarningCircle } from 'iconoir-react';
 import { useRef } from 'react';
 import { Link } from 'react-router';

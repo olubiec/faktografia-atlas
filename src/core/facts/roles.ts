@@ -1,4 +1,4 @@
-// Karty ról panelu „{Gmina} na tle Polski” (W32-O04, docs/KONCEPT-ODKRYCIA-V2.md §3).
+// Karty ról panelu „{Gmina} na tle Polski” (W32-O04, docs/CIEKAWOSTKI.md §B3).
 // Czysta logika: z pliku województwa (percentyle, wartości kandydatów, zmiany) wybiera karty dla jednej gminy.
 import indicators from '../../../config/indicators.json';
 import config from '../../../config/roles.json';

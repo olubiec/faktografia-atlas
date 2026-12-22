@@ -31,7 +31,7 @@ const PLACEHOLDERS = listPlaceholders();
 const SUB = 'm-0 text-xl font-bold leading-tight text-tusz';
 
 /**
- * „Odkrycia” pod „Otwórz mapę” (KONCEPT-ODKRYCIA §6). Stan A: Twoje miejsce (szukajka), Odkrycie dnia, Zestawienia.
+ * „Odkrycia” pod „Otwórz mapę” (docs/CIEKAWOSTKI.md §A6). Stan A: Twoje miejsce (szukajka), Odkrycie dnia, Zestawienia.
  * Stan B (miejsce wybrane albo zapamiętane): 3 fakty miejsca, niżej to samo co w stanie A.
  * Dane dopiero, gdy sekcja zbliża się do ekranu: pierwsze wejście na `/` pobiera tylko obrys i start.json.
  */

@@ -1,4 +1,4 @@
-// „Co się zmieniło od ostatniej wizyty” (W34-O10, docs/KONCEPT-ODKRYCIA-V2.md §6).
+// „Co się zmieniło od ostatniej wizyty” (W34-O10, docs/CIEKAWOSTKI.md §B6).
 // Jedyny zapis w przeglądarce: data ostatniej wizyty, i to tylko gdy zapamiętane jest miejsce (ta sama pamięć co place-memory).
 import type { FreshLedger } from '../facts/fresh';
 import { readPlace } from './place-memory';

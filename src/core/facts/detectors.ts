@@ -1,4 +1,4 @@
-// Detektory faktów F1, F2, F3, F4, F5, F9 (KONCEPT-ODKRYCIA §3). Każdy zwraca fakty jednej jednostki.
+// Detektory faktów F1, F2, F3, F4, F5, F9 (docs/CIEKAWOSTKI.md §A3). Każdy zwraca fakty jednej jednostki.
 import { windowHasBoundaryChange } from './boundaries';
 import type { FactsContext } from './context';
 import { median, percentile, rankOf, withinTop } from './rank';

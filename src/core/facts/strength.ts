@@ -1,4 +1,4 @@
-// Siła faktu = rzadkość × waga ramy × waga wskaźnika × świeżość (KONCEPT-ODKRYCIA §4).
+// Siła faktu = rzadkość × waga ramy × waga wskaźnika × świeżość (docs/CIEKAWOSTKI.md §A4).
 import { monthBoost } from './calendar';
 import { FRAME_BY_TYPE, type Fact, type FactsConfig } from './types';
 

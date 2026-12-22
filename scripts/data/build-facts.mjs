@@ -1,7 +1,7 @@
-// Robot faktów (W26-F01, docs/KONCEPT-ODKRYCIA.md §9): public/data/values + units → public/data/facts/<WW>.json
+// Robot faktów (W26-F01, docs/CIEKAWOSTKI.md §A9): public/data/values + units → public/data/facts/<WW>.json
 // i public/data/facts-start.json. W26-F03: sąsiedzi z public/geo/admin.topo.json (F3, pole near) i bliźniak (F8, pole twins). Logika w src/core/facts (TS) – ładowana przez Vite (ssrLoadModule),
 // tak jak generator stron scripts/seo/build-pages.mjs; bez nowych pakietów.
-// Użycie: node scripts/data/build-facts.mjs [--report docs/research/F01-przeglad-faktow.md]
+// Użycie: node scripts/data/build-facts.mjs [--report docs/raporty/F01-przeglad-faktow.md]
 import { execFileSync } from 'node:child_process';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';

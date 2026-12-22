@@ -2,7 +2,7 @@ import { test, expect, type Page } from '@playwright/test';
 import { expectNoHorizontalScroll } from './helpers/mobile-audit';
 import { openMap } from './helpers/open-map';
 
-// Ścieżka S6 „porównanie dwóch miejsc w profilu” (docs/research/u/U08.md §4):
+// Ścieżka S6 „porównanie dwóch miejsc w profilu” (plan U08 §4, w historii git):
 // profil gminy → „Porównaj z innym miejscem” → szukaj → wybierz → „Kopiuj link” → świeże wejście z linku.
 
 const FIRST = '1465011'; // Warszawa (gmina), TERYT jako tekst

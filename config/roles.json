@@ -1,5 +1,5 @@
 {
-  "$opis": "Odkrycia v2 (W31-O03, docs/KONCEPT-ODKRYCIA-V2.md §3, §5). valence: up = wyższy wynik lepszy, down = niższy lepszy. Wskaźnik bez wpisu nie trafia do kart „Mocna/Słabsza strona” ani do porównania z sąsiadem.",
+  "$opis": "Odkrycia v2 (W31-O03, docs/CIEKAWOSTKI.md §B3, §B5). valence: up = wyższy wynik lepszy, down = niższy lepszy. Wskaźnik bez wpisu nie trafia do kart „Mocna/Słabsza strona” ani do porównania z sąsiadem.",
   "valence": {
     "unemployment-rate": "down",
     "unemployed-share-working-age": "down",

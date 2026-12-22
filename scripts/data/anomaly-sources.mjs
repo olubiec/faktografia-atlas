@@ -1,5 +1,5 @@
 // Źródła z biblioteki GUS (gałąź data/library) – wspólne dla panelu „na tle Polski” na stronie startowej (anomalie,
-// config/anomalies.json) i dla wyróżników miejsc (config/highlights.json, docs/KONCEPT-WYROZNIKI.md §1).
+// config/anomalies.json) i dla wyróżników miejsc (config/highlights.json, docs/CIEKAWOSTKI.md §C1).
 // Bierze wskaźniki, które da się porównać, i zwraca je w kształcie AnomalySource. Odczyt plików: readLibraryFile (git show), bez API BDL.
 // levels: poziomy, dla których zbieramy wartości (domyślnie same gminy – strona startowa); wartości wszystkich poziomów
 // są w jednym słowniku po TERYT (2, 4 i 7 znaków), na wspólnej osi lat.

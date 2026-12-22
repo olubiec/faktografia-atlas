@@ -1,4 +1,4 @@
-// Tekst „Udostępnij” z karty (W33-O08, docs/KONCEPT-ODKRYCIA-V2.md §6): spokojne zdanie z liczbą, odniesieniem, rokiem i linkiem.
+// Tekst „Udostępnij” z karty (W33-O08, docs/CIEKAWOSTKI.md §B6): spokojne zdanie z liczbą, odniesieniem, rokiem i linkiem.
 // Bez zachęt, bez emotikonów, bez danych osoby; link dostaje tylko ?ref=karta.
 
 export interface ShareCard {

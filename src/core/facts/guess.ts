@@ -1,4 +1,4 @@
-// Pytanie przed wynikiem (W34-O09, docs/KONCEPT-ODKRYCIA-V2.md §3): trzy odpowiedzi, jedna poprawna na stabilnej pozycji.
+// Pytanie przed wynikiem (W34-O09, docs/CIEKAWOSTKI.md §B3): trzy odpowiedzi, jedna poprawna na stabilnej pozycji.
 // Bez punktów, odznak i zapisu: stan żyje tylko w komponencie.
 
 export interface GuessInput {

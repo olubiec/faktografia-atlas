@@ -1,4 +1,4 @@
-// Sygnały z Search Console (W26-F06, KONCEPT-ODKRYCIA §7a–§7b): wzrost wyświetleń zapytań wg tematu
+// Sygnały z Search Console (W26-F06, docs/CIEKAWOSTKI.md §A7a–§A7b): wzrost wyświetleń zapytań wg tematu
 // (grupy wskaźników) → mnożnik kolejności faktów `trendBoost` w config/facts.json. Bez AI: słownik
 // config/topic-keywords.json. Mnożnik zmienia tylko kolejność istniejących, prawdziwych faktów.
 import type { FactsConfig } from './types';

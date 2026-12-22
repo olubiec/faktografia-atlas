@@ -15,7 +15,7 @@ export interface AuditPage {
   links: string[];
   /** Fragment z `undefined` / `NaN`, gdy się pojawił. */
   badText: string | null;
-  /** Identyfikatory szablonów zdań faktów na stronie (docs/KONCEPT-ODKRYCIA.md §8). */
+  /** Identyfikatory szablonów zdań faktów na stronie (docs/CIEKAWOSTKI.md §A8). */
   templates?: readonly string[];
   /** H04: poziom strony miejsca, fakt główny („wskaźnik|typ”) i liczba wyróżników. */
   highlights?: PageHighlights;
@@ -178,7 +178,7 @@ export function auditPages(
     if (!incoming.get(p.path)) add('warning', 'no-incoming-link', p.path, 'Strona indeksowana bez linku z innej strony.');
   }
 
-  // Ten sam szablon zdania na zbyt wielu stronach = treść „szablonowa” (docs/KONCEPT-ODKRYCIA.md §8).
+  // Ten sam szablon zdania na zbyt wielu stronach = treść „szablonowa” (docs/CIEKAWOSTKI.md §A8).
   const share = options.templateShare ?? TEMPLATE_SHARE;
   const usage = new Map<string, number>();
   for (const p of indexable) for (const t of new Set(p.templates ?? [])) usage.set(t, (usage.get(t) ?? 0) + 1);

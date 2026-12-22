@@ -1,6 +1,6 @@
 # SEO – strategia, wdrożenie, utrzymanie (v2 · 13.12.2026; v1.1: 02.12.2026; v1: 22.11.2026)
 
-Dokument dla właściciela i dla sesji Claude, jedno źródło prawdy o SEO. Rutyna automatów: `docs/SEO-AUTOMAT.md`. Wyróżniki miejsc: `docs/KONCEPT-WYROZNIKI.md`.
+Dokument dla właściciela i dla sesji Claude, jedno źródło prawdy o SEO. Automaty i Twoja rutyna: §9 (dawny `SEO-AUTOMAT.md`). Wyróżniki miejsc: `docs/CIEKAWOSTKI.md` (część C).
 **Zmiana v2:** plan zbudowany na danych z Search Console (28 dni do 13.12.2026) i na badaniu: czterech agentów sprawdziło stan kodu, wyszukiwarki i AI, pytania ludzi z konkurencją oraz nasze dane GUS. Fale S-1…S-5 (W25, W35–W38) są zrobione. Nowe fale to S-6…S-9 (§4).
 
 ## 1. Gdzie jesteśmy (Search Console, 28 dni do 13.12.2026)
@@ -37,7 +37,7 @@ Dokument dla właściciela i dla sesji Claude, jedno źródło prawdy o SEO. Rut
 
 ## 2. Jak wybierają źródła wyszukiwarki i AI (badanie 13.12.2026)
 
-> Uwaga o weryfikacji (`docs/FALE.md`): sieć sesji nie wpuszczała na strony Google, Bing i OpenAI. Twierdzenia pochodzą ze streszczeń wyszukiwarki i są **NIEPOTWIERDZONE**. Wnioski niżej są zgodne z obecną praktyką projektu, więc nie wymagają zmiany decyzji. Przed decyzją opartą na jednej konkretnej liczbie trzeba otworzyć źródło.
+> Uwaga o weryfikacji (`docs/ARCHITEKTURA.md` §4): sieć sesji nie wpuszczała na strony Google, Bing i OpenAI. Twierdzenia pochodzą ze streszczeń wyszukiwarki i są **NIEPOTWIERDZONE**. Wnioski niżej są zgodne z obecną praktyką projektu, więc nie wymagają zmiany decyzji. Przed decyzją opartą na jednej konkretnej liczbie trzeba otworzyć źródło.
 
 - **Google: zwykłe wyniki.**
   - Strony z szablonu nie są zakazane. Karane jest „masowe tworzenie treści” bez wartości (scaled content abuse; aktualizacje 2024–2026). Granica: unikalne liczby i porównania na każdej stronie albo cienki szablon. Słabe strony mogą obniżyć ocenę **całej** witryny.
@@ -94,7 +94,7 @@ D1–D10 obowiązują dalej. D11–D17 są nowe w v2: domyślnie przyjęte, a te
 | D7 | Kolejność | woj. + powiaty + rankingi (≈ 460 stron) → 4–6 tygodni obserwacji w Search Console → gminy (2479) | bezpieczne tempo, wczesne wykrycie problemów |
 | D8 | Tekst na stronach | wyłącznie stałe szablony zdań + liczby z `public/data`; **zero tekstu z AI** | zgodne z AGENTS.md i z polityką Google |
 | D9 | Stopka | 7. link „Miejsca” → `/miejsca` (spis województw, powiatów, rankingów); PRODUKT §3.1 mówi „ok. 6” | bez tego strony miejsc nie mają linków z całego serwisu |
-| D10 | Treść stron miejsc i gminy w indeksie | tytuł, opis, sekcja „Co wyróżnia…” i linki z wyróżników (`docs/KONCEPT-WYROZNIKI.md`); gminy do indeksu **partiami** po H04 i ≥ 4 tygodniach obserwacji: najpierw gminy > 10 tys. mieszkańców (z ≥ 6 wyróżnikami), potem kolejne progi – **przyjęte 02.12.2026** (KONCEPT-WYROZNIKI §11.6) | unikalna treść na każdej stronie to obrona przed karą za masową treść; D7 zostaje warunkiem (powiaty zaindeksowane) |
+| D10 | Treść stron miejsc i gminy w indeksie | tytuł, opis, sekcja „Co wyróżnia…” i linki z wyróżników (`docs/CIEKAWOSTKI.md` część C); gminy do indeksu **partiami** po H04 i ≥ 4 tygodniach obserwacji: najpierw gminy > 10 tys. mieszkańców (z ≥ 6 wyróżnikami), potem kolejne progi – **przyjęte 02.12.2026** (CIEKAWOSTKI §C11.6) | unikalna treść na każdej stronie to obrona przed karą za masową treść; D7 zostaje warunkiem (powiaty zaindeksowane) |
 | D11 | Każda strona indeksowana zaczyna się od odpowiedzi | Pierwsze zdanie i opis (meta description) to liczba, jednostka, rok i „GUS”. Tytuł zgodny z H1. | Google bierze to zdanie do wyniku, a AI do cytatu (§2). |
 | D12 | Pytania poboczne na tej samej stronie, nie na nowych | Ranking ma sekcję „Pytania i odpowiedzi” (największa, najmniejsza, średnio w Polsce, zmiana od 2015, co znaczy wskaźnik), liczoną z danych, bez znaczników FAQ. **Bez osobnych stron „/pytanie/…”.** | Jedna mocna strona zamiast wielu cienkich (kara za masową treść). Odpowiada na zapytania cząstkowe AI. |
 | D13 | Więcej wskaźników z rankingiem: **zatwierdzone przez właściciela 13.12.2026** | 9 zmiennych z biblioteki dostaje strony rankingów (woj, pow, gmi): 60572, 149128, 458603, 450540, 60583, 475803, 288082, 410641, 395397. Lista w `config/seo.json`, wartości pobiera robot. | Popyt z GSC i badania. Dane są w BDL. Bez zmiany mapy i profilu. |
@@ -105,7 +105,9 @@ D1–D10 obowiązują dalej. D11–D17 są nowe w v2: domyślnie przyjęte, a te
 | D18 | Automat „na czasie” (decyzja właściciela 13.12.2026) | Indeksowanie i pozycjonowanie idą za kalendarzem: premiery GUS (wyszły w ostatnich 7 dniach), zapowiedzi z **Kalendarza rocznego GUS** (`stat.gov.pl/kalendarz-roczny`, daty na cały rok, sprawdzone 13.12.2026; POTWIERDZONE), coroczne szczyty popytu (Dzień Ziemi, PIT, matury, wakacje, Wszystkich Świętych…) i tematy rosnące w Search Console. Strony takiego tematu dostają do 5 z 10 miejsc na liście dnia i w IndexNow **do 4 tygodni przed szczytem**. Na stronach-hubach pojawia się blok „Na czasie”, a ranking odpowiada na pytanie „kiedy nowe dane GUS”. Bez sztucznego odświeżania dat: `lastmod` zmienia się tylko przy nowych liczbach. | Google potrzebuje tygodni na ponowne odczytanie strony. Kto zgłosi ją przed szczytem, jest w wynikach, gdy ludzie zaczynają pytać. |
 | D19 | Strony miast i powiatów: najpierw podstawy (decyzja właściciela 14.12.2026, dane z #778) | Tytuł „<Nazwa> – <N> tys. mieszkańców, woj. <x> (GUS <rok>)”, opis: liczba mieszkańców, status (miasto na prawach powiatu / powiat w woj.), potem najmocniejszy wyróżnik jednostki. Rankingi: potoczna nazwa tematu bez skrótów, rok i „GUS” w tytule (slugi bez zmian). Zmienia kierunek W40-S03 (tytuł z faktu). | Ludzie pytają o liczbę mieszkańców i przynależność; spełnia D11, drugim zdaniem zostaje wyróżnik (brak masowej treści z szablonu). |
 
-## 4. Plan (fale; numery W pilnuje `docs/FALE.md`)
+## 4. Plan (fale)
+
+Stan 22.12.2026: **S-6 zrobiona** (W39–W40 scalone 13–15.12, oprócz W41-S08). **S-7 w toku:** ranking 60572 (powierzchnia 1 mieszkania, W41-S11) zrobiony; pozostałe 8 zmiennych D13, D14 i D15 – do rozpisania. S-8 i S-9 nie zaczęte.
 
 | Fala | Zadania | Cel | Warunek startu |
 |---|---|---|---|
@@ -203,14 +205,35 @@ Czerwone flagi:
 - ręczne działanie w Search Console;
 - spadek CTR rankingów po zmianie opisów (wtedy wracamy do poprzedniego wzoru).
 
-## Zewnętrzny audyt planu v1 (23.11.2026) – co sprawdzono
-| Zarzut | Stan w kodzie | Decyzja |
-|---|---|---|
-| Strony gmin to „chuda” tabela szablonowa | Strony miejsc mają fakty z silnika (`src/core/facts`: 3 fakty na 81% stron), sąsiadów, bliźniaka, miejsce w województwie i w Polsce, zmianę w czasie. Gminy są poza indeksem (D7) | Bez zmian; przed włączeniem gmin (D7) obserwacja raportu indeksowania |
-| Brak obrazów dla Grafiki Google | Brakowało | **Zrobione:** statyczna mapa SVG (`src/core/seo/ranking-map.ts`) na rankingach województw, powiatów i gmin w województwie (296 plików, ≤ 100 KB), z tytułem, legendą, źródłem „faktografia.eu” i opisowym `alt`. Ranking gmin w Polsce bez mapy (za duży plik) |
-| `/mapa?u=…` tylko z kanonicznym adresem w JS | Kanoniczny adres ustawiany w przeglądarce | **Zrobione:** `Disallow: /mapa?` w `robots.txt`; `/mapa` i strony statyczne zostają w indeksie |
-| Jedna tabela 20 wskaźników zamiast sekcji | Tabela z `<caption>` i `<th scope="row">`; strony powiatów i województw zaczynają się od faktów | Bez zmian (zmieniałoby istniejące testy S06/S07); do rozważenia przy włączaniu gmin |
-| Stopka z 16 województwami (S09 vs D9) | Stopka ma jeden link „Miejsca” (D9) | Zgodne, bez zmian |
-| IndexNow i `Place` przeceniane | IndexNow to dodatek (Bing, Copilot, ChatGPT); rankingi mają tabele `<table>/<caption>/<thead>` | Bez zmian |
-| `Dataset` bez pliku | `Dataset` ma nazwę, opis, licencję, twórcę i zakres – pola wymagane przez Google są | Bez zmian; `distribution` po dodaniu CSV do pobrania |
-| Brak magnesu na linki (PNG ze znakiem, `<iframe>`) | Mapa SVG ma znak „faktografia.eu” i można ją wkleić | Osadzanie (`embed`) i PNG mapy – osobne zadanie produktowe |
+## 9. Automaty i Twoja rutyna (dawny `SEO-AUTOMAT.md`)
+
+Granica: żaden automat nie „przyspiesza” Google na siłę. Google nie ma dozwolonej drogi „zaindeksuj wszystko natychmiast”; Indexing API jest tylko dla ofert pracy i transmisji na żywo, więc go **nie używamy**. Tempo indeksowania nowej domeny to tygodnie.
+
+### 9.1 Co robi automat
+- **Po wdrożeniu i co dobę:** wysłanie mapy strony do Google (Search Console), zmienione adresy do Binga (IndexNow), kontrola produkcji: `robots.txt` i mapa odpowiadają 200, brak `noindex` na stronach indeksowanych, brak obcych skryptów, ukrytych linków i przekierowań. Problem = zgłoszenie z etykietą `seo-alert`.
+- **Co poniedziałek:** raport „SEO – tydzień”: wyświetlenia, kliknięcia, zapytania, stan indeksowania (obracana próbka adresów), status map, czerwone flagi (§8).
+- **Po aktualizacji danych GUS:** nowe strony, nowy `lastmod`, mapa i IndexNow idą razem (przez build).
+- **Na czasie (D18):** codziennie lista gorących tematów z czterech źródeł (premiery GUS z 7 dni, kalendarz roczny GUS na 21 dni, coroczne szczyty popytu na 28 dni, tematy rosnące w Search Console). Ich strony zajmują do 5 z 10 miejsc na liście dnia (§9.3) i idą do Binga.
+
+### 9.2 Co robisz Ty
+**Jednorazowo (zrobione 28.11, powtórz tylko przy nowym kluczu):** w Search Console dodaj adres e-mail konta usługi (pole `client_email` z klucza) jako użytkownika z uprawnieniem „Pełny” (Ustawienia → Użytkownicy i uprawnienia). Bez tego automat nie wyśle mapy strony. Klucza nie wklejaj nigdzie poza sekretem repozytorium.
+
+**Co dzień (ok. 5 min, telefon):** lista dnia (§9.3).
+**Co tydzień (5 min):** przeczytaj zgłoszenie „SEO – tydzień”; reaguj tylko na „Co wymaga działania”.
+**Co miesiąc (30 min + 1 akcja):** sesja Claude „przeanalizuj raporty SEO z ostatniego miesiąca” (razem z rutyną wyróżników, §9.4); jedna akcja z linkami (§6).
+
+### 9.3 Lista dnia: 10 adresów dziennie
+- Automat co rano wybiera do 10 najważniejszych nieodhaczonych adresów (strona główna, województwa, powiaty, rankingi, tematy; nigdy gminy, miejscowości i porównania gmin), wysyła je do Binga i nadpisuje **jedno stałe zgłoszenie** z etykietą `seo-dzien` („SEO – do zgłoszenia w Google”).
+- Ty: otwórz przypięte zgłoszenie → dla każdego adresu Search Console → Sprawdzanie adresu URL → „Poproś o zindeksowanie” → odznacz kratkę. Odhaczony adres nie wraca (chyba że dostanie nowe dane).
+- Nie zdążyłeś? Nieodhaczone adresy wracają następnego dnia. Zgłoszenie przypinasz raz ręcznie (⋯ → „Pin issue”).
+
+### 9.4 Długi ogon: wyróżniki na stronach miejsc
+- Cel: zapytania „{miejsce} + {wskaźnik}”. Każda strona miejsca ma tytuł ≤ 65 znaków, opis 120–160 znaków, sekcję „Co wyróżnia {miejsce}” (4–8 kart), tabelę 20 wskaźników, linki do rankingów, sąsiadów i podobnych miejsc, `Place` z `additionalProperty`. Algorytm: `docs/CIEKAWOSTKI.md` część C.
+- **Strażnicy (audyt przy `pnpm build`):** unikalne tytuły i opisy (błąd); szablon zdania na > 30% stron (ostrzeżenie); ten sam fakt główny na > 15% stron poziomu (ostrzeżenie); strona indeksowana z < 4 wyróżnikami (ostrzeżenie); każde zdanie przechodzi słownik tonu.
+- **Rutyna miesięczna agenta SEO:** zapytania „miejsce + temat” z raportów → porównanie z wagami w `config/highlights.json` → najwyżej 3 propozycje zmian wag w PR (decyduje właściciel) → kontrola strażników (≥ 95% stron z ≥ 4 wyróżnikami, najczęstszy fakt główny ≤ 10% stron) → przy D10 propozycja pierwszej partii gmin.
+- Agent nie dopisuje tekstów spoza szablonów, nie tworzy stron „pod frazę”, nie zmienia wag sam.
+
+### 9.5 Backlog (do decyzji właściciela, nic nie startuje samo)
+- **B2:** magnes na linki – CSV, osadzana mapa, PNG mapy ze znakiem (D16).
+- **B3:** Bing Webmaster API po decyzji o kluczu `BING_WEBMASTER_API_KEY`.
+- **B4 (po D10):** gminy do indeksu partiami – przełącznik `indexGminy` w `config/seo.json` jako próg.

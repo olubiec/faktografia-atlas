@@ -1,91 +1,67 @@
-# Stan – 30.11.2026
+# Stan – 22.12.2026
 
-## Stan na 30.11.2026 (social: nowy plan marketingowy; sekcje niżej są starsze – tam, gdzie się różnią, obowiązuje ta)
-Na polecenie właściciela (30.11): stare wytyczne social usunięte w całości (`social/` do commita `c601543` – tylko w historii git: ZASADY, ROLKI, GMINY, TYDZIEN, ANALIZY, KOLEJKA, tydzień 2026-11-30, rolka wzorcowa „mapa gęstości” z renderem). Zastępuje je dokument „Faktografia – nowy plan marketingowy i zasady ciekawości”, zebrany i poprawiony w `social/` (start: `social/README.md`). Kod strony bez zmian.
+Krótko: strona działa na faktografia.eu. Fale W36–W42 są zrobione i scalone. **Na `main` CI jest czerwone od 14–15.12** (testy strony startowej), a roboty danych mają dwie awarie – opis niżej. 22.12 zrobiono duże porządki repozytorium (wszystko tylko na `main`).
 
-| Co | Gdzie |
+## Co działa
+| Co | Gdzie zobaczyć |
 |---|---|
-| Koncept: odkrycia zamiast tematów, 1 teza = 1 liczba = 1 mapa, 18–30 s | `social/STRATEGIA.md`, `social/ROLKA.md` |
-| 10 zasad ciekawości, granice, formuły hooków | `social/ZASADY.md` |
-| Bank tematów sprawdzony na `public/data` (dane za 2025) | `social/TEMATY.md` |
-| Cykl 2 tyg. / 10 rolek, serie, dystrybucja | `social/PUBLIKACJA.md` |
-| Metryki, testy, plan 30/60/90 (start 1.12) | `social/WYNIKI.md`, `social/wyniki.csv` |
-| Pierwsza rolka: remake gęstości (test przed/po) | `social/rolki/01-gestosc-remake.md` |
+| Strona startowa `/` z „Odkryciami” i panelem „Co wyróżnia {miejsce}” | faktografia.eu |
+| Mapa `/mapa`: wskaźniki, biblioteka GUS, profil miejsca z wyróżnikami, porównanie | faktografia.eu/mapa |
+| Strony statyczne: województwa, powiaty, gminy (gminy `noindex`), rankingi, tematy, zestawienia, „Nowe dane GUS” – 477 adresów w mapie strony | `/wojewodztwo/…`, `/powiat/…`, `/ranking/…` |
+| Wyróżniki miejsc (cała biblioteka GUS, typ J „jedyne w Polsce”, sito jakości) | `docs/CIEKAWOSTKI.md` część C |
+| SEO: mapa strony do Google co dobę, IndexNow, strażnik produkcji, raport tygodniowy, lista dnia (10 adresów) | `docs/SEO.md` §9 |
+| Materiały social: co poszło, co nie | `social/MATERIALY.md` |
+| Nocne dane GUS (PR z `data/nightly`, scalany sam przy zielonym CI) | Actions → „Fetch data”, „Merge data” |
+| Biblioteka GUS na gałęzi `data/library` (strona czyta ją na żywo) | `README.md` → Gałęzie |
 
-Stała z poprzednich ustaleń: głos „Faktografia lektor v2” (ElevenLabs, eleven_v3), plan z licencją komercyjną. Generator rolek w osobnym, prywatnym repo – musi dostać nowy szablon (`social/ROLKA.md`); stary format 53 s jest wycofany.
-
-
-## Stan na 28.11.2026 (SEO W35 S14–S17 scalone; sekcje niżej są starsze – tam, gdzie się różnią, obowiązuje ta)
-Plan i rutyna: `docs/SEO-AUTOMAT.md`. Scalone na polecenie właściciela (28.11, „scalaj wszystkie”); lint, typecheck, build lokalnie zielone, testy zadań zielone (pełny przebieg lokalnie: 3–4 testy `ui-global-legend-all` przekraczały limit 10 s przy obciążeniu, osobno przechodzą). CI testów w chwili scalania jeszcze trwało – **do sprawdzenia na `main`**.
-
-| Co | PR | Efekt |
+## Zrobione od 30.11 (fale W36–W42)
+| Fala | Co dało | PR |
 |---|---|---|
-| W35-S14 mapa do Google | #724 | `seo-sitemap-submit.yml`: po wdrożeniu produkcji PUT mapy do Search Console + status w podsumowaniu (wymaga konta usługi z uprawnieniem „Pełne” – nadane 28.11) |
-| W35-S15 kontrola indeksowania | #722 | raport tygodniowy: obracana próbka 150 adresów, kursor i `coverage` w `gsc-state`, flaga spadku > 20 pp |
-| W35-S16 strażnik treści | #725 | `seo-live-check.yml`: po wdrożeniu i raz na dobę; problem = zgłoszenie `seo-alert` |
-| W35-S17 IndexNow | #723 | pełna lista adresów przy pierwszym przebiegu + harmonogram dobowy |
+| W36–W38 (H01–H05) | wyróżniki miejsc: jeden mechanizm dla startu, profilu i stron miejsc | 02.12 |
+| SEO v2 | plan z danych Search Console, decyzje D11–D19 (`docs/SEO.md`) | 13.12 |
+| W39 | start lżejszy (biblioteka i mapa dopiero po pierwszym ruchu), opis rankingu od odpowiedzi | #771, #773, #774 |
+| W40 | pytania i odpowiedzi na rankingach, tytuły miejsc od liczby mieszkańców (D19), linki miejsce → ranking, lista dnia „gorące najpierw”, kalendarz roczny GUS i kalendarz popytu, naprawa raportu tygodniowego, tytuły rankingów słowami z wyszukiwarki | #776, #779, #782–#785 |
+| W40-T01 | dopasowanie testów e2e – **tylko część 1** (reszta: `tasks/POMYSLY.md` T01b) | #777 |
+| W41 | „N. miejsce w Polsce” w zdaniach, sito jakości wyróżników, ranking powierzchni 1 mieszkania (60572), strona miejsca na jednym silniku, karty na stronie miejsca | #781, #782, #791 |
+| W42 | typ J „jedyne w Polsce”, cała biblioteka dla gmin, „Co ciekawego w tym rankingu”, H10 jakość faktów gminnych | #782 |
+| SEO | wysyłka mapy strony do Google po wdrożeniu i co dobę | #793 |
 
-**Do zrobienia przez właściciela:** w Actions uruchomić ręcznie „SEO – IndexNow” i „SEO – sitemap” (Run workflow); sprawdzić, czy zgłoszenia `seo-alert` nie ma; test na żywo `sitemap.xml` w GSC wyszedł zielony 28.11. Uwaga: skaner sekretów mógł zgłosić publiczny klucz IndexNow w historii #723 – nie jest sekretem.
+## Co jest zepsute teraz (22.12)
+1. **CI czerwone na `main` i każdym PR** (tylko e2e strony startowej; testy jednostkowe zielone):
+   - brak wzorców zrzutów `c07-start-style` – workflow „Update snapshots” odświeża tylko `design.spec.ts`;
+   - `c07-start-style.spec.ts:72` (pola dotykowe na `/`) i niestabilny `c09-layout-guard.spec.ts:45` (zakładki na 360/390 px);
+   - skaner sekretów (gitleaks) zgłasza fałszywy alarm w starych plikach `social/` (historia git) przy pełnym skanie.
+   Skutek: nocny PR z danymi #795 nie scala się sam od 15.12.
+2. **Pętla Kalendarium:** `calendar-board` → commit na `data/library` → Vercel buduje tę gałąź (i pada) → `seo-sitemap-submit` → znowu `calendar-board`. Ok. 650 commitów i nieudanych wdrożeń dziennie. Naprawa w toku porządków 22.12 (wyłączenie wdrożeń gałęzi robotów w `vercel.json`, Kalendarium bez `workflow_run`).
+3. **Robot biblioteki pada od 16.12:** `library/calendar.json` ma ponad 100 MB (limit GitHuba), push jest odrzucany, biblioteka stoi. Trzeba podzielić księgę na mniejsze pliki.
+4. PR Dependabota #794 (24 pakiety) – wszystkie e2e czerwone (nowy Playwright bez nowego obrazu CI, start za ciężki). Nie scalać.
 
-## Stan na 23.11.2026 (SEO W25 S01–S13 i „Odkrycia” W26 F01–F06 scalone; sekcje niżej są starsze – tam, gdzie się różnią, obowiązuje ta)
-Scalone autonomicznie na polecenie właściciela (22.11, „bądź decyzyjny”). Przed scaleniem każdego PR: `pnpm lint`, `typecheck`, `test`, `build` (audyt SEO) lokalnie zielone; e2e danej fali uruchomione lokalnie. Pełne e2e w CI na `main` od wcześniej czerwone / przekracza 20 min – **do sprawdzenia**.
+## Porządki 22.12.2026
+- Gałęzie: zostają tylko `main`, `data/library` i `data/nightly`. Materiały social z 3 gałęzi scalone do `main`; szkic „Inflacja w województwach” opisany w `tasks/POMYSLY.md` (INF), gałąź usunięta.
+- Dokumenty: 20 → 7 plików (`README.md` = mapa repo). Usunięte: STAN-ARCHIWUM, docs/README, FALE (→ ARCHITEKTURA §3–4), INSPIRACJE (→ ELEMENTY), data-sources (→ ARCHITEKTURA §5.4), SEO-AUTOMAT (→ SEO §9), 3× KONCEPT (→ CIEKAWOSTKI), stare raporty. Raporty robotów: `docs/raporty/`.
+- Zadania: 20 zrobionych plików W39–W42 usunięte; `tasks/POMYSLY.md` oczyszczony.
+- Martwy kod, nieużywane skrypty i ciężkie pliki social usunięte (historia git).
 
-| Status | Praca | PR | Co dało |
-|---|---|---|---|
-| ✅ scalone | W25-S01, S02, S04, S13 robots, prawdziwe 404, dane strukturalne, adres na kartach | (fala S-1) | podstawy techniczne SEO |
-| ✅ scalone | W25-S03 meta, kanoniczne adresy, obrazek OG | #653 | `src/core/seo/site.ts`, `public/og/faktografia.png` |
-| ✅ scalone | W25-S05 adresy miejsc (slugi) | #654 | `/wojewodztwo/…`, `/powiat/…`, `/gmina/…` |
-| ✅ scalone | W25-S06 model strony miejsca | #655 | zdania z danych, profil 12 wskaźników |
-| ✅ scalone | W25-S07 generator stron miejsc | #656 | 2809 stron statycznych (396 indeksowanych; gminy `noindex` – `config/seo.json`, decyzja D7) |
-| ✅ scalone | W25-S08 strażnik jakości SEO | #657 | audyt przy `pnpm build`; błąd = czerwony build |
-| ✅ scalone | W25-S09 linki wewnętrzne | #659 | „Strona miejsca →” w profilu, `/miejsca`, link w stopce |
-| ✅ scalone | W25-S10 strony rankingów | #662 | 381 stron `/ranking/…` (41 indeksowanych) |
-| ✅ scalone | W25-S11 IndexNow | #661 | workflow `seo-indexnow.yml` |
-| ✅ scalone | W25-S12 raport Search Console | #663 | workflow `seo-weekly.yml` (wymaga sekretów GSC) |
-| ✅ scalone | W26-F01 silnik faktów | #660 | `public/data/facts/*`, `facts-start.json`; przegląd 50 gmin: `docs/research/F01-przeglad-faktow.md` |
-| ✅ scalone | W26-F02 start „Odkrycia” | #667 | zamiast „Przykładów”: Twoje miejsce (3 fakty), Odkrycie dnia, 4 zestawienia, Twoja okolica, Twój bliźniak |
-| ✅ scalone | W26-F03 fakty na stronach miejsc | #665 | sąsiedzi, bliźniak, lead z faktami (3 fakty na 81% stron) |
-| ✅ scalone | W26-F04 tematy i zestawienia | #666 | 7 stron `/temat/…`, 26 `/zestawienie/…`, `/zestawienia`; krótsze tytuły rankingów (108 ostrzeżeń → 0) |
-| ✅ scalone | W26-F05 nowe dane GUS, kalendarz, lokalizacja | #668 | robot otwiera PR „Nowe dane GUS” na każdy nowy rok wskaźnika (bez automatycznego scalania); kalendarz tematów; „Użyj mojej lokalizacji” |
-| ✅ scalone | W26-F06 sygnały Search Console | #664 | `trendBoost`, „Tematy do rozważenia” (workflow `gsc-trend-boost.yml`) |
-| ✅ main | poprawki po fali | 07d780d, d568050 | test ścieżki S1a sprawdza „Odkrycia”; `vercel.json`: `geolocation=(self)` (tylko nasza domena; kamera i mikrofon dalej wyłączone) |
+## Do zrobienia przez właściciela
+1. Po naprawie workflow „Update snapshots”: uruchomić go (wzorce `c07` i `design`) i sprawdzić, że CI na `main` jest zielone.
+2. Sprawdzić, że nocny PR z danymi (#795 albo nowszy) scalił się sam (Actions → „Merge data”).
+3. Zamknąć PR #794 (Dependabot); stare zgłoszenia #447 i #756 (awarie robotów sprzed tygodni) oraz zdublowane „SEO – tydzień”.
+4. W Vercel sprawdzić, że gałąź `data/library` nie buduje się już przy każdym commicie.
+5. Dalej co dzień: lista dnia (`docs/SEO.md` §9.3); co tydzień: zgłoszenie „SEO – tydzień”.
+6. Zdecydować: inflacja (INF) – biblioteka czy wskaźniki główne; kolejne zadania z „Gotowe do zlecenia” w `tasks/POMYSLY.md`.
 
-**Do sprawdzenia przez właściciela:** `/` na telefonie – sekcja „Odkrycia”: wpisz miejscowość → 3 fakty, „Zmień miejsce”, „Użyj mojej lokalizacji” (przeglądarka zapyta o zgodę); `/gmina/<nazwa>`, `/powiat/…`, `/ranking/…`, `/temat/…`, `/zestawienia`, `/miejsca`; czy zdania faktów brzmią naturalnie (próbka 50 gmin w `docs/research/F01-przeglad-faktow.md`).
-
-**Do zrobienia przez właściciela:** workflow „Update snapshots” (zmienił się start i stopka); sekrety Search Console dla `seo-weekly.yml` i `gsc-trend-boost.yml`; zgłoszenie `sitemap.xml` w Search Console.
-
-**Znane ograniczenia:** audyt ma 1 ostrzeżenie – zdanie „F2: najniższa w województwie” na 37% stron (próg 30%); wymaga osobnego zadania w silniku faktów (zmiana wagi 0.7→0.6 dała tylko 35%). Strony „Nowe dane GUS” pojawią się dopiero po pierwszym PR robota. Kalendarz tematów liczy miesiąc z dnia przebiegu robota.
-
-**Dalej:** F-3 (listy po S10) i zadanie na różnorodność zdań F2.
-
-
-## Stan na 21.11.2026 (fala 1 etapu C i „Jedna mapa” scalone; sekcje niżej są starsze – tam, gdzie się różnią, obowiązuje ta)
-`main` = commit ccc3ab1 ([M7] #613). Fala 1 etapu C (PLAN-FALE-C.md (historia git)) jest scalona; fale 2–4 czekają na polecenie właściciela. Wygląd i zachowanie na telefonie: „do sprawdzenia” przez właściciela na faktografia.eu.
-
-| Status | Praca | PR / commit | Co dało |
-|---|---|---|---|
-| ✅ scalone | W24-C01 „Wybierz dane”: okno na cały ekran, bez „Moich wskaźników” na mapie, dolny pasek wyżej; potem bez grupy „Najważniejsze” | 1ba51f7, 2c5fd20 | wskaźniki w grupach z biblioteki |
-| ✅ scalone | W24-C02 wejście do mapy: lekkie przybliżenie, kod mapy ładowany przed przejściem | 12c9bd2, a760015 | koniec „zamknij i otwórz” |
-| ✅ scalone | W24-C03 audyt układu | 1c805f5 | raport C03-audyt-ukladu.md (historia git) (zasłonięcia, powtórzenia, moduły wspólne) |
-| ✅ scalone | „Jedna mapa” M1–M7 (PLAN-JEDNA-MAPA.md (historia git)) | #605–#613 | wspólny kadr plakatu i mapy, sygnał gotowości mapy, dojazd kamery, dotyk w tle startu, okładka z płynnym przejściem kolorów, mapa otwiera się ze wskaźnikiem z tła |
-
-**Do sprawdzenia przez właściciela:** `/` → „Otwórz mapę” kilka razy w różnych momentach animacji (bez skoku i zmiany kolorów); stuknięcie w województwo w tle; „Wybierz dane” na telefonie i komputerze; dolny pasek na telefonie.
-
-**Znane ograniczenia:** zrzuty pikselowe do odświeżenia workflowem „Update snapshots” (uruchamia właściciel, po fali 1); znane czerwone testy niezwiązane z tą pracą: jednostkowe `indicator-panel-basic`, `indicator-panel-my`, e2e `map-zoom-out`, `path-s3`; pełne `pnpm test:e2e` nie było uruchomione dla M7. Opcjonalnie, tylko za zgodą: jedna trwała scena mapy dla `/` i `/mapa` zamiast okładki (`mapCover.ts`), jeśli skoki wrócą.
-
-**Fala 4 (21.11, w PR, niescalone):** B14 sprzątanie #626 (+ osobny PR usuwający trasy `/biblioteka`), C09 strażnik układu #627 (+ osobny PR z poprawkami 6 błędów układu). Po scaleniu: „Update snapshots”.
-
-**Dalej:** fala 2 (B13, C04) po wpisaniu „Zakres potwierdzony” na podstawie raportu C03.
-
-- Sekcja „Stan na 20.11.2026” (fala W4 QC, #556–#571) przeniesiona do `docs/STAN-ARCHIWUM.md` 28.11.2026.
-- Sekcja 18.11.2026 (FIX6, W2-FIX7, lista „Do zrobienia”) i decyzje z 26–28.10.2026 przeniesione do `docs/STAN-ARCHIWUM.md` 21.11.2026.
-- Starsze sekcje (Co działa, Sesja teraz, Plan, Przypomnienia, Znane problemy / dług – stan z 28.10) przeniesione do `docs/STAN-ARCHIWUM.md` 20.11.2026 (U00).
+## Do sprawdzenia na stronie (telefon)
+- `/` – wybór miejsca → „Co wyróżnia…”: czy karty mają różne, sensowne fakty i czy jest karta „Jedyne w Polsce”.
+- `/powiat/…` i `/wojewodztwo/…` – tytuł zaczyna się od liczby mieszkańców i województwa.
+- `/ranking/przecietna-pow-uzytkowa-1-mieszkania/wojewodztwa` (60572) – pytania i odpowiedzi, „Co ciekawego”.
 
 ## Decyzje (najnowsze na górze, 1 linia, kto)
-- 22.11.2026 · **SEO:** strategia `docs/SEO.md` (diagnoza, decyzje D1–D9, rutyna, narzędzia); zadania W25-S01…S12 (dziś zrobione); `W18-P04` skreślone (zastąpione przez S03) (Claude, na polecenie właściciela)
-- 22.11.2026 · **SEO, D1:** domena główna faktografia.eu potwierdzona (faktografia.pl zajęta przez kogoś innego – karty udostępniania ją drukują, naprawa W25-S13); właściciel podpiął Search Console, Bing, przekierowanie www i sekret `GSC_SERVICE_ACCOUNT` (Claude, na polecenie właściciela)
-- 21.11.2026 · **Plan odchudzony:** po B01–B07 w kolejce tylko B13 i B14 (zmniejszone); B08–B12, B15, U03b, U11b odłożone do `tasks/POMYSLY.md`; zadania historyczne w historii git (Claude, na polecenie właściciela „usuńmy zbędne, odłóżmy na przyszłość”)
-- 21.11.2026 · **Etap C rozplanowany** (PLAN-FALE-C.md (historia git)): 4 fale, zadania W24-C01…C09 + B13/B14 dostosowane: okno „Wybierz dane” na cały ekran, „Moje wskaźniki” tylko w Porównaj, płynne wejście do mapy, audyt i wspólne moduły okien/menu/stopki, strona `/` według STYL, testy-strażnicy (Claude, na polecenie właściciela)
-- 20.11.2026 · **W4 scalona do `main` (#556–#570) mimo nieukończonego CI** (na polecenie właściciela „scalaj”); pasek +/− zoomu usunięty (#571, na polecenie właściciela); `.gitignore` dla `.claude/worktrees/` nadal czeka na decyzję (Claude, z polecenia właściciela)
-- 18.11.2026 · **D1–D10 z PLAN-POPRAWEK.md (historia git) zatwierdzone** (decyzja oddana Claude przez właściciela); zgoda na zmianę **tylko miejsca kliknięcia** w testach mobilnych dla FIX7 (`s15-mobile`, `mobile-tooltip`, `profile-mobile`), bez zmiany asercji; scalanie dokumentacji bez sprawdzania kodu (Ty)
-- Starsze wpisy (21–25.10.2026), „Pomiar fal” (F1–F13) i szczegóły F8–F14: `docs/STAN-ARCHIWUM.md`; fale Q/P: `docs/FALE.md`.
+- 22.12.2026 · **Porządki:** wszystko tylko na `main` (porządki bez PR, na polecenie właściciela); gałęzie robotów `data/library` i `data/nightly` zostają; szkic inflacji – do pomysłów; martwy kod, stare dokumenty i zrobione zadania usunięte (Claude, na polecenie właściciela)
+- 14.12.2026 · **W40-T01:** zgoda na dopasowanie istniejących testów e2e do obecnego wyglądu; testów pokazujących prawdziwy błąd nie osłabiamy (właściciel)
+- 14.12.2026 · **D19:** strony miast i powiatów zaczynają się od liczby mieszkańców i województwa (właściciel, `docs/SEO.md`)
+- 14.12.2026 · **Aktualizacja 24 pakietów (#775) cofnięta** – start strony przekroczył 260 KB; aktualizacje tylko małymi grupami z podbiciem obrazu Playwright (Claude)
+- 13.12.2026 · **SEO v2:** D13 (9 zmiennych z biblioteki z rankingami), D17 (ceny mieszkań, miesięczne bezrobocie), D18 (automat „na czasie”) zatwierdzone (właściciel)
+- 02.12.2026 · **Wyróżniki:** jeden mechanizm ciekawostek, cała biblioteka GUS, tytuły stron miejsc z najmocniejszego faktu, gminy do Google partiami (właściciel: „resztę decyzji podejmij sam”)
+- 30.11.2026 · **Social:** nowy plan marketingowy w `social/` zastąpił stare wytyczne (właściciel); od 22.12 start: `social/README.md`, strategia `social/wiedza/STRATEGIA.md`
+- 22.11.2026 · **SEO, D1:** domena główna faktografia.eu (`.pl` zajęta); Search Console, Bing, przekierowanie www, sekret `GSC_SERVICE_ACCOUNT` podpięte (właściciel)
+- Starsze decyzje: historia git tego pliku (`git log -p docs/STAN.md`).

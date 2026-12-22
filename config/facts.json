@@ -1,5 +1,5 @@
 {
-  "$opis": "Silnik faktów (W26-F01, docs/KONCEPT-ODKRYCIA.md §3–§4). Wagi i progi zmienialne bez kodu; po zmianie uruchom node scripts/data/build-facts.mjs.",
+  "$opis": "Silnik faktów (W26-F01, docs/CIEKAWOSTKI.md §A3–§A4). Wagi i progi zmienialne bez kodu; po zmianie uruchom node scripts/data/build-facts.mjs.",
   "frameWeights": {
     "kraj": 1,
     "zmiana": 0.9,
@@ -112,7 +112,7 @@
   ],
   "trendBoost": {},
   "fresh": {
-    "$opis": "Świeże dane (W27-D02, docs/KONCEPT-ODKRYCIA.md): days – ile dni po nowym roku wskaźnika jest świeży; boost – mnożnik siły faktu z najnowszego roku; extremeBoost – dodatkowo dla 1. miejsca bez remisu i rekordu serii; dailySlots – ile pierwszych dni Odkrycia dnia zajmują świeże fakty krajowe; labelDays (W28-D06) – ile dni od nowego roku wskaźnika widać etykietę „Nowość”; libraryMax (W29-D09) – ile świeżych zmiennych biblioteki (pobranych w ciągu days dni, nie niszowych) wchodzi do Odkrycia dnia i zestawień.",
+    "$opis": "Świeże dane (W27-D02, docs/CIEKAWOSTKI.md §A15): days – ile dni po nowym roku wskaźnika jest świeży; boost – mnożnik siły faktu z najnowszego roku; extremeBoost – dodatkowo dla 1. miejsca bez remisu i rekordu serii; dailySlots – ile pierwszych dni Odkrycia dnia zajmują świeże fakty krajowe; labelDays (W28-D06) – ile dni od nowego roku wskaźnika widać etykietę „Nowość”; libraryMax (W29-D09) – ile świeżych zmiennych biblioteki (pobranych w ciągu days dni, nie niszowych) wchodzi do Odkrycia dnia i zestawień.",
     "days": 28,
     "boost": 1.6,
     "extremeBoost": 1.3,

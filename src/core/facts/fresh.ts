@@ -1,4 +1,4 @@
-// Świeże dane (W27-D02, docs/KONCEPT-ODKRYCIA.md „Świeże dane”): księga świeżości wskaźników i mnożniki siły faktów.
+// Świeże dane (W27-D02, docs/CIEKAWOSTKI.md §A15): księga świeżości wskaźników i mnożniki siły faktów.
 // Czyste funkcje, bez zegara: „teraz” to generatedAt z danych, więc ten sam stan danych daje ten sam plik.
 import type { Fact, FreshConfig, IndicatorValues } from './types';
 

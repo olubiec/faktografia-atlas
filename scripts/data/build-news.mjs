@@ -1,4 +1,4 @@
-// Robot „Nowe dane GUS” (W26-F05, docs/KONCEPT-ODKRYCIA.md §7). Strona `/nowe-dane/<wskaźnik>-<rok>` powstaje
+// Robot „Nowe dane GUS” (W26-F05, docs/CIEKAWOSTKI.md §A7). Strona `/nowe-dane/<wskaźnik>-<rok>` powstaje
 // tylko po scaleniu PR robota: robot dopisuje pozycję do public/data/news.json na osobnej gałęzi
 // `robot/nowe-dane-<id>-<rok>` (bez auto-scalania), a generator stron (scripts/seo/build-pages.mjs) buduje
 // stronę z public/data/values. Logika w src/core/facts/news.ts (ładowana przez Vite, jak build-facts.mjs).

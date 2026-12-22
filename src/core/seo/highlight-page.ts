@@ -1,4 +1,4 @@
-// Wyróżniki na statycznej stronie miejsca (H04, KONCEPT-WYROZNIKI §9): tytuł i opis z najmocniejszego faktu,
+// Wyróżniki na statycznej stronie miejsca (H04, docs/CIEKAWOSTKI.md §C9): tytuł i opis z najmocniejszego faktu,
 // model kart sekcji „Co wyróżnia…”, „Podobne pod względem…” i additionalProperty do JSON-LD.
 // Te same karty co panel w profilu i na stronie startowej (highlightCards); czysta logika, bez HTML.
 import config from '../../../config/highlights.json';

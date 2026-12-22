@@ -1,4 +1,4 @@
-// Model strony tematu `/temat/<grupa>` (W26-F04, docs/KONCEPT-ODKRYCIA.md §7a pkt 1):
+// Model strony tematu `/temat/<grupa>` (W26-F04, docs/CIEKAWOSTKI.md §A7a pkt 1):
 // co mierzymy (z linkami do rankingów), najwyżej i najniżej wśród powiatów, 3 najsilniejsze fakty, zestawienia.
 import { referenceIndex } from '../facts/lists';
 import { factSentence } from '../facts/sentences';

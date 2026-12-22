@@ -1,4 +1,4 @@
-// Karta wyróżnika (KONCEPT-WYROZNIKI §7, §9): etykieta typu z ikoną, duża liczba, zdanie, mini-kontekst, źródło
+// Karta wyróżnika (docs/CIEKAWOSTKI.md §C7, §C9): etykieta typu z ikoną, duża liczba, zdanie, mini-kontekst, źródło
 // i „Pokaż na mapie”. Ta sama karta w profilu (H03) i na stronie startowej (H05). Tekst tylko przez React.
 import { Community, Compass, Fingerprint, GraphUp, Group, Leaderboard, Medal, Ruler, StatsUpSquare } from 'iconoir-react';
 import { Link } from 'react-router';

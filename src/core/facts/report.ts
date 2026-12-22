@@ -1,4 +1,4 @@
-// Raport liczności faktów i próbka 50 losowych gmin (docs/research/F01-przeglad-faktow.md).
+// Raport liczności faktów i próbka 50 losowych gmin (docs/raporty/F01-przeglad-faktow.md).
 // Losowanie z ziarnem – ten sam raport przy tych samych danych.
 import { unitHeading } from '../seo/sentences';
 import type { FactsBuild, FactsShard } from './build';
@@ -43,7 +43,7 @@ export function renderReport(build: FactsBuild, shards: Record<string, FactsShar
   const total = units.length;
   const lines: string[] = [];
   lines.push('# F01 – przegląd faktów (raport robota)', '');
-  lines.push(`Wygenerowane przez \`node scripts/data/build-facts.mjs --report docs/research/F01-przeglad-faktow.md\` z \`public/data\` (dane z ${Object.values(shards)[0]?.generatedAt.slice(0, 10) ?? '?'}). Jednostek: ${total}.`, '');
+  lines.push(`Wygenerowane przez \`node scripts/data/build-facts.mjs --report docs/raporty/F01-przeglad-faktow.md\` z \`public/data\` (dane z ${Object.values(shards)[0]?.generatedAt.slice(0, 10) ?? '?'}). Jednostek: ${total}.`, '');
   lines.push('## Liczność kandydatów (przed doborem)', '', '| Rama | Faktów | Jednostek z ≥ 1 | Udział jednostek |', '|---|---:|---:|---:|');
   for (const t of TYPES) {
     let facts = 0;

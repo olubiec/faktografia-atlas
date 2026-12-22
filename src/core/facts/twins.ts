@@ -1,4 +1,4 @@
-// F8 – bliźniak (KONCEPT-ODKRYCIA §3): najbliższa jednostka tego samego poziomu w innym województwie
+// F8 – bliźniak (docs/CIEKAWOSTKI.md §A3): najbliższa jednostka tego samego poziomu w innym województwie
 // według wektora ~10 wskaźników standaryzowanych (z-score w poziomie, ludność i gęstość w skali log).
 import { isCityCounty } from '../units/label';
 import type { FactsContext } from './context';

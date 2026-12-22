@@ -1,4 +1,4 @@
-// Pasek „Na tle kraju” (W32-O06, docs/KONCEPT-ODKRYCIA-V2.md §3): rozkład wszystkich gmin, mediana i znacznik miejsca.
+// Pasek „Na tle kraju” (W32-O06, docs/CIEKAWOSTKI.md §B3): rozkład wszystkich gmin, mediana i znacznik miejsca.
 // SVG z tokenów (klasy fill-/stroke-), bez animacji, bez czerwonego zakreślenia (należy do karty 1).
 import type { DistEntry } from '../../core/facts/percentile-types';
 import { formatValue } from '../../core/format/number';

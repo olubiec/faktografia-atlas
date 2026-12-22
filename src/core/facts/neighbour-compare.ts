@@ -1,4 +1,4 @@
-// „Na tle sąsiada” (W32-O05, docs/KONCEPT-ODKRYCIA-V2.md §3): w ilu wskaźnikach z kierunkiem gmina wypada lepiej.
+// „Na tle sąsiada” (W32-O05, docs/CIEKAWOSTKI.md §B3): w ilu wskaźnikach z kierunkiem gmina wypada lepiej.
 // Porównanie po percentylach kraju (jedna skala dla wszystkich wskaźników), bez słownictwa meczowego i bez odmiany nazw.
 import { decodePercentiles, type UnitPercentile } from './percentiles';
 import type { PercentileShard } from './percentile-types';

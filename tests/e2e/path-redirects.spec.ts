@@ -1,6 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 
-// Przekierowania starych linków (docs/research/u/U08.md §4: R4, R5 w części `/?u=invalid999`, R6).
+// Przekierowania starych linków (plan U08 §4, w historii git: R4, R5 w części `/?u=invalid999`, R6).
 // R2 (/biblioteka*) usunięte razem z trasami; R1 (/rankingi) i R3 (/porownaj) dopiszą zadania B08 i B12 do tego pliku.
 
 const ready = (page: Page) => page.waitForFunction(() => (window as any).__atlas?.ready === true);

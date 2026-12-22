@@ -1,7 +1,7 @@
-// Robot wyróżników (W37-H02, docs/KONCEPT-WYROZNIKI.md §5): 20 wskaźników głównych (public/data/values) + biblioteka GUS
+// Robot wyróżników (W37-H02, docs/CIEKAWOSTKI.md §C5): 20 wskaźników głównych (public/data/values) + biblioteka GUS
 // (gałąź data/library, to samo sito co panel startowy) → public/data/highlights/<WW>.json (wszystkie poziomy).
 // Logika w src/core/highlights (TS) ładowana przez Vite (ssrLoadModule), jak scripts/data/build-facts.mjs; bez nowych pakietów.
-// Użycie: node scripts/data/build-highlights.mjs [--report docs/research/H02-przeglad-wyroznikow.md] [--no-library]
+// Użycie: node scripts/data/build-highlights.mjs [--report docs/raporty/H02-przeglad-wyroznikow.md] [--no-library]
 import { execFileSync } from 'node:child_process';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';

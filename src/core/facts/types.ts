@@ -1,4 +1,4 @@
-// Typy silnika faktów (W26-F01, docs/KONCEPT-ODKRYCIA.md §3–§4).
+// Typy silnika faktów (W26-F01, docs/CIEKAWOSTKI.md §A3–§A4).
 // Fakt to rekord danych, nie tekst: zdanie składa się w kodzie ze stałego szablonu (sentences.ts).
 
 export type Level = 'woj' | 'pow' | 'gmi';

@@ -1,4 +1,4 @@
-// Pakiet „Do materiałów” (W29-D08, docs/KONCEPT-ODKRYCIA.md §16): do 8 pozycji tekstowych (zdanie, liczba, ranking, kontekst,
+// Pakiet „Do materiałów” (W29-D08, docs/CIEKAWOSTKI.md §A16): do 8 pozycji tekstowych (zdanie, liczba, ranking, kontekst,
 // źródło, ostrzeżenia). Kolejność: premiera GUS z 7 dni, świeże dane, skrajności, temat na czasie. Czyste funkcje; liczby tylko
 // z public/data/values, zdania ze stałych szablonów (sentences.ts), bez AI i bez grafik. Zapis .md i latest.json: calendar-board.mjs.
 import { boundaryChangeYears, impliedArea, windowHasBoundaryChange } from './boundaries';

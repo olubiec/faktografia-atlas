@@ -1,4 +1,4 @@
-// Mini-kontekst karty wyróżnika (KONCEPT-WYROZNIKI §9), wersja uproszczona (13.12.2026, prośba właściciela:
+// Mini-kontekst karty wyróżnika (docs/CIEKAWOSTKI.md §C9), wersja uproszczona (13.12.2026, prośba właściciela:
 // „logiczne, ładne, minimalistyczne, bardzo proste”). Dwa wzory zamiast czterech wykresów:
 // 1) słupki z podpisem i liczbą w każdym wierszu – porównanie dwóch wartości (M: miejsce i typowe miejsce,
 //    Z: rok początkowy i ostatni, S: miejsce i najbliższy sąsiad); bez osi i legendy, bo każdy wiersz mówi, co to jest;

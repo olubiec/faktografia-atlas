@@ -1,4 +1,4 @@
-// Strażnik treści (S16, docs/SEO-AUTOMAT.md §3–§4): wykrywa na stronach obce skrypty, ukryte linki,
+// Strażnik treści (S16, docs/SEO.md §9.1): wykrywa na stronach obce skrypty, ukryte linki,
 // przekierowania i przypadkowy `noindex`. Czyste funkcje; sieć wchodzi tylko przez przekazany `fetch`.
 import { canonicalFor, SITE_URL } from './site';
 import { parseSitemap, sitemapLocs } from './sitemap-diff';

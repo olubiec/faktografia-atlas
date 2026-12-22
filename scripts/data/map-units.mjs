@@ -9,7 +9,7 @@ const __dirname = path.dirname(__filename);
 const ROOT_DIR = path.resolve(__dirname, '../../');
 const UNITS_JSON_PATH = path.join(ROOT_DIR, 'public/data/units.json');
 const FIXTURE_PATH = path.join(ROOT_DIR, 'tests/fixtures/bdl/units-all-levels.json');
-const REPORT_PATH = path.join(ROOT_DIR, 'docs/data/bdl-mapping.md');
+const REPORT_PATH = path.join(ROOT_DIR, 'docs/raporty/bdl-mapping.md');
 const CACHE_PATH = '/tmp/bdl-units-cache.json';
 
 // Pomocnicze opóźnienie między zapytaniami HTTP, aby nie przekroczyć limitów API
@@ -163,7 +163,7 @@ export async function mapUnits() {
   fs.writeFileSync(UNITS_JSON_PATH, JSON.stringify(units), 'utf8');
   console.log(`Zaktualizowano ${UNITS_JSON_PATH}`);
 
-  // Generowanie raportu docs/data/bdl-mapping.md
+  // Generowanie raportu docs/raporty/bdl-mapping.md
   const reportLines = [
     '# Raport mapowania jednostek GUS ↔ TERYT',
     '',

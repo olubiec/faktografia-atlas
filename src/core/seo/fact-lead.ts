@@ -1,4 +1,4 @@
-// Fakty na stronie miejsca (W26-F03, KONCEPT-ODKRYCIA §8): 3 zdania faktów do `lead`,
+// Fakty na stronie miejsca (W26-F03, docs/CIEKAWOSTKI.md §A8): 3 zdania faktów do `lead`,
 // sąsiedzi (F3) i bliźniak (F8) jako linki wewnętrzne. Dane z public/data/facts/<WW>.json (robot).
 import type { FactsShard } from '../facts/build';
 import { decodeFact, decodeTwin } from '../facts/codec';
@@ -116,7 +116,7 @@ const atBottom = (f: Extreme): f is IndicatorFact & { id: string } => f !== null
 const LEAD_HIGHLIGHTS = 2;
 
 /**
- * `lead` strony z wyróżnikami (W41-S11, KONCEPT-WYROZNIKI §9; bez wyróżników jednostki – mergeLead): zdanie o ludności i najwyżej 2 zdania z najmocniejszych
+ * `lead` strony z wyróżnikami (W41-S11, docs/CIEKAWOSTKI.md §C9; bez wyróżników jednostki – mergeLead): zdanie o ludności i najwyżej 2 zdania z najmocniejszych
  * kart (te same rekordy co sekcja „Co wyróżnia…”), bez karty głównej i jej wskaźnika. Brakujące miejsca uzupełnia
  * „Najlepsze/Najsłabsze miejsce w kraju”, ale tylko w pierwszych albo ostatnich 10% jednostek poziomu.
  */

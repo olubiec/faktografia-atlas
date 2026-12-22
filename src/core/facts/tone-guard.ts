@@ -1,4 +1,4 @@
-// Słownik tonu redakcyjnego Odkryć v2 (docs/KONCEPT-ODKRYCIA-V2.md §5).
+// Słownik tonu redakcyjnego Odkryć v2 (docs/CIEKAWOSTKI.md §B5).
 // Siłę daje liczba i porównanie, nie przymiotnik.
 
 export interface ToneRule {

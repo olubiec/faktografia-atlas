@@ -1,4 +1,4 @@
-// Wyróżniki miejsca (docs/KONCEPT-WYROZNIKI.md): wspólny mechanizm ciekawostek strony startowej, profilu i stron miejsc.
+// Wyróżniki miejsca (docs/CIEKAWOSTKI.md): wspólny mechanizm ciekawostek strony startowej, profilu i stron miejsc.
 // Wyróżnik to rekord (typ, wskaźnik, rok, wartość, porównanie, punkty); zdanie składa sentences.ts.
 import type { AnomalySource } from '../facts/anomaly-sources';
 import type { FactUnit, Level, NeighbourRing } from '../facts/types';

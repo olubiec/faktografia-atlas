@@ -1,4 +1,4 @@
-// Zestawienia (W26-F04, docs/KONCEPT-ODKRYCIA.md §7): kolejność jednostek jednego poziomu według wartości
+// Zestawienia (W26-F04, docs/CIEKAWOSTKI.md §A7): kolejność jednostek jednego poziomu według wartości
 // w ostatnim roku albo zmiany w oknie 10 lat. Czyste funkcje; liczby wyłącznie z public/data/values.
 // Pułapki (§2): małe gminy (szum) pomijamy progiem ludności, okna ze zmianą granic – detektorem z boundaries.ts.
 import { boundaryChangeYears, impliedArea, windowHasBoundaryChange } from './boundaries';

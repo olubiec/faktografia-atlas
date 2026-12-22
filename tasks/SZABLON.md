@@ -1,7 +1,7 @@
-# Wzór pliku zadania (wykonuje je sesja Claude, patrz docs/FALE.md) (nie jest zadaniem: nazwa nie zaczyna się od `W<n>-`)
+# Wzór pliku zadania (wykonuje je sesja Claude, patrz docs/ARCHITEKTURA.md §3) (nie jest zadaniem: nazwa nie zaczyna się od `W<n>-`)
 
 Skopiuj jako `tasks/W<n>-<id>-<nazwa>.md` (n = numer fali, id bez kropek i myślników, np. `W14-P01-napraw-legende.md`).
-Pomysły na później są w `tasks/POMYSLY.md`; start fali = plik w `tasks/` + push na `main` (docs/FALE.md).
+Pomysły na później są w `tasks/POMYSLY.md`; start fali = plik w `tasks/` + push na `main` (docs/ARCHITEKTURA.md §3).
 Linie „Zmieniaj:” i „Wymagane:” wyznaczają zakres zadania (jedna linia, pliki po przecinku; `dir/*` = cały katalog).
 
 ---

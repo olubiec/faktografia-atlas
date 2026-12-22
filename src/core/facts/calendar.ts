@@ -1,4 +1,4 @@
-// Kalendarz tematów (W26-F05, KONCEPT-ODKRYCIA §7, §7a p.4): miesiąc → grupa wskaźników (mnożnik calendarBoost)
+// Kalendarz tematów (W26-F05, docs/CIEKAWOSTKI.md §A7, §A7a p.4): miesiąc → grupa wskaźników (mnożnik calendarBoost)
 // i coroczne daty szczytów zainteresowania. Właściciel dopisuje temat w config/facts.json bez kodu
 // (miesiąc może mieć jedną grupę albo listę grup). Kalendarz zmienia tylko kolejność prawdziwych faktów.
 import type { FactsConfig } from './types';

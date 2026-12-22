@@ -1,4 +1,4 @@
-// Kandydaci na wyróżniki jednej jednostki (KONCEPT-WYROZNIKI §2–§3): siła × waga typu × waga kategorii × kary.
+// Kandydaci na wyróżniki jednej jednostki (docs/CIEKAWOSTKI.md §C2–§C3): siła × waga typu × waga kategorii × kary.
 import type { NeighbourRing } from '../facts/types';
 import { quantile } from '../facts/percentiles';
 import { fastPercentile, rankOf, type Prepared } from './prepare';
