@@ -166,6 +166,44 @@ describe('W27-D05 księga kalendarium', () => {
   });
 });
 
+describe('Księga kalendarium mieści się w limicie GitHuba (100 MB)', () => {
+  const old = { reason: null, lastYear: 2024, doneOn: '2026-08-01', niche: false };
+  const outOfScope = (id: number) => (id % 100 === 0 ? old : { ...old, reason: 'poza-wytycznymi' });
+  // Ogólna publikacja łapie dziesiątki tysięcy zmiennych katalogu, prawie wszystkie „poza wytycznymi”.
+  const wide = Array.from({ length: 50_000 }, (_, i) => i + 1);
+  const ledger = pre.updateLedger(null, { today: '2026-12-20', premieres: [{ date: '2026-12-20', title: 't', href: '/p', main: [], library: wide }], factsOf: outOfScope });
+
+  it('compactLedger usuwa tylko zmienne odrzucone jako „poza wytycznymi”', () => {
+    const c = pre.compactLedger(ledger);
+    expect(c.entries).toHaveLength(1);
+    expect(c.entries[0].library).toHaveLength(500);
+    expect(c.entries[0].library.every((x: { reason?: string }) => x.reason !== 'poza-wytycznymi')).toBe(true);
+    expect(c.entries[0]).toMatchObject({ date: '2026-12-20', title: 't', href: '/p' });
+  });
+  it('zapis po compactLedger jest wielokrotnie mniejszy', () => {
+    const before = JSON.stringify(ledger).length;
+    const after = JSON.stringify(pre.compactLedger(ledger)).length;
+    expect(after * 50).toBeLessThan(before);
+  });
+  it('zachowuje inne stany i powody (czekające, pobrane, brak gmin, niszowe)', () => {
+    const l = { updated: 'x', entries: [{ date: 'd', title: 't', href: 'h', main: [], library: [
+      { id: 1, state: 'waiting' }, { id: 2, state: 'downloaded', on: 'd' }, { id: 3, state: 'rejected', reason: 'brak-gmin' },
+      { id: 4, state: 'rejected', reason: 'niszowe' }, { id: 5, state: 'rejected', reason: 'poza-wytycznymi' },
+    ] }] };
+    expect(pre.compactLedger(l).entries[0].library.map((x: { id: number }) => x.id)).toEqual([1, 2, 3, 4]);
+    expect(pre.waitingIds(pre.compactLedger(l))).toEqual([1]);
+    expect(pre.compactLedger(null)).toBeNull();
+  });
+  it('kolejny przebieg na skompaktowanej księdze daje ten sam wynik (stan końcowy nie wraca)', () => {
+    const c = pre.compactLedger(ledger);
+    const next = pre.compactLedger(pre.updateLedger(c, { today: '2026-12-21', premieres: [{ date: '2026-12-20', title: 't', href: '/p', main: [], library: wide }], factsOf: outOfScope }));
+    expect(next.entries[0].library).toHaveLength(500);
+  });
+  it('library.mjs zapisuje księgę przez compactLedger', () => {
+    expect(readFileSync('scripts/data/library.mjs', 'utf8')).toMatch(/writeJson\('calendar\.json', compactLedger\(updateLedger\(/);
+  });
+});
+
 describe('W27-D05 limity BDL i workflowy', () => {
   const wf = (f: string) => readFileSync(`.github/workflows/${f}`, 'utf8');
   const premieresRuns = [

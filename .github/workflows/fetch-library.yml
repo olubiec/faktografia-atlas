@@ -123,6 +123,9 @@ jobs:
         if: always()
         working-directory: lib-wt
         run: |
+          # GitHub odrzuca pliki > 100 MB (cały push przepada) – przerywamy wcześniej z czytelnym komunikatem.
+          BIG=$(find library -type f -size +90M)
+          if [ -n "$BIG" ]; then echo "::error::Plik(i) > 90 MB (limit GitHuba 100 MB): $BIG"; exit 1; fi
           git add -f library/
           if git diff --staged --quiet; then echo "Brak zmian."; exit 0; fi
           git commit -m "data: biblioteka GUS – kolejna porcja"
