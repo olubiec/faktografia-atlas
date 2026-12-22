@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test';
+import units from '../../public/data/units.json' with { type: 'json' };
 import { openMap } from './helpers/open-map';
 
 test.describe('Odporność na błędy sieci, CORS i wyścigi kliknięć (@W17-T04)', () => {
@@ -129,7 +130,7 @@ test.describe('Odporność na błędy sieci, CORS i wyścigi kliknięć (@W17-T0
 
     // Zbieramy nazwy i docelową (5.) jednostkę
     const targetButton = rankingButtons.nth(4);
-    const targetNameText = (await targetButton.locator('span').nth(1).textContent())?.trim() ?? '';
+    const targetNameText = (await targetButton.locator('[data-slot="ranking-name"]').textContent())?.trim() ?? '';
     expect(targetNameText.length).toBeGreaterThan(0);
 
     // Szybkie kliknięcie 5 jednostek z rzędu
@@ -146,11 +147,9 @@ test.describe('Odporność na błędy sieci, CORS i wyścigi kliknięć (@W17-T0
     await expect(header).toContainText(targetNameText, { timeout: 15000 });
 
     const atlasState = await page.evaluate(() => (window as any).__atlas);
-    const expectedTeryt = await targetButton.evaluate(() => {
-      // Pobieramy z atrybutów lub stanu
-      return (window as any).__atlas?.selected;
-    });
-
+    // Kod niezależny od stanu mapy: z listy jednostek, po nazwie z rankingu województw
+    const expectedTeryt = units.find((u) => u.level === 'woj' && u.name === targetNameText)?.teryt;
+    expect(expectedTeryt).toMatch(/^\d{2}$/);
     expect(atlasState.selected).toBe(expectedTeryt);
     const urlSearch = await page.evaluate(() => window.location.search);
     expect(urlSearch).toContain(`u=${expectedTeryt}`);

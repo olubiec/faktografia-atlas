@@ -2,7 +2,7 @@ import { useState, useRef, useMemo, useCallback, useEffect } from 'react';
 import { fitViewState, TOP_OVERLAY_PX } from '@/core/map/fit';
 import { mapLimits, type ViewState } from '@/core/map/view';
 import { widenToViewport } from '@/core/map/widen-limits';
-import { keyZoomDelta, zoomByTarget } from '@/core/map/zoom-by';
+import { keyZoomDelta, type ZoomStep } from '@/core/map/zoom-by';
 import { loadLocalities } from '@/core/search/load-localities';
 import type { Locality } from '@/core/search/types';
 import { useSheetInset } from '@/view/map/sheetInset';
@@ -10,8 +10,9 @@ import type { CameraKind } from '@/core/map/camera';
 import { isSameView, planCamera } from '@/core/map/camera-plan';
 import { stackStep } from '@/core/map/camera-retarget';
 import type { DriverMap } from '@/core/map/camera-driver';
-import { layersZoomBucket } from '@/core/map/localities-layer';
+import { crossesLayerThreshold, localitiesVisibleWithHysteresis } from '@/core/map/localities-layer';
 import { useEntryFrame } from '@/view/map/hooks/useEntryFrame';
+import { useZoomBy } from '@/view/map/hooks/useZoomBy';
 import { useCameraDriver } from '@/view/map/hooks/useCameraDriver';
 import type { MapRef } from 'react-map-gl/maplibre';
 
@@ -113,6 +114,7 @@ export function useMapViewState(drillBbox?: Bbox | null, countryBbox: Bbox = POL
   const userMovedRef = useRef(false);
   const isAnimatingRef = useRef(false);
   const viewStackRef = useRef<ViewState[]>([]);
+  const zoomStepRef = useRef<ZoomStep | null>(null);
   // Mapa niekontrolowana: kamerą steruje sterownik (jump na klatkę), bez setState.
   const mapRef = useRef<MapRef>(null);
   const bounds = countryBbox;
@@ -132,9 +134,12 @@ export function useMapViewState(drillBbox?: Bbox | null, countryBbox: Bbox = POL
   const currentViewStateRef = useRef<ViewState>(currentViewState);
   const restRef = useRef<ViewState>(currentViewState);
 
+  // Czy warstwa miejscowości jest zbudowana (ta sama histereza co w AtlasMap).
+  const localitiesBuiltRef = useRef(false);
   const commitRest = useCallback((view: ViewState) => {
     if (sameView(restRef.current, view)) return;
     restRef.current = view;
+    localitiesBuiltRef.current = localitiesVisibleWithHysteresis(localitiesBuiltRef.current, view.zoom);
     _setCurrentViewState(view);
   }, []);
 
@@ -158,11 +163,11 @@ export function useMapViewState(drillBbox?: Bbox | null, countryBbox: Bbox = POL
     }
   }, []);
 
-  /** Zapisuje widok z mapy do refa; jeden setState tylko przy przekroczeniu progu koszyka warstw. */
+  /** Zapisuje widok z mapy do refa; setState tylko przy przekroczeniu progu warstw (także w trakcie ruchu). */
   const trackView = useCallback(
     (view: ViewState) => {
       currentViewStateRef.current = view;
-      if (layersZoomBucket(view.zoom) !== layersZoomBucket(restRef.current.zoom)) commitRest(view);
+      if (crossesLayerThreshold(localitiesBuiltRef.current, restRef.current.zoom, view.zoom)) commitRest(view);
     },
     [commitRest]
   );
@@ -219,6 +224,7 @@ export function useMapViewState(drillBbox?: Bbox | null, countryBbox: Bbox = POL
     (targetView: ViewState, kind: CameraKind = 'in', fromOverride?: ViewState) => {
       const driver = driverRef.current;
       driver?.cancel();
+      zoomStepRef.current = null;
 
       const reducedMotion =
         typeof window !== 'undefined' &&
@@ -385,16 +391,7 @@ export function useMapViewState(drillBbox?: Bbox | null, countryBbox: Bbox = POL
     }
   }, [needsLocalities]);
 
-  /** Animowana zmiana zoomu o `delta` poziomów (przyciski, klawisze); na granicy nic nie robi. */
-  const zoomBy = useCallback(
-    (delta: number) => {
-      const target = zoomByTarget(currentViewStateRef.current, delta, limits);
-      if (!target) return;
-      markUserMoved();
-      animateToView(target, delta > 0 ? 'in' : 'out');
-    },
-    [animateToView, limits, markUserMoved]
-  );
+  const zoomBy = useZoomBy({ viewRef: currentViewStateRef, limits, isAnimatingRef, stepRef: zoomStepRef, markUserMoved, animateToView });
 
   const handleKeyDown = useCallback(
     (e: React.KeyboardEvent<HTMLDivElement>) => {

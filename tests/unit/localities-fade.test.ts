@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import {
+  crossesLayerThreshold,
   layersZoomBucket,
   localitiesAlphaTarget,
   localitiesLayerZoom,
@@ -30,6 +31,16 @@ describe('warstwa miejscowości bez „pop” (FIX6F)', () => {
     expect(localitiesLayerZoom(false, 8.4)).toBe(5);
     expect(localitiesLayerZoom(true, 8.6)).toBe(8.5);
     expect(localitiesLayerZoom(true, 9.1)).toBe(11);
+  });
+
+  it('ciągły ruch: warstwa budowana już przy 8,5, pokazana przy 9, znika poniżej 8', () => {
+    expect(crossesLayerThreshold(false, 5.5, 8.4)).toBe(false);
+    expect(crossesLayerThreshold(false, 5.5, 8.5)).toBe(true);
+    expect(crossesLayerThreshold(true, 8.5, 8.9)).toBe(false);
+    expect(crossesLayerThreshold(true, 8.5, 9.01)).toBe(true);
+    expect(crossesLayerThreshold(true, 9.5, 8.7)).toBe(true);
+    expect(crossesLayerThreshold(true, 8.7, 8.1)).toBe(false);
+    expect(crossesLayerThreshold(true, 8.7, 7.9)).toBe(true);
   });
 
   it('layersZoomBucket zostaje bez zmian', () => {

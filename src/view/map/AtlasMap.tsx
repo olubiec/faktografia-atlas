@@ -19,6 +19,7 @@ import { readUrlState } from '@/core/url/state';
 import { createMapLayers, registerLayerFactory, parseCssColor } from './layers';
 import { localitiesLayerFactory } from './layers/localities';
 import { choroplethLayerFactory, choroplethNoDataLayerFactory, selectedOutlineLayerFactory } from './layers/choropleth';
+import { installEmptyMapWorker } from './mapWorker';
 import { BackButton } from './BackButton';
 import { Breadcrumbs } from './Breadcrumbs';
 import { UnitList } from './UnitList';
@@ -44,11 +45,7 @@ registerLayerFactory(choroplethNoDataLayerFactory);
 registerLayerFactory(selectedOutlineLayerFactory);
 registerLayerFactory(localitiesLayerFactory);
 
-// Wyłączamy pracownika MapLibre GL za pomocą oficjalnego API maplibregl.setWorkerCount(0),
-// aby żądanie maplibre-gl-worker.mjs nie pozostawało w toku i networkidle przechodziło pomyślnie.
-if (typeof maplibregl.setWorkerCount === 'function') {
-  maplibregl.setWorkerCount(0);
-}
+installEmptyMapWorker(maplibregl);
 
 // Telefony mają devicePixelRatio 3; ponad 2 to koszt GPU bez widocznej różnicy.
 const MAX_PIXEL_RATIO = 2;

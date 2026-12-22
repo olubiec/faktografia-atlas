@@ -175,7 +175,14 @@ export function ProfileBody({
               Brak danych profilu dla tej jednostki.
             </p>
           ) : (
+            <>
+            {profile.indicators.length === 0 && (
+              <p role="status" className="text-sm text-olowek">
+                Brak danych profilu dla tej jednostki. Sprawdź połączenie i odśwież stronę.
+              </p>
+            )}
             <ProfileBasicList teryt={profile.teryt} items={otherIndicators} units={units} footnotes={footnotes} onlyBasic={Boolean(view)} />
+            </>
           )}
         </TabsContent>
 

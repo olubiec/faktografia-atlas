@@ -66,16 +66,29 @@ test.describe('Kamera przez sterownik (@FIX6H2)', () => {
   test('kółko w trakcie animacji przerywa ją i zmienia zoom (@FIX6H2)', async ({ page }) => {
     await openDesktop(page);
     await searchVoivodeship(page);
-    await page.waitForFunction(() => (window as unknown as { __atlas: Atlas }).__atlas.camera.animating === true);
-    const before = (await atlas(page)).viewState.zoom;
-    const box = await page.locator('[aria-label="Mapa Polski"]').boundingBox();
-    await page.mouse.move(box!.x + box!.width / 2, box!.y + box!.height / 2);
-    await page.mouse.wheel(0, 600);
-    await page.waitForFunction(
-      () => (window as unknown as { __atlas: Atlas }).__atlas.camera.animating === false,
-      undefined,
-      { timeout: 100 }
+    // Kółko i pomiar w jednej klatce strony: przy wolnym renderze przelot kończy się, zanim dotrze ruch myszy z testu.
+    const { before, animating } = await page.evaluate(
+      () =>
+        new Promise<{ before: number; animating: boolean }>((resolve) => {
+          const get = () => (window as unknown as { __atlas: Atlas }).__atlas;
+          const tick = () => {
+            const { camera, viewState } = get();
+            // Kamera w locie i już oddalona od startu (na starcie zoom jest przy dolnej granicy mapy).
+            if (!camera.animating || viewState.zoom < camera.trace[0].zoom + 0.2) return requestAnimationFrame(tick);
+            const canvas = document.querySelector('.maplibregl-canvas')!;
+            const r = canvas.getBoundingClientRect();
+            canvas.dispatchEvent(
+              new WheelEvent('wheel', { deltaY: 600, bubbles: true, cancelable: true, clientX: r.x + r.width / 2, clientY: r.y + r.height / 2 })
+            );
+            resolve({ before: viewState.zoom, animating: get().camera.animating });
+          };
+          tick();
+        })
     );
+    // Przelot przerwany od razu, w tym samym zdarzeniu.
+    expect(animating).toBe(false);
+    await expect.poll(async () => (await atlas(page)).viewState.zoom).toBeLessThan(before - 0.01);
+    // Przerwany przelot nie wraca: po chwili zoom nadal jest niższy niż w chwili kółka.
     await page.waitForTimeout(800);
     const after = (await atlas(page)).viewState.zoom;
     expect(after).toBeLessThan(before - 0.01);

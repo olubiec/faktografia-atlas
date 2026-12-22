@@ -41,6 +41,14 @@ export function localitiesLayerZoom(built: boolean, zoom: number): 5 | 8.5 | 11 
 }
 
 /**
+ * Czy zmiana zoomu wymaga nowych warstw: budowa miejscowości od 8,5 (przed progiem widoczności 9),
+ * pokazanie od 9 i zniknięcie poniżej 8. `built` i `restZoom` = stan ostatnio przekazany warstwom.
+ */
+export function crossesLayerThreshold(built: boolean, restZoom: number, zoom: number): boolean {
+  return localitiesLayerZoom(localitiesVisibleWithHysteresis(built, zoom), zoom) !== localitiesLayerZoom(built, restZoom);
+}
+
+/**
  * Filtruje listę miejscowości dla danego zoomu i opcjonalnego filtru gminy.
  */
 export function filterLocalitiesByZoom(

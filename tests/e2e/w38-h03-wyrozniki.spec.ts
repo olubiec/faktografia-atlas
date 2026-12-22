@@ -27,6 +27,8 @@ test.describe('@W38-H03 wyróżniki w profilu', () => {
     const { panel } = await setup(page, 1280, '?e2e&u=1217&l=pow');
     await expect(panel.getByRole('heading', { name: 'Co wyróżnia powiat tatrzański' })).toBeVisible();
     expect(await panel.locator('[data-slot="highlight-card"]:visible').count()).toBeGreaterThanOrEqual(4);
+    // Kolumna profilu jest wąska: widać 4 karty, reszta pod „Pokaż wszystkie”. Które karty są na wierzchu, zależy od danych GUS.
+    await panel.getByRole('button', { name: /^Pokaż wszystkie \(\d+\)$/ }).click();
     // Karta wskaźnika głównego (plik values/ z public/data); zmienne biblioteki b… mapa pobiera z gałęzi danych – nie w teście.
     const card = panel.locator('[data-slot="highlight-card"]:visible:not([data-indicator^="b"])').filter({ has: page.getByRole('button', { name: 'Pokaż na mapie' }) }).first();
     const id = await card.getAttribute('data-indicator');
