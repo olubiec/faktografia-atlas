@@ -13,27 +13,36 @@ test.describe('Rankings and Compare pages (@W16-M02)', () => {
 
       await openMap(page);
 
-      const openMenu = async () => {
+      // Menu główne: na telefonie w oknie, na komputerze w nagłówku (PRODUKT §2 i §5: Start · Mapa).
+      const menuLink = async (name: string) => {
         if (vp.name === 'mobile') {
-          const menuBtn = page.locator('header button[aria-label="Menu"]'); await expect(menuBtn).toBeVisible(); await menuBtn.click();
+          const menuBtn = page.getByRole('banner').getByRole('button', { name: 'Menu', exact: true });
+          await expect(menuBtn).toBeVisible();
+          await menuBtn.click();
+          return page.getByRole('dialog').getByRole('link', { name, exact: true });
         }
+        return page.getByRole('banner').getByRole('link', { name, exact: true });
       };
 
-      await openMenu();
       await page.goto('/zestawienia?i=population');
       await expect(page).toHaveURL(/\/zestawienia/);
+      await (await menuLink('Mapa')).click();
+      await expect(page).toHaveURL(/\/mapa(\?.*)?$/);
 
-      await openMenu();
       await page.goto('/porownaj');
       await expect(page).toHaveURL(/\/porownaj/);
+      await expect(page.getByRole('heading', { name: 'Porównaj miejsca' })).toBeVisible();
 
-      await openMenu();
-      if (vp.name === 'mobile') { await page.getByRole('link', { name: 'Biblioteka', exact: true }).last().click(); } else { await page.getByRole('link', { name: 'Biblioteka', exact: true }).first().click(); }
-      await expect(page).toHaveURL(/\/mapa\?menu=dane/); // stary adres Biblioteki przenosi na mapę
+      // Strony Biblioteki nie ma (B14, #628): bez linku na stronie, stary adres to 404, a jej rolę pełni wybór danych na mapie.
+      await expect(page.getByRole('link', { name: 'Biblioteka', exact: true })).toHaveCount(0);
+      await page.goto('/biblioteka');
+      await expect(page.getByRole('heading', { name: 'Błąd 404' })).toBeVisible();
+      await page.goto('/mapa?menu=dane');
+      await expect(page.getByRole('dialog').getByPlaceholder('np. bezrobocie, zarobki, mieszkania')).toBeVisible();
 
-      await openMenu();
-      await openMap(page);
-      await expect(page).toHaveURL(/\/mapa(\?.*)?$/); // Match home with or without search params
+      await page.goto('/porownaj');
+      await (await menuLink('Mapa')).click();
+      await expect(page).toHaveURL(/\/mapa(\?.*)?$/); // z parametrami lub bez
     });
   }
 

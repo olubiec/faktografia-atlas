@@ -166,11 +166,8 @@ test.describe('Tune Panel ?tune', () => {
     );
     expect(cssMd).toBe('22px');
 
-    const computedFontSize = await page.evaluate(() => {
-      const elem = document.querySelector('.text-md');
-      return elem ? window.getComputedStyle(elem).fontSize : null;
-    });
-    expect(computedFontSize).toBe('22px');
+    // Strona /design ładuje się leniwie, niezależnie od panelu: czekamy na jej element.
+    await expect(page.locator('main .text-md').first()).toHaveCSS('font-size', '22px');
   });
 
   test('Kopiuj JSON from both tabs copies both color and typography changes', async ({ context, page }) => {

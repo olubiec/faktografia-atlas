@@ -1,4 +1,5 @@
 import { test, expect, type Page } from '@playwright/test';
+import shard12 from '../fixtures/highlights/shard-12.json' with { type: 'json' };
 
 // W38-H05: stan B strony startowej z kart wyróżników (te same co profil), dla gmin, powiatów i województw.
 const ready = (page: Page) => page.waitForFunction(() => (window as any).__atlas?.ready === true);
@@ -37,6 +38,8 @@ test.describe('@W38-H05 wyróżniki na stronie startowej', () => {
     ['tatrzański', /tatrzański/i, '1217', 'pow', 'Co wyróżnia powiat tatrzański'],
   ] as const) {
     test(`@PATH ${query}: ≥ 4 karty → „Zobacz na mapie” otwiera /mapa z ?i=, ?y= i zaznaczonym miejscem w 1 kliknięciu`, async ({ page }) => {
+      // Nagrany plik wyróżników: w nowych danych wśród 4 widocznych kart bywają same zmienne biblioteki.
+      await page.route('**/data/highlights/12.json', (r) => r.fulfill({ json: shard12 }));
       const { section } = await setup(page, 390);
       await choose(page, section, query, option);
       const panel = section.locator(`[data-slot="place-facts"][data-teryt="${teryt}"]`);

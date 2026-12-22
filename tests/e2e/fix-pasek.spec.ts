@@ -1,5 +1,6 @@
 import { test, expect } from '@playwright/test';
 import { openMap } from './helpers/open-map';
+import { BOTTOM_GAP_PX } from '../../src/view/map/sheetInset';
 
 test.describe('Dolny pasek na telefonie (@fix-pasek)', () => {
   test.beforeEach(async ({ page }) => {
@@ -11,16 +12,18 @@ test.describe('Dolny pasek na telefonie (@fix-pasek)', () => {
     await page.waitForFunction(() => (window as any).__atlas?.ready === true);
   });
 
-  test('pasek jest widoczny, przyklejony do dołu ekranu i rozwija się do góry (@fix-pasek)', async ({ page }) => {
+  test('pasek jest widoczny, przy dole ekranu (stały odstęp 12 px) i rozwija się do góry (@fix-pasek)', async ({ page }) => {
     const bar = page.locator('[data-slot="mobile-indicator-bar"]');
     await expect(bar).toBeVisible();
 
-    // Pasek leży w całości na ekranie i dotyka dolnej krawędzi (bez luki i bez przewijania strony).
+    // Pasek leży w całości na ekranie, dokładnie o celowy odstęp dolny (C01/C08, `mb-3`) od krawędzi, bez przewijania strony.
     const box = await bar.boundingBox();
     expect(box).not.toBeNull();
     const viewportHeight = page.viewportSize()!.height;
-    expect(box!.y + box!.height).toBeLessThanOrEqual(viewportHeight);
-    expect(box!.y + box!.height).toBeGreaterThanOrEqual(viewportHeight - 1);
+    expect(BOTTOM_GAP_PX).toBe(12);
+    expect(Math.abs(viewportHeight - BOTTOM_GAP_PX - (box!.y + box!.height))).toBeLessThanOrEqual(1);
+    expect(box!.height).toBeGreaterThanOrEqual(48);
+    expect(await page.evaluate(() => document.documentElement.scrollHeight <= window.innerHeight)).toBe(true);
 
     const button = bar.getByRole('button').first();
     await expect(button).toHaveAttribute('aria-expanded', 'false');

@@ -31,7 +31,7 @@ test.describe('Search Command Dialog (CC5.2)', () => {
     await openMap(page);
     await page.waitForLoadState('networkidle');
 
-    const searchTrigger = page.locator('header button').first();
+    const searchTrigger = page.getByRole('banner').getByRole('button', { name: /^Szukaj miejsca/ });
     await searchTrigger.focus();
     await expect(searchTrigger).toBeFocused();
 
@@ -55,7 +55,7 @@ test.describe('Search Command Dialog (CC5.2)', () => {
     await page.waitForLoadState('networkidle');
 
     // Kliknięcie w przycisk wyszukiwania w nagłówku
-    const searchTrigger = page.locator('header button').first();
+    const searchTrigger = page.getByRole('banner').getByRole('button', { name: /^Szukaj miejsca/ });
     await searchTrigger.click();
 
     const searchInput = page.locator('div[role="dialog"] input[placeholder="Gmina, powiat albo miejscowość"]');
@@ -85,9 +85,9 @@ test.describe('Search Command Dialog (CC5.2)', () => {
     // Zatwierdzenie pierwszego wyniku (gmina miejska Łódź) klawiszem Enter
     await page.keyboard.press('Enter');
 
-    // Weryfikacja zamknięcia okna i przejścia do jednostki ?u=1061011
+    // Weryfikacja zamknięcia okna i przejścia do jednostki (mapa jest pod /mapa od B03)
     await expect(searchInput).not.toBeVisible();
-    await expect(page).toHaveURL(/\/\?u=1061011/);
+    await expect(page).toHaveURL(/\/mapa\?u=1061011$/);
   });
 
   test('supports ArrowDown keyboard navigation between search results', async ({ page }) => {
@@ -108,7 +108,7 @@ test.describe('Search Command Dialog (CC5.2)', () => {
     await page.keyboard.press('Enter');
 
     await expect(searchInput).not.toBeVisible();
-    await expect(page).toHaveURL(/\/\?u=1061/);
+    await expect(page).toHaveURL(/\/mapa\?u=1061$/);
   });
 
   test('displays empty state message when no results match', async ({ page }) => {
@@ -131,7 +131,7 @@ test.describe('Search Command Dialog (CC5.2)', () => {
     await openMap(page);
     await page.waitForLoadState('networkidle');
 
-    const searchTrigger = page.locator('header button:visible').first();
+    const searchTrigger = page.getByRole('banner').getByRole('button', { name: /^Szukaj miejsca/ });
     await searchTrigger.click();
 
     const dialogContent = page.locator('div[role="dialog"]');

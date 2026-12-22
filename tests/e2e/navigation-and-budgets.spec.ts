@@ -32,11 +32,9 @@ for (const vp of VIEWPORTS) {
 
       // 3. Wybór gotowego pojedynku
       const comparisonBtn = page.getByRole('button', { name: /Warszawa vs Kraków/i });
-      if (await comparisonBtn.isVisible()) {
-        await comparisonBtn.click();
-        await expect(page).toHaveURL(/c=1465(%2C|,)1261/);
-        await expect(page.getByTestId('comparison-result')).toBeVisible();
-      }
+      await comparisonBtn.click();
+      await expect(page).toHaveURL(/c=1465(%2C|,)1261/);
+      await expect(page.getByTestId('comparison-result')).toBeVisible();
 
       // 4. Przejście do rankingu na /zestawienia
       await page.goto('/zestawienia?i=population');
@@ -45,7 +43,11 @@ for (const vp of VIEWPORTS) {
 
       // 5-6. Seria Wstecz w historii przeglądarki (strony Biblioteki już nie ma)
       await page.goBack();
-      await expect(page).toHaveURL(/\/porownaj/);
+      await expect(page).toHaveURL(/\/porownaj\?c=1465(%2C|,)1261/);
+
+      // Gotowa para to osobny krok w historii (useCompareList): Wstecz wraca najpierw do pustego porównania.
+      await page.goBack();
+      await expect(page).toHaveURL(/\/porownaj$/);
 
       await page.goBack();
       await expect(page).toHaveURL(/\/mapa(\?.*)?$/);
@@ -64,7 +66,7 @@ for (const vp of VIEWPORTS) {
       // na komputerze i na telefonie.
       const selectInApp = async (teryt: string) => {
         await page.evaluate((t) => {
-          window.history.pushState({}, '', `/?e2e&u=${t}`);
+          window.history.pushState({}, '', `/mapa?e2e&u=${t}`);
           window.dispatchEvent(new PopStateEvent('popstate'));
         }, teryt);
         await page.waitForFunction((t) => (window as any).__atlas?.selected === t, teryt);

@@ -13,6 +13,8 @@ async function openStart(page: Page, theme: (typeof THEMES)[number], width: numb
   }, theme);
   await page.goto('/?e2e');
   await expect(page.getByRole('link', { name: 'Otwórz mapę' })).toBeVisible();
+  // Odkrycia dochodzą po wczytaniu danych: mierzymy całą stronę, nie jej stan przejściowy.
+  await expect(page.getByRole('region', { name: 'Odkrycie dnia' }).getByRole('link').first()).toBeVisible();
 }
 
 for (const theme of THEMES) {
