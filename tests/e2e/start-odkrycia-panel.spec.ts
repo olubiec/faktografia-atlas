@@ -1,7 +1,12 @@
 import { test, expect, type Page } from '@playwright/test';
+import { routeLibrary } from './helpers/data-menu';
 
 // @F02b: „Odkrycia” – jedna karta dnia (bez „Pokaż inną”), równe wiersze zestawień, karuzela z paskiem wskaźników.
+/** Podpis przycisku z liczbą wskaźników; od tysiąca liczba ma odstęp („1 222 wskaźniki”). */
+const PICK = /Wybierz dane · [\d\s]+ wskaźnik/;
+
 async function open(page: Page, width: number) {
+  await routeLibrary(page, 1200); // spis jak na produkcji: ponad tysiąc pozycji, bez sieci
   await page.setViewportSize({ width, height: 800 });
   await page.addInitScript(() => {
     localStorage.setItem('fa-consent-v1', JSON.stringify({ value: 'denied', at: new Date().toISOString() }));
@@ -75,7 +80,7 @@ for (const width of [360, 1280]) {
     // Pasek to pierścień: w DOM jest tylko okno wokół zaznaczonej pozycji, a rozmiar całości podaje aria-setsize.
     await expect.poll(() => tabs.count()).toBeGreaterThan(10);
     await expect(lists.locator('[data-slot="start-carousel-counter"], [data-slot="start-carousel-track"]')).toHaveCount(0);
-    await expect(lists.getByRole('button', { name: /Wybierz dane · \d+ wskaźnik/ })).toBeVisible();
+    await expect(lists.getByRole('button', { name: PICK })).toBeVisible();
     expect(requests.length).toBeLessThanOrEqual(1);
     const selected = lists.locator('[role="tab"][aria-selected="true"]');
 
@@ -165,10 +170,14 @@ test('@F02b Karuzela bez końca: za ostatnim wskaźnikiem jest pierwszy, a w pie
   await page.keyboard.press('Home');
   await expect(selected).toHaveAttribute('aria-posinset', '1');
   // Spis biblioteki dochodzi chwilę po danych startu: czekamy, aż pierścień urośnie do całości.
-  const label = (await lists.getByRole('button', { name: /Wybierz dane · \d+ wskaźnik/ }).textContent()) ?? '';
+  const label = (await lists.getByRole('button', { name: PICK }).textContent()) ?? '';
   const total = Number(/(\d+)/.exec(label.replace(/\s/g, ''))?.[1]);
   const sizeNow = async () => Number(await selected.getAttribute('aria-setsize'));
-  await expect.poll(sizeNow).toBeGreaterThanOrEqual(total);
+  // Menu ma o jedną pozycję więcej: „Ludność ogółem” celowo nie stoi w pasku (PRODUKT.md §3.1 „bez liczby ludności”).
+  expect(total).toBeGreaterThan(1200);
+  await expect.poll(sizeNow).toBeGreaterThanOrEqual(total - 1);
+  await expect(lists.getByRole('tab', { name: /^Wymiar \d+/ })).toHaveCount(1200);
+  await expect(lists.getByRole('tab', { name: /^Ludność ogółem/ })).toHaveCount(0);
   // Klawiatura zawija: w lewo od pierwszego ostatni, w prawo od ostatniego znów pierwszy.
   await page.keyboard.press('ArrowLeft');
   const size = await sizeNow();

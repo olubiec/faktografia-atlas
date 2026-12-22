@@ -1,6 +1,7 @@
 import { test, expect, type Page } from '@playwright/test';
 import fixture from '../fixtures/catalog/search-queries.json' with { type: 'json' };
 import { openMap } from './helpers/open-map';
+import { menuTrigger } from './helpers/data-menu';
 
 // Ścieżka S2 „wybór danych” (@PATH-2, 1280 px): panel → przycisk z nazwą wskaźnika → dział → grupa → wskaźnik.
 // Spis pobranych (available.json) podstawiamy nagraną próbką; indeks pełny (index.json) ma nie być pobierany.
@@ -30,8 +31,8 @@ const choroplethId = (page: Page) =>
 
 const search = async (page: Page) => new URLSearchParams(await page.evaluate(() => window.location.search));
 
-/** Przycisk z nazwą wskaźnika w panelu (nie przycisk „Co to znaczy”). */
-const trigger = (page: Page) => page.locator('[data-slot="dialog-trigger"]');
+/** Przycisk „Wybierz dane” z nazwą wskaźnika w panelu (nie przycisk „Co to znaczy”). */
+const trigger = (page: Page) => menuTrigger(page.getByRole('complementary', { name: 'Panel wskaźnika' }));
 
 test.describe('@PATH-2 wybór danych (1280 px)', () => {
   test.beforeEach(async ({ page }) => {
@@ -68,10 +69,10 @@ test.describe('@PATH-2 wybór danych (1280 px)', () => {
     await trigger(page).click();
     const dialog = page.getByRole('dialog', { name: 'Wybierz dane' });
     await dialog.getByRole('navigation', { name: 'Działy' }).getByRole('button', { name: /^Szkolnictwo/ }).click();
-    await expect(dialog.getByRole('button', { name: /Szkolnictwo podstawowe/ })).toBeVisible();
+    // Dział z jedną grupą pokazuje wskaźniki od razu, bez podkategorii (DataMenuBranch).
+    await expect(dialog.getByRole('button', { name: /Uczniowie szkół podstawowych/ })).toBeVisible();
     await expect(dialog.getByText(/archiwaln/i)).toHaveCount(0);
     await expect(dialog.getByText(/zamów/i)).toHaveCount(0);
-    await dialog.getByRole('button', { name: /Szkolnictwo podstawowe/ }).click();
     await expect(dialog.getByRole('button', { name: /Szkoły dla dorosłych/ })).toHaveCount(0);
   });
 

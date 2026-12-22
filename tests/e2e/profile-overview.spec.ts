@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { AxeBuilder } from '@axe-core/playwright';
 import { openMap } from './helpers/open-map';
+import { menuTrigger, menuWindow, routeLibrary } from './helpers/data-menu';
 
 test.describe('Profile Overview (@S14)', () => {
   test('powiat 3217 shows header "Powiat wałecki" without duplicated prefix', async ({ page }) => {
@@ -32,6 +33,7 @@ test.describe('Profile Overview (@S14)', () => {
   });
 
   test('indicator change in panel updates profile overview without page reload', async ({ page }) => {
+    await routeLibrary(page);
     await page.setViewportSize({ width: 1440, height: 900 });
     await openMap(page, '?e2e&u=12');
 
@@ -46,11 +48,13 @@ test.describe('Profile Overview (@S14)', () => {
     const initialIndicatorName = await indicatorHeader.textContent();
 
     // Zmiana wskaźnika w panelu po lewej stronie
-    const indicatorPickerTrigger = page.locator('aside button', { hasText: 'Gęstość zaludnienia' });
+    const indicatorPickerTrigger = menuTrigger(page.getByRole('complementary', { name: 'Panel wskaźnika' }));
+    await expect(indicatorPickerTrigger).toContainText('Gęstość zaludnienia');
+    await page.evaluate(() => ((window as any).__noReload = true));
     await indicatorPickerTrigger.click();
 
-    const option = page.locator('[role="option"]', { hasText: 'Ludność ogółem' });
-    await option.click();
+    await menuWindow(page).getByRole('searchbox', { name: 'Szukaj wskaźnika' }).fill('ludność ogółem');
+    await menuWindow(page).getByRole('button', { name: /Ludność ogółem/ }).first().click();
 
     await page.waitForFunction(
       (oldName) => {
@@ -62,6 +66,7 @@ test.describe('Profile Overview (@S14)', () => {
 
     const newIndicatorName = await indicatorHeader.textContent();
     expect(newIndicatorName).toContain('Ludność');
+    expect(await page.evaluate(() => (window as any).__noReload)).toBe(true);
   });
 
   test('?u=12 displays 10 ranking items initially and 16 after "Pokaż wszystkie", with voivodeship highlighted', async ({
