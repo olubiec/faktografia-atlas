@@ -43,7 +43,7 @@ Kodu z cudzych repozytoriów nie kopiujemy (poziom E tylko z licencją i atrybuc
 | @playwright/test, playwright | pakiet | 1.64.1 | Apache-2.0 | testy w przeglądarce |
 | @axe-core/playwright | pakiet | 4.14.0 | MPL-2.0 | testy dostępności |
 | oxlint | pakiet | 1.89.0 | MIT | lint |
-| mapshaper, topojson-server | pakiet | 0.7.93 / 3.0.1 | MPL-2.0 / ISC | budowanie granic (`pnpm geo`) |
+| mapshaper | pakiet | 0.7.93 | MPL-2.0 | budowanie granic (`pnpm geo`) |
 | @types/* | pakiet | – | MIT | typy |
 | gitleaks-action | narzędzie CI | v2 | MIT | skan sekretów w CI |
 
