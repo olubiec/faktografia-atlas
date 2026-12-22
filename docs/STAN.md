@@ -34,13 +34,14 @@ Krótko: strona działa na faktografia.eu. Fale W36–W42 są zrobione i scalone
 5. PR Dependabota #794 (24 pakiety) – nie scalać: psuje testy i start strony jest za ciężki.
 
 ## Porządki 22.12.2026
-- Gałęzie: zostają tylko `main`, `data/library` i `data/nightly`. Materiały social z 3 gałęzi scalone do `main`; szkic „Inflacja w województwach” opisany w `tasks/POMYSLY.md` (INF), gałąź usunięta.
+- Gałęzie: zostają tylko `main`, `data/library` i `data/nightly`. Materiały social z 3 gałęzi scalone do `main`; szkic „Inflacja w województwach” opisany w `tasks/POMYSLY.md` (INF). Zbędne gałęzie `claude/…` i `data/bdl-fixtures` usuwa właściciel (sesja w chmurze nie ma do tego prawa).
 - Dokumenty: 20 → 7 plików (`README.md` = mapa repo). Usunięte: STAN-ARCHIWUM, docs/README, FALE (→ ARCHITEKTURA §3–4), INSPIRACJE (→ ELEMENTY), data-sources (→ ARCHITEKTURA §5.4), SEO-AUTOMAT (→ SEO §9), 3× KONCEPT (→ CIEKAWOSTKI), stare raporty. Raporty robotów: `docs/raporty/`.
 - Zadania: 20 zrobionych plików W39–W42 usunięte; `tasks/POMYSLY.md` oczyszczony.
 - Automaty: 15 → 9 (spis: `README.md`).
 - Martwy kod, nieużywane skrypty i ciężkie pliki social usunięte (historia git).
 
 ## Do zrobienia przez właściciela
+0. Usunąć na GitHubie ([Branches](https://github.com/olubiec/faktografia-atlas/branches/all)) wszystko poza `main`, `data/library` i `data/nightly`. Vercel: pętla zużyła limit wdrożeń, nowa wersja strony wejdzie po jego odnowieniu (ok. 23.12) – wtedy „Redeploy” ostatniego commita z `main`.
 1. Uruchomić „Update snapshots” na gałęzi (nie na `main`; wzorce `c07` i `design`), scalić wynik i sprawdzić, że CI na `main` jest zielone.
 2. Sprawdzić, że nocny PR z danymi (#795 albo nowszy) scalił się sam (Actions → „Merge data”).
 3. Zamknąć stare zgłoszenia #447 i #756 (awarie robotów sprzed tygodni) oraz zdublowane „SEO – tydzień”.
