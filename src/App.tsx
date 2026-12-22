@@ -1,6 +1,6 @@
 import { lazy, Suspense, useEffect, useLayoutEffect, useState } from 'react';
 import { BrowserRouter, Navigate, Routes, Route, useLocation } from 'react-router';
-import { legacyRedirect } from './core/url/legacy-links';
+import { legacyRedirect, libraryRedirect } from './core/url/legacy-links';
 import { cleanupLegacyStorage } from './core/profile/legacy-cleanup';
 import { removeStartShell } from './core/seo/start-shell';
 
@@ -60,6 +60,12 @@ function RankingsRedirect() {
   return <Navigate to={`/zestawienia${search}`} replace />;
 }
 
+/** `/biblioteka*` już nie ma: stary link otwiera wybór danych na mapie albo wskazany wskaźnik (replace, bez pętli). */
+function LibraryRedirect() {
+  const { pathname, search } = useLocation();
+  return <Navigate to={libraryRedirect(pathname, search)} replace />;
+}
+
 export function App() {
   useEffect(cleanupLegacyStorage, []);
   return (
@@ -81,6 +87,8 @@ export function App() {
           <Route path="/prywatnosc" element={<Privacy />} />
           <Route path="/zestawienia" element={<DiscoverIndex />} />
           <Route path="/rankingi" element={<RankingsRedirect />} />
+          <Route path="/biblioteka" element={<LibraryRedirect />} />
+          <Route path="/biblioteka/:id" element={<LibraryRedirect />} />
           <Route path="/porownaj" element={<ComparePage />} />
           <Route path="/design"element={<DesignPage />} />
           <Route path="/__test/ui" element={<UiTestPage />} />

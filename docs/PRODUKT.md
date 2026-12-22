@@ -7,7 +7,7 @@
 **Technologia:** Vite + React + TypeScript, MapLibre + deck.gl, dane statyczne z robota GUS (`docs/ARCHITEKTURA.md`, elementy: `docs/ELEMENTY.md`). **Hosting:** Vercel (podgląd każdego PR).
 **Gdzie jesteśmy:** `docs/STAN.md` · wygląd: `docs/STYL.md` · mapa repozytorium i dokumentów: `README.md` (stare plany i makiety są w historii git).
 
-Wersja 4 · 21.11.2026 (v3: 24.10.2026). Zmiany v4: plan uproszczenia (PLAN-UPROSZCZENIE.md (historia git)): strona startowa, `/mapa`, jedno menu wyboru danych, cztery widoki, dwie mapy, profil bez „Moich wskaźników”; znikają strony Rankingi, Biblioteka, Porównaj, „Moje wskaźniki”, „Zamów wskaźnik” i CSV. Numery sekcji §6–§9 bez zmian (powołują się na nie inne dokumenty).
+Wersja 4 · 21.11.2026 (v3: 24.10.2026). Zmiany v4: plan uproszczenia (PLAN-UPROSZCZENIE.md (historia git)): strona startowa, `/mapa`, jedno menu wyboru danych, cztery widoki, dwie mapy, profil bez „Moich wskaźników”; znikają strony Rankingi, Biblioteka, „Moje wskaźniki”, „Zamów wskaźnik” i CSV. Numery sekcji §6–§9 bez zmian (powołują się na nie inne dokumenty).
 Opisy ekranów niżej są wymaganiami – mają pierwszeństwo przed starymi promptami i kodem. Stan budowy: `docs/STAN.md`; pomysły na później: `tasks/POMYSLY.md`.
 
 ---
@@ -77,7 +77,7 @@ Osoba chce w minutę: (1) zobaczyć, jak jej gmina lub powiat wypada na tle inny
 - Zapisany w przeglądarce klucz dawnych „Moich wskaźników” jest usuwany po cichu.
 
 ### 4a. Porównanie dwóch miejsc (w profilu)
-Zakładka „Porównaj”: tabela dwóch miejsc (wiersze stałego zestawu + wskaźnik wybrany menu danych; wartości, miejsca w rankingu, słowna różnica, kolory neutralne) i dwie małe mapki SVG z obrysem miejsc. Link `?u=A&c=A,B`. Dowolne dwa miejsca, także różnych poziomów (dopisek „różne poziomy – porównuj ostrożnie”). **Osobna strona `/porownaj` znika**; dwa wskaźniki dla jednego obszaru = druga mapa (§3.5).
+Zakładka „Porównaj”: tabela dwóch miejsc (wiersze stałego zestawu + wskaźnik wybrany menu danych; wartości, miejsca w rankingu, słowna różnica, kolory neutralne) i dwie małe mapki SVG z obrysem miejsc. Link `?u=A&c=A,B`. Dowolne dwa miejsca, także różnych poziomów (dopisek „różne poziomy – porównuj ostrożnie”). **Osobna strona `/porownaj` zostaje** (decyzja właściciela 22.12.2026): dwa pola wyboru miejsc, gotowe porównania, ta sama tabela i mapki; prowadzi do niej link „Pełne porównanie” z panelu odkryć (`/porownaj?c=A,B&w=…`), nie ma jej w menu; dwa wskaźniki dla jednego obszaru = druga mapa (§3.5).
 
 ### 4b. Pobierz i udostępnij – WSTRZYMANE (decyzja D9, 20.11.2026)
 Przycisk, okno z kartami PNG i CSV są niewidoczne; kod żyje za przełącznikiem `?share=1` (`src/core/share/share-flag.ts`) i zostaje bez zmian. Zadania w `tasks/POMYSLY.md`. Wrócą po osobnej decyzji; wtedy eksport otwiera się tylko z mapy i profilu. Zasady (licencja CC BY 4.0, źródło GUS na każdej karcie, logo z `public/brand/`) są w historii tej sekcji (v3) i w `tasks/POMYSLY.md`.
@@ -86,7 +86,7 @@ Przycisk, okno z kartami PNG i CSV są niewidoczne; kod żyje za przełącznikie
 Dotyczy tylko gmin miejsko-wiejskich (TERYT 7 cyfr kończy się na 3). W profilu zwijany blok „Miasto i obszar wiejski”; rozwinięcie pobiera **jeden** plik `public/data/parts/<teryt województwa>.json`; 14 wskaźników z `config/parts.json`; kolumny Gmina · Miasto · Obszar wiejski; brak wartości → „brak danych”; telefon: karta na wskaźnik. Nie pokazujemy dochodów i wydatków na mieszkańca dla części ani osobnych obrysów miasta i wsi.
 
 ### 4d. Dawna Biblioteka GUS – zastąpiona wyborem danych
-Strony `/biblioteka` i `/biblioteka/<id>` znikają. Stary adres `/biblioteka` → `/mapa?menu=dane` (z `q=` przy frazie), `/biblioteka/101` → `/mapa?i=b101`. Wskaźnik z biblioteki ma id `b<id>` i działa na mapie, w widokach, w drugiej mapie; **nie** w stałym zestawie profilu (profil = jeden plik na województwo). Znikają „Zamów wskaźnik” i „Pobierz CSV”.
+Strony `/biblioteka` i `/biblioteka/<id>` znikają. Stary adres `/biblioteka` → `/mapa?menu=dane` (z `q=` przy frazie), `/biblioteka/101` → `/mapa?i=b101` (przywrócone 22.12.2026). Wskaźnik z biblioteki ma id `b<id>` i działa na mapie, w widokach, w drugiej mapie; **nie** w stałym zestawie profilu (profil = jeden plik na województwo). Znikają „Zamów wskaźnik” i „Pobierz CSV”.
 
 ### 4e. Rankingi, „Moje wskaźniki”
 Strona `/rankingi` zastąpiona widokiem Ranking (§3.4): stary adres → `/mapa?…&v=ranking`. „Moje wskaźniki” usunięte (§4).

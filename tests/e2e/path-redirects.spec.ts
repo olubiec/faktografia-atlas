@@ -1,7 +1,7 @@
 import { test, expect, type Page } from '@playwright/test';
 
 // Przekierowania starych linków (plan U08 §4, w historii git: R4, R5 w części `/?u=invalid999`, R6).
-// R2 (/biblioteka*) usunięte razem z trasami; R1 (/rankingi) i R3 (/porownaj) dopiszą zadania B08 i B12 do tego pliku.
+// R1 (/rankingi) i R2 (/biblioteka*) też tu są; `/porownaj` zostaje osobną stroną (PRODUKT §4a), więc nie przekierowuje.
 
 const ready = (page: Page) => page.waitForFunction(() => (window as any).__atlas?.ready === true);
 const isEngineNoise = (text: string) => text.includes('No actors found');
@@ -85,5 +85,66 @@ test.describe('@PATH-R4 @PATH-R6 przekierowania', () => {
     expect(new URL(page.url()).pathname).toBe('/mapa');
     expect(new URL(page.url()).search).toBe('?u=1217&e2e');
     expect(navigations.every((u) => new URL(u).pathname === '/mapa')).toBe(true);
+  });
+});
+
+test.describe('@PATH-R2 przekierowania starej Biblioteki', () => {
+  test.beforeEach(async ({ page }) => {
+    await page.setViewportSize({ width: 1280, height: 800 });
+    await page.addInitScript(() => {
+      localStorage.setItem('fa-consent-v1', JSON.stringify({ value: 'denied', at: new Date().toISOString() }));
+    });
+    await page.route('**/available.json', (route) =>
+      route.fulfill({
+        status: 200,
+        contentType: 'application/json',
+        body: JSON.stringify({
+          version: 1,
+          variables: [{ id: '101', n: 'Ludność – ogółem', u: 'osoba', c: 'LUDNOŚĆ > STAN LUDNOŚCI > Ludność wg płci', lv: ['pow', 'gmi'], y: [2023, 2024] }],
+        }),
+      }),
+    );
+  });
+
+  test('@PATH-R2 `/biblioteka` → `/mapa?menu=dane` i okno wyboru danych jest otwarte', async ({ page }) => {
+    await page.goto('/biblioteka');
+    await expect(page).toHaveURL(/\/mapa\?menu=dane$/);
+    await expect(page.getByRole('dialog', { name: 'Wybierz dane' })).toBeVisible();
+  });
+
+  test('@PATH-R2 `/biblioteka?k=1&q=ludnosc` → menu danych z wpisaną frazą', async ({ page }) => {
+    await page.goto('/biblioteka?k=1&q=ludnosc');
+    await expect(page.getByRole('dialog', { name: 'Wybierz dane' }).getByRole('searchbox', { name: 'Szukaj wskaźnika' })).toHaveValue('ludnosc');
+    const url = new URL(page.url());
+    expect(url.pathname).toBe('/mapa');
+    expect(url.searchParams.get('menu')).toBe('dane');
+    expect(url.searchParams.has('k')).toBe(false);
+  });
+
+  test('@PATH-R2 `/biblioteka/101` → `/mapa?i=b101`', async ({ page }) => {
+    await page.goto('/biblioteka/101');
+    await expect(page).toHaveURL(/\/mapa\?i=b101$/);
+  });
+
+  test('@PATH-R2 nieistniejące `/biblioteka/999` otwiera działającą mapę bez błędu strony', async ({ page }) => {
+    const errors: string[] = [];
+    page.on('pageerror', (err) => {
+      if (!isEngineNoise(err.message)) errors.push(err.message);
+    });
+    await page.goto('/biblioteka/999?e2e');
+    await ready(page);
+    await page.waitForFunction(() => (window as any).__atlas?.choropleth != null);
+    expect(new URL(page.url()).pathname).toBe('/mapa');
+    expect(errors).toEqual([]);
+  });
+
+  test('@PATH-R2 przekierowanie to „replace”: Wstecz wraca przed stary link', async ({ page }) => {
+    for (const from of ['/biblioteka', '/biblioteka/101']) {
+      await page.goto('/o-projekcie');
+      await page.goto(from);
+      await expect(page).toHaveURL(/\/mapa/);
+      await page.goBack();
+      await expect(page).toHaveURL(/\/o-projekcie$/);
+    }
   });
 });

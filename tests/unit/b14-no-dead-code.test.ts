@@ -46,9 +46,9 @@ describe('B14: martwy kod usunięty', () => {
     const app = read('src/App.tsx');
     expect(app).not.toContain('/__test/proto');
     expect(app).not.toContain('PrototypePage');
-    // Tras `/biblioteka*` nie ma (usunięte w B14): nieznany adres trafia na stronę 404.
-    expect(app).not.toContain('/biblioteka');
-    expect(app).not.toContain('LibraryRedirect');
+    // Strony Biblioteki nie ma (B14); stare adresy tylko przekierowują na mapę (PRODUKT §4d, decyzja 22.12.2026).
+    const library = [...app.matchAll(/<Route path="\/biblioteka[^"]*" element=\{<(\w+)/g)].map((m) => m[1]);
+    expect(library).toEqual(['LibraryRedirect', 'LibraryRedirect']);
   });
 
   it('trasy w App.tsx to tylko dozwolony zestaw', () => {
@@ -56,7 +56,7 @@ describe('B14: martwy kod usunięty', () => {
     const paths = [...app.matchAll(/<Route path="([^"]+)"/g)].map((m) => m[1]);
     expect(paths.sort()).toEqual(
       [
-        '/', '/mapa', '/zestawienia', '/rankingi', '/porownaj', '/o-projekcie', '/zrodla', '/prywatnosc',
+        '/', '/mapa', '/biblioteka', '/biblioteka/:id', '/zestawienia', '/rankingi', '/porownaj', '/o-projekcie', '/zrodla', '/prywatnosc',
         '/design', '/__test/ui', '/__test/annotation', '/__test/interactive', '*',
       ].sort(),
     );

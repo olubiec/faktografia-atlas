@@ -33,11 +33,10 @@ test.describe('Rankings and Compare pages (@W16-M02)', () => {
       await expect(page).toHaveURL(/\/porownaj/);
       await expect(page.getByRole('heading', { name: 'Porównaj miejsca' })).toBeVisible();
 
-      // Strony Biblioteki nie ma (B14, #628): bez linku na stronie, stary adres to 404, a jej rolę pełni wybór danych na mapie.
+      // Strony Biblioteki nie ma (B14, #628): bez linku na stronie, a stary adres otwiera wybór danych na mapie (PRODUKT §4d).
       await expect(page.getByRole('link', { name: 'Biblioteka', exact: true })).toHaveCount(0);
       await page.goto('/biblioteka');
-      await expect(page.getByRole('heading', { name: 'Błąd 404' })).toBeVisible();
-      await page.goto('/mapa?menu=dane');
+      await expect(page).toHaveURL(/\/mapa\?menu=dane$/);
       await expect(page.getByRole('dialog').getByPlaceholder('np. bezrobocie, zarobki, mieszkania')).toBeVisible();
 
       await page.goto('/porownaj');
