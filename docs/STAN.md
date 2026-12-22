@@ -1,6 +1,6 @@
 # Stan – 22.12.2026
 
-Krótko: strona działa na faktografia.eu. Fale W36–W42 są zrobione i scalone. CI na `main` czeka na wzorce zrzutów, roboty danych naprawiono 22.12 – opis niżej. 22.12 zrobiono duże porządki repozytorium (wszystko tylko na `main`).
+Krótko: strona działa na faktografia.eu. Fale W36–W42 są zrobione i scalone. CI na `main` jest czerwone (ok. 57 testów przeglądarkowych do przejrzenia), roboty danych naprawiono 22.12 – opis niżej. 22.12 zrobiono duże porządki repozytorium (wszystko tylko na `main`).
 
 ## Co działa
 | Co | Gdzie zobaczyć |
@@ -27,7 +27,7 @@ Krótko: strona działa na faktografia.eu. Fale W36–W42 są zrobione i scalone
 | SEO | wysyłka mapy strony do Google po wdrożeniu i co dobę | #793 |
 
 ## Awarie i naprawy (22.12)
-1. **CI czerwone od 14.12 – zostaje jeden krok:** brak wzorców zrzutów `c07-start-style`. „Update snapshots” umie je teraz zrobić (wcześniej robił tylko `/design`), trzeba go uruchomić. Naprawione: zbyt wąskie zakładki na telefonie, fałszywe alarmy skanera sekretów w `social/`.
+1. **CI nadal czerwone; ostatni zielony przebieg był 20.11.** Wzorce zrzutów `c07` są już na `main` i część 1/4 przechodzi. W częściach 2–4 pada ok. 57 testów przeglądarkowych (menu danych, wyszukiwarka, dolny pasek, pasek zgody i in.), przez co przekraczają limit 20 minut. Te same testy padały przed porządkami. Trzeba je przejrzeć: część może opisywać stary wygląd, część może pokazywać prawdziwy błąd (`tasks/POMYSLY.md`, T01b).
 2. **Pętla Kalendarium – naprawiona:** „Calendar board” działa co 6 godzin, a nie po każdym innym robocie (było ok. 650 commitów dziennie).
 3. **Robot biblioteki stał od 16.12 – naprawiony w kodzie:** `library/calendar.json` przekraczał limit GitHuba 100 MB; bez zbędnych wpisów ma ok. 0,6 MB. Do potwierdzenia po najbliższym przebiegu „Fetch library”.
 4. **Nocne dane stoją od 15.12 (PR #795):** wejdą same, gdy CI będzie zielone.
@@ -42,7 +42,7 @@ Krótko: strona działa na faktografia.eu. Fale W36–W42 są zrobione i scalone
 
 ## Do zrobienia przez właściciela
 0. Usunąć na GitHubie ([Branches](https://github.com/olubiec/faktografia-atlas/branches/all)) wszystko poza `main`, `data/library` i `data/nightly`. Vercel: pętla zużyła limit wdrożeń, nowa wersja strony wejdzie po jego odnowieniu (ok. 23.12) – wtedy „Redeploy” ostatniego commita z `main`.
-1. Uruchomić „Update snapshots” na gałęzi (nie na `main`; wzorce `c07` i `design`), scalić wynik i sprawdzić, że CI na `main` jest zielone.
+1. Zlecić przegląd ok. 57 czerwonych testów przeglądarkowych (T01b) – bez tego nocne dane nie wejdą same na `main`.
 2. Sprawdzić, że nocny PR z danymi (#795 albo nowszy) scalił się sam (Actions → „Merge data”).
 3. Zamknąć stare zgłoszenia #447 i #756 (awarie robotów sprzed tygodni) oraz zdublowane „SEO – tydzień”.
 4. W Vercel sprawdzić, że gałąź `data/library` nie buduje się już przy każdym commicie.
