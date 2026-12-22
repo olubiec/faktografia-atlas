@@ -103,7 +103,9 @@ test.describe('Map Zoom Out (@S14)', () => {
     for (let i = 0; i < 6; i++) {
       await page.keyboard.press('-');
     }
+    // Oddalanie jest animowane: czekamy, aż kamera stanie.
     await page.waitForTimeout(200);
+    await page.waitForFunction(() => (window as any).__atlas.camera.animating === false);
 
     const viewState = await page.evaluate(() => (window as any).__atlas.viewState);
     const fitZoom390 = initialViewState(bounds, 390, 844).zoom;

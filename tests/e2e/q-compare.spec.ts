@@ -52,9 +52,12 @@ test.describe('Porównaj: składanie strony (@Q)', () => {
     expect(box!.width).toBeGreaterThanOrEqual(44);
     await swap.click();
     await expect(page).toHaveURL(new RegExp(`c=${WROCLAW}(%2C|,)${CRACOW}`));
-    const text = await page.locator('[data-slot="compare-table"]').first().innerText();
-    expect(text.indexOf('Wrocław')).toBeGreaterThanOrEqual(0);
-    expect(text.indexOf('Wrocław')).toBeLessThan(text.indexOf('Kraków'));
+    // Tabela przerysowuje się chwilę po adresie (profile wczytują się od nowa): czekamy na nową kolejność.
+    await expect(async () => {
+      const text = await page.locator('[data-slot="compare-table"]').first().innerText();
+      expect(text.indexOf('Wrocław')).toBeGreaterThanOrEqual(0);
+      expect(text.indexOf('Wrocław')).toBeLessThan(text.indexOf('Kraków'));
+    }).toPass({ timeout: 5000 });
   });
 
   test('@Q × przy B: komunikat, tabela znika, adres ?c=A', async ({ page }) => {

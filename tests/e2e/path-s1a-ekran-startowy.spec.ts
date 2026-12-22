@@ -52,11 +52,17 @@ for (const width of [390, 1280]) {
       const hrefs: (string | null)[] = [];
       // Strzałkami na pasku, bez ruchu myszy: najechanie na link rozgrzewa mapę (to pobrałoby dane, a tu ich pobrań nie ma).
       // Start jest losowy: Home zaznacza pierwszą pozycję paska.
+      // Najpierw czekamy na prawdziwe zestawienia („Wybierz dane” pojawia się razem z nimi): lista zastępcza ma inną kolejność.
+      // Dane sekcji wczytują się dopiero, gdy widać ją na ekranie.
+      await tabs.nth(0).scrollIntoViewIfNeeded();
+      await expect(discoveries.getByRole('button', { name: /^Wybierz dane/ })).toBeVisible();
       await tabs.nth(0).focus();
       await page.keyboard.press('Home');
       for (let k = 0; k < 4; k++) {
         if (k > 0) await page.keyboard.press('ArrowRight');
         await expect(tabs.nth(k)).toHaveAttribute('aria-selected', 'true');
+        // Fokus przechodzi klatkę później; następna strzałka musi trafić już w nową zakładkę.
+        await expect(tabs.nth(k)).toBeFocused();
         const link = discoveries.getByRole('link', { name: /^Zobacz na mapie: / });
         await expect(link).toHaveCount(1);
         hrefs.push(await link.getAttribute('href'));

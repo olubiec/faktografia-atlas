@@ -12,6 +12,13 @@ test('@M4 w trakcie dojazdu kamery okładka nie przechwytuje wskaźnika', async 
   await page.getByRole('link', { name: 'Otwórz mapę' }).click();
   await expect(page.locator('html')).toHaveAttribute('data-atlas-ready', '1', { timeout: 20000 });
   // Po gotowości okładka znika: do tego czasu nie łapie wskaźnika (albo już jej nie ma).
-  const cover = page.locator('[data-slot="map-cover"]');
-  if ((await cover.count()) > 0) await expect(cover).toHaveCSS('pointer-events', 'none');
+  // Oba przypadki sprawdzamy w jednym odczycie, bo okładka może zniknąć między dwoma krokami testu.
+  await expect
+    .poll(() =>
+      page.evaluate(() => {
+        const cover = document.querySelector('[data-slot="map-cover"]');
+        return cover ? getComputedStyle(cover).pointerEvents : 'none';
+      }),
+    )
+    .toBe('none');
 });
