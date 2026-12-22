@@ -1,4 +1,4 @@
-// Zestawienie 5 + 5 dla dowolnego wskaźnika z biblioteki (KONCEPT-ZESTAWIENIA-KARUZELA §3.4): liczone w przeglądarce
+// Zestawienie 5 + 5 dla dowolnego wskaźnika z biblioteki: liczone w przeglądarce
 // z wartości pobranych po wyborze w „Więcej danych”, w tym samym kształcie co zestawienia z facts-start.json.
 import type { StartList } from '../facts/start';
 import type { Level } from '../facts/types';

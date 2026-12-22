@@ -1,4 +1,4 @@
-// public/data/facts-lists.json i gmina-small.json: dalsze slajdy karuzeli zestawień na starcie (KONCEPT-ZESTAWIENIA-KARUZELA §3.4).
+// public/data/facts-lists.json i gmina-small.json: dalsze slajdy karuzeli zestawień na starcie.
 // Zestawienia 5 + 5 liczy robot, więc strona nie ładuje całych plików wartości.
 import type { FactsBuild } from './build';
 import { buildList, type StartList } from './start';

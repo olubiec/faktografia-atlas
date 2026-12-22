@@ -6,7 +6,7 @@ import listsConfig from '../../config/lists.json';
 import type { FactsLists } from '../../src/core/facts/carousel';
 import type { FactsStart, StartList } from '../../src/core/facts/start';
 
-// Dane karuzeli zestawień na starcie (KONCEPT-ZESTAWIENIA-KARUZELA §3.4): facts-lists.json i gmina-small.json.
+// Dane karuzeli zestawień na starcie: facts-lists.json i gmina-small.json.
 const data = path.resolve(__dirname, '../../public/data');
 const read = (file: string): string => fs.readFileSync(path.join(data, file), 'utf8');
 const json = <T>(file: string): T => JSON.parse(read(file)) as T;

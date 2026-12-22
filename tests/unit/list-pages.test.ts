@@ -14,7 +14,7 @@ import { pageNav } from '../../src/core/seo/list-paging';
 import { rankingHeadings, rankingSitemap } from '../../src/core/seo/ranking-template';
 import { buildUnitPaths } from '../../src/core/seo/slug';
 
-// Pełne zestawienie: cała lista porównanych jednostek, po `rows` pozycji na stronę (KONCEPT-ZESTAWIENIA-KARUZELA §4).
+// Pełne zestawienie: cała lista porównanych jednostek, po `rows` pozycji na stronę.
 const units = fixture.units as FactUnit[];
 const values = fixture.values as unknown as Record<string, IndicatorValues>;
 const indicators = indicatorsData as (FactIndicator & { higherIsBetter: boolean | null })[];

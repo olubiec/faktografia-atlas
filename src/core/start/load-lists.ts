@@ -1,4 +1,4 @@
-// Pobieranie danych karuzeli zestawień (KONCEPT-ZESTAWIENIA-KARUZELA §3.4): jedno żądanie na plik, pamięć na wizytę.
+// Pobieranie danych karuzeli zestawień: jedno żądanie na plik, pamięć na wizytę.
 // Pliki dochodzą dopiero po pierwszym ruchu w karuzeli, nie w pierwszych sekundach strony.
 import type { FactsLists } from '../facts/carousel';
 import { getJson } from './load-discoveries';
