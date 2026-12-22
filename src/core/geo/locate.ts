@@ -1,4 +1,4 @@
-// „Użyj mojej lokalizacji” (W26-F05, KONCEPT-ODKRYCIA §5): gmina dla punktu z przeglądarki.
+// „Użyj mojej lokalizacji” (W26-F05, docs/CIEKAWOSTKI.md §A5): gmina dla punktu z przeglądarki.
 // Liczone wyłącznie na urządzeniu – współrzędne nie wychodzą z telefonu. Granice z public/geo/admin.topo.json.
 // Sprawdzamy, w którym wielokącie leży punkt (point-in-polygon), a nie, czyj środek jest najbliżej:
 // przy granicy gmin najbliższy środek często należy do sąsiada.

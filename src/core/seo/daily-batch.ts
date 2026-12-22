@@ -1,4 +1,4 @@
-// Codzienna porcja adresów do indeksowania (S18, docs/SEO-AUTOMAT.md §9). Czyste funkcje, bez sieci i Reacta.
+// Codzienna porcja adresów do indeksowania (S18, docs/SEO.md §9.3). Czyste funkcje, bez sieci i Reacta.
 
 /** Domyślna liczba adresów na dobę (tyle da się wkleić do Search Console bez wysiłku). */
 export const DAILY_LIMIT = 10;

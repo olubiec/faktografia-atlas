@@ -1,4 +1,4 @@
-// „Odkrycia” na stronie startowej (W26-F02, KONCEPT-ODKRYCIA §6, §9): czysta logika bez Reacta.
+// „Odkrycia” na stronie startowej (W26-F02, docs/CIEKAWOSTKI.md §A6, §A9): czysta logika bez Reacta.
 // Dane przychodzą z sieci (facts-start.json, facts/<WW>.json); tu tylko wybór, linki do mapy i teksty kart.
 import indicatorsData from '../../../config/indicators.json';
 import factsConfig from '../../../config/facts.json';

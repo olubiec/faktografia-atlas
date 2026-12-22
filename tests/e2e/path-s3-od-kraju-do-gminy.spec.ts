@@ -4,7 +4,7 @@ import { canvasPoint, VOIVODESHIP_CENTROIDS } from './helpers/map-tap';
 import { expectNoHorizontalScroll } from './helpers/mobile-audit';
 import { openMap } from './helpers/open-map';
 
-// Ścieżka S3 „od kraju do gminy” (docs/research/u/U08.md §4): kraj → województwo → powiat → gmina → profil → okruszki wstecz.
+// Ścieżka S3 „od kraju do gminy” (plan U08 §4, w historii git): kraj → województwo → powiat → gmina → profil → okruszki wstecz.
 // Dziś mapa jest pod `/`; adres mapy bierzemy z openMap(), więc test działa też po przestawieniu tras.
 
 type Unit = { teryt: string; name: string; level: string; parent: string | null };

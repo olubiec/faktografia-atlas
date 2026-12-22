@@ -1,4 +1,4 @@
-// Dobór faktów z różnorodnością (KONCEPT-ODKRYCIA §4): najsilniejsze, ≤ 1 na wskaźnik, ≤ 2 na grupę.
+// Dobór faktów z różnorodnością (docs/CIEKAWOSTKI.md §A4): najsilniejsze, ≤ 1 na wskaźnik, ≤ 2 na grupę.
 import type { Fact, FactIndicator, FactsConfig } from './types';
 
 const TYPE_ORDER = ['F1', 'F4', 'F2', 'F3', 'F5', 'F9'];

@@ -1,4 +1,4 @@
-// Zdania wyróżników (KONCEPT-WYROZNIKI §6): stałe szablony z odmianą, bez ocen i wzmacniaczy (tone-guard).
+// Zdania wyróżników (docs/CIEKAWOSTKI.md §C7): stałe szablony z odmianą, bez ocen i wzmacniaczy (tone-guard).
 // Te same zdania na stronie startowej, w profilu i na stronach miejsc. Liczby formatem pl-PL (fmtNumber z kart startowych).
 import { fmtNumber } from '../facts/anomaly-cards';
 import { times } from '../facts/human-scale';

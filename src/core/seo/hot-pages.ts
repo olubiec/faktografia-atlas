@@ -1,4 +1,4 @@
-// Gorące tematy na liście dnia i w IndexNow (W40-S05, docs/SEO.md D18, docs/SEO-AUTOMAT.md §4).
+// Gorące tematy na liście dnia i w IndexNow (W40-S05, docs/SEO.md D18, docs/SEO.md §9.1).
 // Cztery sygnały: premiera GUS (7 dni wstecz), zapowiedź GUS (21 dni naprzód), coroczny szczyt (28 dni naprzód)
 // i temat rosnący w Search Console (trendBoost). Czyste funkcje, bez sieci; adresy bierzemy tylko z mapy strony.
 import { upcomingPeaks, type CalendarPeak } from '../facts/calendar';

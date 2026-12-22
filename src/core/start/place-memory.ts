@@ -1,4 +1,4 @@
-// Zapamiętane miejsce użytkownika (KONCEPT-ODKRYCIA §5, decyzja §13.3): w przeglądarce tylko sam kod TERYT.
+// Zapamiętane miejsce użytkownika (docs/CIEKAWOSTKI.md §A5, decyzja §A13.3): w przeglądarce tylko sam kod TERYT.
 // Pamięć bywa niedostępna (tryb prywatny, zablokowane dane) – wtedy strona działa bez niej.
 
 // Klucz z zadania F02 (nazwa marki, kropka, „place”) składamy z części: pełny napis zawiera w sobie

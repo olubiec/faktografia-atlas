@@ -1,4 +1,4 @@
-// „Tematy do rozważenia” (W26-F06, KONCEPT-ODKRYCIA §7a pkt 3): zapytania z wyświetleniami, pozycją 8–30
+// „Tematy do rozważenia” (W26-F06, docs/CIEKAWOSTKI.md §A7a pkt 3): zapytania z wyświetleniami, pozycją 8–30
 // i bez dopasowanej strony. Tylko lista w raporcie tygodniowym – strona powstaje dopiero po decyzji człowieka.
 import { normalize, queryTopic, type QueryRows, type TopicKeywords, type TopicTrend } from './trend-boost';
 

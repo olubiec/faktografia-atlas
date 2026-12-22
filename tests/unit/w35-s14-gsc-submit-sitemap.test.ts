@@ -53,7 +53,7 @@ describe('W35-S14 wysyłka mapy', () => {
     const out = log.mock.calls.map((c) => c[0]).join('\n');
     expect(out).toContain('::warning::');
     expect(out).toContain('Pełny');
-    expect(out).toContain('docs/SEO-AUTOMAT.md §5');
+    expect(out).toContain('docs/SEO.md §9.2');
   });
 
   it('brak sekretu → komunikat i kod 0, bez fragmentu klucza', () => {

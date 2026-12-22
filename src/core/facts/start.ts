@@ -1,4 +1,4 @@
-// public/data/facts-start.json (≤ 5 KB): Odkrycie dnia na 30 dni i 4 zestawienia (KONCEPT-ODKRYCIA §9).
+// public/data/facts-start.json (≤ 5 KB): Odkrycie dnia na 30 dni i 4 zestawienia (docs/CIEKAWOSTKI.md §A9).
 // Zestawienie: 5 pozycji w kierunku `dir` i 5 z drugiego końca skali (decyzja właściciela 26.11.2026).
 import type { FactsBuild } from './build';
 import { encodeFact, type EncodedFact } from './codec';

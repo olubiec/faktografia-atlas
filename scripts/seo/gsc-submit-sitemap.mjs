@@ -1,4 +1,4 @@
-// Wysyłka mapy strony do Google Search Console po wdrożeniu produkcji (S14, docs/SEO-AUTOMAT.md §4–§5).
+// Wysyłka mapy strony do Google Search Console po wdrożeniu produkcji (S14, docs/SEO.md §9.1–§9.2).
 // PUT sitemaps/{adres} → GET tej samej mapy → status (pobrana, błędy, ostrzeżenia, liczba adresów).
 // Sekret GSC_SERVICE_ACCOUNT czytamy tylko ze zmiennej środowiska i NIGDY go nie wypisujemy.
 // Brak sekretu albo konto tylko do odczytu (HTTP 403) → komunikat i kod 0, bez czerwonego CI.
@@ -40,7 +40,7 @@ export async function submitSitemaps({ token, urls, log = console.log, summary }
       rows.push(statusRow(url, await api(token, sitemapApi(url))));
     } catch (err) {
       if (err.status === 403) {
-        log('::warning::Konto usługi ma tylko odczyt – dodaj konto usługi jako użytkownika z uprawnieniem Pełny (docs/SEO-AUTOMAT.md §5).');
+        log('::warning::Konto usługi ma tylko odczyt – dodaj konto usługi jako użytkownika z uprawnieniem Pełny (docs/SEO.md §9.2).');
         return 0;
       }
       log(`::warning::Mapa ${url}: ${err.message}`);

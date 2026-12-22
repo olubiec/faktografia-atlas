@@ -1,6 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 
-// Ścieżka S1a: prosty ekran startowy `/` → „Otwórz mapę” → `/mapa` (docs/research/u/U08.md).
+// Ścieżka S1a: prosty ekran startowy `/` → „Otwórz mapę” → `/mapa` (plan U08, w historii git).
 const ready = (page: Page) => page.waitForFunction(() => (window as any).__atlas?.ready === true);
 const isEngineNoise = (text: string) => text.includes('No actors found');
 

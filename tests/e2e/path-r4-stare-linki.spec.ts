@@ -1,7 +1,7 @@
 import { test, expect, type Page } from '@playwright/test';
 import { openMap } from './helpers/open-map';
 
-// Ścieżka R4 „stary link z parametrami zachowuje wszystkie parametry” (docs/research/u/U08.md §4).
+// Ścieżka R4 „stary link z parametrami zachowuje wszystkie parametry” (plan U08 §4, w historii git).
 // Wchodzimy przez openMap() i sprawdzamy adres po wejściu – nie zakładamy, że przekierowanie istnieje,
 // więc test działa dziś (mapa pod `/`) i po przestawieniu mapy na inną trasę.
 

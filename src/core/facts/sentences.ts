@@ -1,4 +1,4 @@
-// Szablony zdań faktów (KONCEPT-ODKRYCIA §3): słownik neutralny („najwyższa/najniższa”, nigdy ocena),
+// Szablony zdań faktów (docs/CIEKAWOSTKI.md §A3): słownik neutralny („najwyższa/najniższa”, nigdy ocena),
 // bez wykrzykników, każde zdanie z liczbą i rokiem, miejsce zawsze „z N”. Format liczb z src/core/format.
 import { changeSince, placeIn, plNumber, shortIndicatorName, showValue } from '../seo/sentences';
 import type { Fact, Level } from './types';

@@ -1,4 +1,4 @@
-// Panel „Co wyróżnia {miejsce}” (H03, KONCEPT-WYROZNIKI §9): karty wyróżników z jednego pliku highlights/<WW>.json.
+// Panel „Co wyróżnia {miejsce}” (H03, docs/CIEKAWOSTKI.md §C9): karty wyróżników z jednego pliku highlights/<WW>.json.
 // Ten sam komponent w profilu na mapie i na stronie startowej (H05). Plik pobieramy przy otwarciu profilu (jeden na województwo).
 import { useEffect, useMemo, useState } from 'react';
 import { Button } from '@/components/ui/button';

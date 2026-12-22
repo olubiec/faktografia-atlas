@@ -1,4 +1,4 @@
-// Sąsiedztwo jednostek z topologii public/geo/admin.topo.json (W26-F03, KONCEPT-ODKRYCIA §3 F3).
+// Sąsiedztwo jednostek z topologii public/geo/admin.topo.json (W26-F03, docs/CIEKAWOSTKI.md §A3 F3).
 // Sąsiedzi = jednostki tego samego poziomu, które mają wspólny łuk granicy. Liczone w robocie, nie w przeglądarce.
 import type { Level, NeighbourRing } from './types';
 

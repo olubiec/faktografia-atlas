@@ -1,6 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 
-// F05: „Użyj mojej lokalizacji” na starcie (docs/KONCEPT-ODKRYCIA.md §5, §6 stan A).
+// F05: „Użyj mojej lokalizacji” na starcie (docs/CIEKAWOSTKI.md §A5, §A6 stan A).
 // Lokalizację podstawiamy w przeglądarce testowej (bez sieci); gminę wyznacza strona z admin.topo.json.
 // Powód środowiskowy podstawienia: nagłówek Permissions-Policy z vercel.json (`geolocation=()`, test S02) wyłącza
 // prawdziwą geolokalizację także w `vite preview` – podstawiamy więc navigator.geolocation i document.featurePolicy.

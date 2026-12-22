@@ -1,5 +1,5 @@
 # Zasady dla agentów – Faktografia Atlas
-Mapa repo i dokumentów: docs/README.md · Co budujemy: docs/PRODUKT.md (przy ekranach ma pierwszeństwo) · Gdzie jesteśmy: docs/STAN.md · Wygląd: docs/STYL.md · Warstwy, dane: docs/ARCHITEKTURA.md · Fale zadań: docs/FALE.md · Elementy z zewnątrz i licencje: docs/ELEMENTY.md · Wzorce z cudzych projektów: docs/INSPIRACJE.md · SEO: docs/SEO.md · Pomysły na później: tasks/POMYSLY.md
+Mapa repo i dokumentów: README.md · Co budujemy: docs/PRODUKT.md (przy ekranach ma pierwszeństwo) · Gdzie jesteśmy: docs/STAN.md · Wygląd: docs/STYL.md · Warstwy, dane, zadania i fale: docs/ARCHITEKTURA.md · Elementy z zewnątrz, licencje i wzorce z cudzych projektów: docs/ELEMENTY.md · SEO: docs/SEO.md · Fakty i wyróżniki miejsc: docs/CIEKAWOSTKI.md · Pomysły na później: tasks/POMYSLY.md
 
 Publiczna strona z interaktywną mapą Polski (województwo > powiat > gmina > miejscowość) i danymi GUS.
 Właściciel nie czyta kodu: ocenia zachowanie na podglądzie Vercel, często z telefonu.
@@ -21,7 +21,7 @@ Stos: Vite + React + TypeScript (strict), pnpm, Tailwind v4 (tokeny w @theme), V
 - Wzorce zrzutów (`*-snapshots/`) powstają wyłącznie w CI przez workflow „Update snapshots” (uruchamia go właściciel). Nie generuj ich u siebie; w PR napisz, że trzeba je odświeżyć.
 - Uwagi CodeRabbit o błędach poprawiasz; z uwagą o stylu możesz się nie zgodzić – napisz dlaczego.
 - Nie edytuj `docs/STAN.md`, `package.json` ani `pnpm-lock.yaml`, chyba że prompt wprost na to pozwala (STAN.md poprawia Claude po fali).
-- Zadania to pliki `tasks/W<fala>-<id>-*.md` (opis: `docs/FALE.md`). Wykonujesz dokładnie jeden plik, w osobnej sesji, na gałęzi `claude/<id>` od `origin/main`. Tytuł PR zaczyna się od `[W<fala>-<id>]` (np. `[W1-QC101]`), opis ma „Po ludzku”, bez `Closes #`. Nic nie scala się samo: scala właściciel po obejrzeniu podglądu Vercel. Zakres pilnujesz sam: przed pushem `git diff --name-only origin/main...HEAD` musi zawierać tylko pliki z „Zmieniaj” i „Wymagane”, a każdy plik „Wymagane” musi istnieć i zawierać testy bez usuniętych asercji.
+- Zadania to pliki `tasks/W<fala>-<id>-*.md` (opis: `docs/ARCHITEKTURA.md` §3). Wykonujesz dokładnie jeden plik, w osobnej sesji, na gałęzi `claude/<id>` od `origin/main`. Tytuł PR zaczyna się od `[W<fala>-<id>]` (np. `[W1-QC101]`), opis ma „Po ludzku”, bez `Closes #`. Nic nie scala się samo: scala właściciel po obejrzeniu podglądu Vercel. Zakres pilnujesz sam: przed pushem `git diff --name-only origin/main...HEAD` musi zawierać tylko pliki z „Zmieniaj” i „Wymagane”, a każdy plik „Wymagane” musi istnieć i zawierać testy bez usuniętych asercji.
 - Opis PR zawsze z sekcją „Po ludzku” (dla osoby, która nie programuje): co zrobiłeś · co sprawdzić na podglądzie · czego nie zrobiłeś i dlaczego.
 
 ## Nigdy
@@ -44,7 +44,7 @@ Zawsze:
 - Testy na danych z `tests/fixtures` (nagrane prawdziwe odpowiedzi), nigdy z sieci. Testy e2e danej sesji mają w nazwie `@S<n>`.
 - Zrzuty pikselowe (`toHaveScreenshot`) tylko dla elementów DOM i SVG. Mapę WebGL sprawdzasz przez stan wystawiony w `window.__atlas` (tylko w trybie testowym), nie przez piksele.
 - Napisy nie wychodzą poza pola. Animacje wyłączone przy `prefers-reduced-motion`. Pola dotykowe min. 44 px.
-- Potrzebna rzecz = najpierw pakiet albo gotowa usługa, opakowana w jeden plik (adapter). Cudzy kod nie jest kopiowany. Repozytorium z wpisem `zweryfikowane` w `docs/INSPIRACJE.md` (licencja MIT/BSD/ISC/Apache-2.0/CC0) wolno czytać jako wzorzec: bierzesz pomysł i strukturę, piszesz własny kod w naszym stylu (tokeny, nazwy, testy). Dłuższy fragment tylko z decyzją w prompcie, nagłówkiem licencji w pliku i wpisem w `ELEMENTY.md`. Repozytorium bez wpisu albo bez wolnej licencji (GPL, AGPL, NC, brak licencji) – nie czytasz go jako wzorca; opisz w PR i zatrzymaj się.
+- Potrzebna rzecz = najpierw pakiet albo gotowa usługa, opakowana w jeden plik (adapter). Cudzy kod nie jest kopiowany. Repozytorium z wpisem `zweryfikowane` w `docs/ELEMENTY.md` (sekcja „Wzorce z cudzych projektów”) (licencja MIT/BSD/ISC/Apache-2.0/CC0) wolno czytać jako wzorzec: bierzesz pomysł i strukturę, piszesz własny kod w naszym stylu (tokeny, nazwy, testy). Dłuższy fragment tylko z decyzją w prompcie, nagłówkiem licencji w pliku i wpisem w `ELEMENTY.md`. Repozytorium bez wpisu albo bez wolnej licencji (GPL, AGPL, NC, brak licencji) – nie czytasz go jako wzorca; opisz w PR i zatrzymaj się.
 - Po `shadcn add` zamień ikony lucide na iconoir-react (Icon z src/view/ui) i usuń klasy shadow-*, rounded-*, backdrop-blur.
 
 Nigdy:

@@ -64,6 +64,34 @@ Kodu z cudzych repozytoriów nie kopiujemy (poziom E tylko z licencją i atrybuc
 | PostHog (EU) | statystyki wyszukiwań po zgodzie | klucz projektu publiczny z założenia; jeszcze niepodłączony |
 | Google Search Console API (searchanalytics, sitemaps, urlInspection) | tygodniowy raport SEO jako zgłoszenie na GitHubie (S12, workflow `seo-weekly.yml`) | bezpłatne; konto usługi tylko do odczytu, klucz wyłącznie w sekrecie `GSC_SERVICE_ACCOUNT`; dodano 2026-11-22 |
 | IndexNow (api.indexnow.org) | po wdrożeniu produkcji: zgłoszenie zmienionych adresów do Bing i wyszukiwarek partnerskich (S11, workflow `seo-indexnow.yml`) | bezpłatny protokół otwarty (https://www.indexnow.org); klucz w `public/<klucz>.txt` publiczny z założenia; dodano 2026-11-22 |
-| Jules | wykonawca zadań | – |
+| ~~Jules~~ | dawny wykonawca zadań | nieużywany; skreślony 22.12.2026 (zadania robią sesje Claude) |
 | CodeRabbit | komentarze do PR | darmowy dla repo publicznego |
 | shields.io (endpoint `img.shields.io/endpoint`) | znaczek „Kalendarium: N premier · M nowości” w README z `library/badge.json` | **NIE UŻYWANE – licencja i zasady usługi niesprawdzone** (W28-D07, 2026-11-26: sieć sesji zablokowała img.shields.io i GitHub API). README ma na razie sam link tekstowy; po sprawdzeniu (repo badges/shields, LICENSE) właściciel zdecyduje o znaczku |
+
+## Wzorce z cudzych projektów (dawne INSPIRACJE.md)
+Repozytoria, demo i strony, które wolno **studiować jako wzorzec** przy pisaniu własnego kodu (nie wchodzą do projektu).
+
+### Zasady
+1. **Najpierw pakiet lub usługa**; wzorzec z cudzego repozytorium dopiero, gdy gotowego pakietu nie ma albo jest nieadekwatny.
+2. **Licencja wzorca:** MIT, BSD, ISC, Apache-2.0, CC0 / domena publiczna. GPL, AGPL, „NC”, brak licencji lub niejasna licencja – **nie** czytamy jako wzorca (opisujemy w PR i zatrzymujemy się).
+3. **Bierzemy pomysł i strukturę, kod piszemy własny:** nasze nazwy, nasze tokeny, nasze testy, pliki do ok. 200 linii. Zero wklejania fragmentów.
+4. **Wyjątek:** dłuższy fragment tylko z decyzją właściciela w prompcie, nagłówkiem licencji i autora w pliku oraz wpisem w tabeli pakietów wyżej (typ „fragment”) i w tej tabeli.
+5. **Wpis przed użyciem:** repozytorium wpisuje sesja Claude po sprawdzeniu na stronie źródła (istnienie, licencja, data ostatniej aktywności). Wzorcem wolno się posłużyć tylko przy statusie `zweryfikowane`.
+6. Strony i produkty bez wolnej licencji służą wyłącznie jako inspiracja wizualna i pomysł na układ; nie przenosimy ich tekstów, grafik ani kodu.
+(To zbiór zasad roboczych, nie porada prawna.)
+
+### Rejestr wzorców
+| Źródło | Link | Licencja | Sprawdzone (data, commit/wydanie) | Co bierzemy (pomysł, struktura, układ) | Dla zadania/sesji | Status |
+|---|---|---|---|---|---|---|
+| MapLibre GL JS – kamera (`fitBounds`, `flyTo`, `AnimationOptions.essential`) | https://maplibre.org/maplibre-gl-js/docs/API/type-aliases/AnimationOptions | BSD-3-Clause (npm `maplibre-gl` 6.16.0) | 25.10.2026, npm + dokumentacja | `padding` jako obiekt (arkusz), `essential:false` ucina ruch przy reduced-motion | N7 (warunkowe) | zweryfikowane |
+| deck.gl – przejścia atrybutów (`transitions`), `DataFilterExtension` | https://deck.gl/docs/developer-guide/animations-and-transitions | MIT (npm `deck.gl` 9.4.0) | 25.10.2026, npm | wzorzec już użyty w W3.3, W3.4 | – | użyte |
+| nuqs | https://www.npmjs.com/package/nuqs | MIT (2.10.2, wydanie 2026-10-08) | 25.10.2026, npm | stan filtrów w adresie (adapter react-router); zgodność z RR 8 sprawdza N10 | N10, N11 | zweryfikowane |
+| @tanstack/react-virtual | https://www.npmjs.com/package/@tanstack/react-virtual | MIT (3.14.22, wydanie 2026-10-22) | 25.10.2026, npm | wirtualizacja długiej listy wskaźników | N11 | zweryfikowane |
+| shadcn/ui blocks | https://ui.shadcn.com/blocks | MIT (npm `shadcn` 4.22.1; plik LICENSE repo do potwierdzenia przed czytaniem kodu) | 25.10.2026, npm | pomysł układu nagłówek–treść–stopka; kod własny | N1 | zweryfikowane |
+| World Bank Open Data, Eurostat Data Browser, BDL, dane.gov.pl, Polska w Liczbach | https://data.worldbank.org · https://ec.europa.eu/eurostat/databrowser/ · https://bdl.stat.gov.pl · https://dane.gov.pl | strony, nie kod | – | tylko inspiracja wyglądu i układu (zasada 6); opisy z raportu R4 niezweryfikowane | N11 | do przejrzenia |
+| launch-ui, shadcnstore, ChatDeck, Shadcnblocks (szablony) | – | niesprawdzona; npm `launch-ui` nie istnieje | 25.10.2026 | – | – | odrzucone (nie do sprawdzenia / Next.js) |
+| modern-cmdk, react-zod-url-state, @turahe/react-rough-notation | npm | MIT | 25.10.2026 | – | – | odrzucone (jeden autor, młode, zysk niepotwierdzony) |
+| vite-plugin-sitemap | npm | brak pola licencji | 25.10.2026 | – | – | odrzucone (brak licencji) |
+| satori (karty OG) | https://www.npmjs.com/package/satori | MPL-2.0 | 25.10.2026, npm | dopiero przy podstronach gmin | „Później” | do przejrzenia |
+
+Statusy: `do przejrzenia` (z raportu, niezweryfikowane) · `zweryfikowane` (wolno użyć jako wzorca) · `użyte` (jest w kodzie; wskaż plik) · `odrzucone` (powód).

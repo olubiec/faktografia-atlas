@@ -1,4 +1,4 @@
-// Mnożniki tematów z Search Console (W26-F06, docs/KONCEPT-ODKRYCIA.md §7a–§7b).
+// Mnożniki tematów z Search Console (W26-F06, docs/CIEKAWOSTKI.md §A7a–§A7b).
 // Wyświetlenia zapytań z 7 dni vs poprzednie 7 → temat ze słownika config/topic-keywords.json →
 // config/facts.json → trendBoost (1,0–1,5). Zmienia tylko kolejność istniejących faktów; zapis trafia
 // do PR robota (workflow gsc-trend-boost.yml), nic nie jest publikowane bez człowieka.

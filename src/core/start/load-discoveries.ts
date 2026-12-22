@@ -35,7 +35,7 @@ export function loadPlaceFacts(teryt: string, fetchImpl: Fetch = defaultFetch): 
 }
 
 /**
- * Wyróżniki jednostek jednego województwa (`highlights/<WW>.json`, KONCEPT-WYROZNIKI §11.3) – razem z plikiem faktów
+ * Wyróżniki jednostek jednego województwa (`highlights/<WW>.json`, docs/CIEKAWOSTKI.md §C11.3) – razem z plikiem faktów
  * w stanie B. Ta sama pamięć co profil na mapie (jedno żądanie na wizytę); brak pliku (stary deploy) = null.
  */
 export function loadPlaceHighlights(teryt: string, fetchImpl: Fetch = defaultFetch): Promise<HighlightsShard | null> {

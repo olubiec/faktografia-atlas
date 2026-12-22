@@ -1,4 +1,4 @@
-// Ludzka skala (W31-O02, docs/KONCEPT-ODKRYCIA-V2.md §4): liczba → zdanie redakcyjne.
+// Ludzka skala (W31-O02, docs/CIEKAWOSTKI.md §B4): liczba → zdanie redakcyjne.
 // Bez wzmacniaczy, bez przyczyn, bez porównań spoza danych; źródło zawsze pod spodem.
 
 export interface HumanScaleInput {

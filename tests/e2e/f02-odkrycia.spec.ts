@@ -1,6 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 
-// F02: „Odkrycia” na stronie startowej zamiast „Przykładów” (docs/KONCEPT-ODKRYCIA.md §6).
+// F02: „Odkrycia” na stronie startowej zamiast „Przykładów” (docs/CIEKAWOSTKI.md §A6).
 const ready = (page: Page) => page.waitForFunction(() => (window as any).__atlas?.ready === true);
 
 async function denyConsent(page: Page) {

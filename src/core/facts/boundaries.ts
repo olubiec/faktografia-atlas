@@ -1,4 +1,4 @@
-// Detektor zmian granic (KONCEPT-ODKRYCIA §2, pułapki 1–2).
+// Detektor zmian granic (docs/CIEKAWOSTKI.md §A2, pułapki 1–2).
 // Powierzchnia = ludność ÷ gęstość. Skok powierzchni > progu rok do roku oznacza zmianę granic
 // (np. Opole 2017) albo błąd pojedynczego roku (Hel 2023) – okna z takim rokiem nie dają faktów o zmianie.
 

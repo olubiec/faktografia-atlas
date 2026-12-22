@@ -36,7 +36,7 @@ function position(): Promise<GeolocationPosition> {
 }
 
 /**
- * „Użyj mojej lokalizacji” (W26-F05, KONCEPT-ODKRYCIA §5). Lokalizacja tylko po kliknięciu; współrzędne
+ * „Użyj mojej lokalizacji” (W26-F05, docs/CIEKAWOSTKI.md §A5). Lokalizacja tylko po kliknięciu; współrzędne
  * nie wychodzą z urządzenia – gminę wyznacza sprawdzenie punktu w granicach z admin.topo.json (pobieranych
  * dopiero teraz, jeśli nie ma ich jeszcze z rozgrzewki mapy). Kod sprawdzania ładuje się osobno, po kliknięciu.
  */

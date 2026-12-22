@@ -1,4 +1,4 @@
-// Tematy i zestawienia (W26-F04, docs/KONCEPT-ODKRYCIA.md §7a–§7b): adresy, grupy wskaźników, wspólne pomocnicze.
+// Tematy i zestawienia (W26-F04, docs/CIEKAWOSTKI.md §A7a–§A7b): adresy, grupy wskaźników, wspólne pomocnicze.
 // Temat = grupa z config/indicators.json (Ludność, Praca, Pieniądze, Mieszkania, Środowisko, Życie, Transport).
 import { formatValue } from '../format/number';
 import { plNumber } from './sentences';

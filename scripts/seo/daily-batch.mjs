@@ -1,4 +1,4 @@
-// Codzienna porcja do 10 adresów (S18/S18b, docs/SEO-AUTOMAT.md): wylicza adresy dnia, zapisuje treść zgłoszenia
+// Codzienna porcja do 10 adresów (S18/S18b, docs/SEO.md §9.3): wylicza adresy dnia, zapisuje treść zgłoszenia
 // i wysyła te same adresy do IndexNow (Bing). Google dostaje je z listy do odhaczenia w zgłoszeniu.
 //
 // Użycie: node scripts/seo/daily-batch.mjs --out-dir <katalog> [--date RRRR-MM-DD] [--done <plik>] [--dry-run]

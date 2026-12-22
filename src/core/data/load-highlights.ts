@@ -1,4 +1,4 @@
-// Pobieranie pliku wyróżników województwa /data/highlights/<WW>.json (KONCEPT-WYROZNIKI §6, wyjątek PRODUKT §7):
+// Pobieranie pliku wyróżników województwa /data/highlights/<WW>.json (docs/CIEKAWOSTKI.md §C6, wyjątek PRODUKT §7):
 // jeden plik na województwo, pamięć podręczna na wizytę, błąd jako stan (null), nie wyjątek.
 // Kod strony nie importuje pliku danych – tylko go pobiera.
 import config from '../../../config/highlights.json';

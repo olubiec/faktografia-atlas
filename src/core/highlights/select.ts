@@ -1,4 +1,4 @@
-// Dobór 4–8 wyróżników (KONCEPT-WYROZNIKI §4): deterministycznie, z różnorodnością, deduplikacją wskaźników
+// Dobór 4–8 wyróżników (docs/CIEKAWOSTKI.md §C5): deterministycznie, z różnorodnością, deduplikacją wskaźników
 // skorelowanych, regułą uczciwości (mocna i słabsza strona) i korektą powszechności faktu głównego.
 import type { Level } from '../facts/types';
 import { candidatesFrom, type Candidate } from './candidates';
