@@ -20,9 +20,9 @@ _Odświeża robot (2026-12-22). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |   | [**1**](#2026-12-01)<br> | [**2**](#2026-12-02)<br> | [**3**](#2026-12-03)<br> | [**4**](#2026-12-04)<br> | 5 | 6 |
-| [**7**](#2026-12-07)<br>⏳🤖 | [**8**](#2026-12-08)<br>⏳⚠️ | [**9**](#2026-12-09)<br>⚠️ | [**10**](#2026-12-10)<br>⏳⚠️ | [**11**](#2026-12-11)<br>⏳⚠️ | [**12**](#2026-12-12)<br>⚠️ | [**13**](#2026-12-13)<br>⚠️ |
+| [**7**](#2026-12-07)<br>🤖 | [**8**](#2026-12-08)<br>⏳⚠️ | [**9**](#2026-12-09)<br>⚠️ | [**10**](#2026-12-10)<br>⏳⚠️ | [**11**](#2026-12-11)<br>⏳⚠️ | [**12**](#2026-12-12)<br>⚠️ | [**13**](#2026-12-13)<br>⚠️ |
 | [**14**](#2026-12-14)<br>⚠️ | [**15**](#2026-12-15)<br>⏳⚠️ | [**16**](#2026-12-16)<br>⏳⚠️ | [**17**](#2026-12-17)<br>⚠️ | [**18**](#2026-12-18)<br>⚠️ | [**19**](#2026-12-19)<br>⚠️ | [**20**](#2026-12-20)<br>⚠️ |
-| [**21**](#2026-12-21)<br>⚠️ | [**22**](#2026-12-22)<br>📣🤖 | 23 | 24 | 25 | 26 | 27 |
+| [**21**](#2026-12-21)<br>⏳📣⚠️ | [**22**](#2026-12-22)<br>⏳📣🤖 | 23 | 24 | 25 | 26 | 27 |
 | [**28**](#2026-12-28)<br>🤖 | 29 | 30 | 31 |   |   |   |
 
 ### styczeń 2027
@@ -185,15 +185,37 @@ _poniedziałek_
 
 _wtorek_
 
+**GUS publikuje:** [Ceny produktów rolnych w listopadzie 2026 r.](https://stat.gov.pl/obszary-tematyczne/ceny-handel/ceny/ceny-produktow-rolnych-w-listopadzie-2026-r-,4,175.html)
+
+<details><summary>⏳ 3 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 lipca 2019 do 31 grudnia 2019 (2026-12-22)
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-22)
+- ⏳ przeciętna miesięczna liczba rodzin otrzymujących świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-22)
+
+</details>
+
+**GUS publikuje:** [Ruch graniczny oraz wydatki cudzoziemców w Polsce i Polaków za granicą w 3 kwartale 2026 r.](https://stat.gov.pl/obszary-tematyczne/ceny-handel/handel/ruch-graniczny-oraz-wydatki-cudzoziemcow-w-polsce-i-polakow-za-granica-w-3-kwartale-2026-r-,13,53.html)
+
+<details><summary>⏳ 5 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ saldo migracji ogółem – ogółem (2026-12-22)
+- ⏳ saldo migracji wewnętrznych na 1000 ludności – ogółem (2026-12-22)
+- ⏳ saldo migracji zagranicznych na 1000 ludności – ogółem (2026-12-22)
+- ⏳ udział wydatków na ścieki w dochodzie rozporządzalnym (2026-12-22)
+- ⏳ udział wydatków na wodę w dochodzie rozporządzalnym (2026-12-22)
+
+</details>
+
 **🤖 Nasze działania tego dnia:**
 
 - ✅ zrobione:
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
-- 🕐 jeszcze nie było przebiegu:
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+- 🕐 jeszcze nie było przebiegu:
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-21 (tam się nie wykonały):
   - Pobranie danych GUS do mapy
@@ -203,19 +225,450 @@ _wtorek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ❌ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50922879173)
-- ⚠️ Odświeżenie tego kalendarza · 310 przebiegów (✅ 263, ❌ 47) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50938570310)
+- ⚠️ Biblioteka zmiennych BDL: kolejne pobrania · 2 przebiegi (✅ 1, ❌ 1) · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50922879173)
+- ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51023518825)
+- ⚠️ Odświeżenie tego kalendarza · 311 przebiegów (✅ 264, ❌ 47) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50938570310)
+- ✅ Odświeżenie wzorców zrzutów · 1 przebieg · ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51026633802)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51000712406)
+- ✅ SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696) · 6 przebiegów · status · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51026340622)
+- ⚠️ Testy (CI) · 8 przebiegów (✅ 1, ❌ 7) · push, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51021856777)
 
 **📣 Pomysły na media w dniu premiery:**
 
 - Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **211,3 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021)) · GUS, BDL, 2025
-- Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479 gmin w Polsce. — **20,1 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102)) · GUS, BDL, 2025
-- Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) – największy wzrost z 1 731 gmin w Polsce. — **19 213 zł** ([mapa](https://faktografia.eu/mapa?i=income-per-capita&y=2025&u=0407042)) · GUS, BDL, 2025
 
 ### 2026-12-21
 
 _poniedziałek_
+
+**GUS publikuje:** [Bezrobocie rejestrowane 1-3 kwartał 2026 r.](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/bezrobocie-rejestrowane-1-3-kwartal-2026-r-,3,68.html)
+
+<details><summary>⏳ 70 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ absolwenci zasadniczych szkół zawodowych oraz techników w ogólnej liczbie absolwentów szkół ponadgimnazjalnych i ponadpodstawowych (2026-12-21)
+- ⏳ absolwenci zasadniczych szkół zawodowych w ogólnej liczbie absolwentów szkół ponadgimnazjalnych (2026-12-21)
+- ⏳ beneficjenci środowiskowej pomocy społecznej na 10 tys. ludności (2026-12-21)
+- ⏳ budynki biurowe (PKOB 122) (2026-12-21)
+- ⏳ budynki handlowo-usługowe (PKOB 123) (2026-12-21)
+- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-21)
+- ⏳ budynki mieszkalne ogółem (PKOB 11) (2026-12-21)
+- ⏳ budynki mieszkalne wielorodzinne (PKOB 1122) (2026-12-21)
+- ⏳ budynki niemieszkalne ogółem (PKOB 12) (2026-12-21)
+- ⏳ budynki przemysłowe i magazynowe (PKOB 125) (2026-12-21)
+- ⏳ budynki transportu i łączności (PKOB 124) (2026-12-21)
+- ⏳ dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego (2026-12-21)
+- ⏳ dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-21)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców (2026-12-21)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców (2026-12-21)
+- ⏳ hotele i budynki zakwaterowania turystycznego (PKOB 121) (2026-12-21)
+- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności (2026-12-21)
+- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 1000 ludności (2026-12-21)
+- ⏳ jednostki wykreślone z rejestru REGON na 10 tys. ludności (2026-12-21)
+- ⏳ kobiety (2026-12-21)
+- ⏳ liczba mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-21)
+- ⏳ liczba osób pobierających świadczenie z funduszu alimentacyjnego (średniomiesięczna) (2026-12-21)
+- ⏳ ludność na aptekę ogólnodostępną (2026-12-21)
+- ⏳ ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym (2026-12-21)
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku produkcyjnym (2026-12-21)
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym (2026-12-21)
+- ⏳ mężczyźni (2026-12-21)
+- ⏳ miejsca w klubach dziecięcych (2026-12-21)
+- ⏳ miejsca w oddziałach żłobkowych (2026-12-21)
+- ⏳ miejsca w przedszkolach na 1000 dzieci w grupie wieku 3-6 lat (2026-12-21)
+- ⏳ miejsca w żłobkach (2026-12-21)
+- ⏳ miejsca w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-21)
+- ⏳ miejscowe zagrożenia na 1000 ludności (2026-12-21)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 10 tys. mieszkańców (2026-12-21)
+- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 1000 mieszkańców (2026-12-21)
+- ⏳ nowo zarejestrowane podmioty gospodarki narodowej w sektorze prywatnym na 10 tys. mieszkańców (2026-12-21)
+- ⏳ obiekty budowlane ogółem (PKOB 1 i 2) (2026-12-21)
+- ⏳ obiekty inżynierii lądowej i wodnej (PKOB 2) (2026-12-21)
+- ⏳ odsetek obiektów rekreacyjno-sportowych posiadających dostęp do miejsc parkingowych (2026-12-21)
+- … i 30 kolejnych
+
+</details>
+
+**GUS publikuje:** [Budownictwo mieszkaniowe w okresie styczeń–listopad 2026 r.](https://stat.gov.pl/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-mieszkaniowe-w-okresie-styczenlistopad-2026-r-,5,182.html)
+
+<details><summary>⏳ 73 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ 1000 i więcej (2026-12-21)
+- ⏳ budynki biurowe (PKOB 122) (2026-12-21)
+- ⏳ budynki handlowo-usługowe (PKOB 123) (2026-12-21)
+- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-21)
+- ⏳ budynki mieszkalne ogółem (PKOB 11) (2026-12-21)
+- ⏳ budynki mieszkalne wielorodzinne (PKOB 1122) (2026-12-21)
+- ⏳ budynki niemieszkalne ogółem (PKOB 12) (2026-12-21)
+- ⏳ budynki przemysłowe i magazynowe (PKOB 125) (2026-12-21)
+- ⏳ budynki transportu i łączności (PKOB 124) (2026-12-21)
+- ⏳ hotele i budynki zakwaterowania turystycznego (PKOB 121) (2026-12-21)
+- ⏳ indywidualne – mieszkania (2026-12-21)
+- ⏳ indywidualne – powierzchnia użytkowa mieszkań (2026-12-21)
+- ⏳ komunalne – mieszkania (2026-12-21)
+- ⏳ komunalne – powierzchnia użytkowa mieszkań (2026-12-21)
+- ⏳ liczba mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków biurowych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków handlowo-usługowych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-21)
+- ⏳ liczba nowych budynków niemieszkalnych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków przemysłowych i magazynowych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków transportu i łączności oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych hoteli i budynków zakwaterowania turystycznego oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ mieszkania oddane do użytkowania na 10 tys. ludności (2026-12-21)
+- ⏳ mieszkania oddane do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ mieszkania oddane do użytkowania na 1000 zawartych małżeństw (2026-12-21)
+- ⏳ nowe budynki mieszkalne na 1000 ludności (2026-12-21)
+- ⏳ obiekty budowlane ogółem (PKOB 1 i 2) (2026-12-21)
+- ⏳ obiekty inżynierii lądowej i wodnej (PKOB 2) (2026-12-21)
+- ⏳ ogólnodostępne obiekty kulturalne, budynki o charakterze edukacyjnym, budynki szpitali i zakładów opieki medycznej oraz budynki kultury fizycznej (PKOB 126) (2026-12-21)
+- ⏳ ogółem – centralne ogrzewanie (2026-12-21)
+- ⏳ ogółem – centralne ogrzewanie z sieci (2026-12-21)
+- ⏳ ogółem – ciepła woda dostarczana z elektrociepłowni, ciepłowni lub kotłowni osiedlowej (2026-12-21)
+- ⏳ ogółem – gaz z sieci (2026-12-21)
+- ⏳ ogółem – inny rodzaj ogrzewania (indywidualnego) (2026-12-21)
+- ⏳ ogółem – kanalizacja lokalna (2026-12-21)
+- ⏳ ogółem – kanalizacja z sieci (2026-12-21)
+- ⏳ ogółem – kocioł/piec dwu- lub więcej paliwowy (2026-12-21)
+- ⏳ ogółem – kocioł/piec na biopaliwa (2026-12-21)
+- … i 33 kolejnych
+
+</details>
+
+**GUS publikuje:** [Działalność przedsiębiorstw niefinansowych w 2025 r.](https://stat.gov.pl/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/dzialalnosc-przedsiebiorstw-niefinansowych-w-2025-r-,2,22.html)
+
+<details><summary>⏳ 77 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ alarmy fałszywe na 1000 ludności (2026-12-21)
+- ⏳ dzieci przebywające w ciągu roku w oddziałach żłobkowych (2026-12-21)
+- ⏳ dzieci w oddziałach żłobkowych stan w dniu 31 grudnia (2026-12-21)
+- ⏳ dzieci w wieku 0 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w wieku 1 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w wieku 2 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego (2026-12-21)
+- ⏳ dzieci w wieku 4 lat i więcej (łącznie z oddziałami i klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-21)
+- ⏳ farmaceuci (pracujący w aptekach) (2026-12-21)
+- ⏳ gminy łącznie z miastami na prawach powiatu (2026-12-21)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych (2026-12-21)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych (2026-12-21)
+- ⏳ gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem (2026-12-21)
+- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności (2026-12-21)
+- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 1000 ludności (2026-12-21)
+- ⏳ jednostki wykreślone z rejestru REGON na 10 tys. ludności (2026-12-21)
+- ⏳ ludność na 1 placówkę biblioteczną (łącznie z punktami bibliotecznymi ujętymi zgodnie z siedzibą jednostki macierzystej) (2026-12-21)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-12-21)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-12-21)
+- ⏳ miasta na prawach powiatu (2026-12-21)
+- ⏳ miejsca w oddziałach żłobkowych (2026-12-21)
+- ⏳ miejsca w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-21)
+- ⏳ miejscowe zagrożenia na 1000 ludności (2026-12-21)
+- ⏳ niepubliczne (2026-12-21)
+- ⏳ odsetek zbiorów elektronicznych (2026-12-21)
+- ⏳ ogółem (2026-12-21)
+- ⏳ ogółem – kanalizacja lokalna (2026-12-21)
+- ⏳ ogółem – kanalizacja z sieci (2026-12-21)
+- ⏳ ogółem – wodociąg lokalny (2026-12-21)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 10 tys. mieszkańców (2026-12-21)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym (2026-12-21)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym (2026-12-21)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 1000 ludności (2026-12-21)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON (2026-12-21)
+- ⏳ podmioty gospodarki narodowej działające w sektorze rolno-spożywczym (2026-12-21)
+- ⏳ podmioty gospodarki narodowej o liczbie pracujących powyżej 49 osób na 10 tys. mieszkańców (2026-12-21)
+- ⏳ podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców (2026-12-21)
+- ⏳ porady lekarzy podstawowej opieki zdrowotnej – przychodnie podległe samorządowi terytorialnemu (2026-12-21)
+- … i 37 kolejnych
+
+</details>
+
+**GUS publikuje:** [Komunikat w sprawie przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw bez wypłat nagród z zysku w listopadzie 2026 r.](https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/komunikat-w-sprawie-przecietnego-miesiecznego-wynagrodzenia-w-sektorze-przedsiebiorstw-bez-wyplat-nagrod-z-zysku-w-listopadzie-2026-r-,57,157.html)
+
+<details><summary>⏳ 17 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ alarmy fałszywe na 1000 ludności (2026-12-21)
+- ⏳ liczba średniomiesięcznie wypłaconych świadczeń opiekuńczych (2026-12-21)
+- ⏳ liczba średniomiesięcznie wypłaconych świadczeń pielęgnacyjnych (2026-12-21)
+- ⏳ miejscowe zagrożenia na 1000 ludności (2026-12-21)
+- ⏳ pożary przypadające na 1000 ludności (2026-12-21)
+- ⏳ przeciętna liczba izb w 1 mieszkaniu (2026-12-21)
+- ⏳ przeciętna liczba osób na 1 izbę (2026-12-21)
+- ⏳ przeciętna liczba osób na 1 mieszkanie (2026-12-21)
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 lipca 2019 do 31 grudnia 2019 (2026-12-21)
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-21)
+- ⏳ przeciętna miesięczna liczba dzieci, na które wypłacono świadczenia (2026-12-21)
+- ⏳ przeciętna miesięczna liczba rodzin otrzymujących świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-21)
+- ⏳ przeciętna miesięczna liczba rodzin pobierających świadczenie (2026-12-21)
+- ⏳ przeciętna powierzchnia użytkowa 1 mieszkania (2026-12-21)
+- ⏳ przeciętna powierzchnia użytkowa mieszkania na 1 osobę (2026-12-21)
+- ⏳ wskaźnik przedsiębiorstw realizujących odbiór zmieszanych odpadów komunalnych (2026-12-21)
+- ⏳ zdarzenia wymagające udziału jednostek ochrony przeciwpożarowej na 1000 ludności (2026-12-21)
+
+</details>
+
+**GUS publikuje:** [Obwieszczenie w sprawie przeciętnego miesięcznego wynagrodzenia w sektorze przedsiębiorstw w listopadzie 2026 r.](https://stat.gov.pl/sygnalne/komunikaty-i-obwieszczenia/lista-komunikatow-i-obwieszczen/obwieszczenie-w-sprawie-przecietnego-miesiecznego-wynagrodzenia-w-sektorze-przedsiebiorstw-w-listopadzie-2026-r-,56,157.html)
+
+<details><summary>⏳ 9 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ alarmy fałszywe na 1000 ludności (2026-12-21)
+- ⏳ miejscowe zagrożenia na 1000 ludności (2026-12-21)
+- ⏳ pożary przypadające na 1000 ludności (2026-12-21)
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 lipca 2019 do 31 grudnia 2019 (2026-12-21)
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-21)
+- ⏳ przeciętna miesięczna liczba dzieci, na które wypłacono świadczenia (2026-12-21)
+- ⏳ przeciętna miesięczna liczba rodzin otrzymujących świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-21)
+- ⏳ przeciętna miesięczna liczba rodzin pobierających świadczenie (2026-12-21)
+- ⏳ zdarzenia wymagające udziału jednostek ochrony przeciwpożarowej na 1000 ludności (2026-12-21)
+
+</details>
+
+**GUS publikuje:** [Produkcja budowlano-montażowa w listopadzie 2026 r.](https://stat.gov.pl/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/produkcja-budowlano-montazowa-w-listopadzie-2026-r-,14,96.html)
+
+<details><summary>⏳ 29 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ liczba nowych budynków biurowych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków handlowo-usługowych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków niemieszkalnych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków przemysłowych i magazynowych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków transportu i łączności oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych hoteli i budynków zakwaterowania turystycznego oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ ogółem – centralne ogrzewanie (2026-12-21)
+- ⏳ ogółem – centralne ogrzewanie z sieci (2026-12-21)
+- ⏳ ogółem – ciepła woda dostarczana z elektrociepłowni, ciepłowni lub kotłowni osiedlowej (2026-12-21)
+- ⏳ ogółem – gaz z sieci (2026-12-21)
+- ⏳ ogółem – inny rodzaj ogrzewania (indywidualnego) (2026-12-21)
+- ⏳ ogółem – kanalizacja lokalna (2026-12-21)
+- ⏳ ogółem – kanalizacja z sieci (2026-12-21)
+- ⏳ ogółem – kocioł/piec dwu- lub więcej paliwowy (2026-12-21)
+- ⏳ ogółem – kocioł/piec na biopaliwa (2026-12-21)
+- ⏳ ogółem – kocioł/piec na energię elektryczną (2026-12-21)
+- ⏳ ogółem – kocioł/piec na paliwo ciekłe (2026-12-21)
+- ⏳ ogółem – kocioł/piec na paliwo gazowe (2026-12-21)
+- ⏳ ogółem – kocioł/piec na paliwo stałe (2026-12-21)
+- ⏳ ogółem – wodociąg lokalny (2026-12-21)
+- ⏳ ogółem – wodociąg z sieci (2026-12-21)
+- ⏳ powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca (2026-12-21)
+- ⏳ powierzchnia użytkowa mieszkań oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ średnia trzyletnia liczby mieszkań oddanych do użytkowania (2026-12-21)
+- ⏳ średnia trzyletnia liczby mieszkań oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ udział mieszkań oddanych do użytkowania w nowych budynkach jednorodzinnych w łącznej liczbie mieszkań oddanych do użytkowania w nowych budynkach mieszkalnych (2026-12-21)
+- ⏳ udział mieszkań oddanych do użytkowania w nowych budynkach wielorodzinnych w łącznej liczbie mieszkań oddanych do użytkowania w nowych budynkach mieszkalnych (2026-12-21)
+
+</details>
+
+**GUS publikuje:** [Produkcja sprzedana przemysłu w listopadzie 2026 r.](https://stat.gov.pl/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-sprzedana-przemyslu-w-listopadzie-2026-r-,13,95.html)
+
+<details><summary>⏳ 12 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ hotele i budynki zakwaterowania turystycznego (PKOB 121) (2026-12-21)
+- ⏳ liczba mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-21)
+- ⏳ liczba nowych hoteli i budynków zakwaterowania turystycznego oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym (2026-12-21)
+- ⏳ powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-21)
+- ⏳ powierzchnia użytkowa mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności (2026-12-21)
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-21)
+- ⏳ przeciętna miesięczna liczba rodzin otrzymujących świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-21)
+- ⏳ przeznaczone na sprzedaż lub wynajem – mieszkania (2026-12-21)
+- ⏳ przeznaczone na sprzedaż lub wynajem – powierzchnia użytkowa mieszkań (2026-12-21)
+- ⏳ w wieku przedprodukcyjnym (2026-12-21)
+
+</details>
+
+**GUS publikuje:** [Produkt krajowy brutto - rachunki regionalne w latach 2022-2024](https://stat.gov.pl/obszary-tematyczne/rachunki-narodowe/rachunki-regionalne/produkt-krajowy-brutto-rachunki-regionalne-w-latach-2022-2024,1,25.html)
+
+<details><summary>⏳ 32 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ budynki biurowe (PKOB 122) (2026-12-21)
+- ⏳ budynki handlowo-usługowe (PKOB 123) (2026-12-21)
+- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-21)
+- ⏳ budynki mieszkalne ogółem (PKOB 11) (2026-12-21)
+- ⏳ budynki mieszkalne wielorodzinne (PKOB 1122) (2026-12-21)
+- ⏳ budynki niemieszkalne ogółem (PKOB 12) (2026-12-21)
+- ⏳ budynki przemysłowe i magazynowe (PKOB 125) (2026-12-21)
+- ⏳ budynki transportu i łączności (PKOB 124) (2026-12-21)
+- ⏳ hotele i budynki zakwaterowania turystycznego (PKOB 121) (2026-12-21)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-12-21)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-12-21)
+- ⏳ nowo zarejestrowane podmioty gospodarki narodowej w sektorze prywatnym na 10 tys. mieszkańców (2026-12-21)
+- ⏳ obiekty budowlane ogółem (PKOB 1 i 2) (2026-12-21)
+- ⏳ obiekty inżynierii lądowej i wodnej (PKOB 2) (2026-12-21)
+- ⏳ ogólnodostępne obiekty kulturalne, budynki o charakterze edukacyjnym, budynki szpitali i zakładów opieki medycznej oraz budynki kultury fizycznej (PKOB 126) (2026-12-21)
+- ⏳ ogółem – kanalizacja (2026-12-21)
+- ⏳ ogółem – kanalizacja (2026-12-21)
+- ⏳ ogółem – sieć gazowa (2026-12-21)
+- ⏳ ogółem – sieć kanalizacyjna (2026-12-21)
+- ⏳ ogółem – sieć wodociągowa (2026-12-21)
+- ⏳ ogółem – woda z wodociągów – na 1 korzystającego (2026-12-21)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym (2026-12-21)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym (2026-12-21)
+- ⏳ podmioty gospodarki narodowej działające w sektorze rolno-spożywczym (2026-12-21)
+- ⏳ podmioty na 1000 mieszkańców w wieku produkcyjnym (2026-12-21)
+- ⏳ podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym (2026-12-21)
+- ⏳ pozostałe budynki niemieszkalne (PKOB 127) (2026-12-21)
+- ⏳ udział nowo zarejestrowanych podmiotów sektora kreatywnego w liczbie nowo zarejestrowanych podmiotów ogółem (2026-12-21)
+- ⏳ udział nowo zarejestrowanych podmiotów sektora medycznego w liczbie nowo zarejestrowanych podmiotów ogółem (2026-12-21)
+- ⏳ udział nowo zarejestrowanych podmiotów sektora przetwórstwa rolno-spożywczego w ogólnej liczbie nowo zarejestrowanych podmiotów ogółem (2026-12-21)
+- ⏳ udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym (2026-12-21)
+- ⏳ z gospodarstw domowych (2026-12-21)
+
+</details>
+
+**GUS publikuje:** [Przeciętne zatrudnienie i wynagrodzenie w sektorze przedsiębiorstw w listopadzie 2026 r.](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/pracujacy-zatrudnieni-wynagrodzenia-koszty-pracy/przecietne-zatrudnienie-i-wynagrodzenie-w-sektorze-przedsiebiorstw-w-listopadzie-2026-r-,3,180.html)
+
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
+
+
+</details>
+
+**GUS publikuje:** [Sytuacja osób starszych w Polsce w 2025 r.](https://stat.gov.pl/obszary-tematyczne/osoby-starsze/osoby-starsze/sytuacja-osob-starszych-w-polsce-w-2025-r-,2,8.html)
+
+<details><summary>⏳ 91 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳  farmaceuci (2026-12-21)
+- ⏳ apteki (2026-12-21)
+- ⏳ beneficjenci środowiskowej pomocy społecznej na 10 tys. ludności (2026-12-21)
+- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-21)
+- ⏳ budynki mieszkalne ogółem (PKOB 11) (2026-12-21)
+- ⏳ budynki mieszkalne wielorodzinne (PKOB 1122) (2026-12-21)
+- ⏳ budynki niemieszkalne ogółem (PKOB 12) (2026-12-21)
+- ⏳ dzieci objęte opieką w żłobkach – ogółem (2026-12-21)
+- ⏳ dzieci przebywające w ciągu roku w klubach dziecięcych (2026-12-21)
+- ⏳ dzieci przebywające w ciągu roku w oddziałach żłobkowych (2026-12-21)
+- ⏳ dzieci przebywające w ciągu roku w żłobkach (2026-12-21)
+- ⏳ dzieci w klubach dziecięcych stan w dniu 31 grudnia (2026-12-21)
+- ⏳ dzieci w oddziałach żłobkowych stan w dniu 31 grudnia (2026-12-21)
+- ⏳ dzieci w wieku 0 lat (łącznie z klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w wieku 0 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w wieku 1 lat (łącznie z klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w wieku 1 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w wieku 2 lat (łącznie z klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w wieku 2 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w wieku 3 lat (łącznie z klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w wieku 4 lat i więcej (łącznie z klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w wieku 4 lat i więcej (łącznie z oddziałami i klubami dziecięcymi) (2026-12-21)
+- ⏳ dzieci w żłobkach stan w dniu 31 grudnia (2026-12-21)
+- ⏳ dzieci w żłobkach, oddziałach i klubach dziecięcych na 1000 dzieci w wieku do lat 3 (2026-12-21)
+- ⏳ farmaceuci (pracujący w aptekach) (2026-12-21)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców (2026-12-21)
+- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców (2026-12-21)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne (2026-12-21)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - dochody podatkowe ustalone i pobierane na podstawie odrębnych ustaw (2026-12-21)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych (2026-12-21)
+- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych (2026-12-21)
+- ⏳ gminy łącznie z miastami na prawach powiatu – ogółem (2026-12-21)
+- ⏳ gminy łącznie z miastami na prawach powiatu – ogółem (2026-12-21)
+- ⏳ gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem (2026-12-21)
+- ⏳ kluby dziecięce (2026-12-21)
+- ⏳ kwoty świadczeń Dobry Start wypłacone w roku (2026-12-21)
+- ⏳ liczba dzieci (i osób uczących się), na które wypłacono świadczenia Dobry Start w roku (2026-12-21)
+- ⏳ liczba dzieci, na które rodziny otrzymują świadczenie (2026-12-21)
+- ⏳ liczba osób pobierających świadczenie z funduszu alimentacyjnego (średniomiesięczna) (2026-12-21)
+- … i 51 kolejnych
+
+</details>
+
+**GUS publikuje:** [Wskaźniki cen produkcji budowlano-montażowej w listopadzie 2026 r.](https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-produkcji-budowlano-montazowej-w-listopadzie-2026-r-,15,96.html)
+
+<details><summary>⏳ 62 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ budynki biurowe (PKOB 122) (2026-12-21)
+- ⏳ budynki handlowo-usługowe (PKOB 123) (2026-12-21)
+- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-21)
+- ⏳ budynki mieszkalne ogółem (PKOB 11) (2026-12-21)
+- ⏳ budynki mieszkalne wielorodzinne (PKOB 1122) (2026-12-21)
+- ⏳ budynki niemieszkalne ogółem (PKOB 12) (2026-12-21)
+- ⏳ budynki przemysłowe i magazynowe (PKOB 125) (2026-12-21)
+- ⏳ budynki transportu i łączności (PKOB 124) (2026-12-21)
+- ⏳ gęstość zaludnienia powierzchni zabudowanej i zurbanizowanej (osoby/km2) (2026-12-21)
+- ⏳ hotele i budynki zakwaterowania turystycznego (PKOB 121) (2026-12-21)
+- ⏳ liczba mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków biurowych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków handlowo-usługowych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-21)
+- ⏳ liczba nowych budynków niemieszkalnych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków przemysłowych i magazynowych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków transportu i łączności oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych hoteli i budynków zakwaterowania turystycznego oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym (2026-12-21)
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku produkcyjnym (2026-12-21)
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym (2026-12-21)
+- ⏳ mieszkania oddane do użytkowania na 10 tys. ludności (2026-12-21)
+- ⏳ mieszkania oddane do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ mieszkania oddane do użytkowania na 1000 zawartych małżeństw (2026-12-21)
+- ⏳ nowe budynki mieszkalne na 1000 ludności (2026-12-21)
+- ⏳ obiekty budowlane ogółem (PKOB 1 i 2) (2026-12-21)
+- ⏳ obiekty inżynierii lądowej i wodnej (PKOB 2) (2026-12-21)
+- ⏳ ogólnodostępne obiekty kulturalne, budynki o charakterze edukacyjnym, budynki szpitali i zakładów opieki medycznej oraz budynki kultury fizycznej (PKOB 126) (2026-12-21)
+- ⏳ ogółem – centralne ogrzewanie (2026-12-21)
+- ⏳ ogółem – centralne ogrzewanie z sieci (2026-12-21)
+- ⏳ ogółem – ciepła woda dostarczana z elektrociepłowni, ciepłowni lub kotłowni osiedlowej (2026-12-21)
+- ⏳ ogółem – gaz z sieci (2026-12-21)
+- ⏳ ogółem – inny rodzaj ogrzewania (indywidualnego) (2026-12-21)
+- ⏳ ogółem – kanalizacja lokalna (2026-12-21)
+- ⏳ ogółem – kanalizacja z sieci (2026-12-21)
+- ⏳ ogółem – kocioł/piec dwu- lub więcej paliwowy (2026-12-21)
+- ⏳ ogółem – kocioł/piec na biopaliwa (2026-12-21)
+- ⏳ ogółem – kocioł/piec na energię elektryczną (2026-12-21)
+- … i 22 kolejnych
+
+</details>
+
+**GUS publikuje:** [Wskaźniki cen produkcji sprzedanej przemysłu w listopadzie 2026 r.](https://stat.gov.pl/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-produkcji-sprzedanej-przemyslu-w-listopadzie-2026-r-,6,174.html)
+
+<details><summary>⏳ 66 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ budynki biurowe (PKOB 122) (2026-12-21)
+- ⏳ budynki handlowo-usługowe (PKOB 123) (2026-12-21)
+- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-21)
+- ⏳ budynki mieszkalne ogółem (PKOB 11) (2026-12-21)
+- ⏳ budynki mieszkalne wielorodzinne (PKOB 1122) (2026-12-21)
+- ⏳ budynki niemieszkalne ogółem (PKOB 12) (2026-12-21)
+- ⏳ budynki przemysłowe i magazynowe (PKOB 125) (2026-12-21)
+- ⏳ budynki transportu i łączności (PKOB 124) (2026-12-21)
+- ⏳ hotele i budynki zakwaterowania turystycznego (PKOB 121) (2026-12-21)
+- ⏳ liczba mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków biurowych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków handlowo-usługowych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-21)
+- ⏳ liczba nowych budynków niemieszkalnych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków przemysłowych i magazynowych oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych budynków transportu i łączności oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych hoteli i budynków zakwaterowania turystycznego oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ liczba osób pobierających świadczenie z funduszu alimentacyjnego (średniomiesięczna) (2026-12-21)
+- ⏳ ludność w wieku nieprodukcyjnym na 100 osób w wieku produkcyjnym (2026-12-21)
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku produkcyjnym (2026-12-21)
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym (2026-12-21)
+- ⏳ mieszkania oddane do użytkowania na 10 tys. ludności (2026-12-21)
+- ⏳ mieszkania oddane do użytkowania na 1000 ludności (2026-12-21)
+- ⏳ mieszkania oddane do użytkowania na 1000 zawartych małżeństw (2026-12-21)
+- ⏳ nowe budynki mieszkalne na 1000 ludności (2026-12-21)
+- ⏳ obiekty budowlane ogółem (PKOB 1 i 2) (2026-12-21)
+- ⏳ obiekty inżynierii lądowej i wodnej (PKOB 2) (2026-12-21)
+- ⏳ ogólnodostępne obiekty kulturalne, budynki o charakterze edukacyjnym, budynki szpitali i zakładów opieki medycznej oraz budynki kultury fizycznej (PKOB 126) (2026-12-21)
+- ⏳ ogółem – centralne ogrzewanie (2026-12-21)
+- ⏳ ogółem – centralne ogrzewanie z sieci (2026-12-21)
+- ⏳ ogółem – ciepła woda dostarczana z elektrociepłowni, ciepłowni lub kotłowni osiedlowej (2026-12-21)
+- ⏳ ogółem – gaz z sieci (2026-12-21)
+- ⏳ ogółem – inny rodzaj ogrzewania (indywidualnego) (2026-12-21)
+- ⏳ ogółem – kanalizacja lokalna (2026-12-21)
+- ⏳ ogółem – kanalizacja z sieci (2026-12-21)
+- ⏳ ogółem – kocioł/piec dwu- lub więcej paliwowy (2026-12-21)
+- ⏳ ogółem – kocioł/piec na biopaliwa (2026-12-21)
+- ⏳ ogółem – kocioł/piec na energię elektryczną (2026-12-21)
+- … i 26 kolejnych
+
+</details>
 
 **🤖 Nasze działania tego dnia:**
 
@@ -239,8 +692,18 @@ _poniedziałek_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50880780213)
-- ⚠️ Odświeżenie tego kalendarza · 189 przebiegów (✅ 167, ❌ 22) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50823988973)
+- ⚠️ Odświeżenie tego kalendarza · 171 przebiegów (✅ 151, ❌ 20) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50829946613)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50885998393)
+
+**📣 Pomysły na media w dniu premiery:**
+
+- Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **14 874 zł** ([mapa](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211)) · GUS, BDL, 2025
+- Mieszkania oddane do użytku na 1000 ludności: 0,1 na 1000 w 2025 r. – najniższa wartość z 2 412 gmin w Polsce. — **0,1 na 1000** ([mapa](https://faktografia.eu/mapa?i=dwellings-per-1000&y=2025&u=3002011)) · GUS, BDL, 2025
+- Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **97,1 m²** ([mapa](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013)) · GUS, BDL, 2025
+- Samochody osobowe na 1000 ludności: 1 020,5 na 1000 w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **1 020,5 na 1000** ([mapa](https://faktografia.eu/mapa?i=cars-per-1000&y=2025&u=1432)) · GUS, BDL, 2025
+- Czytelnicy bibliotek publicznych na 1000 ludności: 6,0 na 1000 w 2025 r. – najniższa wartość z 2 448 gmin w Polsce. — **6,0 na 1000** ([mapa](https://faktografia.eu/mapa?i=library-readers-per-1000&y=2025&u=0225052)) · GUS, BDL, 2025
+- Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **16,6 %** ([mapa](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022)) · GUS, BDL, 2025
+- Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **22,1 %** ([mapa](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430)) · GUS, BDL, 2025
 
 ### 2026-12-20
 
@@ -1170,49 +1633,8 @@ _poniedziałek_
 
 **GUS publikuje:** [Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](https://stat.gov.pl/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)
 
-<details><summary>⏳ 115 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
 
-- ⏳ boiska do gier małych na 10 tys. ludności (2026-12-07)
-- ⏳ boiska do gier wielkich na 10 tys. ludności (2026-12-07)
-- ⏳ boiska uniwersalne (wielozadaniowe) na 10 tys. ludności (2026-12-07)
-- ⏳ budynki biurowe (PKOB 122) (2026-12-07)
-- ⏳ budynki handlowo-usługowe (PKOB 123) (2026-12-07)
-- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-07)
-- ⏳ budynki mieszkalne ogółem (PKOB 11) (2026-12-07)
-- ⏳ budynki mieszkalne wielorodzinne (PKOB 1122) (2026-12-07)
-- ⏳ budynki niemieszkalne ogółem (PKOB 12) (2026-12-07)
-- ⏳ budynki przemysłowe i magazynowe (PKOB 125) (2026-12-07)
-- ⏳ budynki transportu i łączności (PKOB 124) (2026-12-07)
-- ⏳ gminy łącznie z miastami na prawach powiatu (2026-12-07)
-- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych (2026-12-07)
-- ⏳ gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych (2026-12-07)
-- ⏳ gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem (2026-12-07)
-- ⏳ hale i sale sportowe na 10 tys. ludności (2026-12-07)
-- ⏳ hotele i budynki zakwaterowania turystycznego (PKOB 121) (2026-12-07)
-- ⏳ indywidualne – mieszkania (2026-12-07)
-- ⏳ indywidualne – powierzchnia użytkowa mieszkań (2026-12-07)
-- ⏳ komunalne – mieszkania (2026-12-07)
-- ⏳ komunalne – powierzchnia użytkowa mieszkań (2026-12-07)
-- ⏳ korty tenisowe otwarte i kryte na 10 tys. ludności (2026-12-07)
-- ⏳ liczba mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności (2026-12-07)
-- ⏳ liczba nowych budynków biurowych oddanych do użytkowania na 1000 ludności (2026-12-07)
-- ⏳ liczba nowych budynków handlowo-usługowych oddanych do użytkowania na 1000 ludności (2026-12-07)
-- ⏳ liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-07)
-- ⏳ liczba nowych budynków niemieszkalnych oddanych do użytkowania na 1000 ludności (2026-12-07)
-- ⏳ liczba nowych budynków oddanych do użytkowania na 1000 ludności (2026-12-07)
-- ⏳ liczba nowych budynków przemysłowych i magazynowych oddanych do użytkowania na 1000 ludności (2026-12-07)
-- ⏳ liczba nowych budynków transportu i łączności oddanych do użytkowania na 1000 ludności (2026-12-07)
-- ⏳ liczba nowych hoteli i budynków zakwaterowania turystycznego oddanych do użytkowania na 1000 ludności (2026-12-07)
-- ⏳ liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności (2026-12-07)
-- ⏳ lodowiska sztucznie mrożone niezadaszone oraz kryte na 10 tys. ludności (2026-12-07)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych (2026-12-07)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-12-07)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych (2026-12-07)
-- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-12-07)
-- ⏳ miasta na prawach powiatu (2026-12-07)
-- ⏳ mieszkania oddane do użytkowania na 10 tys. ludności (2026-12-07)
-- ⏳ mieszkania oddane do użytkowania na 1000 ludności (2026-12-07)
-- … i 75 kolejnych
 
 </details>
 

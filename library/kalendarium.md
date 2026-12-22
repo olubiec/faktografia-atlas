@@ -6,114 +6,115 @@ _Odświeża robot (2026-12-22). Treść jest podmieniana automatycznie; nie edyt
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| — | | |
+| 2026-12-22 | [Ceny produktów rolnych w listopadzie 2026 r.](/obszary-tematyczne/ceny-handel/ceny/ceny-produktow-rolnych-w-listopadzie-2026-r-,4,175.html) | pobierzemy: 12 zmiennych biblioteki |
+| 2026-12-22 | [Ruch graniczny oraz wydatki cudzoziemców w Polsce i Polaków za granicą w 3 kwartale 2026 r.](/obszary-tematyczne/ceny-handel/handel/ruch-graniczny-oraz-wydatki-cudzoziemcow-w-polsce-i-polakow-za-granica-w-3-kwartale-2026-r-,13,53.html) | pobierzemy: 30 zmiennych biblioteki |
 
 ## Czeka na BDL
 
 | Od kiedy | Zmienna (publikacja) |
 | --- | --- |
-| od 2026-12-07 | w wieku przedprodukcyjnym ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | sektor publiczny ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | gminy łącznie z miastami na prawach powiatu ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | miasta na prawach powiatu ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | osoby fizyczne prowadzące działalność gospodarczą na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | udział podmiotów wyrejestrowanych w ogólnej liczbie podmiotów wpisanych do rejestru REGON ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | udział nowo zarejestrowanych podmiotów sektora przetwórstwa rolno-spożywczego w ogólnej liczbie nowo zarejestrowanych podmiotów ogółem ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | udział nowo zarejestrowanych podmiotów sektora kreatywnego w liczbie nowo zarejestrowanych podmiotów ogółem ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | udział nowo zarejestrowanych podmiotów sektora medycznego w liczbie nowo zarejestrowanych podmiotów ogółem ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | mieszkania oddane do użytkowania na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | mieszkania oddane do użytkowania na 10 tys. ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | mieszkania oddane do użytkowania na 1000 zawartych małżeństw ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | powierzchnia użytkowa mieszkań oddanych do użytkowania na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | przeciętna liczba izb w 1 mieszkaniu oddanym do użytkowania ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | nowe budynki mieszkalne na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | udział mieszkań oddanych do użytkowania w nowych budynkach jednorodzinnych w łącznej liczbie mieszkań oddanych do użytkowania w nowych budynkach mieszkalnych ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | udział mieszkań oddanych do użytkowania w nowych budynkach wielorodzinnych w łącznej liczbie mieszkań oddanych do użytkowania w nowych budynkach mieszkalnych ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | średnia trzyletnia liczby mieszkań oddanych do użytkowania ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | średnia trzyletnia liczby mieszkań oddanych do użytkowania na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – mieszkania ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – powierzchnia użytkowa mieszkań ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | indywidualne – mieszkania ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | indywidualne – powierzchnia użytkowa mieszkań ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | spółdzielcze – mieszkania ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | spółdzielcze – powierzchnia użytkowa mieszkań ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | przeznaczone na sprzedaż lub wynajem – mieszkania ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | przeznaczone na sprzedaż lub wynajem – powierzchnia użytkowa mieszkań ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | komunalne – mieszkania ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | komunalne – powierzchnia użytkowa mieszkań ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | społeczne czynszowe – mieszkania ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | społeczne czynszowe – powierzchnia użytkowa mieszkań ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | zakładowe – mieszkania ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | zakładowe – powierzchnia użytkowa mieszkań ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | wskaźnik przedsiębiorstw realizujących odbiór zmieszanych odpadów komunalnych ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | wskaźnik świadczenia usług odbioru odpadów komunalnych z nieruchomości zamieszkanych ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | wskaźnik świadczenia usług odbioru odpadów komunalnych z nieruchomości niezamieszkanych ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | osoby fizyczne prowadzące działalność gospodarczą na 10 tys. mieszkańców ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | udział osób fizycznych prowadzących działalność gospodarczą w liczbie podmiotów gospodarki narodowej ogółem ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | udział podmiotów gospodarki narodowej o liczbie pracujących do 9 osób w ogólnej liczbie podmiotów wpisanych do rejestru REGON ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | podmioty gospodarki narodowej działające w sektorze rolno-spożywczym ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – wodociąg lokalny ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – wodociąg z sieci ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – kanalizacja lokalna ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – kanalizacja z sieci ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – centralne ogrzewanie z sieci ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – kocioł/piec na paliwo stałe ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – kocioł/piec na paliwo gazowe ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – kocioł/piec na paliwo ciekłe ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – kocioł/piec na energię elektryczną ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – kocioł/piec na biopaliwa ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – kocioł/piec dwu- lub więcej paliwowy ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – inny rodzaj ogrzewania (indywidualnego) ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – gaz z sieci ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | ogółem – ciepła woda dostarczana z elektrociepłowni, ciepłowni lub kotłowni osiedlowej ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | udział pozwoleń i zgłoszeń opartych o MPZP w liczbie pozwoleń i zgłoszeń z projektem budowlanym na budowę nowych obiektów budowlanych ogółem ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | liczba mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | powierzchnia użytkowa mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla gospodarstw domowych ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | udział wydatków na wodę w dochodzie rozporządzalnym ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla gospodarstw domowych ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | udział wydatków na ścieki w dochodzie rozporządzalnym ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | styczeń – mediana wieku – ogółem ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | podmioty gospodarcze w usługach wyższego rzędu (sekcje J-R) na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | liczba nowych budynków oddanych do użytkowania na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | liczba nowych budynków niemieszkalnych oddanych do użytkowania na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | liczba nowych hoteli i budynków zakwaterowania turystycznego oddanych do użytkowania na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | liczba nowych budynków biurowych oddanych do użytkowania na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | liczba nowych budynków handlowo-usługowych oddanych do użytkowania na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | liczba nowych budynków transportu i łączności oddanych do użytkowania na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | liczba nowych budynków przemysłowych i magazynowych oddanych do użytkowania na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | liczba nowych ogólnodostępnych obiektów kulturalnych, budynków o charakterze edukacyjnym, budynków szpitali i zakładów opieki medycznej oraz budynków kultury fizycznej oddanych do użytkowania na 1000 ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | obiekty sportowe ogółem przypadające na 10 tys. ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | stadiony przypadające na 10 tys. ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | boiska do gier wielkich na 10 tys. ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | boiska do gier małych na 10 tys. ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | boiska uniwersalne (wielozadaniowe) na 10 tys. ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | hale i sale sportowe na 10 tys. ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | korty tenisowe otwarte i kryte na 10 tys. ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | pływalnie sportowe otwarte i kryte, aquaparki na 10 tys. ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | lodowiska sztucznie mrożone niezadaszone oraz kryte na 10 tys. ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | strzelnice na 10 tys. ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | skateparki na 10 tys. ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | siłownie zewnętrzne na 10 tys. ludności ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | odsetek obiektów rekreacyjno-sportowych posiadających homologację ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
-| od 2026-12-07 | odsetek obiektów rekreacyjno-sportowych posiadających dostęp do miejsc parkingowych ([Koniunktura gospodarcza. Raport wojewódzki (listopad 2026)](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-raport-wojewodzki-listopad-2026,9,24.html)) |
+| od 2026-12-08 | ogółem – woda z wodociągów – na 1 korzystającego ([Energia ze źródeł odnawialnych w 2025 r.](/obszary-tematyczne/srodowisko-energia/energia/energia-ze-zrodel-odnawialnych-w-2025-r-,10,9.html)) |
+| od 2026-12-08 | ogółem – kocioł/piec na energię elektryczną ([Energia ze źródeł odnawialnych w 2025 r.](/obszary-tematyczne/srodowisko-energia/energia/energia-ze-zrodel-odnawialnych-w-2025-r-,10,9.html)) |
+| od 2026-12-08 | ogółem – ciepła woda dostarczana z elektrociepłowni, ciepłowni lub kotłowni osiedlowej ([Energia ze źródeł odnawialnych w 2025 r.](/obszary-tematyczne/srodowisko-energia/energia/energia-ze-zrodel-odnawialnych-w-2025-r-,10,9.html)) |
+| od 2026-12-08 | rowery elektryczne ([Energia ze źródeł odnawialnych w 2025 r.](/obszary-tematyczne/srodowisko-energia/energia/energia-ze-zrodel-odnawialnych-w-2025-r-,10,9.html)) |
+| od 2026-12-10 | przychodnie ogółem ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
+| od 2026-12-10 | ćwiczący ogółem ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
+| od 2026-12-10 | ćwiczący do lat 18 ogółem ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
+| od 2026-12-10 | wypożyczenia księgozbioru na 1 czytelnika w woluminach ([Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)) |
+| od 2026-12-10 | księgozbiór bibliotek na 1000 ludności ([Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)) |
+| od 2026-12-10 | ludność na 1 placówkę biblioteczną (łącznie z punktami bibliotecznymi ujętymi zgodnie z siedzibą jednostki macierzystej) ([Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)) |
+| od 2026-12-10 | czytelnicy bibliotek publicznych na 1000 ludności ([Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)) |
+| od 2026-12-10 | w wieku przedprodukcyjnym ([Przedsiębiorstwa aktywne w 3 kwartale 2026 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/przedsiebiorstwa-aktywne-w-3-kwartale-2026-r-,42,8.html)) |
+| od 2026-12-10 | przeciętna powierzchnia użytkowa 1 mieszkania ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | przeciętna powierzchnia użytkowa 1 mieszkania ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | przeciętna powierzchnia użytkowa 1 mieszkania ([Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)) |
+| od 2026-12-10 | przeciętna powierzchnia użytkowa mieszkania na 1 osobę ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | przeciętna powierzchnia użytkowa mieszkania na 1 osobę ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | przeciętna powierzchnia użytkowa mieszkania na 1 osobę ([Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)) |
+| od 2026-12-10 | ogółem – mieszkania ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | porady ogółem – przychodnie podległe samorządowi terytorialnemu ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
+| od 2026-12-10 | gminy łącznie z miastami na prawach powiatu – ogółem ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
+| od 2026-12-10 | gminy łącznie z miastami na prawach powiatu – ogółem ([Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)) |
+| od 2026-12-10 | gminy łącznie z miastami na prawach powiatu – ogółem ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
+| od 2026-12-10 | gminy łącznie z miastami na prawach powiatu – ogółem ([Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)) |
+| od 2026-12-10 | gminy łącznie z miastami na prawach powiatu – dochody własne ([Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)) |
+| od 2026-12-10 | gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem ([Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)) |
+| od 2026-12-10 | gminy łącznie z miastami na prawach powiatu – udziały w podatkach stanowiących dochody budżetu państwa razem ([Przedsiębiorstwa aktywne w 3 kwartale 2026 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/przedsiebiorstwa-aktywne-w-3-kwartale-2026-r-,42,8.html)) |
+| od 2026-12-10 | gminy łącznie z miastami na prawach powiatu – dochody własne - dochody podatkowe ustalone i pobierane na podstawie odrębnych ustaw ([Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)) |
+| od 2026-12-10 | ogółem – gaz ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | ogółem – kanalizacja ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | ogółem – kanalizacja ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | ogółem – wodociąg ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | ogółem – sieć gazowa ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | ogółem – sieć gazowa ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | ogółem – sieć kanalizacyjna ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | ogółem – sieć kanalizacyjna ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | ogółem – sieć wodociągowa ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | ogółem – sieć wodociągowa ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | punkty biblioteczne ogółem ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
+| od 2026-12-10 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych ([Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)) |
+| od 2026-12-10 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób fizycznych ([Przedsiębiorstwa aktywne w 3 kwartale 2026 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/przedsiebiorstwa-aktywne-w-3-kwartale-2026-r-,42,8.html)) |
+| od 2026-12-10 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych ([Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)) |
+| od 2026-12-10 | gminy łącznie z miastami na prawach powiatu – dochody własne - udziały w podatkach stanowiących dochody budżetu państwa podatek dochodowy od osób prawnych ([Przedsiębiorstwa aktywne w 3 kwartale 2026 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/przedsiebiorstwa-aktywne-w-3-kwartale-2026-r-,42,8.html)) |
+| od 2026-12-10 | ogółem – woda z wodociągów – na 1 korzystającego ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym ([Przedsiębiorstwa aktywne w 3 kwartale 2026 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/przedsiebiorstwa-aktywne-w-3-kwartale-2026-r-,42,8.html)) |
+| od 2026-12-10 | osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym ([Zawartość tłuszczu i białka w skupionym mleku krowim w październiku 2026 r.](/obszary-tematyczne/rolnictwo-lesnictwo/produkcja-zwierzeca-zwierzeta-gospodarskie/zawartosc-tluszczu-i-bialka-w-skupionym-mleku-krowim-w-pazdzierniku-2026-r-,14,31.html)) |
+| od 2026-12-10 | osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym ([Wypadki przy pracy w 2026 r. – dane wstępne 1-3 kwartał](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2026-r-dane-wstepne-1-3-kwartal,3,65.html)) |
+| od 2026-12-10 | fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców ([Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)) |
+| od 2026-12-10 | sektor publiczny ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
+| od 2026-12-10 | sektor prywatny ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
+| od 2026-12-10 | ogółem ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
+| od 2026-12-10 | absolwenci ogółem ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
+| od 2026-12-10 | studenci ogółem ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
+| od 2026-12-10 | podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym ([Zawartość tłuszczu i białka w skupionym mleku krowim w październiku 2026 r.](/obszary-tematyczne/rolnictwo-lesnictwo/produkcja-zwierzeca-zwierzeta-gospodarskie/zawartosc-tluszczu-i-bialka-w-skupionym-mleku-krowim-w-pazdzierniku-2026-r-,14,31.html)) |
+| od 2026-12-10 | gminy łącznie z miastami na prawach powiatu ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
+| od 2026-12-10 | gminy łącznie z miastami na prawach powiatu ([Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)) |
+| od 2026-12-10 | miasta na prawach powiatu ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
+| od 2026-12-10 | miasta na prawach powiatu ([Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)) |
+| od 2026-12-10 | mieszkania na 1000 mieszkańców ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | podmioty na 1000 mieszkańców w wieku produkcyjnym ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | podmioty na 1000 mieszkańców w wieku produkcyjnym ([Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)) |
+| od 2026-12-10 | podmioty na 1000 mieszkańców w wieku produkcyjnym ([Zawartość tłuszczu i białka w skupionym mleku krowim w październiku 2026 r.](/obszary-tematyczne/rolnictwo-lesnictwo/produkcja-zwierzeca-zwierzeta-gospodarskie/zawartosc-tluszczu-i-bialka-w-skupionym-mleku-krowim-w-pazdzierniku-2026-r-,14,31.html)) |
+| od 2026-12-10 | fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców ([Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)) |
+| od 2026-12-10 | nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 10 tys. mieszkańców ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 10 tys. mieszkańców ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 10 tys. mieszkańców ([Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)) |
+| od 2026-12-10 | z gospodarstw domowych ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | osoby fizyczne prowadzące działalność gospodarczą na 1000 ludności ([Przedsiębiorstwa aktywne w 3 kwartale 2026 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/przedsiebiorstwa-aktywne-w-3-kwartale-2026-r-,42,8.html)) |
+| od 2026-12-10 | osoby fizyczne prowadzące działalność gospodarczą na 1000 ludności ([Wypadki przy pracy w 2026 r. – dane wstępne 1-3 kwartał](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2026-r-dane-wstepne-1-3-kwartal,3,65.html)) |
+| od 2026-12-10 | gęstość zaludnienia powierzchni zabudowanej i zurbanizowanej (osoby/km2) ([Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)) |
+| od 2026-12-10 | gęstość zaludnienia powierzchni zabudowanej i zurbanizowanej (osoby/km2) ([Wypadki przy pracy w 2026 r. – dane wstępne 1-3 kwartał](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2026-r-dane-wstepne-1-3-kwartal,3,65.html)) |
+| od 2026-12-10 | dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego ([Walory turystyczne w powiatach i ich otoczeniu w 2025 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/walory-turystyczne-w-powiatach-i-ich-otoczeniu-w-2025-r-,20,1.html)) |
+| od 2026-12-10 | dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego ([Popyt na pracę w 3 kwartale 2026 r.](/obszary-tematyczne/rynek-pracy/popyt-na-prace/popyt-na-prace-w-3-kwartale-2026-r-,2,64.html)) |
+| od 2026-12-10 | dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego ([Wypadki przy pracy w 2026 r. – dane wstępne 1-3 kwartał](/obszary-tematyczne/rynek-pracy/warunki-pracy-wypadki-przy-pracy/wypadki-przy-pracy-w-2026-r-dane-wstepne-1-3-kwartal,3,65.html)) |
+| od 2026-12-10 | udział nowo zarejestrowanych podmiotów sektora przetwórstwa rolno-spożywczego w ogólnej liczbie nowo zarejestrowanych podmiotów ogółem ([Zawartość tłuszczu i białka w skupionym mleku krowim w październiku 2026 r.](/obszary-tematyczne/rolnictwo-lesnictwo/produkcja-zwierzeca-zwierzeta-gospodarskie/zawartosc-tluszczu-i-bialka-w-skupionym-mleku-krowim-w-pazdzierniku-2026-r-,14,31.html)) |
+| od 2026-12-10 | przeciętna liczba izb w 1 mieszkaniu ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | przeciętna liczba izb w 1 mieszkaniu ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | przeciętna liczba osób na 1 mieszkanie ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | przeciętna liczba osób na 1 mieszkanie ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | przeciętna liczba osób na 1 izbę ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | przeciętna liczba osób na 1 izbę ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | ogółem – kanalizacja ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | ogółem – kanalizacja ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | ogółem – kanalizacja ([Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)) |
+| od 2026-12-10 | ogółem – wodociąg ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | ogółem – wodociąg ([Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)) |
+| od 2026-12-10 | ogółem ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | ogółem ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | ogółem ([Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)) |
+| od 2026-12-10 | 0 - 9 ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | 0 - 9 ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | 0 - 9 ([Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)) |
+| od 2026-12-10 | 10 - 49 ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | 10 - 49 ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | 10 - 49 ([Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)) |
+| od 2026-12-10 | 50 - 249 ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
 
-_i 951 więcej_
+_i 1382 więcej_
 
 ## Pobrane
 
@@ -125,108 +126,108 @@ _i 951 więcej_
 
 | Data | Zmienna | Powód |
 | --- | --- | --- |
-| 2026-12-16 | w wieku przedprodukcyjnym – ogółem | poza wytycznymi biblioteki |
-| 2026-12-16 | w wieku przedprodukcyjnym – mężczyźni | poza wytycznymi biblioteki |
-| 2026-12-16 | w wieku przedprodukcyjnym – kobiety | poza wytycznymi biblioteki |
-| 2026-12-16 | w wieku produkcyjnym – ogółem | poza wytycznymi biblioteki |
-| 2026-12-16 | w wieku produkcyjnym – mężczyźni | poza wytycznymi biblioteki |
-| 2026-12-16 | w wieku produkcyjnym – kobiety | poza wytycznymi biblioteki |
-| 2026-12-16 | w wieku poprodukcyjnym – ogółem | poza wytycznymi biblioteki |
-| 2026-12-16 | w wieku poprodukcyjnym – mężczyźni | poza wytycznymi biblioteki |
-| 2026-12-16 | w wieku poprodukcyjnym – kobiety | poza wytycznymi biblioteki |
-| 2026-12-16 | powierzchnia użytków rolnych – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-16 | grunty orne – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-16 | sady – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-16 | łąki – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-16 | pastwiska – gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-16 | gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-16 | gospodarstwa indywidualne | poza wytycznymi biblioteki |
-| 2026-12-16 | ścieki wymagające oczyszczenia ogółem | poza wytycznymi biblioteki |
-| 2026-12-16 | ścieki oczyszczane razem | poza wytycznymi biblioteki |
-| 2026-12-16 | ścieki oczyszczane mechanicznie | poza wytycznymi biblioteki |
-| 2026-12-16 | ścieki oczyszczane biologicznie | poza wytycznymi biblioteki |
-| 2026-12-16 | ścieki nieoczyszczane | poza wytycznymi biblioteki |
-| 2026-12-16 | oczyszczalnie – mechaniczne | poza wytycznymi biblioteki |
-| 2026-12-16 | oczyszczalnie – chemiczne | poza wytycznymi biblioteki |
-| 2026-12-16 | oczyszczalnie – biologiczne | poza wytycznymi biblioteki |
-| 2026-12-16 | przepustowość projektowa oczyszczalni – mechaniczne | poza wytycznymi biblioteki |
-| 2026-12-16 | przepustowość projektowa oczyszczalni – chemiczne | poza wytycznymi biblioteki |
-| 2026-12-16 | przepustowość projektowa oczyszczalni – biologiczne | poza wytycznymi biblioteki |
-| 2026-12-16 | ogółem | poza wytycznymi biblioteki |
-| 2026-12-16 | zasoby gminne (komunalne) – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-16 | zasoby gminne (komunalne) – izby | poza wytycznymi biblioteki |
-| 2026-12-16 | zasoby gminne (komunalne) – powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
-| 2026-12-16 | budynki | poza wytycznymi biblioteki |
-| 2026-12-16 | budynki | poza wytycznymi biblioteki |
-| 2026-12-16 | mieszkania | poza wytycznymi biblioteki |
-| 2026-12-16 | mieszkania | poza wytycznymi biblioteki |
-| 2026-12-16 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
-| 2026-12-16 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
-| 2026-12-16 | mieszkania | poza wytycznymi biblioteki |
-| 2026-12-16 | powierzchnia użytkowa mieszkań | poza wytycznymi biblioteki |
-| 2026-12-16 | zasoby zarządzane przez gminę stanowiące własność gminy | poza wytycznymi biblioteki |
-| 2026-12-16 | zasoby zarządzane przez gminę stanowiące własność osób fizycznych | poza wytycznymi biblioteki |
-| 2026-12-16 | zasoby zarządzane przez inne jednostki stanowiące własność gminy | poza wytycznymi biblioteki |
-| 2026-12-16 | mieszkania uzyskane do dyspozycji | poza wytycznymi biblioteki |
-| 2026-12-16 | mieszkania rozdysponowane ogółem | poza wytycznymi biblioteki |
-| 2026-12-16 | mieszkania rozdysponowane na inne cele niż mieszkalne | poza wytycznymi biblioteki |
-| 2026-12-16 | remonty kapitalne – budynki | poza wytycznymi biblioteki |
-| 2026-12-16 | remonty kapitalne – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-16 | roboty remontowe – budynki | poza wytycznymi biblioteki |
-| 2026-12-16 | roboty remontowe – mieszkania | poza wytycznymi biblioteki |
-| 2026-12-16 | budynki – ogółem | poza wytycznymi biblioteki |
-| 2026-12-16 | budynki – wodociąg | poza wytycznymi biblioteki |
-| 2026-12-16 | budynki – kanalizacja | poza wytycznymi biblioteki |
-| 2026-12-16 | budynki – centralne ogrzewanie | poza wytycznymi biblioteki |
-| 2026-12-16 | budynki – ciepła woda | poza wytycznymi biblioteki |
-| 2026-12-16 | budynki – gaz sieciowy | poza wytycznymi biblioteki |
-| 2026-12-16 | mieszkania, których remont bezpośrednio dotyczył – ogółem | poza wytycznymi biblioteki |
-| 2026-12-16 | mieszkania, których remont bezpośrednio dotyczył – wodociąg | poza wytycznymi biblioteki |
-| 2026-12-16 | mieszkania, których remont bezpośrednio dotyczył – kanalizacja | poza wytycznymi biblioteki |
-| 2026-12-16 | mieszkania, których remont bezpośrednio dotyczył – centralne ogrzewanie | poza wytycznymi biblioteki |
-| 2026-12-16 | mieszkania, których remont bezpośrednio dotyczył – ciepła woda | poza wytycznymi biblioteki |
-| 2026-12-16 | mieszkania, których remont bezpośrednio dotyczył – gaz sieciowy | poza wytycznymi biblioteki |
-| 2026-12-16 | długość czynnej sieci rozdzielczej | poza wytycznymi biblioteki |
-| 2026-12-16 | przyłącza prowadzące do budynków mieszkalnych i zbiorowego zamieszkania | poza wytycznymi biblioteki |
-| 2026-12-16 | woda dostarczona gospodarstwom domowym | poza wytycznymi biblioteki |
-| 2026-12-16 | ludność korzystająca z sieci wodociągowej w miastach | poza wytycznymi biblioteki |
-| 2026-12-16 | mieszkania w budynkach mieszkalnych nowo dołączonych do sieci wodociągowej | poza wytycznymi biblioteki |
-| 2026-12-16 | długość czynnej sieci kanalizacyjnej | poza wytycznymi biblioteki |
-| 2026-12-16 | przyłącza prowadzące do budynków mieszkalnych i zbiorowego zamieszkania | poza wytycznymi biblioteki |
-| 2026-12-16 | ludność korzystająca z sieci kanalizacyjnej w miastach | poza wytycznymi biblioteki |
-| 2026-12-16 | ścieki oczyszczane odprowadzone | poza wytycznymi biblioteki |
-| 2026-12-16 | mieszkania w budynkach mieszkalnych nowo dołączonych do sieci kanalizacyjnej | poza wytycznymi biblioteki |
-| 2026-12-16 | długość czynnej sieci rozdzielczej | poza wytycznymi biblioteki |
-| 2026-12-16 | czynne przyłącza do budynków ogółem (mieszkalnych i niemieszkalnych) | poza wytycznymi biblioteki |
-| 2026-12-16 | odbiorcy gazu (gospodarstwa domowe) | poza wytycznymi biblioteki |
-| 2026-12-16 | odbiorcy gazu (gospodarstwa domowe) ogrzewający mieszkania gazem | poza wytycznymi biblioteki |
-| 2026-12-16 | zużycie gazu w tys.m3 | poza wytycznymi biblioteki |
-| 2026-12-16 | odbiorcy energii elektrycznej | poza wytycznymi biblioteki |
-| 2026-12-16 | zużycie energii elektrycznej | poza wytycznymi biblioteki |
-| 2026-12-16 | roczne wpływy z opłaty targowej na targowiskach stałych i sezonowych ogółem | poza wytycznymi biblioteki |
-| 2026-12-16 | przedszkola bez specjalnych – nauczyciele pełnozatrudnieni – ogółem | poza wytycznymi biblioteki |
-| 2026-12-16 | przedszkola bez specjalnych – nauczyciele pełnozatrudnieni – prowadzone przez organy samorządu terytorialnego | poza wytycznymi biblioteki |
-| 2026-12-16 | przedszkola specjalne – nauczyciele pełnozatrudnieni – ogółem | poza wytycznymi biblioteki |
-| 2026-12-16 | przedszkola specjalne – nauczyciele pełnozatrudnieni – prowadzone przez organy samorządu terytorialnego | poza wytycznymi biblioteki |
-| 2026-12-16 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – ogółem – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-16 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – pomieszczenia szkolne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-16 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – oddziały w szkołach – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-16 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – nauczyciele pełnozatrudnieni – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-16 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – nauczyciele pełnozatrudnieni – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
-| 2026-12-16 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – uczniowie – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-16 | szkoły podstawowe dla dzieci i młodzieży bez specjalnych – absolwenci – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-16 | szkoły podstawowe specjalne dla dzieci i młodzieży – ogółem – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-16 | szkoły podstawowe specjalne dla dzieci i młodzieży – pomieszczenia szkolne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-16 | szkoły podstawowe specjalne dla dzieci i młodzieży – nauczyciele pełnozatrudnieni – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-16 | szkoły podstawowe specjalne dla dzieci i młodzieży – nauczyciele pełnozatrudnieni – prowadzone przez organizacje społeczne | poza wytycznymi biblioteki |
-| 2026-12-16 | szkoły podstawowe specjalne dla dzieci i młodzieży – uczniowie – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-16 | szkoły podstawowe specjalne dla dzieci i młodzieży – absolwenci – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-16 | licea ogólnokształcące dla młodzieży ze specjalnymi – ogółem – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-16 | licea ogólnokształcące dla młodzieży ze specjalnymi – pomieszczenia szkolne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-16 | licea ogólnokształcące dla młodzieży ze specjalnymi – sale lekcyjne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
-| 2026-12-16 | licea ogólnokształcące dla młodzieży ze specjalnymi – sale gimnastyczne – prowadzone przez jednostki administracji rządowej (centralnej) | poza wytycznymi biblioteki |
+| 2026-12-22 | towary i usługi konsumpcyjne | brak danych na poziomie gmin |
+| 2026-12-22 | pozostałe wydatki na towary i usługi | brak danych na poziomie gmin |
+| 2026-12-22 | produkcja żywca rzeźnego w przeliczeniu na mięso | brak danych na poziomie gmin |
+| 2026-12-22 | produkcja mleka | brak danych na poziomie gmin |
+| 2026-12-22 | pieczywo i produkty zbożowe | brak danych na poziomie gmin |
+| 2026-12-22 | towary i usługi konsumpcyjne (BAEL) | brak danych na poziomie gmin |
+| 2026-12-22 | "ustawowej" granicy ubóstwa | brak danych na poziomie gmin |
+| 2026-12-22 | relatywnej granicy ubóstwa | brak danych na poziomie gmin |
+| 2026-12-22 | granicy ubóstwa skrajnego | brak danych na poziomie gmin |
+| 2026-12-22 | ogółem | brak danych na poziomie gmin |
+| 2026-12-22 | żywność i napoje bezalkoholowe | brak danych na poziomie gmin |
+| 2026-12-22 | napoje alkoholowe i wyroby tytoniowe | brak danych na poziomie gmin |
+| 2026-12-22 | odzież i obuwie | brak danych na poziomie gmin |
+| 2026-12-22 | mieszkanie | brak danych na poziomie gmin |
+| 2026-12-22 | zdrowie | brak danych na poziomie gmin |
+| 2026-12-22 | transport | brak danych na poziomie gmin |
+| 2026-12-22 | rekreacja i kultura | brak danych na poziomie gmin |
+| 2026-12-22 | edukacja | brak danych na poziomie gmin |
+| 2026-12-22 | bezrobotni w wieku 55-64 lat pozostający bez pracy przez okres dłuższy niż 1 rok w bezrobotnych w wieku 55-64 lat ogółem | brak danych na poziomie gmin |
+| 2026-12-22 | w okresie przestawiania – powierzchnia użytków rolnych | brak danych na poziomie gmin |
+| 2026-12-22 | produkcja mleka wg nowej definicji | brak danych na poziomie gmin |
+| 2026-12-22 | produkcja żywca rzeźnego w przeliczeniu na mięso wg nowej definicji | brak danych na poziomie gmin |
+| 2026-12-22 | stosunek produkcji energii elektrycznej do zużycia energii elektrycznej | brak danych na poziomie gmin |
+| 2026-12-22 | dynamika produktu krajowego brutto na 1 mieszkańca, rok poprzedni=100 | brak danych na poziomie gmin |
+| 2026-12-22 | dynamika produktu krajowego brutto na 1 mieszkańca, rok poprzedni=100 | brak danych na poziomie gmin |
+| 2026-12-22 | handel; naprawa pojazdów samochodowych; transport i gospodarka magazynowa; zakwaterowanie i gastronomia; informacja i komunikacja; działalność finansowa i ubezpieczeniowa; obsługa rynku nieruchomości; pozostałe usługi (sekcje G-T) | brak danych na poziomie gmin |
+| 2026-12-22 | pozostałe usługi (sekcje M,N,O,P,Q,R,S,T) | brak danych na poziomie gmin |
+| 2026-12-22 | udział nakładów inwestycyjnych w spółkach z udziałem kapitału zagranicznego w stosunku do nakładów inwestycyjnych | brak danych na poziomie gmin |
+| 2026-12-22 | dostęp do sieci Internet poprzez linie światłowodowe | brak danych na poziomie gmin |
+| 2026-12-22 | dostęp do sieci Internet poprzez linie kablowe | brak danych na poziomie gmin |
+| 2026-12-22 | udział kapitału zagranicznego ulokowanego w podmiotach w województwie w całkowitej wartości tego kapitału w Polsce | brak danych na poziomie gmin |
+| 2026-12-22 | usługi rynkowe (sekcje G-N, R-T) | brak danych na poziomie gmin |
+| 2026-12-22 | usługi nierynkowe (sekcje O-Q) | brak danych na poziomie gmin |
+| 2026-12-22 | migracje międzywojewódzkie na pobyt stały - stosunek liczby wymeldowań do zameldowań osób w wieku 20–40 lat | brak danych na poziomie gmin |
+| 2026-12-21 | niedochowanie wierności małżeńskiej – wyłącznie | brak danych na poziomie gmin |
+| 2026-12-21 | w gospodarstwach indywidualnych | brak danych na poziomie gmin |
+| 2026-12-21 | tężec | brak danych na poziomie gmin |
+| 2026-12-21 | tężec | brak danych na poziomie gmin |
+| 2026-12-21 | krztusiec | brak danych na poziomie gmin |
+| 2026-12-21 | krztusiec | brak danych na poziomie gmin |
+| 2026-12-21 | odra | brak danych na poziomie gmin |
+| 2026-12-21 | odra | brak danych na poziomie gmin |
+| 2026-12-21 | wirusowe zapalenie wątroby | brak danych na poziomie gmin |
+| 2026-12-21 | wirusowe zapalenie wątroby | brak danych na poziomie gmin |
+| 2026-12-21 | wirusowe zapalenie wątroby typu B | brak danych na poziomie gmin |
+| 2026-12-21 | wirusowe zapalenie wątroby typu B | brak danych na poziomie gmin |
+| 2026-12-21 | różyczka | brak danych na poziomie gmin |
+| 2026-12-21 | różyczka | brak danych na poziomie gmin |
+| 2026-12-21 | AIDS | brak danych na poziomie gmin |
+| 2026-12-21 | AIDS | brak danych na poziomie gmin |
+| 2026-12-21 | salmonellozy | brak danych na poziomie gmin |
+| 2026-12-21 | salmonellozy | brak danych na poziomie gmin |
+| 2026-12-21 | czerwonka bakteryjna | brak danych na poziomie gmin |
+| 2026-12-21 | czerwonka bakteryjna | brak danych na poziomie gmin |
+| 2026-12-21 | inne bakteryjne zatrucia pokarmowe | brak danych na poziomie gmin |
+| 2026-12-21 | inne bakteryjne zatrucia pokarmowe | brak danych na poziomie gmin |
+| 2026-12-21 | biegunki u dzieci do lat 2 | brak danych na poziomie gmin |
+| 2026-12-21 | biegunki u dzieci do lat 2 | brak danych na poziomie gmin |
+| 2026-12-21 | szkarlatyna (płonica) | brak danych na poziomie gmin |
+| 2026-12-21 | szkarlatyna (płonica) | brak danych na poziomie gmin |
+| 2026-12-21 | zapalenie opon rdzeniowo - mózgowych | brak danych na poziomie gmin |
+| 2026-12-21 | zapalenie opon rdzeniowo - mózgowych | brak danych na poziomie gmin |
+| 2026-12-21 | zapalenie mózgu | brak danych na poziomie gmin |
+| 2026-12-21 | zapalenie mózgu | brak danych na poziomie gmin |
+| 2026-12-21 | zapalenie przyusznic nagminne (świnka) | brak danych na poziomie gmin |
+| 2026-12-21 | zapalenie przyusznic nagminne (świnka) | brak danych na poziomie gmin |
+| 2026-12-21 | toksoplazmoza | brak danych na poziomie gmin |
+| 2026-12-21 | toksoplazmoza | brak danych na poziomie gmin |
+| 2026-12-21 | tasiemczyce | brak danych na poziomie gmin |
+| 2026-12-21 | tasiemczyce | brak danych na poziomie gmin |
+| 2026-12-21 | włośnica | brak danych na poziomie gmin |
+| 2026-12-21 | włośnica | brak danych na poziomie gmin |
+| 2026-12-21 | świerzb | brak danych na poziomie gmin |
+| 2026-12-21 | świerzb | brak danych na poziomie gmin |
+| 2026-12-21 | grypa | brak danych na poziomie gmin |
+| 2026-12-21 | grypa | brak danych na poziomie gmin |
+| 2026-12-21 | zatrucia związkami chemicznymi | brak danych na poziomie gmin |
+| 2026-12-21 | zatrucia związkami chemicznymi | brak danych na poziomie gmin |
+| 2026-12-21 | podejrzenia narażenia ludzi na wściekliznę | brak danych na poziomie gmin |
+| 2026-12-21 | podejrzenia narażenia ludzi na wściekliznę | brak danych na poziomie gmin |
+| 2026-12-21 | niedochowanie wierności małżeńskiej – łącznie z innymi przyczynami | brak danych na poziomie gmin |
+| 2026-12-21 | ogółem | brak danych na poziomie gmin |
+| 2026-12-21 | pracujących | brak danych na poziomie gmin |
+| 2026-12-21 | pozostających na utrzymaniu | brak danych na poziomie gmin |
+| 2026-12-21 | ogółem | brak danych na poziomie gmin |
+| 2026-12-21 | ogółem | brak danych na poziomie gmin |
+| 2026-12-21 | ogółem | brak danych na poziomie gmin |
+| 2026-12-21 | towary i usługi konsumpcyjne | brak danych na poziomie gmin |
+| 2026-12-21 | towary i usługi konsumpcyjne | brak danych na poziomie gmin |
+| 2026-12-21 | towary i usługi konsumpcyjne | brak danych na poziomie gmin |
+| 2026-12-21 | żywność i napoje bezalkoholowe | brak danych na poziomie gmin |
+| 2026-12-21 | żywność i napoje bezalkoholowe | brak danych na poziomie gmin |
+| 2026-12-21 | żywność i napoje bezalkoholowe | brak danych na poziomie gmin |
+| 2026-12-21 | napoje alkoholowe i wyroby tytoniowe | brak danych na poziomie gmin |
+| 2026-12-21 | napoje alkoholowe i wyroby tytoniowe | brak danych na poziomie gmin |
+| 2026-12-21 | napoje alkoholowe i wyroby tytoniowe | brak danych na poziomie gmin |
+| 2026-12-21 | odzież i obuwie | brak danych na poziomie gmin |
+| 2026-12-21 | odzież i obuwie | brak danych na poziomie gmin |
+| 2026-12-21 | odzież i obuwie | brak danych na poziomie gmin |
+| 2026-12-21 | użytkowanie mieszkania lub domu i nośniki energii | brak danych na poziomie gmin |
 
-_i 1426037 więcej_
+_i 9171 więcej_
 
 ## Wdrożone (na stronie)
 
@@ -250,6 +251,11 @@ _i 1426037 więcej_
 
 | # | Rodzaj | Zdanie | Liczba | Źródło i mapa |
 | --- | --- | --- | --- | --- |
-| 1 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479… | 211,3 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021) |
-| 2 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479… | 20,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102) |
-| 3 | skrajność | Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) –… | 19 213 zł | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=income-per-capita&y=2025&u=0407042) |
+| 1 | premiera GUS | Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów… | 14 874 zł | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211) |
+| 2 | premiera GUS | Mieszkania oddane do użytku na 1000 ludności: 0,1 na 1000 w 2025 r. – najniższa wartość… | 0,1 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwellings-per-1000&y=2025&u=3002011) |
+| 3 | premiera GUS | Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2… | 97,1 m² | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013) |
+| 4 | premiera GUS | Samochody osobowe na 1000 ludności: 1 020,5 na 1000 w 2025 r. – najwyższa wartość z 380… | 1 020,5 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=cars-per-1000&y=2025&u=1432) |
+| 5 | premiera GUS | Czytelnicy bibliotek publicznych na 1000 ludności: 6,0 na 1000 w 2025 r. – najniższa… | 6,0 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=library-readers-per-1000&y=2025&u=0225052) |
+| 6 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
+| 7 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
+| 8 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479… | 211,3 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021) |
