@@ -217,12 +217,13 @@ _wtorek_
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-21 (tam się nie wykonały):
   - Pobranie danych GUS do mapy
+  - Kontrola strony na produkcji
   - Biblioteka zmiennych BDL: kolejne pobrania
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ❌ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50922879173)
-- ⚠️ Odświeżenie tego kalendarza · 211 przebiegów (✅ 176, ❌ 35) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50938570310)
+- ⚠️ Odświeżenie tego kalendarza · 213 przebiegów (✅ 177, ❌ 36) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50938570310)
 
 **📣 Pomysły na media w dniu premiery:**
 
@@ -240,7 +241,6 @@ _poniedziałek_
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
   - 06:17 · Raport tygodniowy SEO (Search Console)
   - 06:41 · Wysyłka mapy strony do Google
   - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
@@ -248,6 +248,7 @@ _poniedziałek_
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ❌ nie wykonano (limit, błąd albo brak uruchomienia):
   - 02:10 · Pobranie danych GUS do mapy
+  - 05:17 · Kontrola strony na produkcji
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
 - ↪ przeniesione z 2026-12-20 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
@@ -263,11 +264,10 @@ _poniedziałek_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ❌ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50798890196)
-- ✅ Kontrola strony na produkcji · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50793856771)
 - ✅ Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50812194852)
 - ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50880780213)
 - ✅ Mnożniki tematów z Search Console · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50812403291)
-- ⚠️ Odświeżenie tego kalendarza · 288 przebiegów (✅ 247, ❌ 41) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50794103224)
+- ⚠️ Odświeżenie tego kalendarza · 286 przebiegów (✅ 246, ❌ 40) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50794525236)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50885998393)
 - ✅ Raport tygodniowy SEO (Search Console) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50806682809)
 - ✅ Wysyłka mapy strony do Google · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50811780831)
