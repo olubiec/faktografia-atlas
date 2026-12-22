@@ -118,7 +118,13 @@ test.describe('Mobile Profile Sheet W2.6 (@S15)', () => {
     await page.waitForFunction(() => (window as any).__atlas?.ready === true);
     await page.waitForFunction(() => (window as any).__atlas?.profileOpen === true);
 
-    const initialZoom = await page.evaluate(() => (window as any).__atlas?.viewState?.zoom);
+    // Otwarcie arkusza podnosi mapę nad arkusz (jeden przelot). Czekamy, aż się skończy; pierwszy punkt śladu
+    // to zoom sprzed otwarcia i do niego mapa ma wrócić po zamknięciu.
+    await page.waitForFunction(() => {
+      const camera = (window as any).__atlas?.camera;
+      return camera?.animating === false && camera.trace.length > 1;
+    });
+    const initialZoom = await page.evaluate(() => (window as any).__atlas.camera.trace[0].zoom);
 
     // Zamknięcie przyciskiem ×
     const closeBtn = page.locator('[role="dialog"] button[aria-label="Zamknij"]').first();

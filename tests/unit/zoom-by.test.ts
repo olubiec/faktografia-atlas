@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { planCamera } from '../../src/core/map/camera-plan';
-import { keyZoomDelta, zoomByTarget } from '../../src/core/map/zoom-by';
+import { keyZoomDelta, nextZoomTarget, zoomByTarget } from '../../src/core/map/zoom-by';
 import type { ViewState } from '../../src/core/map/view';
 
 const LIMITS = { minZoom: 4, maxZoom: 12 };
@@ -55,5 +55,24 @@ describe('keyZoomDelta (klawisze + / = / -)', () => {
     expect(to.zoom).toBe(6.5);
     const plan = planCamera(at(6), to, { viewportWidthPx: 1000, reducedMotion: false });
     expect(plan.durationMs).toBeGreaterThan(0);
+  });
+});
+
+describe('nextZoomTarget (szybkie naciśnięcia w trakcie animacji)', () => {
+  it('kroki w tę samą stronę się sumują, choć mapa jest dopiero w drodze', () => {
+    let running = { target: at(6.5), delta: 0.5 };
+    for (let i = 0; i < 4; i += 1) {
+      running = { target: nextZoomTarget(at(6.05), running, 0.5, LIMITS) as ViewState, delta: 0.5 };
+    }
+    expect(running.target.zoom).toBe(8.5);
+  });
+
+  it('zmiana kierunku liczy od widoku na ekranie; bez trwającego kroku też', () => {
+    expect(nextZoomTarget(at(6.2), { target: at(8), delta: 0.5 }, -0.5, LIMITS)?.zoom).toBeCloseTo(5.7);
+    expect(nextZoomTarget(at(6.2), null, 0.5, LIMITS)?.zoom).toBeCloseTo(6.7);
+  });
+
+  it('gdy cel jest już na granicy, kolejne naciśnięcie nic nie robi', () => {
+    expect(nextZoomTarget(at(11), { target: at(LIMITS.maxZoom), delta: 0.5 }, 0.5, LIMITS)).toBeNull();
   });
 });

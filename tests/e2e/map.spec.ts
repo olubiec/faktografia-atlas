@@ -85,16 +85,13 @@ test.describe('Map Component (CC4.1b)', () => {
 
     const startZoom = await page.evaluate(() => (window as any).__atlas.viewState.zoom);
     await page.keyboard.press('+');
-    await page.waitForTimeout(300);
-
+    await expect.poll(() => page.evaluate(() => (window as any).__atlas.viewState.zoom)).toBeGreaterThan(startZoom);
+    await page.waitForFunction(() => (window as any).__atlas.camera.animating === false);
     const zoomAfterPlus = await page.evaluate(() => (window as any).__atlas.viewState.zoom);
-    expect(zoomAfterPlus).toBeGreaterThan(startZoom);
 
+    // Krok jest animowany: przy wolnym renderze po 300 ms kamera może jeszcze stać, więc czekamy na ruch.
     await page.keyboard.press('-');
-    await page.waitForTimeout(300);
-
-    const zoomAfterMinus = await page.evaluate(() => (window as any).__atlas.viewState.zoom);
-    expect(zoomAfterMinus).toBeLessThan(zoomAfterPlus);
+    await expect.poll(() => page.evaluate(() => (window as any).__atlas.viewState.zoom)).toBeLessThan(zoomAfterPlus);
   });
 
   test('no horizontal scroll at 390px viewport width', async ({ page }) => {

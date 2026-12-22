@@ -91,7 +91,7 @@ for (const width of [390, 1280]) {
 
       // 3. Profil pokazuje tę samą liczbę, którą mapa bierze z public/data/values
       const value = await expectedValue(page, GMINA.teryt);
-      const profileValue = page.locator('span.text-3xl').filter({ visible: true }).first();
+      const profileValue = page.locator('[data-slot="big-number"]').filter({ visible: true }).first();
       await expect(profileValue).toBeVisible();
       const shown = Number.parseFloat(((await profileValue.textContent()) ?? '').replace(/\s/g, '').replace(',', '.'));
       expect(shown).toBeCloseTo(value, 1);

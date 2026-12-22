@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react';
 import { buildProfile, type ProfileIndicatorItem } from '@/core/profile/profile';
 import { loadAnyValues } from '@/core/indicators/load-any-values';
+import { isLibraryIndicatorId } from '@/core/indicators/registry';
 import type { Unit } from '@/core/units/types';
 import { useIndicatorRegistry } from '@/view/hooks/useIndicatorRegistry';
 
@@ -10,7 +11,8 @@ import { useIndicatorRegistry } from '@/view/hooks/useIndicatorRegistry';
  * Wskaźnik bez danych dla tego miejsca wraca jako wiersz z pustą wartością (nie znika po cichu).
  */
 export function useExtraItems(teryt: string, ids: string[], units: Unit[], skip: Set<string>) {
-  const { registry } = useIndicatorRegistry();
+  // Spis biblioteki tylko dla dodanych wskaźników z biblioteki (samo otwarcie profilu go nie pobiera).
+  const { registry } = useIndicatorRegistry(ids.some(isLibraryIndicatorId));
   const [loaded, setLoaded] = useState<Record<string, ProfileIndicatorItem>>({});
 
   const key = ids.filter((id) => !skip.has(id)).join(',');

@@ -71,7 +71,8 @@ export function useMainView(): MainView {
     };
   }, []);
 
-  const { registry, ready } = useIndicatorRegistry();
+  // Spis biblioteki tylko wtedy, gdy adres prosi o wskaźnik spoza głównych (PRODUKT.md §7: wejście na mapę bez niego).
+  const { registry, ready } = useIndicatorRegistry(url.i != null && !INDICATORS.some((i) => i.id === url.i));
   const [units, setUnits] = useState<Unit[] | null>(null);
   const [failed, setFailed] = useState<string[]>([]);
 

@@ -38,11 +38,10 @@ test.describe('Localities Map Layer & Navigation (CC5.4b)', () => {
       if (currentZoom >= 8.5) break;
     }
 
-    const currentZoom = await page.evaluate(() => (window as any).__atlas.viewState.zoom);
-    expect(currentZoom).toBeGreaterThanOrEqual(8.5);
-
-    const zoomInLayers = await page.evaluate(() => (window as any).__atlas.layers);
-    expect(zoomInLayers).toContain('loc-layer');
+    // Klawisz robi animowany krok, a kolejne naciśnięcia się sumują: czekamy, aż kamera dojedzie.
+    await expect.poll(() => page.evaluate(() => (window as any).__atlas.viewState.zoom)).toBeGreaterThanOrEqual(8.5);
+    await expect.poll(() => page.evaluate(() => (window as any).__atlas.layers)).toContain('loc-layer');
+    await page.waitForFunction(() => (window as any).__atlas.camera.animating === false);
 
     // Zoom out using '-' until zoom < 8
     for (let i = 0; i < 10; i++) {
@@ -52,8 +51,8 @@ test.describe('Localities Map Layer & Navigation (CC5.4b)', () => {
       if (zoom < 8) break;
     }
 
-    const zoomOutLayers = await page.evaluate(() => (window as any).__atlas.layers);
-    expect(zoomOutLayers).not.toContain('loc-layer');
+    await expect.poll(() => page.evaluate(() => (window as any).__atlas.viewState.zoom)).toBeLessThan(8);
+    await expect.poll(() => page.evaluate(() => (window as any).__atlas.layers)).not.toContain('loc-layer');
   });
 
   test('wybór miejscowości w Ctrl+K ustawia ?u= na TERYT jej gminy i zbliża widok do punktu (zoom >= 11)', async ({ page }) => {
