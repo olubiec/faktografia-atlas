@@ -37,7 +37,19 @@ Interaktywna mapa Polski z danymi GUS (województwo › powiat › gmina › mie
 - `claude/…`, `dependabot/…` – krótkie prace; po scaleniu albo zamknięciu PR gałąź się usuwa.
 
 ## Automaty (GitHub Actions)
-<!-- AUTOMATY -->
+Wszystkie uruchamiasz i oglądasz w zakładce [Actions](https://github.com/olubiec/faktografia-atlas/actions). Godziny polskie zimą (latem godzinę później). „Skipped” = pominięty celowo, to nie awaria.
+
+| Nazwa w Actions | Co robi | Kiedy |
+|---|---|---|
+| CI | testy strony | przy każdym PR i zmianie na `main` |
+| Fetch data | nowe wartości 20 głównych wskaźników → PR z `data/nightly` | co noc, 2:10 |
+| Merge data | scala ten PR do `main`, gdy testy są zielone | kilka razy na dobę |
+| Fetch library | dokłada wskaźniki do biblioteki GUS (`data/library`) | 5:40 i 17:40 |
+| Fetch premieres | sprawdza premiery GUS i od razu pobiera nowe dane | 11:40 i 12:10 |
+| Calendar board | odświeża Kalendarium danych | co 6 godzin |
+| SEO – co dzień | lista dnia, IndexNow, kontrola strony, mapa strony do Google | co dzień, 5:17 |
+| SEO – raport tygodniowy | raport z Google + popularne tematy | poniedziałek, 6:17 |
+| Update snapshots | nowe wzorce zrzutów ekranu dla testów | ręcznie |
 
 ## Na skróty
 - [SEO – lista stron do zgłoszenia w Google](https://github.com/olubiec/faktografia-atlas/issues/696): 10 adresów dziennie, odhaczasz kratką po zgłoszeniu.

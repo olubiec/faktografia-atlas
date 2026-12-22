@@ -121,7 +121,7 @@ jobs:
           git push --force origin "HEAD:refs/heads/$BRANCH"
           N="$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&head=${GITHUB_REPOSITORY_OWNER}:${BRANCH}" --jq '.[0].number // empty')"
           if [ -z "$N" ]; then
-            BODY="Robot „SEO – mnożniki tematów” (przebieg $GITHUB_RUN_ID, docs/KONCEPT-ODKRYCIA.md §7a–§7b).
+            BODY="Robot „SEO – mnożniki tematów” (przebieg $GITHUB_RUN_ID, docs/CIEKAWOSTKI.md §A7a–§A7b).
 
           Po ludzku: tematy, których ludzie szukają częściej niż tydzień wcześniej, dostają mnożnik (najwyżej 1,5) – ich prawdziwe fakty wskakują wyżej na stronie startowej i w Odkryciu dnia. Nie powstają żadne nowe strony ani teksty; zmienia się tylko kolejność. Tabela tematów jest w podsumowaniu przebiegu (Actions).
 

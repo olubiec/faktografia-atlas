@@ -65,7 +65,7 @@ Zasady tekstu: „najwyższy/najniższy”, nie „najlepszy/najgorszy”; bez w
 
 ## A7a. Trendy wyszukiwań
 - Jedyne pewne źródło: **Search Console** (zapytania, na które już się wyświetlamy). Google Trends tylko ręcznie; bez skraperów.
-- Trend **zmienia kolejność prawdziwych faktów, nie tworzy stron** (`trend-boost.ts`, workflow `gsc-trend-boost.yml`).
+- Trend **zmienia kolejność prawdziwych faktów, nie tworzy stron** (`trend-boost.ts`, workflow `seo-weekly.yml`).
 - Raport tygodniowy ma sekcję „Tematy do rozważenia”; nowe strony powstają tylko po decyzji właściciela.
 - 7 stałych hubów `/temat/<grupa>` zamiast stron pod chwilowy trend.
 - Przewidywalne szczyty (publikacje GUS, PIT, wrzesień – przedszkola…) z kalendarza: stronę odświeżamy 2–4 tygodnie przed szczytem.

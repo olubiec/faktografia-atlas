@@ -1,6 +1,6 @@
 # Stan – 22.12.2026
 
-Krótko: strona działa na faktografia.eu. Fale W36–W42 są zrobione i scalone. **Na `main` CI jest czerwone od 14–15.12** (testy strony startowej), a roboty danych mają dwie awarie – opis niżej. 22.12 zrobiono duże porządki repozytorium (wszystko tylko na `main`).
+Krótko: strona działa na faktografia.eu. Fale W36–W42 są zrobione i scalone. CI na `main` czeka na wzorce zrzutów, roboty danych naprawiono 22.12 – opis niżej. 22.12 zrobiono duże porządki repozytorium (wszystko tylko na `main`).
 
 ## Co działa
 | Co | Gdzie zobaczyć |
@@ -26,26 +26,24 @@ Krótko: strona działa na faktografia.eu. Fale W36–W42 są zrobione i scalone
 | W42 | typ J „jedyne w Polsce”, cała biblioteka dla gmin, „Co ciekawego w tym rankingu”, H10 jakość faktów gminnych | #782 |
 | SEO | wysyłka mapy strony do Google po wdrożeniu i co dobę | #793 |
 
-## Co jest zepsute teraz (22.12)
-1. **CI czerwone na `main` i każdym PR** (tylko e2e strony startowej; testy jednostkowe zielone):
-   - brak wzorców zrzutów `c07-start-style` – workflow „Update snapshots” odświeża tylko `design.spec.ts`;
-   - `c07-start-style.spec.ts:72` (pola dotykowe na `/`) i niestabilny `c09-layout-guard.spec.ts:45` (zakładki na 360/390 px);
-   - skaner sekretów (gitleaks) zgłasza fałszywy alarm w starych plikach `social/` (historia git) przy pełnym skanie.
-   Skutek: nocny PR z danymi #795 nie scala się sam od 15.12.
-2. **Pętla Kalendarium:** `calendar-board` → commit na `data/library` → Vercel buduje tę gałąź (i pada) → `seo-sitemap-submit` → znowu `calendar-board`. Ok. 650 commitów i nieudanych wdrożeń dziennie. Naprawa w toku porządków 22.12 (wyłączenie wdrożeń gałęzi robotów w `vercel.json`, Kalendarium bez `workflow_run`).
-3. **Robot biblioteki pada od 16.12:** `library/calendar.json` ma ponad 100 MB (limit GitHuba), push jest odrzucany, biblioteka stoi. Trzeba podzielić księgę na mniejsze pliki.
-4. PR Dependabota #794 (24 pakiety) – wszystkie e2e czerwone (nowy Playwright bez nowego obrazu CI, start za ciężki). Nie scalać.
+## Awarie i naprawy (22.12)
+1. **CI czerwone od 14.12 – zostaje jeden krok:** brak wzorców zrzutów `c07-start-style`. „Update snapshots” umie je teraz zrobić (wcześniej robił tylko `/design`), trzeba go uruchomić. Naprawione: zbyt wąskie zakładki na telefonie, fałszywe alarmy skanera sekretów w `social/`.
+2. **Pętla Kalendarium – naprawiona:** „Calendar board” działa co 6 godzin, a nie po każdym innym robocie (było ok. 650 commitów dziennie).
+3. **Robot biblioteki stał od 16.12 – naprawiony w kodzie:** `library/calendar.json` przekraczał limit GitHuba 100 MB; bez zbędnych wpisów ma ok. 0,6 MB. Do potwierdzenia po najbliższym przebiegu „Fetch library”.
+4. **Nocne dane stoją od 15.12 (PR #795):** wejdą same, gdy CI będzie zielone.
+5. PR Dependabota #794 (24 pakiety) – nie scalać: psuje testy i start strony jest za ciężki.
 
 ## Porządki 22.12.2026
 - Gałęzie: zostają tylko `main`, `data/library` i `data/nightly`. Materiały social z 3 gałęzi scalone do `main`; szkic „Inflacja w województwach” opisany w `tasks/POMYSLY.md` (INF), gałąź usunięta.
 - Dokumenty: 20 → 7 plików (`README.md` = mapa repo). Usunięte: STAN-ARCHIWUM, docs/README, FALE (→ ARCHITEKTURA §3–4), INSPIRACJE (→ ELEMENTY), data-sources (→ ARCHITEKTURA §5.4), SEO-AUTOMAT (→ SEO §9), 3× KONCEPT (→ CIEKAWOSTKI), stare raporty. Raporty robotów: `docs/raporty/`.
 - Zadania: 20 zrobionych plików W39–W42 usunięte; `tasks/POMYSLY.md` oczyszczony.
+- Automaty: 15 → 9 (spis: `README.md`).
 - Martwy kod, nieużywane skrypty i ciężkie pliki social usunięte (historia git).
 
 ## Do zrobienia przez właściciela
-1. Po naprawie workflow „Update snapshots”: uruchomić go (wzorce `c07` i `design`) i sprawdzić, że CI na `main` jest zielone.
+1. Uruchomić „Update snapshots” na gałęzi (nie na `main`; wzorce `c07` i `design`), scalić wynik i sprawdzić, że CI na `main` jest zielone.
 2. Sprawdzić, że nocny PR z danymi (#795 albo nowszy) scalił się sam (Actions → „Merge data”).
-3. Zamknąć PR #794 (Dependabot); stare zgłoszenia #447 i #756 (awarie robotów sprzed tygodni) oraz zdublowane „SEO – tydzień”.
+3. Zamknąć stare zgłoszenia #447 i #756 (awarie robotów sprzed tygodni) oraz zdublowane „SEO – tydzień”.
 4. W Vercel sprawdzić, że gałąź `data/library` nie buduje się już przy każdym commicie.
 5. Dalej co dzień: lista dnia (`docs/SEO.md` §9.3); co tydzień: zgłoszenie „SEO – tydzień”.
 6. Zdecydować: inflacja (INF) – biblioteka czy wskaźniki główne; kolejne zadania z „Gotowe do zlecenia” w `tasks/POMYSLY.md`.
