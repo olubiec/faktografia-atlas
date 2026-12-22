@@ -31,7 +31,6 @@ const GRANDFATHERED_LINE_COUNT: Record<string, number> = {
   'src/view/map/hooks/useMapViewState.ts': 450,
   'src/view/profile/ProfileOverview.tsx': 400,
   'src/view/profile/ProfileSheet.tsx': 350,
-  'src/view/controls/IndicatorPicker.tsx': 350,
   'src/view/share/ShareDialog.tsx': 350,
   'src/view/tune/TunePanel.tsx': 350,
   'src/core/library/query.ts': 350,
