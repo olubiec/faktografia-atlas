@@ -5,11 +5,9 @@ name: Calendar board
 # Pisze tylko library/badge.json i library/materials/ (W29-D08: pakiet „Do materiałów”, w poniedziałek i w dniu nowych
 # `downloaded` w księdze) i library/kalendarium-dni.json (S19: dane dni) i library/kalendarium-miesiac.md (klikany miesiąc) na gałęzi data/library. Nic nie trafia na main. Sekretów poza GITHUB_TOKEN brak.
 # Stany biorą się z księgi library/calendar.json (fetch-library), a „Wdrożone” i „Odkrycia” z plików na main.
+# Bez workflow_run: dawniej startował po każdym innym robocie i przez statusy Vercel z gałęzi data/library
+# nakręcał pętlę (~650 commitów na dobę). Teraz tylko harmonogram co 6 h i ręcznie.
 on:
-  workflow_run:
-    # Wszystkie roboty poza CI, zrzutami i nami samymi (bez pętli). Test pilnuje, żeby lista zgadzała się z nazwami w plikach.
-    workflows: ['BDL record', 'Fetch data', 'Fetch library', 'Fetch localities (PRNG)', 'Fetch premieres', 'Merge data', 'SEO – IndexNow', 'SEO – kontrola produkcji', 'SEO – lista dnia', 'SEO – mnożniki tematów (Search Console)', 'SEO – raport tygodniowy', 'SEO – wysyłka mapy do Google']
-    types: [completed]
   workflow_dispatch:
   schedule:
     - cron: '20 */6 * * *'
