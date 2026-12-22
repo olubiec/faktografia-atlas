@@ -13,7 +13,7 @@ test('package.json zawiera wszystkie wymagane zależności (CC1.2)', () => {
     'minisearch',
     'react-modal-sheet', 'zod', 'p-throttle', 'posthog-js', 'rough-notation',
     'roughjs', 'iconoir-react', 'tweakpane', '@axe-core/playwright',
-    'mapshaper', 'topojson-server', '@types/topojson-client',
+    'mapshaper', '@types/topojson-client',
     '@types/geojson',
     'radix-ui', 'class-variance-authority', 'clsx', 'tailwind-merge'
   ];
