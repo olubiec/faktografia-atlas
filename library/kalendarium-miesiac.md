@@ -59,11 +59,8 @@ _Odświeża robot (2026-12-22). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
 - 02:10 · Pobranie danych GUS do mapy
 - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-- 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-- 05:17 · Kontrola strony na produkcji
+- 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
 - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-- 06:41 · Wysyłka mapy strony do Google
-- 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
 - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 
 _Dni z ⚠️ w siatce: coś się nie wykonało (np. limit). Takie działanie jest dopisane też do następnego dnia._
@@ -79,7 +76,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 07:17 · Raport tygodniowy SEO (Search Console)
-- 07:47 · Mnożniki tematów z Search Console
 
 ### 2027-03-22
 
@@ -88,7 +84,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
 
 ### 2027-03-15
 
@@ -97,7 +92,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
 
 ### 2027-03-08
 
@@ -106,7 +100,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
 
 ### 2027-03-01
 
@@ -115,7 +108,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
 
 ### 2027-02-22
 
@@ -124,7 +116,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
 
 ### 2027-02-15
 
@@ -133,7 +124,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
 
 ### 2027-02-08
 
@@ -142,7 +132,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
 
 ### 2027-02-01
 
@@ -151,7 +140,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
 
 ### 2027-01-25
 
@@ -160,7 +148,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
 
 ### 2027-01-18
 
@@ -169,7 +156,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
 
 ### 2027-01-11
 
@@ -178,7 +164,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
 
 ### 2027-01-04
 
@@ -187,7 +172,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
 
 ### 2026-12-28
 
@@ -196,7 +180,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
 
 ### 2026-12-22
 
@@ -209,26 +192,19 @@ _wtorek_
   - 02:10 · Pobranie danych GUS do mapy
 - 🕐 jeszcze nie było przebiegu:
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-21 (tam się nie wykonały):
   - Pobranie danych GUS do mapy
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
+  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
   - Raport tygodniowy SEO (Search Console)
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-  - Mnożniki tematów z Search Console
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ❌ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50922879173)
-- ⚠️ Odświeżenie tego kalendarza · 309 przebiegów (✅ 262, ❌ 47) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50938570310)
+- ⚠️ Odświeżenie tego kalendarza · 310 przebiegów (✅ 263, ❌ 47) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50938570310)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51000712406)
 
 **📣 Pomysły na media w dniu premiery:**
@@ -249,28 +225,21 @@ _poniedziałek_
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ❌ nie wykonano (limit, błąd albo brak uruchomienia):
   - 02:10 · Pobranie danych GUS do mapy
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:17 · Raport tygodniowy SEO (Search Console)
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-  - 06:47 · Mnożniki tematów z Search Console
 - ↪ przeniesione z 2026-12-20 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
+  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50880780213)
-- ⚠️ Odświeżenie tego kalendarza · 190 przebiegów (✅ 168, ❌ 22) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50823988973)
+- ⚠️ Odświeżenie tego kalendarza · 189 przebiegów (✅ 167, ❌ 22) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50823988973)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50885998393)
 
 ### 2026-12-20
@@ -283,21 +252,15 @@ _niedziela_
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-19 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
+  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-19
@@ -310,21 +273,15 @@ _sobota_
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-18 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
+  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-18
@@ -337,21 +294,15 @@ _piątek_
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-17 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
+  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-17
@@ -364,21 +315,15 @@ _czwartek_
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-16 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
+  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-16
@@ -535,21 +480,15 @@ _środa_
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-15 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
+  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-15
@@ -676,23 +615,16 @@ _wtorek_
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-14 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
+  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
   - Raport tygodniowy SEO (Search Console)
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-  - Mnożniki tematów z Search Console
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-14
@@ -712,23 +644,16 @@ _poniedziałek_
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:17 · Raport tygodniowy SEO (Search Console)
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
-  - 06:47 · Mnożniki tematów z Search Console
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-13 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
+  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-13
@@ -741,21 +666,15 @@ _niedziela_
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-12 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
+  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-12
@@ -768,21 +687,15 @@ _sobota_
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-11 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
+  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-11
@@ -843,21 +756,15 @@ _piątek_
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-10 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
+  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-10
@@ -1193,21 +1100,15 @@ _czwartek_
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-09 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
+  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-09
@@ -1220,21 +1121,15 @@ _środa_
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-08 (tam się nie wykonały):
   - Odświeżenie tego kalendarza
   - Pobranie danych GUS do mapy
   - Merge data
-  - Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - Kontrola strony na produkcji
+  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
-  - Wysyłka mapy strony do Google
-  - Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-08
@@ -1265,11 +1160,8 @@ _wtorek_
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · Zgłoszenie adresów do wyszukiwarek (IndexNow)
-  - 05:17 · Kontrola strony na produkcji
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 06:41 · Wysyłka mapy strony do Google
-  - 06:43 · Lista dnia SEO: 10 adresów do ręcznego zgłoszenia w Google (#696)
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-07
@@ -1327,7 +1219,6 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
-- 06:47 · Mnożniki tematów z Search Console
 
 ### 2026-12-04
 
