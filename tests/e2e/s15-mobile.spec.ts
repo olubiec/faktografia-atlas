@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test';
 import { AxeBuilder } from '@axe-core/playwright';
 import { openMap } from './helpers/open-map';
+import { openMobileMenu, routeLibrary } from './helpers/data-menu';
 
 test.describe('Full Mobile Path Flow (@S15)', () => {
   const viewports = [
@@ -31,6 +32,7 @@ test.describe('Full Mobile Path Flow (@S15)', () => {
       });
 
       // 1. Start -> Go to home page
+      await routeLibrary(page);
       await openMap(page, '?e2e');
       await page.waitForFunction(() => (window as any).__atlas?.ready === true);
       await page.waitForFunction(() => (window as any).__atlas?.choropleth != null);
@@ -44,10 +46,9 @@ test.describe('Full Mobile Path Flow (@S15)', () => {
       // 2. Pasek -> Zmiana wskaźnika
       const pickerTrigger = page.getByRole('button', { name: /wskaźnik/i }).first();
       await expect(pickerTrigger).toBeVisible();
-      await pickerTrigger.click();
 
-      // Menu danych w arkuszu: szukaj i wybierz wynik
-      const menu = page.locator('[data-slot="sheet-indicator-picker"]');
+      // Pasek → arkusz → „Wybierz dane” (okno na cały ekran): szukaj i wybierz wynik
+      const menu = await openMobileMenu(page);
       await menu.getByRole('searchbox', { name: 'Szukaj wskaźnika' }).fill('bezrobocie');
       const targetOption = menu.getByRole('button', { name: /Stopa bezrobocia/i }).first();
       await expect(targetOption).toBeVisible();

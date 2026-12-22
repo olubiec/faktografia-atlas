@@ -1,17 +1,10 @@
 import { test, expect, type Page } from '@playwright/test';
-import fixture from '../fixtures/catalog/search-queries.json' with { type: 'json' };
 import { openMap } from './helpers/open-map';
+import { indicatorBar as bar, indicatorSheet as sheet, menuWindow as picker, openMobileMenu, routeLibrary as mockLibrary, tooSmallTargets } from './helpers/data-menu';
 
-// Ścieżka S2 na telefonie (@PATH-2m): pasek wskaźnika → menu → dział → grupa → wskaźnik; szukaj; zamknięcie arkusza.
+// Ścieżka S2 na telefonie (@PATH-2m): pasek wskaźnika → „Wybierz dane” (okno na cały ekran, W24-C01) → dział → grupa → wskaźnik; szukaj; zamknięcie arkusza.
 // Ta sama ścieżka co na komputerze (path-s2-wybor-danych.spec.ts), ale w arkuszu i przy 390×844 oraz 360×740.
 // Spis pobranych (available.json) podstawiamy nagraną próbką; indeks pełny (index.json) ma nie być pobierany.
-
-async function mockLibrary(page: Page) {
-  await page.route('**/available.json', (route) =>
-    route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(fixture.available) }),
-  );
-  await page.route('**/index.json', (route) => route.fulfill({ status: 404, body: '' }));
-}
 
 async function ready(page: Page, query: string) {
   await openMap(page, query);
@@ -19,9 +12,6 @@ async function ready(page: Page, query: string) {
 }
 
 const search = async (page: Page) => new URLSearchParams(await page.evaluate(() => window.location.search));
-const bar = (page: Page) => page.locator('[data-slot="mobile-indicator-bar"]');
-const sheet = (page: Page) => page.getByRole('dialog', { name: 'Panel wskaźnika' });
-const picker = (page: Page) => sheet(page).locator('[data-slot="sheet-indicator-picker"]');
 
 const SIZES = [
   { width: 390, height: 844 },
@@ -41,11 +31,9 @@ for (const size of SIZES) {
 
     test('pasek → menu → dział → grupa → wskaźnik; adres ma i=', async ({ page }) => {
       await expect(bar(page)).toContainText(/Gęstość zaludnienia/);
-      await bar(page).getByRole('button').first().click();
-      await expect(sheet(page)).toBeVisible();
+      const menu = await openMobileMenu(page);
 
       // Poziom 1: szukajka u góry i działy; nie ma jeszcze okruszków.
-      const menu = picker(page);
       await expect(menu.getByRole('searchbox', { name: 'Szukaj wskaźnika' })).toBeVisible();
       await expect(menu.getByRole('navigation', { name: 'Ścieżka' })).toHaveCount(0);
       await menu.getByRole('navigation', { name: 'Działy' }).getByRole('button', { name: /^Rynek pracy/ }).click();
@@ -65,15 +53,15 @@ for (const size of SIZES) {
       await page.waitForFunction(
         () => (window as unknown as { __atlas: { choropleth?: { indicatorId?: string } } }).__atlas.choropleth?.indicatorId === 'unemployment-rate',
       );
-      // Po wyborze arkusz się zamyka i widać nową mapę.
+      // Po wyborze okno i arkusz się zamykają i widać nową mapę.
+      await expect(menu).toBeHidden();
       await expect(sheet(page)).toBeHidden();
       // Pasek pod mapą pokazuje nowy wskaźnik.
       await expect(bar(page)).toContainText(/Stopa bezrobocia rejestrowanego/);
     });
 
     test('szukaj „bezrobocie” i wybierz wynik; „lekarze” daje komunikat bez danych', async ({ page }) => {
-      await bar(page).getByRole('button').first().click();
-      const menu = picker(page);
+      const menu = await openMobileMenu(page);
       const field = menu.getByRole('searchbox', { name: 'Szukaj wskaźnika' });
 
       await field.fill('lekarze');
@@ -117,20 +105,12 @@ for (const size of SIZES) {
     });
 
     test('brak przewijania w poziomie, pola dotykowe ≥ 44 px', async ({ page }) => {
-      await bar(page).getByRole('button').first().click();
-      const menu = picker(page);
-      await expect(menu).toBeVisible();
+      const menu = await openMobileMenu(page);
 
       const overflow = () => page.evaluate(() => document.documentElement.scrollWidth > document.documentElement.clientWidth);
       expect(await overflow()).toBe(false);
 
-      const tooSmall = async () =>
-        menu.evaluate((root) =>
-          [...root.querySelectorAll('button, input')]
-            .map((el) => el.getBoundingClientRect())
-            .filter((r) => r.width > 0 && r.height > 0 && (r.height < 43.5 || r.width < 43.5))
-            .length,
-        );
+      const tooSmall = () => tooSmallTargets(menu);
       expect(await tooSmall()).toBe(0);
 
       await menu.getByRole('navigation', { name: 'Działy' }).getByRole('button', { name: /^Rynek pracy/ }).click();
@@ -147,17 +127,20 @@ for (const size of SIZES) {
 }
 
 test.describe('@PATH-2m adres ?menu=dane na telefonie', () => {
-  test('/mapa?menu=dane&q=ludnosc otwiera arkusz z frazą; po zamknięciu parametry znikają', async ({ page }) => {
+  test('/mapa?menu=dane&q=ludnosc otwiera menu danych z frazą; po zamknięciu parametry znikają', async ({ page }) => {
     await page.setViewportSize({ width: 390, height: 844 });
     await page.addInitScript(() => {
       localStorage.setItem('fa-consent-v1', JSON.stringify({ value: 'denied', at: new Date().toISOString() }));
     });
     await mockLibrary(page);
     await ready(page, '?e2e&menu=dane&q=ludnosc');
-    await expect(sheet(page)).toBeVisible();
+    await expect(picker(page)).toBeVisible();
     await expect(picker(page).getByRole('searchbox', { name: 'Szukaj wskaźnika' })).toHaveValue('ludnosc');
     await expect(picker(page).getByRole('button', { name: /Ludność ogółem/ }).first()).toBeVisible();
 
+    await picker(page).getByRole('button', { name: 'Zamknij' }).click();
+    await expect(picker(page)).toBeHidden();
+    // Pod oknem zostaje arkusz wskaźnika; też się zamyka.
     await sheet(page).getByRole('button', { name: 'Zamknij' }).click();
     await expect(sheet(page)).toBeHidden();
     const params = await search(page);

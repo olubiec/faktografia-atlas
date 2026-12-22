@@ -79,7 +79,14 @@ export function UnitTooltip({
 
     updatePosition();
     window.addEventListener('resize', updatePosition);
-    return () => window.removeEventListener('resize', updatePosition);
+    // Pasek wskaźnika podnosi się i opada razem z paskiem zgody (useConsentInset, atrybut style): dymek idzie za nim.
+    const bar = document.querySelector('[data-slot="mobile-indicator-bar"]');
+    const moved = bar && typeof MutationObserver !== 'undefined' ? new MutationObserver(updatePosition) : null;
+    if (bar) moved?.observe(bar, { attributes: true, attributeFilter: ['style'] });
+    return () => {
+      window.removeEventListener('resize', updatePosition);
+      moved?.disconnect();
+    };
   }, [isMobile, profileOpen, unit.teryt]);
 
   if (profileOpen) {

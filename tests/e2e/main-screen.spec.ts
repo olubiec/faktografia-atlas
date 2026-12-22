@@ -1,5 +1,6 @@
 import { test, expect, type Page } from '@playwright/test';
 import { openMap } from './helpers/open-map';
+import { menuTrigger, routeLibrary } from './helpers/data-menu';
 
 // Ekran główny (PRODUKT.md §3, makieta 02): panel wskaźnika po lewej, mapa na resztę szerokości.
 
@@ -45,9 +46,10 @@ test.describe('Ekran główny (CC13.B)', () => {
   });
 
   test('zmiana wskaźnika, poziomu i roku zmienia stan mapy i adres', async ({ page }) => {
+    await routeLibrary(page);
     await ready(page, '/?e2e');
 
-    await page.locator('[data-slot="dialog-trigger"]').click();
+    await menuTrigger(page).click();
     const dialog = page.getByRole('dialog', { name: 'Wybierz dane' });
     await dialog.getByRole('searchbox', { name: 'Szukaj wskaźnika' }).fill('stopa bezrobocia rejestrowanego');
     await dialog.getByRole('button', { name: /Stopa bezrobocia rejestrowanego/ }).click();

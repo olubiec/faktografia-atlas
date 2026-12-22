@@ -16,6 +16,7 @@ import { useShareData } from '@/view/share/useShareData';
 import { LazyShareDialog } from '@/view/share/LazyShareDialog';
 import { clearMenuUrl, readMenuUrl } from '@/view/data-menu/menuUrl';
 import { IndicatorPanel } from './IndicatorPanel';
+import { useConsentInset } from './useConsentInset';
 import { isShareEnabled } from '../../core/share/share-flag';
 
 export interface MobileIndicatorBarProps {
@@ -74,6 +75,7 @@ export function MobileIndicatorBar({
   const [internalOpen, setInternalOpen] = useState(() => readMenuUrl().open);
   const [prevProfileOpen, setPrevProfileOpen] = useState(profileOpen);
   const [isShareOpen, setIsShareOpen] = useState(false);
+  const consentInset = useConsentInset();
 
   if (profileOpen !== prevProfileOpen) {
     setPrevProfileOpen(profileOpen);
@@ -115,6 +117,8 @@ export function MobileIndicatorBar({
         data-slot="mobile-indicator-bar"
         // Odstęp dolny mb-3 = BOTTOM_GAP_CLASS z sheetInset.ts (zostaje literałem: pilnuje go test C01).
         className={`w-full shrink-0 bg-arkusz text-tusz border-t border-linia z-20 min-h-[48px] mb-3 pb-[env(safe-area-inset-bottom)] flex items-center${profileOpen ? ' invisible' : ''}`}
+        // Dopóki widać pasek zgody, pasek wskaźnika stoi nad nim (przesunięcie bez przebudowy mapy).
+        style={consentInset > 0 ? { transform: `translateY(-${consentInset}px)` } : undefined}
       >
         <button
           type="button"

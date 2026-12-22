@@ -1,4 +1,5 @@
 import { test, expect } from '@playwright/test';
+import { menuWindow, routeLibrary } from './helpers/data-menu';
 
 type Trace = { longitude: number; latitude: number; zoom: number }[];
 
@@ -47,34 +48,47 @@ test.describe('FIX3: uwagi właściciela', () => {
     expect(zoom).toBeLessThan(7);
   });
 
-  test('@S14 profil: domyślnie mały zestaw, wskaźnik można usunąć, dodać, a wybór jest zapamiętany', async ({ page }) => {
+  // PRODUKT.md §4 (B13): stały zestaw podstawowy bez „Moich wskaźników”; „Dodaj wskaźnik” dokłada wiersz tylko na czas wizyty.
+  test('@S14 profil: domyślnie mały zestaw, wskaźnik można dodać i usunąć, a po odświeżeniu wraca stały zestaw', async ({ page }) => {
+    await routeLibrary(page);
     await page.setViewportSize({ width: 1440, height: 900 });
     await page.goto('/mapa?e2e&u=12');
     await page.waitForFunction(() => (window as any).__atlas?.profileOpen === true);
 
     const side = page.locator('[data-slot="side"]');
-    const removeButtons = side.getByRole('button', { name: /^Usuń wskaźnik:/ });
-    const initial = await removeButtons.count();
+    const rows = side.getByTestId('profile-indicator-list').locator('button[aria-expanded]');
+    const removeButtons = side.getByRole('button', { name: /^Usuń z listy:/ });
+    await expect(rows.first()).toBeVisible();
+    const initial = await rows.count();
     expect(initial).toBeGreaterThan(0);
     expect(initial).toBeLessThanOrEqual(7);
+    await expect(removeButtons).toHaveCount(0); // stałego zestawu się nie usuwa
 
+    const add = async (name: string) => {
+      await side.getByRole('button', { name: 'Dodaj wskaźnik' }).click();
+      await menuWindow(page).getByRole('searchbox', { name: 'Szukaj wskaźnika' }).fill(name);
+      await menuWindow(page).getByRole('button', { name: new RegExp(name) }).first().click();
+      await expect(menuWindow(page)).toBeHidden();
+      await expect(rows.filter({ hasText: name })).toHaveCount(1);
+    };
+    await add('Mediana wieku');
+    await expect(rows).toHaveCount(initial + 1);
+    await expect(removeButtons).toHaveCount(1);
     const box = await removeButtons.first().boundingBox();
     expect(box!.width).toBeGreaterThanOrEqual(44);
     expect(box!.height).toBeGreaterThanOrEqual(44);
 
     await removeButtons.first().click();
-    await expect(removeButtons).toHaveCount(initial - 1);
+    await expect(rows).toHaveCount(initial);
+    await expect(rows.filter({ hasText: 'Mediana wieku' })).toHaveCount(0);
 
-    await side.getByRole('button', { name: 'Dodaj wskaźnik' }).click();
-    const addButtons = side.getByRole('button', { name: /^Dodaj: / });
-    const addable = await addButtons.count();
-    expect(addable).toBeGreaterThan(0);
-    await addButtons.first().click();
-    await expect(removeButtons).toHaveCount(initial);
-
-    await removeButtons.first().click();
+    await add('Mediana wieku');
+    // Lista zapisana przez dawną wersję strony znika po cichu i nie zmienia profilu.
+    await page.evaluate(() => localStorage.setItem('faktografia-my-indicators', '["median-age"]'));
     await page.reload();
     await page.waitForFunction(() => (window as any).__atlas?.profileOpen === true);
-    await expect(page.locator('[data-slot="side"]').getByRole('button', { name: /^Usuń wskaźnik:/ })).toHaveCount(initial - 1);
+    await expect(rows).toHaveCount(initial);
+    await expect(removeButtons).toHaveCount(0);
+    expect(await page.evaluate(() => localStorage.getItem('faktografia-my-indicators'))).toBeNull();
   });
 });

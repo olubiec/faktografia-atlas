@@ -1,7 +1,8 @@
 import { test, expect, type Page } from '@playwright/test';
 import availableFixture from '../fixtures/library/available.json' with { type: 'json' };
 
-// @F02c: „Wybierz dane · N wskaźników” w panelu zestawień: dowolny wskaźnik z biblioteki mapy jako ostatnia pozycja paska (5 pozycji).
+// @F02c: „Wybierz dane · N wskaźników” w panelu zestawień: dowolny wskaźnik z biblioteki mapy zaznacza swoją pozycję w pasku (5 pozycji).
+// Pasek jest pierścieniem z całą biblioteką (StartCarousel), więc wybrany wskaźnik stoi na swoim miejscu, a nie na końcu.
 type Counts = { available: number; v101: number; v201: number };
 
 /** Wartości syntetyczne dla wszystkich powiatów (id BDL z units.json), żeby rok miał dane dla ≥ 50% jednostek. */
@@ -48,12 +49,12 @@ async function pick(page: Page, name: string) {
   const dialog = page.getByRole('dialog', { name: 'Wybierz dane' });
   await expect(dialog).toBeVisible();
   await dialog.getByRole('searchbox', { name: 'Szukaj wskaźnika' }).fill(name);
-  await dialog.getByRole('button', { name: new RegExp(name) }).first().click();
+  await dialog.getByRole('button', { name: new RegExp(name, 'i') }).first().click();
   await expect(dialog).toBeHidden();
 }
 
 for (const width of [390, 1280]) {
-  test(`@F02c menu danych: spis i wartości dopiero po wyborze, wskaźnik z biblioteki jest ostatnim slajdem, kolejny wybór go zastępuje (${width})`, async ({ page }) => {
+  test(`@F02c menu danych: spis i wartości dopiero po wyborze, wskaźnik z biblioteki jest zaznaczony w pasku, kolejny wybór go zastępuje (${width})`, async ({ page }) => {
     const counts = await mockLibrary(page);
     const lists = await open(page, width);
     const tabs = lists.getByRole('tab');
@@ -67,12 +68,13 @@ for (const width of [390, 1280]) {
     await pick(page, 'Liczba ludności ogółem');
     expect(counts.available).toBe(1);
 
-    // Nowa pozycja na końcu paska, karuzela przeszła do niej, widać 5 + 5 pozycji z linkiem do mapy.
+    // Pasek ma pozycję tego wskaźnika, karuzela przeszła do niej, widać 5 + 5 pozycji z linkiem do mapy.
     await expect.poll(() => tabs.count()).toBeGreaterThanOrEqual(before + 1);
-    const last = tabs.last();
-    await expect(last).toHaveAttribute('aria-selected', 'true');
-    await expect(last).toContainText('Liczba ludności ogółem');
-    await expect(last).toContainText('z biblioteki');
+    const chosen = lists.locator('[role="tab"][aria-selected="true"]');
+    await expect(chosen).toHaveCount(1);
+    await expect(chosen).toContainText('Liczba ludności ogółem');
+    await expect(chosen).toContainText('z biblioteki');
+    await expect(chosen).toBeInViewport();
     const active = lists.locator('[data-slot="start-carousel-panel"]');
     await expect(active.locator('[data-slot="start-list-row"]')).toHaveCount(5);
     await expect(active.getByRole('link', { name: /^Zobacz na mapie/ })).toHaveAttribute('href', /^\/mapa\?i=b101&/);
@@ -82,12 +84,14 @@ for (const width of [390, 1280]) {
     expect(counts.v101).toBe(1);
     const total = await tabs.count();
 
-    // Kolejny wybór zastępuje poprzedni: pasek nie rośnie, a na końcu jest nowy wskaźnik.
+    // Kolejny wybór zastępuje poprzedni: pasek nie rośnie, a zaznaczony jest nowy wskaźnik.
     await lists.getByRole('button', { name: /^Wybierz dane · \d+ wskaźnik/ }).click();
     await pick(page, 'Pracujący ogółem');
-    await expect(tabs.last()).toContainText('Pracujący ogółem');
+    await expect(chosen).toContainText(/pracujący ogółem/i);
     expect(await tabs.count()).toBe(total);
-    await expect(tabs.last()).toHaveAttribute('aria-selected', 'true');
+    await expect(chosen).toHaveCount(1);
+    await expect(chosen).toBeInViewport();
+    await expect(active.getByRole('link', { name: /^Zobacz na mapie/ })).toHaveAttribute('href', /^\/mapa\?i=b201&/);
     expect(counts.available).toBe(1);
     expect(await page.evaluate(() => document.documentElement.scrollWidth <= document.documentElement.clientWidth)).toBe(true);
   });
