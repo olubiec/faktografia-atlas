@@ -1,1 +1,0 @@
-../../../../rolki/23-absurd-przedszkola.md

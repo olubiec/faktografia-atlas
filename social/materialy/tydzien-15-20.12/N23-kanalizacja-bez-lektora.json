@@ -1,0 +1,105 @@
+{
+  "nr": "N23",
+  "slug": "kanalizacja-bez-lektora",
+  "format": "F9",
+  "publikacja": "nd 20.12, 12:30",
+  "poziom": "powiat",
+  "rok": 2025,
+  "tytul": "Kanalizacja w powiatach.",
+  "wskaznik": "sewerage-share",
+  "przedzialy": [
+    30,
+    55,
+    75,
+    90
+  ],
+  "podtytul": "Mieszkańcy korzystający z kanalizacji, %, powiaty, 2025",
+  "teza": [
+    "Gdzie nie ma",
+    "kanalizacji?"
+  ],
+  "dlugosc": [
+    12,
+    40
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "napis": "Gdzie nie ma kanalizacji?",
+      "lektor": "W którym powiecie w Polsce najmniej ludzi ma kanalizację? Szukaj w centrum kraju.",
+      "wycinek": [
+        0,
+        5.16
+      ],
+      "zagadka": true,
+      "pauza": 3
+    },
+    {
+      "kamera": "1015",
+      "zakresl": "1015",
+      "liczba": {
+        "teryt": "1015",
+        "podpis": "mieszkańców ma kanalizację, powiat skierniewicki",
+        "zaokraglenie": 0,
+        "przyrostek": "%"
+      },
+      "teza": [
+        "Powiat skierniewicki"
+      ],
+      "napis": "Powiat skierniewicki: kanalizację ma 17% mieszkańców.",
+      "lektor": "Powiat skierniewicki. Kanalizację ma tu tylko siedemnaście procent mieszkańców.",
+      "wycinek": [
+        5.16,
+        10.2
+      ]
+    },
+    {
+      "kamera": "0620",
+      "zakresl": "0620",
+      "liczba": {
+        "teryt": "0620",
+        "podpis": "mieszkańców ma kanalizację, powiat zamojski",
+        "zaokraglenie": 0,
+        "przyrostek": "%"
+      },
+      "teza": [
+        "Powiat zamojski"
+      ],
+      "napis": "Powiat zamojski: 21%.",
+      "lektor": "Drugi jest powiat zamojski, dwadzieścia jeden procent.",
+      "wycinek": [
+        10.2,
+        13.68
+      ]
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "teza": [
+        "Typowy powiat"
+      ],
+      "napis": "W typowym powiecie: 67%.",
+      "lektor": "W typowym powiecie sześćdziesiąt siedem procent.",
+      "wycinek": [
+        13.68,
+        16.89
+      ]
+    },
+    {
+      "teza": [
+        "A u ciebie?"
+      ],
+      "napis": "A jak jest u ciebie?",
+      "lektor": "A jak jest u ciebie? Napisz.",
+      "wycinek": [
+        16.89,
+        18.68
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

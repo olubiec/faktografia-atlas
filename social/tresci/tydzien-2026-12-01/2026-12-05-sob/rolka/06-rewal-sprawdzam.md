@@ -1,1 +1,0 @@
-../../../../rolki/06-rewal-sprawdzam.md

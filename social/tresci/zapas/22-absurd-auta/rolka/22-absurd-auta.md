@@ -1,1 +1,0 @@
-../../../../rolki/22-absurd-auta.md

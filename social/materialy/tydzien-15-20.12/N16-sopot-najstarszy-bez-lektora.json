@@ -1,0 +1,105 @@
+{
+  "nr": "N16",
+  "slug": "sopot-najstarszy-bez-lektora",
+  "format": "F9",
+  "publikacja": "pt 18.12, 12:30",
+  "poziom": "powiat",
+  "rok": 2025,
+  "tytul": "Seniorzy w powiatach.",
+  "wskaznik": "share-65plus",
+  "przedzialy": [
+    19,
+    21,
+    23,
+    26
+  ],
+  "podtytul": "Osoby w wieku 65+, % mieszkańców, powiaty, 2025",
+  "teza": [
+    "Najstarszy powiat",
+    "w Polsce?"
+  ],
+  "dlugosc": [
+    12,
+    40
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "napis": "Najstarszy powiat w Polsce?",
+      "lektor": "Który powiat w Polsce jest najstarszy? Szukaj nad morzem.",
+      "wycinek": [
+        0,
+        3.8
+      ],
+      "zagadka": true,
+      "pauza": 3
+    },
+    {
+      "kamera": "2264",
+      "zakresl": "2264",
+      "liczba": {
+        "teryt": "2264",
+        "podpis": "mieszkańców ma 65+ lat, Sopot",
+        "zaokraglenie": 1,
+        "przyrostek": "%"
+      },
+      "teza": [
+        "Sopot"
+      ],
+      "napis": "Sopot: ponad 30% mieszkańców ma 65+ lat.",
+      "lektor": "Sopot. Ponad trzydzieści procent mieszkańców ma sześćdziesiąt pięć lat albo więcej.",
+      "wycinek": [
+        3.8,
+        9.28
+      ]
+    },
+    {
+      "kamera": "2005",
+      "zakresl": "2005",
+      "liczba": {
+        "teryt": "2005",
+        "podpis": "mieszkańców ma 65+ lat, powiat hajnowski",
+        "zaokraglenie": 1,
+        "przyrostek": "%"
+      },
+      "teza": [
+        "Drugi: powiat hajnowski"
+      ],
+      "napis": "Drugi: powiat hajnowski na Podlasiu, 29%.",
+      "lektor": "Drugi jest powiat hajnowski na Podlasiu, dwadzieścia dziewięć procent.",
+      "wycinek": [
+        9.28,
+        13.44
+      ]
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "teza": [
+        "Typowy powiat: 21%"
+      ],
+      "napis": "W typowym powiecie: 21%.",
+      "lektor": "W typowym powiecie dwadzieścia jeden procent.",
+      "wycinek": [
+        13.44,
+        16.44
+      ]
+    },
+    {
+      "teza": [
+        "A u ciebie?"
+      ],
+      "napis": "A ilu seniorów jest u ciebie?",
+      "lektor": "A ilu seniorów jest u ciebie? Napisz.",
+      "wycinek": [
+        16.44,
+        18.99
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "nr": "N24",
+  "slug": "kleszczow-dochody",
+  "format": "F3 / B",
+  "publikacja": "sob 19.12, 20:00",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Dochody gminy na mieszkańca.",
+  "wskaznik": "income-per-capita",
+  "przedzialy": [
+    7000,
+    9000,
+    12000,
+    20000
+  ],
+  "podtytul": "Dochody budżetu gminy na mieszkańca, zł, 2025",
+  "teza": [
+    "Najbogatsza gmina",
+    "w Polsce"
+  ],
+  "dlugosc": [
+    25,
+    45
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Która gmina w Polsce ma największy budżet w przeliczeniu na mieszkańca? Leży w środku kraju.",
+      "wycinek": [
+        0,
+        5.71
+      ],
+      "zagadka": true,
+      "pauza": 3
+    },
+    {
+      "kamera": "1001042",
+      "zakresl": "1001042",
+      "liczba": {
+        "teryt": "1001042",
+        "podpis": "zł dochodów na mieszkańca, {nazwa}"
+      },
+      "lektor": "Kleszczów: ponad trzydzieści pięć tysięcy złotych dochodów na jednego mieszkańca. W typowej gminie około dziewięciu tysięcy.",
+      "napis": "Kleszczów: ponad 35 tys. zł na mieszkańca. W typowej gminie około 9 tys.",
+      "wycinek": [
+        5.71,
+        13.3
+      ]
+    },
+    {
+      "teza": [
+        "Cztery razy więcej"
+      ],
+      "lektor": "Cztery razy więcej niż w typowej gminie.",
+      "wycinek": [
+        13.3,
+        15.97
+      ]
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "lektor": "Jedno z wyjaśnień: na terenie gminy działają kopalnia i elektrownia, które płacą tam podatki.",
+      "wycinek": [
+        15.97,
+        21.83
+      ]
+    },
+    {
+      "teza": [
+        "A u ciebie?"
+      ],
+      "lektor": "Ile wynosi budżet twojej gminy na mieszkańca? Sprawdź na mapie i napisz.",
+      "wycinek": [
+        21.83,
+        26.51
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

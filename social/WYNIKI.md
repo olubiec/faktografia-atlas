@@ -1,60 +1,50 @@
-# Wyniki, testy, plan 30/60/90
+# Wyniki – co działa, a co nie
 
-## 0. Diagnoza 8–11.12 (TikTok, 9 filmów)
-Wiersze w `wyniki.csv`. Razem ok. 3,8 tys. wyświetleń i +10 obserwujących. **Od 14.12 testy prowadzi `TESTY.md`. Ma pierwszeństwo przed §2 niżej.**
+Liczby są w [`wyniki.csv`](wyniki.csv): jeden wiersz na film i platformę, wpisany **48 h po publikacji**. Kolumna `nr` = `id` z [`MATERIALY.md`](MATERIALY.md).
 
-| Film | Długość | Wyświetlenia | Obejrzany % | Do końca |
-|---|---|---|---|---|
-| Gdzie w Polsce najwięcej seniorów? | 30 s | 704 | **32%** | 8,9% |
-| Wieliczka buduje więcej niż Kraków | 43 s | 655 | **29%** | 2,8% |
-| Gdzie najwięcej lasu? | 51 s | 756 | **26%** | 4,1% |
-| Najstarsza gmina | 46 s | 254 | 23% | 4,4% |
-| Ząbki w liczbach | 57 s | 253 | 18% | 4,3% |
-| Dobrodzień: pół gminy w lesie | 45 s | 312 | 18% | 4,1% |
-| Rewal: firma na dwie osoby | 50 s | 204 | 17% | 0,9% |
-| Solec (odpowiedź na komentarz) | 52 s | 255 | 15% | 1,4% |
-| Polska, która rośnie i która znika | 74 s | 200 | 14% | 2,8% |
+**Brakuje statystyk od 12.12** (filmy K1, N10–N24). Do uzupełnienia z TikTok Studio – patrz „Do potwierdzenia” w `MATERIALY.md`.
 
-Wnioski:
-1. **Granica to ok. 25% obejrzanego czasu.** Trzy filmy powyżej tej granicy dostały 650–760 wyświetleń. Wszystkie poniżej utknęły w pierwszej paczce widzów (200–310).
-2. **Filmy były 2–5 razy za długie** w stosunku do `ROLKA.md` (12–15 s). Najkrótszy miał najlepszy wynik, najdłuższy najgorszy. Rolka 01 (22 s) miała 42%.
-3. **Pierwsza sekunda:** statyczna mapa i mały tytuł. Przy 74 s większość odpadła po 0:01.
-4. **Skala:** wygrały pytania o całą Polskę i znane nazwy. Tematy o jednej mniej znanej gminie stanęły. Wyjątek to Dobrodzień: 19 udostępnień przy 312 wyświetleniach, czyli ktoś rozesłał go lokalnie (test 5 w `TESTY.md`).
-5. **Tempo:** 8 i 9.12 po 3 filmy dziennie. Filmy odbierały sobie widzów, a godziny były przypadkowe (9:21–22:01).
-6. **Quiz działa na komentarze:** pod seniorami ludzie wpisywali typy (Kołobrzeg, Nowy Targ). Odpowiedzi nie było. Lokalizacja posta („Dubicze Cerkiewne”) zdradzała odpowiedź.
-7. **Próba jest mała** (9 filmów). To są hipotezy do testu, nie pewniki.
+## 1. Diagnoza 8–11.12 (TikTok, 9 filmów, ok. 3,8 tys. wyświetleń, +10 obserwujących)
+| id | Film | Długość | Wyświetlenia | Obejrzany % | Do końca |
+|---|---|---|---|---|---|
+| 30 | Gdzie w Polsce najwięcej seniorów? | 30 s | 704 | **32%** | 8,9% |
+| 27 | Wieliczka buduje więcej niż Kraków | 43 s | 655 | **29%** | 2,8% |
+| 05 | Gdzie najwięcej lasu? | 51 s | 756 | **26%** | 4,1% |
+| 26 | Najstarsza gmina | 46 s | 254 | 23% | 4,4% |
+| 25 | Ząbki w liczbach | 57 s | 253 | 18% | 4,3% |
+| 31 | Dobrodzień: pół gminy w lesie | 45 s | 312 | 18% | 4,1% |
+| 29 | Rewal: firma na dwie osoby | 50 s | 204 | 17% | 0,9% |
+| 28 | Solec nad Wisłą | 52 s | 255 | 15% | 1,4% |
+| 32 | Polska, która rośnie i która znika | 74 s | 200 | 14% | 2,8% |
 
-## 1. Metryki – w kolejności lejka
-Nie patrzymy na obserwujących, dopóki nie działa pierwsza sekunda.
+Dla porównania: rolka 01 (22 s, 1.12) – 371 wyświetleń, 41% obejrzanego czasu.
 
-| Metryka | Teraz (30.11) | Cel 30 dni | Cel 90 dni | Co mówi |
-|---|---|---|---|---|
-| **Średni czas oglądania** | 1 s | 5–6 s | 10+ s | Czy hook zatrzymuje |
-| **Utrzymanie** = średni czas ÷ długość | ok. 2% (1 s z 53 s) | 25% | 40–50% | To samo, niezależnie od długości rolki |
-| Udostępnienia + zapisy na 100 wyświetleń | 0 | 1 | 3 | Czy treść jest warta przekazania |
-| Komentarze na rolkę | 0–1 | 3 | 15 | Czy pytanie końcowe działa |
-| Wyświetlenia – mediana na rolkę | ok. 80–160 | 500 | 3 000 | Efekt dwóch pierwszych |
-| Nowi obserwujący na tydzień | 0 | 10 | 100 | Czy profil przekonuje |
+**Wnioski (hipotezy, próba jest mała):**
+1. **Granica to ok. 25% obejrzanego czasu.** Filmy powyżej dostały 650–760 wyświetleń, poniżej utknęły na 200–310.
+2. **Krótsze wygrywają.** Najkrótszy film miał najlepszy wynik, najdłuższy najgorszy.
+3. **Pierwsza sekunda decyduje:** statyczna mapa i mały tytuł = widz odpada po 0:01.
+4. **Wygrywają pytania o całą Polskę i znane nazwy.** Wyjątek: Dobrodzień – 19 udostępnień (ktoś rozesłał lokalnie).
+5. **Quiz zbiera komentarze** (ludzie wpisują typy). Lokalizacja posta nie może zdradzać odpowiedzi.
+6. **3 filmy dziennie w przypadkowych godzinach** odbierały sobie widzów → stałe godziny 12:30 / 17:30 / 20:00.
 
-Cele są robocze: po 4 tygodniach ustawiamy je od nowa według własnej mediany. Porównujemy **medianę**, nie średnią – jedna rolka, która „wystrzeli”, nie zmienia oceny formatu.
+## 2. Co mierzymy (w kolejności ważności)
+| Metryka | Jak liczyć | Cel na styczeń |
+|---|---|---|
+| **Obejrzany %** | średni czas ÷ długość | 25%+, potem 40% |
+| Udostępnienia + zapisy na 100 wyświetleń | z TikTok Studio | 1+, potem 3 |
+| Komentarze na film | – | 3+ |
+| Wyświetlenia (mediana na film) | – | 500+ |
+| Nowi obserwujący na tydzień | – | 10+, potem 100 |
 
-## 2. Jak testujemy
-- **Jedna zmienna naraz.** Ta sama mapa i dane, dwie różne tezy, publikowane w różne dni o tej samej porze. Porównujemy utrzymanie.
-- Kolejka testów (po jednym na tydzień, od tygodnia 2): teza-pytanie vs teza-twierdzenie · napisy wtopione w obraz vs napisy automatyczne platformy · formuła „Zgadnij” vs „Kontrast” · dźwięk z trendów vs sam lektor (`PLATFORMY.md` §2) · 20 s vs 30 s · rano vs wieczór (§4 w `PUBLIKACJA.md`).
-- **Arkusz po każdej rolce:** `wyniki.csv`, wiersz +48 h po publikacji, osobno dla każdej platformy.
-- **Recykling:** rolka 2× lepsza niż mediana dostaje kontynuację lub wersję dla innego miejsca w ciągu 7 dni.
+Porównujemy **medianę**, nie średnią. Jeden film, który „wystrzeli” albo padnie, niczego nie rozstrzyga.
 
-Kolumny `wyniki.csv`: `nr, data, platforma, filar, formula, teza, dlugosc_s, wyswietlenia, sredni_czas_s, utrzymanie_proc, do_konca_proc, udostepnienia, zapisy, komentarze, obserwujacy, uwagi`.
+## 3. Jak decydujemy (co niedzielę, 30 min)
+1. Uzupełnij `wyniki.csv` za filmy sprzed 48 h (osobno TikTok i IG).
+2. Porównaj formaty (F1–F9 z `ZASADY.md` §5) w grupach **po co najmniej 8 filmów**.
+3. Format z medianą udostępnień i obserwujących na 100 wyświetleń **1,5 raza lepszą** od reszty przez 2 tygodnie → dostaje dwa razy więcej miejsc w planie.
+4. Format najsłabszy 2 tygodnie z rzędu → wypada.
+5. Film **2 razy lepszy od mediany** → w ciągu 3 dni kontynuacja (ten sam format, inne miejsce).
+6. Wnioski → jedna linijka tutaj, plan na kolejny tydzień → [`PLAN.md`](PLAN.md).
 
-## 3. Przegląd co piątek (15 minut)
-1. Top 2 i bottom 2 rolki tygodnia według utrzymania. Co miały wspólnego (filar, formuła, miejsce, pierwsza klatka)?
-2. Jeden wniosek → jedna zmiana w briefach na przyszły tydzień.
-3. Lista miejsc z komentarzy → do „Sprawdzam Twoją gminę”.
-4. Plan 5 rolek + 2 w zapasie (`PUBLIKACJA.md` §1).
-
-## 4. Plan 30/60/90 dni (start: 1.12.2026)
-1. **Dni 1–30 (do 30.12): naprawiamy pierwszą sekundę.** Teza od pierwszej klatki w wyglądzie strony (decyzja 30.11 wieczór). ok. 20 rolek z banku. **Remake rolki o gęstości jako pierwszy test** (`rolki/01-gestosc-remake.md`, porównanie przed/po). Profil: nowe bio z obietnicą, przypięte 3 najlepsze rolki (po 2 tygodniach).
-2. **Dni 31–60 (do 29.01): skalujemy, co działa.** Rezygnujemy z 1–2 najsłabszych formuł lub filarów (filar „Kasa” zostaje, dopóki nie przegra 3 razy z rzędu z medianą). Pełna seria „Sprawdzam Twoją gminę” i quizy „To czy to?” (odpowiedź zawsze w tej samej rolce). Pierwsze wysyłki do lokalnych grup i portali.
-3. **Dni 61–90 (do 28.02): budujemy markę.** Stałe dni serii, które widzowie znają. Współpraca lub duet z kontem z tej niszy. Jeśli utrzymanie przekracza 40% – test małej płatnej promocji najlepszej rolki.
-
-**Kryterium zmiany kierunku:** jeśli po 30 rolkach średni czas oglądania jest nadal **poniżej 3 s**, problem jest w formacie (głos, wygląd), a nie w tematach. Wtedy testujemy format z twarzą prowadzącego w rogu ekranu.
+## 4. Kolumny `wyniki.csv`
+`nr` (id z MATERIALY), `data`, `platforma`, `filar`, `formula`, `teza`, `dlugosc_s`, `wyswietlenia`, `sredni_czas_s`, `utrzymanie_proc` (obejrzany %), `do_konca_proc`, `udostepnienia`, `zapisy`, `komentarze`, `obserwujacy`, `uwagi` (godzina, nazwa dźwięku, „sprostowanie”), `test`.

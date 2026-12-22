@@ -1,0 +1,187 @@
+{
+  "nr": "N30",
+  "slug": "bytom-zgadnij",
+  "format": "F7 / E",
+  "publikacja": "nd 27.12, 17:30",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Liczba mieszkańców.",
+  "wskaznik": "population",
+  "przedzialy": [
+    5000,
+    10000,
+    20000,
+    50000
+  ],
+  "podtytul": "Liczba mieszkańców, gminy, 2025",
+  "teza": [
+    "Zgadnij miasto"
+  ],
+  "dlugosc": [
+    25,
+    45
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "zagadka": true,
+      "napis": "Ponad 47 tysięcy mieszkańców mniej. Tyle straciło jedno duże miasto w Polsce.",
+      "lektor": "Ponad czterdzieści siedem tysięcy mieszkańców mniej. Tyle straciło jedno duże miasto w Polsce.",
+      "wycinek": [
+        0.0,
+        6.0
+      ]
+    },
+    {
+      "kamera": "24",
+      "zagadka": true,
+      "lektor": "Zgadnij które. Podpowiedź: Śląsk. Masz trzy sekundy.",
+      "wycinek": [
+        6.0,
+        9.6
+      ]
+    },
+    {
+      "kamera": "24",
+      "zagadka": true,
+      "lektor": "Trzy. dwa. jeden.",
+      "wycinek": [
+        9.6,
+        12.6
+      ]
+    },
+    {
+      "zakresl": "2462011",
+      "teza": [
+        "Bytom"
+      ],
+      "liczba": {
+        "teryt": "2462011",
+        "rok": 2002,
+        "podpis": "mieszkańców w 2002 roku, {nazwa}"
+      },
+      "napis": "Bytom.",
+      "lektor": "Bytom.",
+      "wycinek": [
+        12.6,
+        13.23
+      ]
+    },
+    {
+      "kamera": "2462011",
+      "zakresl": "2462011",
+      "teza": [
+        "Bytom"
+      ],
+      "liczba": {
+        "teryt": "2462011",
+        "rok": 2002,
+        "podpis": "mieszkańców w 2002 roku, {nazwa}"
+      },
+      "napis": "W 2002 roku ponad 192 tysiące ludzi.",
+      "lektor": "W dwa tysiące drugim roku ponad sto dziewięćdziesiąt dwa tysiące ludzi.",
+      "wycinek": [
+        13.23,
+        17.52
+      ]
+    },
+    {
+      "liczba": {
+        "teryt": "2462011",
+        "podpis": "mieszkańców dziś, {nazwa}"
+      },
+      "napis": "Dziś niecałe 145 tysięcy.",
+      "lektor": "Dziś niecałe sto czterdzieści pięć tysięcy.",
+      "wycinek": [
+        17.52,
+        20.46
+      ]
+    },
+    {
+      "liczba": {
+        "tekst": "−25%",
+        "v": -25,
+        "podpis": "mieszkańców mniej niż w 2002 roku"
+      },
+      "napis": "Prawie co czwarty mniej.",
+      "lektor": "Prawie co czwarty mniej.",
+      "wycinek": [
+        20.46,
+        22.22
+      ]
+    },
+    {
+      "teza": [
+        "Zabrze"
+      ],
+      "kamera": "2478011",
+      "zakresl": "2478011",
+      "liczba": {
+        "tekst": "−22%",
+        "v": -22,
+        "podpis": "mieszkańców od 2002 roku, Zabrze"
+      },
+      "napis": "Tuż obok Zabrze: minus 22%.",
+      "lektor": "Tuż obok Zabrze: minus dwadzieścia dwa procent.",
+      "wycinek": [
+        22.22,
+        25.22
+      ]
+    },
+    {
+      "teza": [
+        "Sosnowiec"
+      ],
+      "kamera": "2475011",
+      "zakresl": "2475011",
+      "liczba": {
+        "tekst": "−21%",
+        "v": -21,
+        "podpis": "mieszkańców od 2002 roku, Sosnowiec"
+      },
+      "napis": "Sosnowiec: minus 21.",
+      "lektor": "Sosnowiec: minus dwadzieścia jeden.",
+      "wycinek": [
+        25.22,
+        27.52
+      ]
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "kamera": "24",
+      "zakresl": null,
+      "liczba": null,
+      "lektor": "Jedno z wyjaśnień: zamknięto kopalnie, ubyło pracy i młodzi wyjechali.",
+      "wycinek": [
+        27.52,
+        32.36
+      ]
+    },
+    {
+      "napis": "Część różnicy to też poprawka po spisie w 2021 roku.",
+      "lektor": "Część różnicy to też poprawka po spisie w dwa tysiące dwudziestym pierwszym roku.",
+      "wycinek": [
+        32.36,
+        36.84
+      ]
+    },
+    {
+      "teza": [
+        "A u ciebie?"
+      ],
+      "kamera": "polska",
+      "lektor": "Twoje miasto rośnie czy maleje? Napisz.",
+      "wycinek": [
+        36.84,
+        39.81
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

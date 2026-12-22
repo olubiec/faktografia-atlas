@@ -1,0 +1,167 @@
+{
+  "nr": "N28",
+  "slug": "sierakowice-zgadnij",
+  "format": "F7 / E",
+  "publikacja": "śr 23.12, 12:30",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Przyrost naturalny.",
+  "wskaznik": "natural-increase",
+  "przedzialy": [
+    -6,
+    -4,
+    -2,
+    0
+  ],
+  "podtytul": "Przyrost naturalny na 1000 mieszkańców, gminy, 2025",
+  "teza": [
+    "Zgadnij gminę"
+  ],
+  "dlugosc": [
+    25,
+    45
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "zagadka": true,
+      "napis": "W 93 gminach na 100 więcej ludzi umiera, niż się rodzi.",
+      "lektor": "W dziewięćdziesięciu trzech gminach na sto więcej ludzi umiera, niż się rodzi.",
+      "wycinek": [
+        0.0,
+        4.76
+      ]
+    },
+    {
+      "kamera": "22",
+      "zagadka": true,
+      "lektor": "Ta gmina na Pomorzu ma odwrotnie. Zgadniesz?",
+      "wycinek": [
+        4.76,
+        7.88
+      ]
+    },
+    {
+      "zagadka": true,
+      "lektor": "Podpowiedź: Kaszuby. Masz trzy sekundy.",
+      "wycinek": [
+        7.88,
+        11.0
+      ]
+    },
+    {
+      "zagadka": true,
+      "lektor": "Trzy. dwa. jeden.",
+      "wycinek": [
+        11.0,
+        14.02
+      ]
+    },
+    {
+      "zakresl": "2205042",
+      "teza": [
+        "Sierakowice"
+      ],
+      "liczba": {
+        "teryt": "2205042",
+        "zaokraglenie": 1,
+        "przyrostek": "",
+        "podpis": "urodzeń więcej niż zgonów, na 1000 osób"
+      },
+      "napis": "Sierakowice.",
+      "lektor": "Sierakowice.",
+      "wycinek": [
+        14.02,
+        15.05
+      ]
+    },
+    {
+      "kamera": "2205042",
+      "zakresl": "2205042",
+      "teza": [
+        "Sierakowice"
+      ],
+      "liczba": {
+        "teryt": "2205042",
+        "zaokraglenie": 1,
+        "przyrostek": "",
+        "podpis": "urodzeń więcej niż zgonów, na 1000 osób"
+      },
+      "napis": "Na 1000 mieszkańców rodzi się prawie 7 dzieci więcej, niż umiera osób.",
+      "lektor": "Na tysiąc mieszkańców rodzi się prawie siedem dzieci więcej, niż umiera osób.",
+      "wycinek": [
+        15.05,
+        19.92
+      ]
+    },
+    {
+      "wskaznik": "population",
+      "przedzialy": [
+        5000,
+        10000,
+        20000,
+        50000
+      ],
+      "podtytul": "Liczba mieszkańców, gminy, 2025",
+      "liczba": {
+        "teryt": "2205042",
+        "rok": 1995,
+        "podpis": "mieszkańców w 1995 roku, {nazwa}"
+      },
+      "napis": "W 1995 roku mieszkało tu niecałe 15 tysięcy ludzi.",
+      "lektor": "W tysiąc dziewięćset dziewięćdziesiątym piątym roku mieszkało tu niecałe piętnaście tysięcy ludzi.",
+      "wycinek": [
+        19.92,
+        25.08
+      ]
+    },
+    {
+      "liczba": {
+        "teryt": "2205042",
+        "podpis": "mieszkańców dziś, {nazwa}"
+      },
+      "napis": "Dziś ponad 21 tysięcy.",
+      "lektor": "Dziś ponad dwadzieścia jeden tysięcy.",
+      "wycinek": [
+        25.08,
+        27.92
+      ]
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "lektor": "Jedno z wyjaśnień: na Kaszubach wciąż jest dużo dużych rodzin.",
+      "wycinek": [
+        27.92,
+        32.38
+      ]
+    },
+    {
+      "teza": [
+        "A u ciebie?"
+      ],
+      "kamera": "polska",
+      "zakresl": null,
+      "liczba": null,
+      "wskaznik": "natural-increase",
+      "przedzialy": [
+        -6,
+        -4,
+        -2,
+        0
+      ],
+      "podtytul": "Przyrost naturalny na 1000 mieszkańców, gminy, 2025",
+      "lektor": "A u ciebie więcej się rodzi czy umiera? Napisz.",
+      "wycinek": [
+        32.38,
+        35.55
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

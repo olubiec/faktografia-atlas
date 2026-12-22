@@ -1,0 +1,200 @@
+{
+  "nr": "K1",
+  "slug": "inflacja-listopad-mapa",
+  "format": "F4 / K",
+  "publikacja": "wt 15.12, 12:30",
+  "poziom": "województwo",
+  "rok": 2025,
+  "wskaznik": "inflation",
+  "przedzialy": [
+    3.3,
+    3.5,
+    3.8,
+    4.0
+  ],
+  "zaokraglenie": 1,
+  "podtytul": "Wzrost cen w 2025 r. (rok do roku, %), województwa",
+  "teza": [
+    "Inflacja w listopadzie"
+  ],
+  "dlugosc": [
+    40,
+    60
+  ],
+  "uwaga": "Część z mapą filmu K1: z tego renderu bierzemy tylko sceny od „Pamiętaj, że to średnia” (ok. 39,2 s) do końca; wcześniej słupki i koszyk z K1-inflacja-listopad.json (szablon k1 w repo rolki). Mapa: inflacja roczna 2025 w województwach. Nagranie lektora to samo (wycinki ciągłe, dźwięk bez cięć).",
+  "sceny": [
+    {
+      "kamera": "polska",
+      "liczba": {
+        "tekst": "3,1%",
+        "podpis": "wzrost cen w listopadzie 2026, rok do roku",
+        "v": 3.1
+      },
+      "lektor": "Ceny w listopadzie były o trzy i jedną dziesiątą procent wyższe niż rok temu.",
+      "wycinek": [
+        0,
+        4.68
+      ]
+    },
+    {
+      "teza": [
+        "Po ludzku"
+      ],
+      "liczba": {
+        "tekst": "103,10 zł",
+        "podpis": "tyle płacisz za zakupy, które rok temu kosztowały 100 zł"
+      },
+      "lektor": "Po ludzku: za zakupy, za które rok temu płaciłeś sto złotych, dziś płacisz sto trzy złote i dziesięć groszy.",
+      "wycinek": [
+        4.68,
+        11.83
+      ]
+    },
+    {
+      "teza": [
+        "Ceny rosną wolniej"
+      ],
+      "liczba": {
+        "tekst": "3,5%",
+        "podpis": "wzrost cen w październiku 2026, rok do roku"
+      },
+      "lektor": "W październiku było trzy i pół procent, więc ceny rosną wolniej.",
+      "wycinek": [
+        11.83,
+        15.94
+      ]
+    },
+    {
+      "liczba": {
+        "tekst": "−0,2%",
+        "podpis": "ceny w listopadzie wobec października 2026"
+      },
+      "lektor": "W porównaniu z październikiem ceny nawet spadły, o dwie dziesiąte procent.",
+      "wycinek": [
+        15.94,
+        20.24
+      ]
+    },
+    {
+      "teza": [
+        "Usługi drożeją szybciej"
+      ],
+      "liczba": {
+        "tekst": "+5,3%",
+        "podpis": "usługi, rok do roku (towary: +2,3%)"
+      },
+      "lektor": "Usługi podrożały o pięć i trzy dziesiąte procent, a towary o dwa i trzy dziesiąte.",
+      "wycinek": [
+        20.24,
+        25.69
+      ]
+    },
+    {
+      "teza": [
+        "Co podrożało najbardziej"
+      ],
+      "liczba": {
+        "tekst": "+6,6%",
+        "podpis": "alkohol i papierosy, rok do roku"
+      },
+      "lektor": "Najbardziej podrożały alkohol i papierosy, o sześć i sześć dziesiątych procent,",
+      "wycinek": [
+        25.69,
+        30.42
+      ]
+    },
+    {
+      "liczba": {
+        "tekst": "+5,8%",
+        "podpis": "mieszkanie i energia, rok do roku"
+      },
+      "lektor": "oraz mieszkanie z energią, o pięć i osiem dziesiątych.",
+      "wycinek": [
+        30.42,
+        33.83
+      ]
+    },
+    {
+      "teza": [
+        "A co prawie nie drgnęło"
+      ],
+      "liczba": {
+        "tekst": "+0,3%",
+        "podpis": "żywność i napoje, rok do roku"
+      },
+      "lektor": "Żywność ledwie drgnęła.",
+      "wycinek": [
+        33.83,
+        35.78
+      ]
+    },
+    {
+      "teza": [
+        "Co potaniało"
+      ],
+      "liczba": {
+        "tekst": "−3,4%",
+        "podpis": "odzież i obuwie, rok do roku"
+      },
+      "lektor": "A ubrania potaniały o trzy i cztery dziesiąte procent.",
+      "wycinek": [
+        35.78,
+        39.3
+      ]
+    },
+    {
+      "teza": [
+        "Średnia ukrywa",
+        "różnice"
+      ],
+      "etykiety": [
+        "18",
+        "06"
+      ],
+      "liczba": null,
+      "lektor": "Pamiętaj, że to średnia.",
+      "wycinek": [
+        39.3,
+        40.98
+      ]
+    },
+    {
+      "kamera": [
+        "18",
+        "06"
+      ],
+      "zakresl": "18",
+      "liczba": {
+        "teryt": "18",
+        "przyrostek": "%",
+        "zaokraglenie": 1,
+        "podpis": "wzrost cen w 2025 r., {nazwa} – najwięcej w Polsce"
+      },
+      "lektor": "Twój koszyk zależy od tego, ile wydajesz na jedzenie, a ile na mieszkanie czy paliwo.",
+      "wycinek": [
+        40.98,
+        45.84
+      ]
+    },
+    {
+      "kamera": "polska",
+      "teza": [
+        "A co podrożało",
+        "u ciebie?"
+      ],
+      "etykiety": [],
+      "zakresl": null,
+      "liczba": null,
+      "lektor": "Co u ciebie podrożało najbardziej? Napisz.",
+      "wycinek": [
+        45.84,
+        48.58
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

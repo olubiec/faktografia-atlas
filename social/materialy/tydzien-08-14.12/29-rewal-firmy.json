@@ -1,0 +1,155 @@
+{
+  "nr": "29",
+  "slug": "rewal-firmy",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Gmina Rewal.",
+  "wskaznik": "regon-per-10k",
+  "przedzialy": [
+    800,
+    1000,
+    1300,
+    2000
+  ],
+  "podtytul": "Podmioty REGON na 10 tys. mieszkańców, gminy, 2025",
+  "zaokraglenie": 0,
+  "teza": [
+    "Rewal: firma",
+    "na dwie osoby"
+  ],
+  "dlugosc": [
+    28,
+    55
+  ],
+  "sceny": [
+    {
+      "kamera": "3205072",
+      "zakresl": "3205072",
+      "liczba": {
+        "teryt": "3205072",
+        "podpis": "podmiotów REGON na 10 tys. mieszkańców, gmina {nazwa}"
+      },
+      "lektor": "W gminie Rewal nad morzem na każde dwie osoby przypada prawie jedna firma. To drugi wynik w Polsce.",
+      "wycinek": [
+        0,
+        6.2
+      ]
+    },
+    {
+      "liczba": {
+        "teryt": "3205072",
+        "podpis": "na 10 tys. mieszkańców, {nazwa} · typowa gmina 1017"
+      },
+      "lektor": "Dokładnie: cztery tysiące pięćset dziewięćdziesiąt jeden podmiotów w rejestrze REGON na dziesięć tysięcy mieszkańców. W typowej gminie nieco ponad tysiąc.",
+      "napis": "Dokładnie: 4591 podmiotów w rejestrze REGON na 10 tys. mieszkańców. W typowej gminie nieco ponad 1000.",
+      "wycinek": [
+        6.2,
+        15.52
+      ]
+    },
+    {
+      "wskaznik": "income-per-capita",
+      "przedzialy": [
+        8000,
+        9000,
+        10500,
+        13000
+      ],
+      "podtytul": "Dochody gminy na mieszkańca, zł, gminy, 2025",
+      "liczba": {
+        "teryt": "3205072",
+        "podpis": "zł dochodów gminy na mieszkańca, {nazwa} · typowa gmina 8962 zł"
+      },
+      "lektor": "Dochody gminy to ponad dwadzieścia cztery tysiące złotych na mieszkańca, trzecie miejsce w kraju. Typowa gmina ma niecałe dziewięć.",
+      "napis": "Dochody gminy to ponad 24 tys. zł na mieszkańca, trzecie miejsce w kraju. Typowa gmina ma niecałe 9 tys.",
+      "wycinek": [
+        15.52,
+        23.12
+      ]
+    },
+    {
+      "wskaznik": "population",
+      "przedzialy": [
+        5000,
+        10000,
+        20000,
+        50000
+      ],
+      "podtytul": "Ludność, gminy, 2025",
+      "liczba": {
+        "teryt": "3205072",
+        "podpis": "stałych mieszkańców, gmina {nazwa}"
+      },
+      "lektor": "Stałych mieszkańców jest tu tylko trzy i pół tysiąca. A turystów?",
+      "napis": "Stałych mieszkańców jest tu tylko 3,5 tys. A turystów?",
+      "wycinek": [
+        23.12,
+        27.32
+      ]
+    },
+    {
+      "poziom": "powiat",
+      "kamera": "3207",
+      "zakresl": "3207",
+      "wskaznik": "tourist-nights-per-1000",
+      "przedzialy": [
+        500,
+        1000,
+        3000,
+        10000
+      ],
+      "podtytul": "Noclegi turystów na 1000 mieszkańców, powiaty, 2025",
+      "liczba": {
+        "teryt": "3207",
+        "podpis": "noclegów na 1000 mieszkańców, {nazwa} · typowy powiat 875"
+      },
+      "lektor": "W powiecie kamieńskim na tysiąc mieszkańców przypada ponad pięćdziesiąt jeden tysięcy noclegów rocznie. W typowym powiecie niecałe dziewięćset.",
+      "napis": "W powiecie kamieńskim na 1000 mieszkańców przypada ponad 51 tys. noclegów rocznie. W typowym powiecie niecałe 900.",
+      "wycinek": [
+        27.32,
+        35.68
+      ]
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "lektor": "Jedno z wyjaśnień: pensjonaty i wynajem to osobne firmy i podatki, a dzieli się je na niewielu stałych mieszkańców. Dlatego wynik na głowę jest tak wysoki.",
+      "wycinek": [
+        35.68,
+        45.54
+      ]
+    },
+    {
+      "poziom": "gmina",
+      "kamera": "3205072",
+      "zakresl": "3205072",
+      "teza": [
+        "Znasz taką gminę?"
+      ],
+      "wskaznik": "regon-per-10k",
+      "przedzialy": [
+        800,
+        1000,
+        1300,
+        2000
+      ],
+      "podtytul": "Podmioty REGON na 10 tys. mieszkańców, gminy, 2025",
+      "zaokraglenie": 0,
+      "liczba": {
+        "teryt": "3205072",
+        "podpis": "podmiotów REGON na 10 tys. mieszkańców, gmina {nazwa}"
+      },
+      "lektor": "Znasz inną gminę, która żyje z turystów? Napisz, sprawdzę.",
+      "wycinek": [
+        45.54,
+        49.28
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

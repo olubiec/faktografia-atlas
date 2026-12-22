@@ -1,0 +1,112 @@
+{
+  "nr": "N19",
+  "slug": "wysokie-mazowieckie-przedszkola",
+  "format": "F3 / B",
+  "publikacja": "sob 19.12, 17:30",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Wysokie Mazowieckie.",
+  "wskaznik": "preschool-3-6",
+  "przedzialy": [
+    70,
+    85,
+    100,
+    130
+  ],
+  "podtytul": "Dzieci w przedszkolach na 100 dzieci w wieku 3–6 lat, gminy, 2025",
+  "teza": [
+    "Więcej przedszkolaków",
+    "niż dzieci?"
+  ],
+  "dlugosc": [
+    30,
+    50
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Jak to możliwe, że w przedszkolach jest więcej dzieci, niż mieszka w mieście?",
+      "wycinek": [
+        0,
+        4.37
+      ],
+      "pauza": 1.5
+    },
+    {
+      "kamera": [
+        "2013011",
+        "2013102"
+      ],
+      "etykiety": [
+        "2013011",
+        "2013102"
+      ],
+      "zakresl": "2013011",
+      "liczba": {
+        "teryt": "2013011",
+        "podpis": "przedszkolaków na 100 dzieci w wieku 3–6 lat, miasto"
+      },
+      "lektor": "Wysokie Mazowieckie na Podlasiu. Na sto dzieci w wieku od trzech do sześciu lat w przedszkolach jest tu sto siedemdziesiąt troje.",
+      "napis": "Wysokie Mazowieckie na Podlasiu. Na 100 dzieci w wieku 3–6 lat w przedszkolach jest tu 173.",
+      "wycinek": [
+        4.37,
+        12.22
+      ]
+    },
+    {
+      "zakresl": "2013102",
+      "liczba": {
+        "teryt": "2013102",
+        "podpis": "na 100 dzieci, gmina wiejska · najmniej w Polsce"
+      },
+      "lektor": "A w gminie wiejskiej o tej samej nazwie, tuż obok, tylko dwadzieścia na sto. Najmniej w Polsce.",
+      "napis": "A w gminie wiejskiej o tej samej nazwie, tuż obok, tylko 20 na 100. Najmniej w Polsce.",
+      "wycinek": [
+        12.22,
+        18.4
+      ]
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "lektor": "Najpewniej dzieci ze wsi chodzą do przedszkola w mieście i tam są liczone.",
+      "wycinek": [
+        18.4,
+        22.53
+      ]
+    },
+    {
+      "kamera": "1405021",
+      "zakresl": "1405021",
+      "etykiety": [],
+      "liczba": {
+        "teryt": "1405021",
+        "podpis": "na 100 dzieci, {nazwa}"
+      },
+      "lektor": "Podobnie w Podkowie Leśnej, ponad dwieście na sto. W typowej gminie prawie dziewięćdziesiąt.",
+      "napis": "Podobnie w Podkowie Leśnej, ponad 200 na 100. W typowej gminie prawie 90.",
+      "wycinek": [
+        22.53,
+        28.1
+      ]
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "teza": [
+        "A u ciebie?"
+      ],
+      "lektor": "Twoje dziecko chodzi do przedszkola w swojej gminie czy w sąsiedniej?",
+      "wycinek": [
+        28.1,
+        31.87
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

@@ -1,1 +1,0 @@
-../../../../rolki/24-absurd-sopot.md

@@ -1,0 +1,62 @@
+{
+  "nr": "N21",
+  "slug": "karpacz-zgadnij",
+  "format": "F7 / E",
+  "publikacja": "śr 16.12, 12:30",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Firmy na mieszkańca.",
+  "wskaznik": "regon-per-10k",
+  "przedzialy": [900, 1500, 3000, 6000],
+  "podtytul": "Podmioty w REGON na 10 tys. mieszkańców, gminy, 2025",
+  "teza": ["Zgadnij gminę"],
+  "dlugosc": [25, 40],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "zagadka": true,
+      "lektor": "Zgadnij: w której gminie w Polsce jest najwięcej firm w przeliczeniu na mieszkańców?",
+      "wycinek": [0, 6.08]
+    },
+    {
+      "kamera": "02",
+      "zagadka": true,
+      "pauza": 3,
+      "lektor": "Podpowiedź: to w górach. Masz trzy sekundy.",
+      "wycinek": [6.08, 8.45]
+    },
+    {
+      "kamera": "0206011",
+      "zakresl": "0206011",
+      "liczba": {
+        "teryt": "0206011",
+        "podpis": "firm na 10 tysięcy mieszkańców, {nazwa}"
+      },
+      "lektor": "Karpacz. Prawie jedna firma na każdego mieszkańca. Drugi jest Rewal, ale ma o połowę mniej.",
+      "napis": "Karpacz. Prawie jedna firma na każdego mieszkańca. Drugi jest Rewal, ale ma o połowę mniej.",
+      "wycinek": [8.45, 14.74]
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "lektor": "W typowej gminie jest jedna firma na dziesięciu mieszkańców.",
+      "napis": "W typowej gminie jest jedna firma na dziesięciu mieszkańców.",
+      "wycinek": [14.74, 18.32]
+    },
+    {
+      "teza": ["Dlaczego?"],
+      "lektor": "Jedno z wyjaśnień: pensjonaty, sklepy i wynajem dla turystów. Firm jest dużo, a mieszkańców mało.",
+      "wycinek": [18.32, 25.26]
+    },
+    {
+      "teza": ["A u ciebie?"],
+      "lektor": "Ile firm przypada na mieszkańców w twojej gminie? Napisz.",
+      "wycinek": [25.26, 29.15]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

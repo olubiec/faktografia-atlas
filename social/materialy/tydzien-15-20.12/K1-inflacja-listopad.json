@@ -1,0 +1,124 @@
+{
+  "nr": "K1",
+  "slug": "inflacja-listopad",
+  "data": "Ceny towarów i usług, listopad 2026",
+  "glos": "Mikail A (emx2zGfwHEge0NfDgmgA), eleven_v4",
+  "sceny": [
+    {
+      "typ": "liczba",
+      "teza": [
+        "Inflacja w listopadzie"
+      ],
+      "liczba": "3,1%",
+      "podpis": "wzrost cen rok do roku",
+      "lektor": "Ceny w listopadzie były o trzy i jedną dziesiątą procent wyższe niż rok temu.",
+      "start": 0
+    },
+    {
+      "typ": "koszyk",
+      "teza": [
+        "Po ludzku"
+      ],
+      "od": "100 zł",
+      "do": "103,10 zł",
+      "podpis": "ten sam koszyk zakupów rok później",
+      "lektor": "Po ludzku: za zakupy, za które rok temu płaciłeś sto złotych, dziś płacisz sto trzy złote i dziesięć groszy.",
+      "start": 4.8
+    },
+    {
+      "typ": "slupki",
+      "teza": [
+        "Ceny rosną wolniej"
+      ],
+      "slupki": [
+        {
+          "nazwa": "Październik",
+          "tekst": "3,5%",
+          "v": 3.5
+        },
+        {
+          "nazwa": "Listopad",
+          "tekst": "3,1%",
+          "v": 3.1
+        }
+      ],
+      "podpis": "Wobec października ceny spadły o 0,2%",
+      "lektor": "W październiku było trzy i pół procent, więc ceny rosną wolniej. W porównaniu z październikiem ceny nawet spadły, o dwie dziesiąte procent.",
+      "start": 12.0
+    },
+    {
+      "typ": "slupki",
+      "teza": [
+        "Usługi drożeją szybciej"
+      ],
+      "slupki": [
+        {
+          "nazwa": "Usługi",
+          "tekst": "+5,3%",
+          "v": 5.3
+        },
+        {
+          "nazwa": "Towary",
+          "tekst": "+2,3%",
+          "v": 2.3
+        }
+      ],
+      "lektor": "Usługi podrożały o pięć i trzy dziesiąte procent, a towary o dwa i trzy dziesiąte.",
+      "start": 20.5
+    },
+    {
+      "typ": "slupki",
+      "teza": [
+        "Co podrożało,",
+        "a co potaniało"
+      ],
+      "slupki": [
+        {
+          "nazwa": "Alkohol i papierosy",
+          "tekst": "+6,6%",
+          "v": 6.6
+        },
+        {
+          "nazwa": "Mieszkanie i energia",
+          "tekst": "+5,8%",
+          "v": 5.8
+        },
+        {
+          "nazwa": "Żywność i napoje",
+          "tekst": "+0,3%",
+          "v": 0.3
+        },
+        {
+          "nazwa": "Odzież i obuwie",
+          "tekst": "−3,4%",
+          "v": -3.4
+        }
+      ],
+      "lektor": "Najbardziej podrożały alkohol i papierosy, o sześć i sześć dziesiątych procent, oraz mieszkanie z energią, o pięć i osiem dziesiątych. Żywność ledwie drgnęła. A ubrania potaniały o trzy i cztery dziesiąte procent.",
+      "start": 25.85
+    },
+    {
+      "typ": "tekst",
+      "teza": [
+        "Czego ta liczba",
+        "nie mówi"
+      ],
+      "linie": [
+        "To średnia dla wszystkich.",
+        "Twój koszyk jest inny."
+      ],
+      "lektor": "Pamiętaj, że to średnia. Twój koszyk zależy od tego, ile wydajesz na jedzenie, a ile na mieszkanie czy paliwo.",
+      "start": 39.6
+    },
+    {
+      "typ": "liczba",
+      "teza": [
+        "Inflacja w listopadzie"
+      ],
+      "liczba": "3,1%",
+      "podpis": "A co podrożało u ciebie?",
+      "lektor": "Co u ciebie podrożało najbardziej? Napisz.",
+      "start": 46.0
+    }
+  ]
+}

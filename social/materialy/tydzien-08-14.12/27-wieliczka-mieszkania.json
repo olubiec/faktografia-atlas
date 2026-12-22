@@ -1,0 +1,165 @@
+{
+  "nr": "27",
+  "slug": "wieliczka-mieszkania",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Wieliczka buduje więcej niż Kraków.",
+  "wskaznik": "dwellings-per-1000",
+  "przedzialy": [
+    2,
+    4,
+    6,
+    10
+  ],
+  "podtytul": "Nowe mieszkania na 1000 mieszkańców, gminy, 2025",
+  "zaokraglenie": 1,
+  "teza": [
+    "Wieliczka buduje",
+    "więcej niż Kraków"
+  ],
+  "dlugosc": [
+    28,
+    50
+  ],
+  "sceny": [
+    {
+      "kamera": "1219053",
+      "zakresl": "1219053",
+      "liczba": {
+        "teryt": "1219053",
+        "podpis": "nowych mieszkań na 1000 mieszkańców, gmina {nazwa}"
+      },
+      "lektor": "Wieliczka buduje najwięcej mieszkań w całej Małopolsce. Więcej nawet niż Kraków.",
+      "wycinek": [
+        0,
+        5.16
+      ]
+    },
+    {
+      "kamera": [
+        "1219053",
+        "1261011"
+      ],
+      "etykiety": [
+        "1219053",
+        "1261011"
+      ],
+      "liczba": {
+        "teryt": "1219053",
+        "podpis": "na 1000 mieszkańców, {nazwa} · Kraków 9,8 · typowa gmina 2,8"
+      },
+      "lektor": "W dwa tysiące dwudziestym piątym oddano tu ponad trzynaście nowych mieszkań na tysiąc mieszkańców. W Krakowie niecałe dziesięć. W typowej gminie niecałe trzy.",
+      "napis": "W 2025 oddano tu ponad 13 nowych mieszkań na 1000 mieszkańców. W Krakowie niecałe 10. W typowej gminie niecałe 3.",
+      "wycinek": [
+        5.16,
+        15.45
+      ]
+    },
+    {
+      "kamera": "1219053",
+      "etykiety": [],
+      "wskaznik": "population",
+      "przedzialy": [
+        5000,
+        10000,
+        20000,
+        50000
+      ],
+      "podtytul": "Ludność, gminy, 1995",
+      "zaokraglenie": 0,
+      "liczba": {
+        "teryt": "1219053",
+        "rok": 1995,
+        "podpis": "mieszkańców, gmina {nazwa}, 1995"
+      },
+      "lektor": "W tysiąc dziewięćset dziewięćdziesiątym piątym gmina miała niecałe czterdzieści cztery tysiące mieszkańców.",
+      "napis": "W 1995 gmina miała niecałe 44 tys. mieszkańców.",
+      "wycinek": [
+        15.45,
+        21.02
+      ]
+    },
+    {
+      "podtytul": "Ludność, gminy, 2025",
+      "liczba": {
+        "teryt": "1219053",
+        "podpis": "mieszkańców, gmina {nazwa}, 2025"
+      },
+      "lektor": "Dziś ponad siedemdziesiąt.",
+      "napis": "Dziś ponad 70 tys.",
+      "wycinek": [
+        21.02,
+        23.24
+      ]
+    },
+    {
+      "wskaznik": "migration-balance",
+      "przedzialy": [
+        -4,
+        -2,
+        0,
+        4
+      ],
+      "podtytul": "Saldo migracji na 1000 mieszkańców, gminy, 2025",
+      "zaokraglenie": 1,
+      "liczba": {
+        "teryt": "1219053",
+        "podpis": "saldo migracji na 1000 osób, {nazwa} · typowa gmina −1,8"
+      },
+      "lektor": "Co roku więcej ludzi się tu wprowadza, niż wyprowadza. Na tysiąc mieszkańców przybywa dziesięć osób.",
+      "napis": "Co roku więcej ludzi się tu wprowadza, niż wyprowadza. Na 1000 mieszkańców przybywa 10 osób.",
+      "wycinek": [
+        23.24,
+        29.32
+      ]
+    },
+    {
+      "kamera": [
+        "1219053",
+        "1261011"
+      ],
+      "etykiety": [
+        "1219053",
+        "1261011"
+      ],
+      "teza": [
+        "Dlaczego?"
+      ],
+      "lektor": "Jedno z wyjaśnień: do Krakowa jest blisko, a działka czy mieszkanie poza miastem zwykle kosztują mniej. Tak samo rosną gminy wokół innych dużych miast.",
+      "wycinek": [
+        29.32,
+        38.64
+      ]
+    },
+    {
+      "kamera": "1219053",
+      "etykiety": [],
+      "teza": [
+        "A jak jest u ciebie?"
+      ],
+      "wskaznik": "dwellings-per-1000",
+      "przedzialy": [
+        2,
+        4,
+        6,
+        10
+      ],
+      "podtytul": "Nowe mieszkania na 1000 mieszkańców, gminy, 2025",
+      "zaokraglenie": 1,
+      "liczba": {
+        "teryt": "1219053",
+        "podpis": "nowych mieszkań na 1000 mieszkańców, gmina {nazwa}"
+      },
+      "lektor": "Mieszkasz pod Krakowem? Napisz, czy u ciebie też tak się buduje.",
+      "wycinek": [
+        38.64,
+        42.24
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

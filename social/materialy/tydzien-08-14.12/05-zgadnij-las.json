@@ -1,0 +1,128 @@
+{
+  "nr": "05",
+  "slug": "zgadnij-las",
+  "wskaznik": "forest-cover",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Lesistość gmin.",
+  "podtytul": "Lesistość, % powierzchni, gminy, 2025",
+  "przedzialy": [
+    10,
+    20,
+    30,
+    50
+  ],
+  "zaokraglenie": 1,
+  "teza": [
+    "Gdzie w Polsce jest",
+    "najwięcej lasu?"
+  ],
+  "dlugosc": [
+    25,
+    55
+  ],
+  "sceny": [
+    {
+      "kamera": [
+        "1821022",
+        "2005022",
+        "0201052"
+      ],
+      "zagadka": true,
+      "etykiety": [
+        "1821022",
+        "2005022",
+        "0201052"
+      ],
+      "lektor": "Zgadnij, w której gminie w Polsce las zajmuje największą część powierzchni. Cisna, Białowieża czy Osiecznica?",
+      "pauza": 3,
+      "wycinek": [
+        0,
+        8.02
+      ]
+    },
+    {
+      "zakresl": "1821022",
+      "liczba": {
+        "teryt": "1821022",
+        "podpis": "% powierzchni pod lasem, gmina {nazwa}"
+      },
+      "lektor": "Cisna w Bieszczadach. Las to tam ponad osiemdziesiąt osiem procent gminy. Białowieża przegrywa o włos: prawie osiemdziesiąt osiem.",
+      "napis": "Cisna w Bieszczadach. Las to tam ponad 88% gminy. Białowieża przegrywa o włos: prawie 88.",
+      "wycinek": [
+        8.02,
+        16.68
+      ]
+    },
+    {
+      "liczba": {
+        "teryt": "1821022",
+        "podpis": "% pod lasem, {nazwa} · typowa gmina: 22%"
+      },
+      "lektor": "A w typowej gminie las zajmuje dwadzieścia dwa procent.",
+      "napis": "A w typowej gminie las zajmuje 22%.",
+      "wycinek": [
+        16.68,
+        20.18
+      ]
+    },
+    {
+      "kamera": [
+        "2209011",
+        "1421011",
+        "2804032",
+        "1204032"
+      ],
+      "etykiety": [
+        "2209011",
+        "1421011",
+        "2804032",
+        "1204032"
+      ],
+      "zakresl": "2209011",
+      "liczba": {
+        "teryt": "2209011",
+        "podpis": "% pod lasem, {nazwa} · las = min. 10 arów"
+      },
+      "teza": [
+        "Tu las to",
+        "okrągłe zero"
+      ],
+      "lektor": "A drugi koniec? W siedemnastu gminach las w statystyce to okrągłe zero. Nie znaczy to, że nie ma tam ani jednego drzewa. Lasem jest dopiero zwarty teren od dziesięciu arów, więc park czy drzewa przy drodze się nie liczą.",
+      "napis": "A drugi koniec? W 17 gminach las w statystyce to okrągłe zero. Nie znaczy to, że nie ma tam ani jednego drzewa. Lasem jest dopiero zwarty teren od 10 arów, więc park czy drzewa przy drodze się nie liczą.",
+      "wycinek": [
+        20.18,
+        33.5
+      ]
+    },
+    {
+      "kamera": [
+        "2804032",
+        "1204032"
+      ],
+      "etykiety": [
+        "2804032",
+        "1204032"
+      ],
+      "zakresl": "2804032",
+      "liczba": {
+        "teryt": "2804032",
+        "podpis": "% pod lasem, gmina {nazwa}"
+      },
+      "teza": [
+        "Ile lasu jest",
+        "u ciebie?"
+      ],
+      "lektor": "Takie zero mają głównie miasta, jak Malbork czy Piastów. Ale też wsie: Gronowo Elbląskie na Żuławach i Gręboszów nad Wisłą. Tam od wieków są pola uprawne. A ile lasu jest u ciebie? Napisz gminę.",
+      "wycinek": [
+        33.5,
+        46.32
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

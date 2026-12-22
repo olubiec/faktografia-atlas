@@ -1,0 +1,94 @@
+{
+  "nr": "N18",
+  "slug": "metry-zgadnij",
+  "format": "F7 / E",
+  "publikacja": "sob 19.12, 12:30",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Metry mieszkania na osobę.",
+  "wskaznik": "dwelling-area-per-person",
+  "przedzialy": [
+    29,
+    32,
+    35,
+    41
+  ],
+  "podtytul": "Powierzchnia mieszkań na osobę, m², gminy, 2025",
+  "teza": [
+    "Zgadnij gminę"
+  ],
+  "dlugosc": [
+    25,
+    40
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "zagadka": true,
+      "lektor": "Zgadnij: w której gminie w Polsce na jednego mieszkańca przypada najwięcej metrów mieszkania?",
+      "wycinek": [
+        0,
+        6.7
+      ]
+    },
+    {
+      "kamera": "32",
+      "zagadka": true,
+      "pauza": 3,
+      "lektor": "Podpowiedź: to nad morzem. Masz trzy sekundy.",
+      "wycinek": [
+        6.7,
+        9.2
+      ]
+    },
+    {
+      "kamera": "3207013",
+      "zakresl": "3207013",
+      "liczba": {
+        "teryt": "3207013",
+        "podpis": "m² na osobę, {nazwa}"
+      },
+      "lektor": "Dziwnów. Dziewięćdziesiąt siedem metrów kwadratowych na osobę. Drugie Mielno, prawie tyle samo.",
+      "napis": "Dziwnów. 97 m² na osobę. Drugie Mielno, prawie tyle samo.",
+      "wycinek": [
+        9.2,
+        15.85
+      ]
+    },
+    {
+      "kamera": "polska",
+      "zakresl": null,
+      "lektor": "W typowej gminie trzydzieści dwa metry, trzy razy mniej.",
+      "napis": "W typowej gminie 32 m², trzy razy mniej.",
+      "wycinek": [
+        15.85,
+        19.47
+      ]
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "lektor": "Jedno z wyjaśnień: dużo mieszkań wakacyjnych, a mało osób zameldowanych na stałe.",
+      "wycinek": [
+        19.47,
+        24.79
+      ]
+    },
+    {
+      "teza": [
+        "A u ciebie?"
+      ],
+      "lektor": "A ile metrów wypada na osobę u ciebie? Napisz.",
+      "wycinek": [
+        24.79,
+        27.95
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

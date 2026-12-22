@@ -1,0 +1,139 @@
+{
+  "nr": "N31",
+  "slug": "dobra-wies-x3",
+  "format": "F6 / D",
+  "publikacja": "nd 27.12, 20:00",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Liczba mieszkańców.",
+  "wskaznik": "population",
+  "przedzialy": [
+    5000,
+    10000,
+    20000,
+    50000
+  ],
+  "podtytul": "Liczba mieszkańców, gminy, 2025",
+  "teza": [
+    "Ta wieś urosła",
+    "ponad trzy razy"
+  ],
+  "dlugosc": [
+    25,
+    45
+  ],
+  "sceny": [
+    {
+      "kamera": "3211012",
+      "zakresl": "3211012",
+      "liczba": {
+        "teryt": "3211012",
+        "rok": 2002,
+        "podpis": "mieszkańców w 2002 roku, {nazwa}"
+      },
+      "napis": "Z 9,5 tysiąca do ponad 31 tysięcy ludzi.",
+      "lektor": "Z dziewięciu i pół tysiąca do ponad trzydziestu jeden tysięcy ludzi.",
+      "wycinek": [
+        0.0,
+        4.16
+      ]
+    },
+    {
+      "liczba": {
+        "teryt": "3211012",
+        "podpis": "mieszkańców dziś, {nazwa}"
+      },
+      "lektor": "I to nie jest miasto, tylko gmina wiejska.",
+      "wycinek": [
+        4.16,
+        7.0
+      ]
+    },
+    {
+      "liczba": {
+        "iloraz": [
+          "3211012",
+          "3211012"
+        ],
+        "rok": [
+          2025,
+          2002
+        ],
+        "zaokraglenie": 1,
+        "podpis": "tyle razy więcej niż w 2002 roku"
+      },
+      "napis": "Dobra pod Szczecinem, od 2002 roku.",
+      "lektor": "Dobra pod Szczecinem, od dwa tysiące drugiego roku.",
+      "wycinek": [
+        7.0,
+        10.38
+      ]
+    },
+    {
+      "kamera": "3021052",
+      "zakresl": "3021052",
+      "liczba": {
+        "teryt": "3021052",
+        "podpis": "mieszkańców dziś, {nazwa} (w 2002: 11 tys.)"
+      },
+      "napis": "Prawie tak samo Dopiewo pod Poznaniem: z 11 do ponad 37 tysięcy.",
+      "lektor": "Prawie tak samo Dopiewo pod Poznaniem: z jedenastu do ponad trzydziestu siedmiu tysięcy.",
+      "wycinek": [
+        10.38,
+        15.96
+      ]
+    },
+    {
+      "kamera": [
+        "2211052",
+        "2814112"
+      ],
+      "zakresl": null,
+      "etykiety": [
+        "2211052",
+        "2814112"
+      ],
+      "liczba": null,
+      "lektor": "Zaraz za nimi Kosakowo pod Gdynią i Stawiguda pod Olsztynem.",
+      "wycinek": [
+        15.96,
+        19.96
+      ]
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "kamera": [
+        "3262011",
+        "3211012"
+      ],
+      "etykiety": [
+        "3262011",
+        "3211012"
+      ],
+      "lektor": "Jedno z wyjaśnień: ludzie z miasta budują domy tuż za jego granicą. Ciszej, taniej, a do pracy dalej blisko.",
+      "wycinek": [
+        19.96,
+        27.0
+      ]
+    },
+    {
+      "teza": [
+        "A u ciebie?"
+      ],
+      "kamera": "polska",
+      "etykiety": [],
+      "lektor": "Twoja gmina rośnie czy maleje? Napisz.",
+      "wycinek": [
+        27.0,
+        29.88
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

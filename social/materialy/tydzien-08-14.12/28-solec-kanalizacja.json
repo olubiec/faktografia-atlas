@@ -1,0 +1,181 @@
+{
+  "nr": "28",
+  "slug": "solec-kanalizacja",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Solec nad Wisłą.",
+  "wskaznik": "sewerage-share",
+  "przedzialy": [
+    15,
+    30,
+    55,
+    75
+  ],
+  "podtytul": "Mieszkańcy z kanalizacją, %, gminy, 2025",
+  "zaokraglenie": 1,
+  "teza": [
+    "Solec nad Wisłą:",
+    "prawie bez kanalizacji"
+  ],
+  "dlugosc": [
+    28,
+    60
+  ],
+  "sceny": [
+    {
+      "kamera": "1409063",
+      "zakresl": "1409063",
+      "liczba": {
+        "teryt": "1409063",
+        "podpis": "% mieszkańców z kanalizacją, {nazwa} · typowa gmina 53,5%"
+      },
+      "lektor": "W Solcu nad Wisłą do kanalizacji podłączonych jest niecałe sześć procent mieszkańców. W typowej gminie ponad połowa.",
+      "napis": "W Solcu nad Wisłą do kanalizacji podłączonych jest niecałe 6% mieszkańców. W typowej gminie ponad połowa.",
+      "wycinek": [
+        0,
+        7.36
+      ]
+    },
+    {
+      "teza": [
+        "Solec nad Wisłą",
+        "w liczbach"
+      ],
+      "wskaznik": "density",
+      "przedzialy": [
+        30,
+        50,
+        100,
+        300
+      ],
+      "podtytul": "Gęstość zaludnienia, os./km², gminy, 2025",
+      "zaokraglenie": 0,
+      "liczba": {
+        "teryt": "1409063",
+        "podpis": "os./km², {nazwa} · typowa gmina 61,5"
+      },
+      "lektor": "Gmina jest rzadko zaludniona. Na kilometrze kwadratowym mieszka tu trzydzieści cztery osoby. W typowej gminie ponad sześćdziesiąt.",
+      "napis": "Gmina jest rzadko zaludniona. Na kilometrze kwadratowym mieszka tu 34 osoby. W typowej gminie ponad 60.",
+      "wycinek": [
+        7.36,
+        15.22
+      ]
+    },
+    {
+      "wskaznik": "population",
+      "przedzialy": [
+        5000,
+        10000,
+        20000,
+        50000
+      ],
+      "podtytul": "Ludność, gminy, 2021",
+      "rok": 2021,
+      "liczba": {
+        "teryt": "1409063",
+        "rok": 2021,
+        "podpis": "mieszkańców, {nazwa}, 2021"
+      },
+      "lektor": "Ludzi ubywa. W dwa tysiące dwudziestym pierwszym było ponad cztery tysiące sześćset mieszkańców,",
+      "napis": "Ludzi ubywa. W 2021 było ponad 4600 mieszkańców,",
+      "wycinek": [
+        15.22,
+        21.0
+      ]
+    },
+    {
+      "rok": 2025,
+      "podtytul": "Ludność, gminy, 2025",
+      "liczba": {
+        "teryt": "1409063",
+        "podpis": "mieszkańców, {nazwa}, 2025"
+      },
+      "lektor": "dziś cztery tysiące czterysta.",
+      "napis": "dziś 4400.",
+      "wycinek": [
+        21.0,
+        23.48
+      ]
+    },
+    {
+      "wskaznik": "share-65plus",
+      "przedzialy": [
+        16,
+        20,
+        24,
+        28
+      ],
+      "podtytul": "Osoby 65+, % mieszkańców, gminy, 2025",
+      "zaokraglenie": 1,
+      "liczba": {
+        "teryt": "1409063",
+        "podpis": "% mieszkańców 65+, {nazwa} · typowa gmina 20,2%"
+      },
+      "lektor": "Osoby po sześćdziesiątym piątym roku życia to tu prawie dwadzieścia osiem procent mieszkańców. W typowej gminie dwadzieścia.",
+      "napis": "Osoby 65+ to tu prawie 28% mieszkańców. W typowej gminie 20%.",
+      "wycinek": [
+        23.48,
+        30.4
+      ]
+    },
+    {
+      "wskaznik": "unemployed-share-working-age",
+      "przedzialy": [
+        3,
+        4.5,
+        6,
+        8
+      ],
+      "podtytul": "Bezrobotni, % osób w wieku produkcyjnym, gminy, 2025",
+      "zaokraglenie": 1,
+      "liczba": {
+        "teryt": "1409063",
+        "podpis": "% w wieku produkcyjnym bez pracy, {nazwa} · typowa gmina 4,4%"
+      },
+      "lektor": "Bezrobotnych jest dwa razy więcej niż w typowej gminie: ponad dziewięć procent ludzi w wieku produkcyjnym.",
+      "napis": "Bezrobotnych jest 2 razy więcej niż w typowej gminie: ponad 9% ludzi w wieku produkcyjnym.",
+      "wycinek": [
+        30.4,
+        36.68
+      ]
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "wskaznik": "sewerage-share",
+      "przedzialy": [
+        15,
+        30,
+        55,
+        75
+      ],
+      "podtytul": "Mieszkańcy z kanalizacją, %, gminy, 2025",
+      "zaokraglenie": 1,
+      "liczba": {
+        "teryt": "1409063",
+        "podpis": "% mieszkańców z kanalizacją, {nazwa} · typowa gmina 53,5%"
+      },
+      "lektor": "Wracając do kanalizacji: reszta domów ma szamba albo przydomowe oczyszczalnie. Możliwe, że przy tak rzadkiej zabudowie rury do każdego domu byłyby za drogie. Liczby tego nie rozstrzygają.",
+      "wycinek": [
+        36.68,
+        48.28
+      ]
+    },
+    {
+      "teza": [
+        "A jak jest u ciebie?"
+      ],
+      "lektor": "Mieszkasz w małej gminie? Napisz którą, sprawdzę.",
+      "wycinek": [
+        48.28,
+        51.44
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

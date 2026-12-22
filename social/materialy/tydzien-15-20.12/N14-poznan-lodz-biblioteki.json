@@ -1,0 +1,115 @@
+{
+  "nr": "N14",
+  "slug": "poznan-lodz-biblioteki",
+  "format": "F2 / C",
+  "publikacja": "czw 17.12, 17:30",
+  "poziom": "powiat",
+  "rok": 2025,
+  "tytul": "Poznań i Łódź.",
+  "wskaznik": "library-readers-per-1000",
+  "przedzialy": [
+    100,
+    125,
+    150,
+    250
+  ],
+  "podtytul": "Czytelnicy bibliotek publicznych na 1000 mieszkańców, powiaty, 2025",
+  "teza": [
+    "Poznań czy Łódź?"
+  ],
+  "dlugosc": [
+    25,
+    45
+  ],
+  "sceny": [
+    {
+      "kamera": [
+        "3064",
+        "1061"
+      ],
+      "etykiety": [
+        "3064",
+        "1061"
+      ],
+      "lektor": "Gdzie więcej ludzi chodzi do biblioteki: w Poznaniu czy w Łodzi?",
+      "wycinek": [
+        0,
+        3.89
+      ],
+      "zagadka": true,
+      "pauza": 3
+    },
+    {
+      "kamera": [
+        "3064",
+        "1061"
+      ],
+      "zakresl": "1061",
+      "liczba": {
+        "teryt": "1061",
+        "podpis": "czytelników na 1000 mieszkańców, Łódź"
+      },
+      "lektor": "W Łodzi. Dwustu dziesięciu czytelników na tysiąc mieszkańców.",
+      "napis": "W Łodzi. 210 czytelników na tysiąc mieszkańców.",
+      "wycinek": [
+        3.89,
+        8.12
+      ]
+    },
+    {
+      "kamera": "3064",
+      "zakresl": "3064",
+      "liczba": {
+        "teryt": "3064",
+        "podpis": "czytelników na 1000 mieszkańców, Poznań"
+      },
+      "lektor": "W Poznaniu stu dwudziestu dziewięciu. W typowym powiecie stu szesnastu.",
+      "napis": "W Poznaniu 129. W typowym powiecie 116.",
+      "wycinek": [
+        8.12,
+        12.81
+      ]
+    },
+    {
+      "kamera": [
+        "3064",
+        "1061"
+      ],
+      "etykiety": [
+        "3064",
+        "1061"
+      ],
+      "zakresl": null,
+      "teza": [
+        "Kiedyś odwrotnie"
+      ],
+      "lektor": "A dwadzieścia lat temu było odwrotnie: więcej czytelników miał Poznań.",
+      "wycinek": [
+        12.81,
+        17.26
+      ]
+    },
+    {
+      "lektor": "Od tego czasu w Poznaniu ubyło ich prawie o jedną trzecią, a w Łodzi przybyło.",
+      "wycinek": [
+        17.26,
+        22.2
+      ]
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "lektor": "Dane nie mówią, dlaczego. A ty masz kartę biblioteczną? Napisz, z jakiego miasta.",
+      "wycinek": [
+        22.2,
+        27.72
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

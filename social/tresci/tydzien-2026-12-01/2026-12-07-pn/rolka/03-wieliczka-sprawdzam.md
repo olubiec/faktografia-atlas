@@ -1,1 +1,0 @@
-../../../../rolki/03-wieliczka-sprawdzam.md

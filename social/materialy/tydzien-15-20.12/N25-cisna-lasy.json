@@ -1,0 +1,76 @@
+{
+  "nr": "N25",
+  "slug": "cisna-lasy",
+  "format": "F3 / B",
+  "publikacja": "rezerwa (np. 19.12 lub 21.12)",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Lasy w gminach.",
+  "wskaznik": "forest-cover",
+  "przedzialy": [
+    10,
+    25,
+    40,
+    60
+  ],
+  "podtytul": "Lesistość, % powierzchni gminy, 2025",
+  "teza": [
+    "Najbardziej leśna",
+    "gmina w Polsce"
+  ],
+  "dlugosc": [
+    18,
+    45
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Która gmina w Polsce jest najbardziej zalesiona? Szukaj na południowym wschodzie.",
+      "wycinek": [
+        0,
+        4.99
+      ],
+      "zagadka": true,
+      "pauza": 3
+    },
+    {
+      "kamera": "1821022",
+      "zakresl": "1821022",
+      "liczba": {
+        "teryt": "1821022",
+        "podpis": "% powierzchni to lasy, {nazwa}"
+      },
+      "lektor": "Cisna w Bieszczadach: lasy zajmują ponad osiemdziesiąt osiem procent powierzchni. W typowej gminie dwadzieścia dwa procent.",
+      "napis": "Cisna: lasy to ponad 88% powierzchni. W typowej gminie 22%.",
+      "wycinek": [
+        4.99,
+        12.87
+      ]
+    },
+    {
+      "teza": [
+        "Cztery razy więcej"
+      ],
+      "lektor": "Cztery razy więcej lasu niż w typowej gminie.",
+      "wycinek": [
+        12.87,
+        15.88
+      ]
+    },
+    {
+      "teza": [
+        "A u ciebie?"
+      ],
+      "lektor": "Ile lasu jest w twojej gminie? Sprawdź na mapie i napisz.",
+      "wycinek": [
+        15.88,
+        19.72
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "nr": "N22",
+  "slug": "lutowiska-pusto",
+  "format": "F3 / B",
+  "publikacja": "pt 18.12, 20:00",
+  "poziom": "gmina",
+  "rok": 2025,
+  "tytul": "Ludzie na kilometr.",
+  "wskaznik": "density",
+  "przedzialy": [
+    20,
+    60,
+    150,
+    500
+  ],
+  "podtytul": "Mieszkańcy na km², gminy, 2025",
+  "teza": [
+    "Najpustsza gmina",
+    "w Polsce"
+  ],
+  "dlugosc": [
+    25,
+    45
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Gdzie w Polsce jest najmniej ludzi na kilometr kwadratowy? W Bieszczadach.",
+      "wycinek": [
+        0,
+        4.93
+      ],
+      "zagadka": true,
+      "pauza": 3
+    },
+    {
+      "kamera": "1801052",
+      "zakresl": "1801052",
+      "liczba": {
+        "teryt": "1801052",
+        "podpis": "osoby na km², {nazwa}"
+      },
+      "lektor": "Gmina Lutowiska: cztery osoby na kilometr kwadratowy. W typowej gminie jest ich ponad sześćdziesiąt.",
+      "napis": "Gmina Lutowiska: 4 osoby na km². W typowej gminie ponad 60.",
+      "wycinek": [
+        4.93,
+        11.47
+      ]
+    },
+    {
+      "kamera": "1434031",
+      "zakresl": "1434031",
+      "teza": [
+        "A najgęściej?"
+      ],
+      "liczba": {
+        "teryt": "1434031",
+        "podpis": "osób na km², {nazwa}"
+      },
+      "lektor": "A w Ząbkach pod Warszawą ponad cztery tysiące. Tysiąc razy więcej.",
+      "napis": "W Ząbkach pod Warszawą ponad 4000. Tysiąc razy więcej.",
+      "wycinek": [
+        11.47,
+        16.3
+      ]
+    },
+    {
+      "teza": [
+        "Dlaczego?"
+      ],
+      "lektor": "Jedno z wyjaśnień: góry i lasy, mało pól i miast. Ludzie osiedlają się tam, gdzie jest praca i płaski teren.",
+      "wycinek": [
+        16.3,
+        23.79
+      ]
+    },
+    {
+      "teza": [
+        "A u ciebie?"
+      ],
+      "lektor": "Ile osób na kilometr jest u ciebie? Napisz.",
+      "wycinek": [
+        23.79,
+        26.83
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}
