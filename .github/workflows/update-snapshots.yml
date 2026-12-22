@@ -1,6 +1,6 @@
 name: Update snapshots
 
-# Zrzuty wzorcowe /design powstają TYLKO tutaj (obraz Playwright jak w CI), na gałęzi PR.
+# Zrzuty wzorcowe (wszystkie spec-e z toHaveScreenshot: /design, c07 i kolejne) powstają TYLKO tutaj (obraz Playwright jak w CI), na gałęzi PR.
 # Uruchomienie: etykieta `aktualizuj-zrzuty` na PR albo ręcznie (Run workflow z nazwą gałęzi PR).
 # Odmowa dla main. Po commicie workflow zdejmuje etykietę i uruchamia CI przez workflow_dispatch
 # (commity robota same CI nie uruchamiają). Bez automatycznego scalania: różnice ogląda właściciel.
@@ -64,8 +64,16 @@ jobs:
       - name: Build
         run: pnpm build
 
+      # Wszystkie spec-e z toHaveScreenshot (lista liczona z plików, nowe dochodzą same).
+      # Inny czerwony test w tych plikach nie blokuje zapisu wzorców – pokaże go CI na gałęzi.
       - name: Update Playwright snapshots
-        run: pnpm exec playwright test tests/e2e/design.spec.ts --update-snapshots
+        shell: bash
+        run: |
+          SPECS=$(grep -l 'toHaveScreenshot' tests/e2e/*.spec.ts | tr '\n' ' ')
+          echo "Spec-e ze zrzutami: $SPECS"
+          [ -n "$SPECS" ] || { echo "Brak spec-ów ze zrzutami."; exit 0; }
+          pnpm exec playwright test $SPECS --update-snapshots \
+            || echo "::warning::Część testów w tych plikach nie przeszła – wzorce zapisuję mimo to, sprawdź CI."
 
       - name: Zapisz zrzuty na gałęzi PR
         id: commit
@@ -74,13 +82,13 @@ jobs:
           git config --global --add safe.directory "$GITHUB_WORKSPACE"
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add tests/e2e/design.spec.ts-snapshots/
+          git add tests/e2e/*-snapshots/
           if git diff --staged --quiet; then
             echo "Brak zmian w zrzutach."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
             git diff --staged --name-only > "$RUNNER_TEMP/zmienione.txt"
-            git commit -m "chore: aktualizacja zrzutów /design (workflow Update snapshots)"
+            git commit -m "chore: aktualizacja zrzutów wzorcowych (workflow Update snapshots)"
             git push origin "HEAD:refs/heads/$BRANCH"
             echo "changed=true" >> "$GITHUB_OUTPUT"
           fi
@@ -98,6 +106,6 @@ jobs:
               || echo "::warning::Nie udało się uruchomić CI na $BRANCH (gałąź bez workflow_dispatch). Uruchom CI ręcznie: Actions → CI → Run workflow na tej gałęzi."
             if [ -n "$PR_NUMBER" ]; then
               gh api -X POST "repos/$GITHUB_REPOSITORY/issues/$PR_NUMBER/comments" \
-                -f body="Zrzuty /design odświeżone w CI (obraz Playwright). Zmienione pliki: $(tr '\n' ' ' < "$RUNNER_TEMP/zmienione.txt"). Obejrzyj różnice w zakładce Files changed; scalenie ręczne." >/dev/null
+                -f body="Zrzuty wzorcowe odświeżone w CI (obraz Playwright). Zmienione pliki: $(tr '\n' ' ' < "$RUNNER_TEMP/zmienione.txt"). Obejrzyj różnice w zakładce Files changed; scalenie ręczne." >/dev/null
             fi
           fi
