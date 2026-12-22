@@ -105,7 +105,7 @@ describe('Kalendarz: wyzwalanie po robotach (bez pętli)', () => {
   });
   it('żaden workflow nie startuje po innym (workflow_run) – bez łańcuchów i pętli', () => {
     for (const f of readdirSync(DIR).filter((x) => x.endsWith('.yml'))) {
-      expect(readFileSync(`${DIR}/${f}`, 'utf8'), f).not.toMatch(/^\s*workflow_run:/m);
+      expect(`${f}:${readFileSync(`${DIR}/${f}`, 'utf8')}`).not.toMatch(/^\s*workflow_run:/m);
     }
   });
   it('ma cron co 6 godzin', () => {
