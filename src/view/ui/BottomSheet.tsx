@@ -24,7 +24,6 @@ function SheetHeaderControls({
   const isExpanded = currentSnap === 2;
 
   const handleToggleExpand = () => {
-    console.log('[BottomSheet] handleToggleExpand CALLED! currentSnap =', currentSnap, 'isExpanded =', isExpanded);
     if (isExpanded) {
       snapTo(1);
     } else {
