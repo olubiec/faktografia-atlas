@@ -6,7 +6,7 @@ Jedna lista na wszystko, co nie jest teraz w robocie. Pełne opisy dawnych zada�
 Status: **pilne** – psuje coś teraz · **gotowe do zlecenia** – warunki spełnione, można rozpisać · **poczekalnia** – czeka na decyzję albo pomiar · **odłożone** – świadomie na później · **wstrzymane** – zatrzymane decyzją właściciela · **niedokończone** – zaczęte w dawnych falach, niezrobione.
 
 ## Pilne
-- T01b – Resztki dopasowania e2e (czerwone testy naprawione 22.12). Zostało: `fix6-touch-interrupt.spec.ts:55` chwiejny (ok. 1 na 4 próby na wolnym komputerze, tak samo przed poprawkami): po dotknięciu mapy w trakcie ruchu powiększenie przesuwa się o ok. 0,05–0,06 przy progu 0,05; ustalić przyczynę, progu nie luzować. Limit czasu CI 20 minut bywa za krótki. Niezrobione też: axe `label-content-name-mismatch`. · pilne
+- T01b – Resztki dopasowania e2e (czerwone testy naprawione 22.12). Zostało: `fix6-touch-interrupt.spec.ts:55` chwiejny (ok. 1 na 4 próby na wolnym komputerze, tak samo przed poprawkami): po dotknięciu mapy w trakcie ruchu powiększenie przesuwa się o ok. 0,05–0,06 przy progu 0,05; ustalić przyczynę, progu nie luzować. Niezrobione też: axe `label-content-name-mismatch`. · pilne
 
 ## Gotowe do zlecenia
 - POR1 – `/porownaj` bez `w=` w adresie: dodany albo usunięty wskaźnik znika po odświeżeniu, bo `cleanupLegacyStorage` przy starcie kasuje zapisaną listę. Naprawa: zmianę listy zapisywać w adresie (`useCompareList.ts`), tak jak przy linku z panelu odkryć. · gotowe do zlecenia

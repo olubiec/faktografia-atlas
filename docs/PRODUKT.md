@@ -73,7 +73,7 @@ Osoba chce w minutę: (1) zobaczyć, jak jej gmina lub powiat wypada na tle inny
 ## 4. Profil miejsca (komputer: kolumna 440 px obok mapy; telefon: dolny arkusz)
 - Nagłówek: rodzaj i nazwa („Gmina miejsko-wiejska Wadowice”), TERYT (jako tekst), ×. Zakładki: **Przegląd** · **Gminy (n)** / **Powiaty (n)** · **Porównaj z innym miejscem**. Nic nie jest nałożone na mapę; na telefonie mapa nad arkuszem pozostaje dotykalna (40% → pełna wysokość).
 - **Przegląd:** blok bieżącego wskaźnika (nazwa, rok, DUŻA liczba, „149. z 380” w jednym zakreśleniu) z przyciskiem **„Zmień wskaźnik”**, który otwiera to samo menu danych (§3.3), nie osobną listę; ranking jednostek w województwie (słupki, wybrane wyróżnione); sekcja **„Co wyróżnia {miejsce}”** (W38-H03, docs/CIEKAWOSTKI.md §C9: 4–8 kart wyróżników z całej biblioteki GUS – etykieta typu, duża liczba, zdanie, mini-kontekst, źródło, „Pokaż na mapie” ustawia wskaźnik i rok mapy; fakt główny na pełną szerokość, reszta w 2 kolumnach od ok. 600 px szerokości pola, na wąskim polu 4 karty i „Pokaż wszystkie (n)”; bez zakreślenia `korekta`); pod nią, bez zmian, **stały zestaw 7 podstawowych wskaźników** (Ludność ogółem · Gęstość zaludnienia · Przyrost naturalny · Saldo migracji · Udział ludności 65+ · Stopa bezrobocia · Przeciętne wynagrodzenie), klik w wiersz rozwija wykres lat, objaśnienie i „Pokaż na mapie”.
-- „Kopiuj link”, źródło. Nie ma listy użytkownika, „+ Dodaj wskaźnik” ani „Moich wskaźników”.
+- „Kopiuj link”, źródło. Przycisk „Dodaj wskaźnik” dokłada wskaźnik do otwartego profilu; po odświeżeniu strony znika. Nie ma zapisanej listy użytkownika ani „Moich wskaźników”.
 - Zapisany w przeglądarce klucz dawnych „Moich wskaźników” jest usuwany po cichu.
 
 ### 4a. Porównanie dwóch miejsc (w profilu)
