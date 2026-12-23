@@ -1,0 +1,108 @@
+{
+  "nr": "P11",
+  "slug": "bezrobocie-lata",
+  "seria": "Lata lecą",
+  "publikacja": "pt 8.01, 17:30",
+  "motyw": "noc",
+  "rok": 2025,
+  "teza": [
+    "Tak gasło",
+    "bezrobocie"
+  ],
+  "dlugosc": [
+    14,
+    30
+  ],
+  "wskaznik": "unemployed-share-working-age",
+  "poziom": "powiat",
+  "zaokraglenie": 1,
+  "podtytul": "Bezrobotni, % osób w wieku produkcyjnym",
+  "przedzialy": [
+    5,
+    8,
+    12,
+    15
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "rok": 2003,
+      "liczba": {
+        "ile": {
+          "min": 15
+        },
+        "podpis": "powiatów z 379: bezrobotni to 15% lub więcej"
+      },
+      "lektor": "Tak wyglądało bezrobocie w Polsce w dwa tysiące trzecim roku."
+    },
+    {
+      "teza": [
+        "Jasne: więcej",
+        "ludzi bez pracy"
+      ],
+      "lata": [
+        2003,
+        2025
+      ],
+      "liczba": {
+        "ile": {
+          "min": 15
+        },
+        "podpis": "bezrobotni wśród osób w wieku produkcyjnym"
+      },
+      "lektor": "Im jaśniej, tym więcej ludzi bez pracy. Patrz rok po roku."
+    },
+    {
+      "teza": [
+        "Było 185.",
+        "Dziś 0"
+      ],
+      "liczba": {
+        "ile": {
+          "min": 15
+        },
+        "podpis": "powiatów: bezrobotni to 15% lub więcej"
+      },
+      "lektor": "Powiatów, w których bez pracy jest co najmniej piętnaście procent, było sto osiemdziesiąt pięć. Dziś nie ma żadnego."
+    },
+    {
+      "teza": [
+        "Gołdap",
+        "w 2003 roku"
+      ],
+      "kamera": "2818",
+      "zakresl": "2818",
+      "liczba": {
+        "teryt": "2818",
+        "rok": 2003,
+        "podpis": "% bezrobotnych, powiat gołdapski, 2003"
+      },
+      "lektor": "W powiecie gołdapskim było dwadzieścia osiem procent."
+    },
+    {
+      "teza": [
+        "Gołdap",
+        "dziś"
+      ],
+      "liczba": {
+        "teryt": "2818",
+        "podpis": "% bezrobotnych, powiat gołdapski, 2025"
+      },
+      "lektor": "Teraz są cztery."
+    },
+    {
+      "teza": [
+        "Pamiętasz,",
+        "jak było?"
+      ],
+      "kamera": "polska",
+      "zakresl": null,
+      "lektor": "Pamiętasz, jak było u ciebie?"
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

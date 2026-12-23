@@ -1,0 +1,53 @@
+{
+  "nr": "P01",
+  "slug": "polowa-polski",
+  "seria": "Światła",
+  "publikacja": "pn 28.12, 17:30",
+  "motyw": "noc",
+  "rok": 2025,
+  "teza": [
+    "Połowa Polski",
+    "mieszka tutaj"
+  ],
+  "dlugosc": [
+    14,
+    30
+  ],
+  "odsiew": {},
+  "sceny": [
+    {
+      "kamera": "polska",
+      "gas": {
+        "wskaznik": "population",
+        "min": 25847
+      },
+      "lektor": "Połowa Polaków mieszka tylko tutaj."
+    },
+    {
+      "teza": [
+        "Zostały",
+        "232 gminy"
+      ],
+      "lektor": "Zostały {zostalo} {gmin}. Z dwóch i pół tysiąca."
+    },
+    {
+      "teza": [
+        "Druga połowa:",
+        "cała reszta"
+      ],
+      "lektor": "To niecałe osiem procent powierzchni kraju. Druga połowa ludzi mieszka na całej reszcie."
+    },
+    {
+      "teza": [
+        "Twoja świeci",
+        "czy zgasła?"
+      ],
+      "lektor": "Twoja gmina świeci czy zgasła?"
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

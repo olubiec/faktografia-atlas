@@ -1,0 +1,84 @@
+{
+  "nr": "P04",
+  "slug": "starzenie-powiaty",
+  "seria": "Lata lecą",
+  "publikacja": "pt 1.01, 17:30",
+  "motyw": "noc",
+  "rok": 2025,
+  "teza": [
+    "Polska 2003–2025:",
+    "co piąty ma 65+"
+  ],
+  "dlugosc": [
+    14,
+    30
+  ],
+  "wskaznik": "share-65plus",
+  "poziom": "powiat",
+  "zaokraglenie": 1,
+  "podtytul": "Mieszkańcy 65+, %, powiaty",
+  "przedzialy": [
+    11,
+    14,
+    17,
+    20
+  ],
+  "sceny": [
+    {
+      "teza": [
+        "Był jeden",
+        "taki powiat"
+      ],
+      "kamera": "polska",
+      "rok": 2003,
+      "zakresl": "2005",
+      "liczba": {
+        "ile": {
+          "min": 20
+        },
+        "podpis": "powiat z 379, gdzie co piąty ma 65+"
+      },
+      "lektor": "W dwa tysiące trzecim był jeden powiat, w którym co piąty mieszkaniec miał co najmniej sześćdziesiąt pięć lat. Hajnowski."
+    },
+    {
+      "teza": [
+        "Rok po roku"
+      ],
+      "lata": [
+        2003,
+        2025
+      ],
+      "zakresl": null,
+      "liczba": {
+        "teryt": "2005",
+        "podpis": "jasne: co piąty mieszkaniec ma 65+"
+      },
+      "lektor": "Teraz patrz, co się dzieje rok po roku."
+    },
+    {
+      "teza": [
+        "Dziś: 271",
+        "z 380 powiatów"
+      ],
+      "liczba": {
+        "ile": {
+          "min": 20
+        },
+        "podpis": "powiatów z 380, gdzie co piąty ma 65+"
+      },
+      "lektor": "Dziś takich powiatów jest dwieście siedemdziesiąt jeden. Z trzystu osiemdziesięciu."
+    },
+    {
+      "teza": [
+        "Twój powiat",
+        "też świeci?"
+      ],
+      "lektor": "Jak myślisz, twój też świeci?"
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

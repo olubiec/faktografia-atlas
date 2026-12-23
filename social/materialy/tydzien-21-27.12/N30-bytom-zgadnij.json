@@ -15,7 +15,8 @@
   ],
   "podtytul": "Liczba mieszkańców, gminy, 2025",
   "teza": [
-    "Zgadnij miasto"
+    "Co czwarty ubył.",
+    "Które to miasto?"
   ],
   "dlugosc": [
     25,
@@ -99,8 +100,11 @@
     },
     {
       "liczba": {
-        "tekst": "−25%",
-        "v": -25,
+        "zmiana": [
+          "2462011",
+          2002,
+          2025
+        ],
         "podpis": "mieszkańców mniej niż w 2002 roku"
       },
       "napis": "Prawie co czwarty mniej.",
@@ -117,9 +121,13 @@
       "kamera": "2478011",
       "zakresl": "2478011",
       "liczba": {
-        "tekst": "−22%",
-        "v": -22,
-        "podpis": "mieszkańców od 2002 roku, Zabrze"
+        "zmiana": [
+          "2478011",
+          2002,
+          2025
+        ],
+        "podpis": "mieszkańców od 2002 roku, Zabrze",
+        "zaokraglenie": 1
       },
       "napis": "Tuż obok Zabrze: minus 22%.",
       "lektor": "Tuż obok Zabrze: minus dwadzieścia dwa procent.",
@@ -135,8 +143,11 @@
       "kamera": "2475011",
       "zakresl": "2475011",
       "liczba": {
-        "tekst": "−21%",
-        "v": -21,
+        "zmiana": [
+          "2475011",
+          2002,
+          2025
+        ],
         "podpis": "mieszkańców od 2002 roku, Sosnowiec"
       },
       "napis": "Sosnowiec: minus 21.",
@@ -183,5 +194,6 @@
     "voice_id": "emx2zGfwHEge0NfDgmgA",
     "model": "eleven_v4",
     "wariant": "A naturalny (bez znaczników)"
-  }
+  },
+  "motyw": "noc"
 }

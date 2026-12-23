@@ -1,0 +1,83 @@
+{
+  "nr": "P12",
+  "slug": "ciechocinek-swiatla",
+  "seria": "Światła – zagadka",
+  "publikacja": "sob 9.01, 17:30",
+  "motyw": "noc",
+  "rok": 2025,
+  "teza": [
+    "Zgadnij miasto,",
+    "zanim zostanie jedno"
+  ],
+  "dlugosc": [
+    14,
+    30
+  ],
+  "odsiew": {
+    "odpowiedz": "0401021"
+  },
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Zgadnij miasto, zanim zostanie jedno."
+    },
+    {
+      "teza": [
+        "Miasto, mniej",
+        "niż 10 tysięcy ludzi"
+      ],
+      "gas": {
+        "wskaznik": "population",
+        "max": 9999,
+        "rodzaj": "miejska"
+      },
+      "lektor": "Mieszka tu mniej niż dziesięć tysięcy osób."
+    },
+    {
+      "teza": [
+        "Las: najwyżej 10%"
+      ],
+      "gas": {
+        "wskaznik": "forest-cover",
+        "max": 10
+      },
+      "lektor": "Lasu prawie nie ma, najwyżej dziesięć procent."
+    },
+    {
+      "teza": [
+        "Prawie co trzecia",
+        "osoba ma 65+"
+      ],
+      "gas": {
+        "wskaznik": "share-65plus",
+        "min": 30
+      },
+      "pauza": 2.2,
+      "zagadka": true,
+      "lektor": "Prawie co trzecia osoba ma co najmniej sześćdziesiąt pięć lat. Trzy sekundy."
+    },
+    {
+      "teza": [
+        "Ciechocinek"
+      ],
+      "kamera": "0401021",
+      "zakresl": "0401021",
+      "liczba": {
+        "teryt": "0401021",
+        "podpis": "mieszkańców"
+      },
+      "lektor": "Ciechocinek. Uzdrowisko, ale liczymy tu mieszkańców, nie kuracjuszy."
+    },
+    {
+      "teza": [
+        "Trafione?"
+      ],
+      "lektor": "Trafione?"
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

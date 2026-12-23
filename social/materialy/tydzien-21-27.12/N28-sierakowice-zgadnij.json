@@ -15,7 +15,8 @@
   ],
   "podtytul": "Przyrost naturalny na 1000 mieszkańców, gminy, 2025",
   "teza": [
-    "Zgadnij gminę"
+    "Tu rodzi się",
+    "więcej, niż umiera"
   ],
   "dlugosc": [
     25,
@@ -163,5 +164,6 @@
     "voice_id": "emx2zGfwHEge0NfDgmgA",
     "model": "eleven_v4",
     "wariant": "A naturalny (bez znaczników)"
-  }
+  },
+  "motyw": "noc"
 }

@@ -6,7 +6,7 @@ Filmy o Polsce w liczbach na TikToka (główny) i Instagram (ten sam plik). Tu s
 | Plik / folder | Po co | Kiedy otwierasz |
 |---|---|---|
 | [`MATERIALY.md`](MATERIALY.md) | **lista wszystkich filmów ze statusem: co poszło, a co nie** | po każdej publikacji (zmieniasz status) |
-| [`PLAN.md`](PLAN.md) | ten tydzień i następny | codziennie |
+| [`PLAN.md`](PLAN.md) | bieżące dwa tygodnie | codziennie |
 | [`ZASADY.md`](ZASADY.md) | wszystkie zasady: treść, język, opis, głos, generator | przed nagraniem i publikacją |
 | [`WYNIKI.md`](WYNIKI.md) + [`wyniki.csv`](wyniki.csv) | statystyki i wnioski | 48 h po publikacji, w niedzielę |
 | [`materialy/`](materialy/) | pliki filmów (JSON dla generatora) i opisy, jeden folder na tydzień | przy renderze i publikacji |

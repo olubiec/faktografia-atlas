@@ -3,7 +3,7 @@
 **Jedyne miejsce ze statusem każdego materiału.** Po publikacji zmieniasz tylko kolumnę „status” (i dopisujesz wynik do [`wyniki.csv`](wyniki.csv)).
 
 Statusy: ✅ poszło · 🟡 gotowe, nie poszło · ✏️ szkic · ⛔ porzucone · ❓ sprawdzić
-Kolumna „plik”: folder w [`materialy/`](materialy/). Formaty F1–F9: [`ZASADY.md`](ZASADY.md) §5.
+Kolumna „plik”: folder w [`materialy/`](materialy/). Serie od 28.12: [`ZASADY.md`](ZASADY.md) §5; F1–F9 to dawne formaty.
 
 ## Do potwierdzenia przez właściciela (sprawdź w TikTok Studio i popraw ❓)
 1. Czy wyszły filmy z **19–20.12**: N18, N22, N14, N24 (sob 19.12) oraz N16, N19, N20, N23 (nd 20.12)?
@@ -13,17 +13,34 @@ Kolumna „plik”: folder w [`materialy/`](materialy/). Formaty F1–F9: [`ZASA
 5. Czy **wpisy na X** (2–7.12) i **karuzele IG** (k-01…k-05) w ogóle poszły?
 6. Statystyki filmów od **12.12** do `wyniki.csv` (brak od 11.12).
 
-## Liczniki (22.12)
-✅ 20 · 🟡 5 · ❓ 15 · ⛔ 4 wiersze + 3 grupy na dole (bez plików)
+## Liczniki (23.12)
+✅ 20 · 🟡 4 · ✏️ 12 · ❓ 15 · ⛔ 5 wierszy + 3 grupy na dole (bez plików)
 
 ---
+
+## 28.12–10.01 · `tydzien-28.12-10.01` (nowy generator, tryb nocny; opisy: `OPISY.md`)
+Scenariusze i mapy gotowe i sprawdzone z danymi. Brakuje nagrań głosu (limit ElevenLabs od 27.12).
+| id | temat | seria | platforma | data | status | plik | wynik |
+|---|---|---|---|---|---|---|---|
+| P12 | Zagadka: Ciechocinek | Światła – zagadka | TikTok + IG | sob 9.01, 17:30 | ✏️ | `P12-ciechocinek-swiatla.json` | – |
+| P11 | Tak gasło bezrobocie | Lata lecą | TikTok + IG | pt 8.01, 17:30 | ✏️ | `P11-bezrobocie-lata.json` | – |
+| P10 | Zagadka: Warszawa | Światła – zagadka | TikTok + IG | czw 7.01, 17:30 | ✏️ | `P10-warszawa-swiatla.json` | – |
+| P09 | Tu rodzi się więcej, niż umiera | Światła | TikTok + IG | śr 6.01, 17:30 | ✏️ | `P09-wiecej-urodzen.json` | – |
+| P08 | Zagadka: Zakopane | Światła – zagadka | TikTok + IG | wt 5.01, 17:30 | ✏️ | `P08-zakopane-swiatla.json` | – |
+| P07 | Łódź straciła cały Bytom | Jedno miejsce | TikTok + IG | pn 4.01, 17:30 | ✏️ | `P07-lodz-bytom.json` | – |
+| P06 | Zagadka: Białowieża | Światła – zagadka | TikTok + IG | nd 3.01, 17:30 | ✏️ | `P06-bialowieza-swiatla.json` | – |
+| P05 | Hel: ubyła ponad jedna trzecia ludzi | Jedno miejsce | TikTok + IG | sob 2.01, 17:30 | ✏️ | `P05-hel-ubywa.json` | – |
+| P04 | Co piąty ma 65+: rok po roku | Lata lecą | TikTok + IG | pt 1.01, 17:30 | ✏️ | `P04-starzenie-powiaty.json` | – |
+| P03 | Zagadka: Sopot | Światła – zagadka | TikTok + IG | śr 30.12, 17:30 | ✏️ | `P03-sopot-swiatla.json` | – |
+| P02 | Kleszczów: budżet jak nigdzie | Jedno miejsce | TikTok + IG | wt 29.12, 17:30 | ✏️ | `P02-kleszczow-dochody.json` | – |
+| P01 | Połowa Polski mieszka tutaj | Światła | TikTok + IG | pn 28.12, 17:30 | ✏️ | `P01-polowa-polski.json` | – |
 
 ## Tydzień 21–27.12 · `tydzien-21-27.12`
 | id | temat | format | platforma | data | status | plik | wynik |
 |---|---|---|---|---|---|---|---|
-| N31 | Dobra – wieś urosła ponad 3 razy | F6 | TikTok + IG | nd 27.12, 20:00 | 🟡 | `N31-dobra-wies-x3.json` | – |
-| N30 | Bytom – zgadnij miasto (ubytek ludności) | F7 | TikTok + IG | nd 27.12, 17:30 | 🟡 | `N30-bytom-zgadnij.json` | – |
-| N29 | Zero lasu – zgadnij gminy | F7 | TikTok + IG | sob 26.12, 20:00 | 🟡 | `N29-zero-lasu-zgadnij.json` | – |
+| N31 | Dobra – wieś urosła ponad 3 razy | F6 | TikTok + IG | sob 26.12, 17:30 | 🟡 | `N31-dobra-wies-x3.json` (nowy render) | – |
+| N30 | Bytom – zgadnij miasto (ubytek ludności) | F7 | TikTok + IG | nd 27.12, 17:30 | 🟡 | `N30-bytom-zgadnij.json` (nowy render) | – |
+| N29 | Zero lasu – zgadnij gminy | F7 | TikTok + IG | – | ⛔ | `N29-zero-lasu-zgadnij.json` (błąd: brak danych pokazany jako 0%) | – |
 | N28 | Sierakowice – zgadnij gminę (przyrost naturalny) | F7 | TikTok + IG | śr 23.12, 12:30 | 🟡 | `N28-sierakowice-zgadnij.json` | – |
 | N27 | Lubin – najwyższe pensje, nie w Warszawie | F3 | TikTok + IG | wt 22.12, 20:00 | ❓ | `N27-lubin-pensje.json` | – |
 | K4 | Mieszkania oddane I–XI 2026 (komunikat GUS) | F4 | TikTok + IG | wt 22.12, 12:30 | ❓ | `K4-mieszkania-listopad.json` | – |

@@ -2,7 +2,7 @@
   "nr": "N31",
   "slug": "dobra-wies-x3",
   "format": "F6 / D",
-  "publikacja": "nd 27.12, 20:00",
+  "publikacja": "sob 26.12, 17:30",
   "poziom": "gmina",
   "rok": 2025,
   "tytul": "Liczba mieszkańców.",
@@ -135,5 +135,6 @@
     "voice_id": "emx2zGfwHEge0NfDgmgA",
     "model": "eleven_v4",
     "wariant": "A naturalny (bez znaczników)"
-  }
+  },
+  "motyw": "noc"
 }

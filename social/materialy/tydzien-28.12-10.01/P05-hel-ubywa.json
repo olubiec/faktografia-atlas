@@ -1,0 +1,92 @@
+{
+  "nr": "P05",
+  "slug": "hel-ubywa",
+  "seria": "Jedno miejsce",
+  "publikacja": "sob 2.01, 17:30",
+  "motyw": "noc",
+  "rok": 2025,
+  "teza": [
+    "Hel: ubyła ponad",
+    "jedna trzecia ludzi"
+  ],
+  "dlugosc": [
+    14,
+    30
+  ],
+  "wskaznik": "population",
+  "poziom": "gmina",
+  "podtytul": "Liczba mieszkańców, gminy",
+  "przedzialy": [
+    5000,
+    10000,
+    20000,
+    50000
+  ],
+  "sceny": [
+    {
+      "kamera": "2211011",
+      "zakresl": "2211011",
+      "liczba": {
+        "teryt": "2211011",
+        "rok": 2002,
+        "podpis": "mieszkańców w 2002 roku"
+      },
+      "lektor": "Hel. W dwa tysiące drugim roku mieszkały tu ponad cztery tysiące ludzi."
+    },
+    {
+      "teza": [
+        "Hel",
+        "rok po roku"
+      ],
+      "lata": [
+        2002,
+        2025
+      ],
+      "zakresl": null,
+      "etykiety": [
+        "2211011"
+      ],
+      "liczba": {
+        "teryt": "2211011",
+        "podpis": "liczba mieszkańców na mapie"
+      },
+      "lektor": "Patrz, jak ta liczba spada."
+    },
+    {
+      "teza": [
+        "Ponad jedna trzecia",
+        "mniej"
+      ],
+      "etykiety": [],
+      "zakresl": "2211011",
+      "liczba": {
+        "zmiana": [
+          "2211011",
+          2002,
+          2025
+        ],
+        "podpis": "mieszkańców od 2002 roku"
+      },
+      "lektor": "Zostało niecałe dwa tysiące siedemset. Ponad jedna trzecia mniej."
+    },
+    {
+      "teza": [
+        "Mniej urodzeń,",
+        "więcej wyjazdów"
+      ],
+      "lektor": "Więcej osób tu umiera, niż się rodzi, i więcej wyjeżdża, niż przyjeżdża."
+    },
+    {
+      "teza": [
+        "Mieszkać tam",
+        "cały rok?"
+      ],
+      "lektor": "Dałoby się tam mieszkać cały rok?"
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

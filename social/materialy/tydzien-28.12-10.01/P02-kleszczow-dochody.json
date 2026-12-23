@@ -1,0 +1,81 @@
+{
+  "nr": "P02",
+  "slug": "kleszczow-dochody",
+  "seria": "Jedno miejsce",
+  "publikacja": "wt 29.12, 17:30",
+  "motyw": "noc",
+  "rok": 2025,
+  "teza": [
+    "Kleszczów:",
+    "budżet jak nigdzie"
+  ],
+  "dlugosc": [
+    14,
+    30
+  ],
+  "wskaznik": "income-per-capita",
+  "poziom": "gmina",
+  "podtytul": "Dochody gminy na osobę, zł, 2025",
+  "przedzialy": [
+    8000,
+    9000,
+    10000,
+    12000
+  ],
+  "sceny": [
+    {
+      "kamera": "1001042",
+      "zakresl": "1001042",
+      "liczba": {
+        "teryt": "1001042",
+        "podpis": "zł dochodu gminy na mieszkańca, 2025"
+      },
+      "lektor": "Kleszczów. Sześć i pół tysiąca ludzi i najwyższe dochody gminy na mieszkańca w Polsce."
+    },
+    {
+      "teza": [
+        "35 tysięcy zł",
+        "na osobę"
+      ],
+      "lektor": "Trzydzieści pięć tysięcy złotych na osobę. To pieniądze gminy, nie pensje."
+    },
+    {
+      "teza": [
+        "Warszawa:",
+        "15 tysięcy zł"
+      ],
+      "kamera": "1465011",
+      "zakresl": "1465011",
+      "liczba": {
+        "teryt": "1465011",
+        "podpis": "zł na mieszkańca, Warszawa"
+      },
+      "lektor": "W Warszawie to piętnaście tysięcy."
+    },
+    {
+      "teza": [
+        "Kopalnia",
+        "i elektrownia"
+      ],
+      "kamera": "1001042",
+      "zakresl": "1001042",
+      "liczba": {
+        "teryt": "1001042",
+        "podpis": "zł na mieszkańca, Kleszczów"
+      },
+      "lektor": "Główny powód: w tej gminie działają kopalnia i elektrownia. Stąd duże podatki."
+    },
+    {
+      "teza": [
+        "Na co",
+        "je wydać?"
+      ],
+      "lektor": "Na co wydać takie pieniądze?"
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

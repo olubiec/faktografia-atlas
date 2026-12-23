@@ -1,0 +1,94 @@
+{
+  "nr": "P03",
+  "slug": "sopot-swiatla",
+  "seria": "Światła – zagadka",
+  "publikacja": "śr 30.12, 17:30",
+  "motyw": "noc",
+  "rok": 2025,
+  "teza": [
+    "Zostanie jedna.",
+    "Zgadnij która"
+  ],
+  "dlugosc": [
+    14,
+    30
+  ],
+  "odsiew": {
+    "odpowiedz": "2264011"
+  },
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Zostanie jedna gmina. Zgadnij która."
+    },
+    {
+      "teza": [
+        "Miasto,",
+        "ponad 20 tysięcy ludzi"
+      ],
+      "gas": {
+        "wskaznik": "population",
+        "min": 20000,
+        "rodzaj": "miejska"
+      },
+      "lektor": "To miasto, ma ponad dwadzieścia tysięcy mieszkańców."
+    },
+    {
+      "teza": [
+        "Co czwarta osoba",
+        "ma 65+"
+      ],
+      "gas": {
+        "wskaznik": "share-65plus",
+        "min": 25
+      },
+      "lektor": "Co najmniej co czwarta osoba ma sześćdziesiąt pięć lat lub więcej."
+    },
+    {
+      "teza": [
+        "Ponad 15 tysięcy zł",
+        "na mieszkańca"
+      ],
+      "gas": {
+        "wskaznik": "income-per-capita",
+        "min": 15000
+      },
+      "pauza": 2.2,
+      "zagadka": true,
+      "lektor": "Budżet miasta: ponad piętnaście tysięcy złotych na mieszkańca. Trzy sekundy."
+    },
+    {
+      "teza": [
+        "Sopot"
+      ],
+      "kamera": "2264011",
+      "zakresl": "2264011",
+      "liczba": {
+        "teryt": "2264011",
+        "podpis": "% mieszkańców ma 65 lub więcej lat"
+      },
+      "lektor": "Sopot. Seniorów jest tu ponad trzydzieści procent.",
+      "wskaznik": "share-65plus",
+      "podtytul": "Mieszkańcy 65+, %",
+      "przedzialy": [
+        15,
+        20,
+        25,
+        30
+      ],
+      "zaokraglenie": 1
+    },
+    {
+      "teza": [
+        "Przy ilu światłach",
+        "było wiadomo?"
+      ],
+      "lektor": "Przy ilu światłach już było wiadomo?"
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

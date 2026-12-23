@@ -1,32 +1,46 @@
-# Plan – bieżący i następny tydzień
+# Plan – od 23.12.2026 do 10.01.2027
 
-Tylko dwa tygodnie. Starsze plany są w historii git; co z nich poszło, widać w [`MATERIALY.md`](MATERIALY.md). Zasady: [`ZASADY.md`](ZASADY.md).
-Sloty: **12:30** eksperyment / liczba dnia GUS · **17:30** twoja miejscowość · **20:00** najmocniejszy.
+Ułożony od nowa 23.12. Zasady i serie: [`ZASADY.md`](ZASADY.md) §2 i §5. Opisy do wklejenia: [`materialy/tydzien-28.12-10.01/OPISY.md`](materialy/tydzien-28.12-10.01/OPISY.md).
+**Jeden film dziennie, zawsze 17:30.** Wszystkie filmy w trybie nocnym.
 
-## Ten tydzień: 21–27.12.2026
-Pliki: [`materialy/tydzien-21-27.12/`](materialy/tydzien-21-27.12/). Godziny wpisane w plikach filmów (pole `publikacja`). Renderujemy tylko generatorem `olubiec/rolki` (`ZASADY.md` §8) – pierwsze wersje filmów z 21.12 zrobione innym skryptem są do kosza.
-
-| Dzień | 12:30 | 17:30 | 20:00 |
-|---|---|---|---|
-| pn 21.12 | – | **K3** Płace w firmach – listopad (F4) ❓ | – |
-| wt 22.12 | **K4** Mieszkania oddane I–XI (F4) ❓ | – | **N27** Lubin – najwyższe pensje (F3) ❓ |
-| śr 23.12 | **N28** Sierakowice – zgadnij gminę, przyrost (F7) | – | – |
-| czw 24.12 | – (Wigilia) | – | – |
-| pt 25.12 | – (święta) | – | – |
-| sob 26.12 | – | – | **N29** Zero lasu – zgadnij gminy (F7) |
-| nd 27.12 | – | **N30** Bytom – zgadnij miasto (F7) | **N31** Dobra – wieś urosła ponad 3 razy (F6) |
-
-- **Rezerwa:** **N25** Cisna – najbardziej leśna gmina (F3, 20 s, plik w `materialy/tydzien-15-20.12/`, opis w tamtejszym `OPISY.md`).
-- **Brak opisów** dla tego tygodnia – do napisania w `materialy/tydzien-21-27.12/OPISY.md` według `ZASADY.md` §7.
-- **ElevenLabs:** limit odnawia się **27.12** – po nim można nagrywać dłuższe formaty (F8).
-- Komunikaty GUS w tym tygodniu: wt 22.12 sprzedaż detaliczna w listopadzie (opcjonalnie film o zakupach przed świętami); śr 23.12 turyści i noclegi, sytuacja społeczno-gospodarcza; bezrobocie w powiatach za listopad – prawdopodobnie ok. 22–23.12 (niepotwierdzone, sprawdzić na stronie GUS).
-
-## Następny tydzień: 28.12.2026 – 3.01.2027 – DO ZAPLANOWANIA
-Nic jeszcze nie jest przygotowane. Pretekst z kalendarza GUS:
-| Data | Komunikat GUS | Pomysł |
+## Do końca tego tygodnia (nagrania już są, nowy render bez kosztów)
+| Dzień | Film | Uwaga |
 |---|---|---|
-| wt 29.12 | Rocznik Statystyczny RP 2026 | seria „rok w liczbach” (F8) |
-| śr 30.12 | EU-SILC 2025 – dochody i warunki życia; roczniki województw | F5 dochody gospodarstw |
-| czw 31.12 | Szybki szacunek inflacji – grudzień | F4 inflacja na koniec roku |
+| śr 23.12 | **N28** Sierakowice | jeśli jeszcze nie wyszedł: wyrenderuj nową wersję |
+| czw–pt 24–25.12 | – | przerwa |
+| sob 26.12 | **N31** Dobra – wieś urosła ponad 3 razy | nowy render, w miejsce N29 |
+| nd 27.12 | **N30** Bytom – co czwarty ubył | nowy render |
 
-Do decyzji: kontynuacje najlepszych filmów z 15–27.12 (po uzupełnieniu `wyniki.csv`), filmy z próśb w komentarzach, tematy z banku `wiedza/TEMATY.md`.
+**N29 (zero lasu) – nie publikować.** W danych te gminy mają brak wartości, a nie 0%.
+
+## 28.12 – 10.01 (nowe nagrania po odnowieniu limitu ElevenLabs 27.12)
+| Dzień | Film | Seria | Skąd wiadomo, że to prawda |
+|---|---|---|---|
+| pn 28.12 | **P01** Połowa Polski mieszka tutaj | Światła | 232 najludniejsze gminy z 2479 mają 50,0% ludności i 7,7% powierzchni |
+| wt 29.12 | **P02** Kleszczów: budżet jak nigdzie | Jedno miejsce | 35 169 zł na mieszkańca, najwięcej w Polsce |
+| śr 30.12 | **P03** zagadka: Sopot | Światła – zagadka | 2479 → 179 → 61 → 1 |
+| czw 31.12 | – | przerwa | |
+| pt 1.01 | **P04** Co piąty ma 65+: był 1 powiat, jest 271 | Lata lecą | 2003 i 2025 |
+| sob 2.01 | **P05** Hel: ubyła ponad jedna trzecia ludzi | Jedno miejsce | 4288 → 2666 |
+| nd 3.01 | **P06** zagadka: Białowieża | Światła – zagadka | 2479 → 217 → 78 → 15 → 1 |
+| pn 4.01 | **P07** Łódź straciła cały Bytom | Jedno miejsce | −145 244; Bytom ma 144 598 |
+| wt 5.01 | **P08** zagadka: Zakopane | Światła – zagadka | 2479 → 504 → 58 → 9 → 1 |
+| śr 6.01 | **P09** Tu rodzi się więcej, niż umiera | Światła | 1278 gmin w 2002, 156 w 2025 |
+| czw 7.01 | **P10** zagadka: Warszawa (z zaskoczeniem) | Światła – zagadka | 2479 → 249 → 20 → 2 → 1 |
+| pt 8.01 | **P11** Tak gasło bezrobocie | Lata lecą | powiaty z co najmniej 15%: 185 → 0 |
+| sob 9.01 | **P12** zagadka: Ciechocinek | Światła – zagadka | 2479 → 54 → 15 → 1 |
+| nd 10.01 | – | podsumowanie | porównanie serii i plan na kolejne 2 tygodnie |
+
+## Kolejność nagrywania
+1. Najpierw **P01, P02, P03** (27.12). Po jednym filmie z trzech serii, obejrzyj na telefonie.
+2. Jeśli grają, resztę nagraj w jednej partii.
+
+## Co sprawdzamy 10.01
+- Która seria ma najwyższą medianę wyświetleń i **średni czas oglądania w procentach**. Pojedynczego hitu nie liczymy jako dowodu.
+- Zagadek jest 5, pozostałych filmów 7. To wystarczy do wskazania kierunku, nie do pewnego werdyktu.
+- Najlepsza seria dostaje w kolejnych dwóch tygodniach połowę slotów, najsłabsza wypada.
+
+## Zapas (sprawdzone łańcuchy zagadek)
+- **Kleszczów:** poniżej 10 tys. ludzi → co najwyżej 15% osób 65+ → więcej przyjazdów niż wyjazdów (min. 5 na 1000) → ponad 20 tys. zł na mieszkańca (1608 → 35 → 16 → 1). Dopiero gdy P02 się zestarzeje.
+- **Ząbki:** ponad 20 tys. → poniżej 15% osób 65+ → miasto → ponad 4000 osób na km² (340 → 36 → 3 → 1).
+- **Krynica Morska:** poniżej 5 tys. → miasto → poniżej 50 osób na km² → poniżej 2 tys. (738 → 26 → 2 → 1).

@@ -1,0 +1,94 @@
+{
+  "nr": "P08",
+  "slug": "zakopane-swiatla",
+  "seria": "Światła – zagadka",
+  "publikacja": "wt 5.01, 17:30",
+  "motyw": "noc",
+  "rok": 2025,
+  "teza": [
+    "Zgadnij, zanim",
+    "zgaśnie reszta"
+  ],
+  "dlugosc": [
+    14,
+    30
+  ],
+  "odsiew": {
+    "odpowiedz": "1217011"
+  },
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Zgadnij gminę, zanim zgasną wszystkie inne."
+    },
+    {
+      "teza": [
+        "Las: ponad 40%"
+      ],
+      "gas": {
+        "wskaznik": "forest-cover",
+        "min": 40
+      },
+      "lektor": "Lasy to ponad czterdzieści procent powierzchni."
+    },
+    {
+      "teza": [
+        "Co czwarta osoba",
+        "ma 65+"
+      ],
+      "gas": {
+        "wskaznik": "share-65plus",
+        "min": 25
+      },
+      "lektor": "Co najmniej co czwarta osoba ma sześćdziesiąt pięć lat lub więcej."
+    },
+    {
+      "teza": [
+        "Jedna firma",
+        "na pięć osób"
+      ],
+      "gas": {
+        "wskaznik": "regon-per-10k",
+        "min": 2000
+      },
+      "lektor": "Na pięć osób przypada tu co najmniej jedna firma."
+    },
+    {
+      "teza": [
+        "Ponad 10 tysięcy",
+        "mieszkańców"
+      ],
+      "gas": {
+        "wskaznik": "population",
+        "min": 10000
+      },
+      "pauza": 2.2,
+      "zagadka": true,
+      "lektor": "Mieszka tu ponad dziesięć tysięcy ludzi. Trzy sekundy."
+    },
+    {
+      "teza": [
+        "Zakopane"
+      ],
+      "kamera": "1217011",
+      "zakresl": "1217011",
+      "liczba": {
+        "teryt": "1217011",
+        "podpis": "mieszkańców"
+      },
+      "lektor": "Zakopane. Prawie dwadzieścia pięć tysięcy mieszkańców."
+    },
+    {
+      "teza": [
+        "Jaka gmina",
+        "następnym razem?"
+      ],
+      "lektor": "Jaką gminę zgasić następnym razem?"
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}
