@@ -6,16 +6,16 @@ import { HEADER, footer } from '../../src/core/seo/page-chrome';
 const hrefs = (html: string) => [...html.matchAll(/href="([^"]+)"/g)].map((m) => m[1]!);
 
 describe('ramka stron statycznych', () => {
-  it('nagłówek ma logo i menu główne Start, Mapa, Miejsca, Zestawienia', () => {
+  it('nagłówek ma logo i menu główne Mapa, Miejsca, Rankingi, Zestawienia (na start prowadzi logo)', () => {
     expect(HEADER).toContain('aria-label="Menu główne"');
     expect(HEADER).toContain('/brand/faktografia-logo-granat.svg');
-    for (const p of ['/', '/mapa', '/miejsca', '/zestawienia']) expect(hrefs(HEADER)).toContain(p);
+    for (const p of ['/', '/mapa', '/miejsca', '/ranking', '/zestawienia']) expect(hrefs(HEADER)).toContain(p);
   });
 
-  it('stopka ma opis, 6 linków „Strony”, źródło i datę danych (z escapowaniem)', () => {
+  it('stopka ma opis, 8 linków „Strony”, źródło i datę danych (z escapowaniem)', () => {
     const html = footer('2026-11-<27>');
     expect(html).toContain('role="contentinfo"');
-    expect(hrefs(html).filter((h) => !h.startsWith('/brand'))).toHaveLength(6);
+    expect(hrefs(html).filter((h) => !h.startsWith('/brand'))).toHaveLength(8);
     expect(html).toContain('Źródło: GUS, Bank Danych Lokalnych, CC BY 4.0 · dane z 2026-11-&lt;27&gt;');
   });
 

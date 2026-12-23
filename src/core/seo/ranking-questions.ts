@@ -71,3 +71,12 @@ export function rankingQuestions({ id, short, level, gen, where }: QuestionInput
     rise: `Gdzie ${about} wzrosła najbardziej od 2015 r.?`,
   };
 }
+
+type Edge = { name: string; value: string };
+const capital = (s: string) => `${s.charAt(0).toUpperCase()}${s.slice(1)}`;
+
+/** Pierwsze zdanie rankingu (D21): od razu odpowiedź, gdzie jest najwięcej i najmniej; null bez potocznej frazy. */
+export function rankingAnswerLead(id: string, where: string, high: Edge, low: Edge, year: number): string | null {
+  const p = PHRASES[id];
+  return p ? `${capital(p.high)} ${where} ma ${high.name} (${high.value}), a ${p.low} – ${low.name} (${low.value}). Dane GUS za ${year} r.` : null;
+}

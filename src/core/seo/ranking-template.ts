@@ -1,26 +1,23 @@
 // Statyczne dokumenty HTML rankingów (S10) i ich mapa strony. Ten sam szkielet co strony miejsc (page-template).
-// Tabela ma klasy na <table> (warianty [&_td]), żeby 200–300 wierszy mieściło się w budżecie wagi strony.
 import type { Feature } from 'geojson';
 import type { IndicatorValues } from '../profile/profile';
 import { escapeAttr as attr, escapeHtml as text } from './html';
 import type { LdObject } from './json-ld';
 import { a, breadcrumbLd, crumbNav, H2, LINK, mapButton, renderDocument, SECTION, type PageAssets } from './page-template';
 import { libraryLevels, type LibraryRanking } from './library-ranking';
-import { buildRankingPage, LEVELS, RANKING_ROOT, rankingPath, type RankingContext, type RankingPage, type RankingRow, type RankingSpec } from './ranking-page';
+import { buildRankingPage, LEVELS, RANKING_ROOT, rankingPath, type RankingContext, type RankingPage, type RankingSpec } from './ranking-page';
 import { noteHtml } from './dwelling-rankings';
+import { rankingImageSrc, rankingImageSvg } from './ranking-og';
 import { insightsFor, insightsSection, type RankingInsight } from './ranking-insights';
-import { rankingMapAlt, rankingMapFigure, rankingMapSrc, rankingMapSvg } from './ranking-map';
+import { rankingMapAlt, rankingMapFigure, rankingMapSrc, rankingMapSvg, type RankingMapInput } from './ranking-map';
+import { rankingTable, TABLE, type FilterOptions } from './ranking-table';
 import { shortIndicatorName, unitHeading } from './sentences';
 import { absoluteUrl } from './site';
 import type { SlugUnit } from './slug';
 
 const LICENSE_URL = 'https://creativecommons.org/licenses/by/4.0/';
-export const H1 = 'mt-6 text-3xl md:text-4xl font-extrabold leading-tight break-words';
-export const TABLE =
-  'w-full border-collapse text-sm [&_td]:border-b [&_td]:border-linia [&_td]:px-3 [&_td]:py-1 [&_td]:align-middle ' +
-  '[&_th]:border-b [&_th]:border-tusz [&_th]:px-3 [&_th]:py-2 [&_th]:text-left [&_th]:font-bold ' +
-  '[&_a]:inline-flex [&_a]:min-h-[44px] [&_a]:items-center [&_a]:underline [&_a]:underline-offset-4 ' +
-  '[&_td:first-child]:font-mono [&_td:first-child]:tabular-nums [&_td:last-child]:font-mono [&_td:last-child]:tabular-nums [&_td:last-child]:whitespace-nowrap';
+export const H1 = 'mt-6 text-2xl sm:text-3xl md:text-4xl font-extrabold leading-tight break-words';
+export { TABLE };
 
 /** Wszystkie rankingi: 3 poziomy na wskaźnik + ranking gmin w każdym województwie; zmienne z biblioteki tylko do `minLevel`, w Polsce. */
 export function rankingSpecs(indicators: RankingContext['indicators'], units: readonly SlugUnit[], library: readonly LibraryRanking[] = []): RankingSpec[] {
@@ -59,24 +56,6 @@ function datasetLd(page: RankingPage): LdObject {
   };
 }
 
-const tr = (r: RankingRow) =>
-  `<tr><td>${r.rank}</td><td>${r.path ? `<a href="${attr(r.path)}">${text(r.name)}</a>` : text(r.name)}</td><td>${text(r.value)}</td></tr>`;
-
-function rankingTable(page: RankingPage): string {
-  if (page.top.length === 0) return '';
-  const gap = page.bottom.length
-    ? `<tr><td colspan="3" class="text-olowek">… pominięto ${page.total - page.top.length - page.bottom.length} pozycji …</td></tr>`
-    : '';
-  return `<section aria-labelledby="tabela" class="${SECTION}"><h2 id="tabela" class="${H2}">Tabela</h2>
-<div class="mt-3 overflow-x-auto"><table class="${TABLE}">
-<caption class="pb-2 text-left text-olowek">${text(page.h1)}</caption>
-<thead><tr><th scope="col">Miejsce</th><th scope="col">${LEVELS[page.spec.level].column}</th><th scope="col">Wartość</th></tr></thead>
-<tbody>
-${page.top.map(tr).join('\n')}${gap}
-${page.bottom.map(tr).join('\n')}
-</tbody></table></div></section>`;
-}
-
 /** „Pytania i odpowiedzi” (D12): zwykłe h3 + p, bez znaczników FAQPage. */
 const answersSection = (page: RankingPage) =>
   page.answers.length === 0
@@ -97,7 +76,8 @@ function mapFigure(page: RankingPage): string {
   return rankingMapFigure(rankingMapSrc(page.path), alt, `Mapa: ${page.h1}. Źródło: GUS, Bank Danych Lokalnych.`);
 }
 
-type InsightLinks = Pick<RankingContext, 'paths' | 'headings'>;
+type InsightLinks = Pick<RankingContext, 'paths' | 'headings'> & Partial<Pick<RankingContext, 'units'>>;
+const filterOptions = (links?: InsightLinks): FilterOptions => (links?.units ?? []).filter((u) => u.level === 'woj').map((u) => [u.teryt, u.name]);
 
 /** Pełny dokument strony rankingu; `insights` (W42-S13) to sekcja „Co ciekawego” nad tabelą. */
 export function renderRankingPage(page: RankingPage, assets: PageAssets, insights: readonly RankingInsight[] = [], links?: InsightLinks): string {
@@ -112,7 +92,7 @@ ${noteHtml(page.note)}${mapButton(page.mapHref, 'Zobacz na mapie')}
 ${mapFigure(page)}
 ${about.length || definition ? `<section aria-labelledby="o-wskazniku" class="${SECTION}"><h2 id="o-wskazniku" class="${H2}">O wskaźniku</h2>${about.join('')}${definition}</section>` : ''}
 ${links ? insightsSection(insights, links.headings, links.paths) : ''}
-${rankingTable(page)}
+${rankingTable(page, filterOptions(links))}
 ${answersSection(page)}
 ${page.related.map((r) => linkList(r.id, r.title, r.links)).join('\n')}`;
   return renderDocument({ ...page, ld: [datasetLd(page), breadcrumbLd(page.crumbs)] }, main, assets);
@@ -163,6 +143,8 @@ export interface BuiltRankingPage {
   level: RankingPage['spec']['level'] | null;
   /** Plik SVG mapy do zapisania pod `rankingMapSrc(path)`; brak, gdy strona nie ma mapy. */
   mapSvg?: string;
+  /** Rysunek SVG obrazka do udostępnień; generator zamienia go na PNG pod `rankingImageSrc(path)`. */
+  imageSvg?: string;
 }
 
 /** Granice jednostek według poziomu (TopoJSON public/geo/admin.topo.json rozpakowany w generatorze). */
@@ -170,12 +152,12 @@ export type RankingGeo = Partial<Record<RankingPage['spec']['level'], readonly F
 
 const teryt = (f: Feature) => String(f.properties?.teryt ?? '');
 
-function mapSvgFor(page: RankingPage, geo: RankingGeo | undefined): string | undefined {
+function mapInput(page: RankingPage, geo: RankingGeo | undefined): RankingMapInput | undefined {
   const all = geo?.[page.spec.level];
   if (!all || page.mapValues.length === 0) return undefined;
   const voiv = page.spec.voivodeship;
   const features = voiv ? all.filter((f) => teryt(f).startsWith(voiv)) : all;
-  return rankingMapSvg({ features, values: page.mapValues, title: page.h1, unit: page.unit, year: page.year });
+  return { features, values: page.mapValues, title: page.h1, unit: page.unit, year: page.year };
 }
 
 /** Wszystkie strony rankingów i spis `/ranking` (generator: scripts/seo/build-pages.mjs). */
@@ -190,10 +172,11 @@ export function buildRankingSite(
     const v = values[spec.indicatorId];
     if (!v) throw new Error(`Brak public/data/values/${spec.indicatorId}.json`);
     const page = buildRankingPage(spec, v, ctx);
-    const mapSvg = mapSvgFor(page, geo);
+    const input = mapInput(page, geo);
+    const image = input && ctx.images && page.indexable ? { image: rankingImageSrc(page.path) } : {};
     // Bez pliku mapy strona nie pokazuje obrazka (żadnych linków do nieistniejących plików).
-    const html = renderRankingPage(mapSvg ? page : { ...page, mapValues: [] }, assets, insightsFor(spec, page.year, v, { ...ctx, indicators: [...ctx.indicators, ...(ctx.library ?? [])] }), ctx);
-    pages.push({ path: page.path, html, indexable: page.indexable, lastmod: page.lastmod, level: spec.level, ...(mapSvg ? { mapSvg } : {}) });
+    const html = renderRankingPage(input ? { ...page, ...image } : { ...page, mapValues: [] }, assets, insightsFor(spec, page.year, v, { ...ctx, indicators: [...ctx.indicators, ...(ctx.library ?? [])] }), ctx);
+    pages.push({ path: page.path, html, indexable: page.indexable, lastmod: page.lastmod, level: spec.level, ...(input ? { mapSvg: rankingMapSvg(input) } : {}), ...(input && 'image' in image ? { imageSvg: rankingImageSvg(input) } : {}) });
   }
   const lastmod = pages.map((p) => p.lastmod).sort().at(-1) ?? new Date(0).toISOString();
   pages.push({ path: RANKING_ROOT, html: renderRankingIndex(ctx.indicators, lastmod, assets, ctx.library), indexable: true, lastmod, level: null });

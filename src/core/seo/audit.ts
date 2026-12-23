@@ -57,7 +57,7 @@ export interface AuditOptions {
 }
 
 /** Strony z nagłówka i stopki każdej strony statycznej (page-chrome.ts): istnieją w aplikacji lub w generatorze, więc nie są martwymi linkami. */
-export const CHROME_PATHS = ['/', '/mapa', '/miejsca', '/zestawienia', '/o-projekcie', '/zrodla', '/prywatnosc'] as const;
+export const CHROME_PATHS = ['/', '/mapa', '/miejsca', '/ranking', '/zestawienia', '/o-projekcie', '/zrodla', '/prywatnosc'] as const;
 
 export const TITLE_MAX = 65;
 export const DESCRIPTION_MIN = 70;

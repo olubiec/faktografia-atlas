@@ -25,7 +25,8 @@ const base = { units, paths, indicators, facts };
 const page = (teryt: string, s: HighlightsShard = shard, p: PageProfile = profile) =>
   buildUnitPage(unit(teryt), p, { ...base, highlights: { shard: s, names, index } });
 
-const PAGES = Object.keys(profile.units).filter((t) => shard.u[t]);
+// Od D21 strony powiatów i miast mają na górze pensję i bezrobocie (w44-package2-pages), więc wyróżniki we wstępie zostają gminom.
+const PAGES = Object.keys(profile.units).filter((t) => shard.u[t] && t.length === 7 && !/^\d{2}[67]/.test(t));
 
 describe('W41-S11 wstęp z wyróżników', () => {
   it('wstęp ma ≤ 3 zdania: ludność, potem zdania z wyróżników jednostki (bez karty głównej)', () => {
@@ -45,7 +46,7 @@ describe('W41-S11 wstęp z wyróżników', () => {
   });
 
   it('bez zdań starego silnika faktów i „Najlepsze/Najsłabsze miejsce w kraju”, gdy wyróżników wystarcza', () => {
-    const p = page('1206');
+    const p = page('1219053');
     expect(p.lead).toHaveLength(3);
     expect(p.lead.join(' ')).not.toMatch(/Najlepsze miejsce w kraju|Najsłabsze miejsce w kraju|Pod względem liczby ludności/);
   });
@@ -68,7 +69,8 @@ describe('W41-S11 „Najlepsze/Najsłabsze miejsce w kraju” tylko w skrajnych 
     ...profile,
     units: {
       ...profile.units,
-      [T]: profile.units[T].map((i) => ({
+      // Bez pensji i bezrobocia (D21) wstęp wraca do wyróżników i miejsc w kraju.
+      [T]: profile.units[T].filter((i) => i.indicatorId !== 'avg-wage' && i.indicatorId !== 'unemployment-rate').map((i) => ({
         ...i,
         rankNational: i.indicatorId === 'natural-increase' ? best : i.indicatorId === 'forest-cover' ? worst : 190,
         totalNational: 380,

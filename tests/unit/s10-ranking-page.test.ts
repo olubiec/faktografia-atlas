@@ -117,10 +117,9 @@ describe('S10 model strony', () => {
     expect(withData.length).toBeGreaterThan(0);
     for (const p of withData) {
       const lead = p.lead.join(' ');
-      expect(lead).toContain(`Listę otwiera ${p.top[0]!.name} z`);
-      expect(lead).toContain(`(${p.top[0]!.value})`);
-      expect(lead).toContain(`zamyka ${lastValue(p).name} z`);
-      expect(lead).toContain(`(${lastValue(p).value})`);
+      // D21: pierwsze zdanie od razu mówi, kto ma najwięcej i kto najmniej.
+      expect(p.lead[0]).toContain(`${p.top[0]!.name} (${p.top[0]!.value})`);
+      expect(p.lead[0]).toContain(`${lastValue(p).name} (${lastValue(p).value})`);
       expect(lead).toMatch(/Mediana wynosi /);
     }
   });
@@ -186,7 +185,7 @@ describe('S10 dokument HTML', () => {
     expect(dHtml).toContain(`href="${explanationsData.items[0]!.definitionUrl}"`);
     expect(dHtml).toContain('Definicja GUS');
     expect(html.match(/<h1[\s>]/g)).toHaveLength(1);
-    expect(html).toContain('<meta name="robots" content="index,follow">');
+    expect(html).toContain('<meta name="robots" content="index,follow,max-image-preview:large">');
   });
 
   it('strona rankingu gmin w największym województwie mieści się w 120 KB', () => {

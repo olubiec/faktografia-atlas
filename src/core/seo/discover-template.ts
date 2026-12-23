@@ -96,15 +96,21 @@ function measures(page: TopicPage): string {
   return `<ul class="mt-3">${items.join('')}</ul>`;
 }
 
+/** Trzy kolumny mieszczą się na telefonie (D21): rok przy nazwie, wartość pod miejscem, bez przewijania w bok. */
+const EXTREMES =
+  'w-full table-fixed border-collapse text-sm [&_td]:border-b [&_td]:border-linia [&_td]:py-2 [&_td]:pr-3 [&_td]:align-top [&_td]:break-words ' +
+  '[&_th]:border-b [&_th]:border-tusz [&_th]:py-2 [&_th]:pr-3 [&_th]:text-left [&_th]:font-bold ' +
+  '[&_a]:inline-flex [&_a]:min-h-[44px] [&_a]:items-center [&_a]:underline [&_a]:underline-offset-4';
+
 function extremesTable(page: TopicPage): string {
   const rows = page.indicators.filter((i) => i.high && i.low);
   if (rows.length === 0) return '';
-  const cell = (e: NonNullable<TopicPage['indicators'][number]['high']>) => `${name(e.name, e.path)} <span class="${MONO}">${text(e.value)}</span>`;
-  return `<div class="mt-3 overflow-x-auto"><table class="${TABLE}">
+  const cell = (e: NonNullable<TopicPage['indicators'][number]['high']>) => `${name(e.name, e.path)} <span class="block font-mono tabular-nums">${text(e.value)}</span>`;
+  return `<div class="mt-3"><table class="${EXTREMES}">
 <caption class="pb-2 text-left text-olowek">${text(page.topic.name)}: najwyższa i najniższa wartość wśród powiatów i miast na prawach powiatu</caption>
-<thead><tr><th scope="col">Wskaźnik</th><th scope="col">Najwyżej</th><th scope="col">Najniżej</th><th scope="col">Rok</th></tr></thead>
+<thead><tr><th scope="col">Wskaźnik</th><th scope="col">Najwyżej</th><th scope="col">Najniżej</th></tr></thead>
 <tbody>
-${rows.map((i) => `<tr><td>${text(i.name)}</td><td>${cell(i.high!)}</td><td>${cell(i.low!)}</td><td>${i.year ?? '–'}</td></tr>`).join('\n')}
+${rows.map((i) => `<tr><td>${text(i.name)}${i.year ? ` (${i.year})` : ''}</td><td>${cell(i.high!)}</td><td>${cell(i.low!)}</td></tr>`).join('\n')}
 </tbody></table></div>`;
 }
 

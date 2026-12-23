@@ -28,7 +28,6 @@ export interface PageAssets {
 
 /** Najwyżej tyle nazw miejscowości na stronie gminy. */
 export const MAX_LOCALITIES = 150;
-
 /** Adres mapy z zaznaczoną jednostką: `/mapa?u=<teryt>&l=<poziom>`. */
 export const mapLink = (teryt: string, level: SlugUnit['level']) => `/mapa?u=${teryt}&l=${level}`;
 
@@ -42,7 +41,6 @@ export function dataDate(iso: string): string {
 export const LINK = 'inline-flex min-h-[44px] items-center text-tusz underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-tusz';
 export const H2 = 'text-xl font-bold text-tusz';
 export const SECTION = 'mt-12 md:mt-16';
-
 export const a = (href: string, label: string, cls = LINK) => `<a href="${attr(href)}" class="${cls}">${text(label)}</a>`;
 const valid = (links: readonly PageLink[]) => links.filter((l) => l.path);
 
@@ -88,6 +86,7 @@ export interface DocumentHead {
   description: string;
   indexable: boolean;
   ld: readonly LdObject[];
+  image?: string; // obrazek do udostępnień 1200×630; brak = wspólny
 }
 
 function head(doc: DocumentHead, assets: PageAssets): string {
@@ -100,7 +99,7 @@ function head(doc: DocumentHead, assets: PageAssets): string {
     '<script src="/theme-init.js"></script>',
     `<title>${text(doc.title)}</title>`,
     meta('name', 'description', doc.description),
-    meta('name', 'robots', doc.indexable ? 'index,follow' : 'noindex,follow'),
+    meta('name', 'robots', doc.indexable ? 'index,follow,max-image-preview:large' : 'noindex,follow'),
     `<link rel="canonical" href="${attr(url)}">`,
     '<link rel="icon" type="image/svg+xml" href="/brand/faktografia-favicon.svg">',
     ...assets.css.map((href) => `<link rel="stylesheet" href="${attr(href)}">`),
@@ -111,7 +110,7 @@ function head(doc: DocumentHead, assets: PageAssets): string {
     meta('property', 'og:title', doc.title),
     meta('property', 'og:description', doc.description),
     meta('property', 'og:url', url),
-    meta('property', 'og:image', absoluteUrl(OG_IMAGE_PATH)),
+    meta('property', 'og:image', absoluteUrl(doc.image ?? OG_IMAGE_PATH)),
     meta('property', 'og:image:width', OG_IMAGE_WIDTH),
     meta('property', 'og:image:height', OG_IMAGE_HEIGHT),
     meta('name', 'twitter:card', 'summary_large_image'),
@@ -205,7 +204,7 @@ ${footer(dataDate(doc.lastmod))}
 export function renderUnitPage(model: RenderModel, assets: PageAssets, rankingOf?: RankingOf): string {
   const crumbs = breadcrumbs(model);
   const main = `${crumbNav(crumbs)}
-<h1 class="mt-6 text-3xl md:text-4xl font-extrabold leading-tight break-words">${text(model.h1)}</h1>
+<h1 class="mt-6 text-2xl sm:text-3xl md:text-4xl font-extrabold leading-tight break-words">${text(model.h1)}</h1>
 ${model.lead.map((s) => `<p class="mt-4 max-w-prose">${text(s)}</p>`).join('\n')}
 ${mapButton(mapLink(model.teryt, model.level), 'Otwórz na mapie')}
 ${model.highlights ? `${highlightsHtml(model.highlights, model.h1, valid(model.highlights.similarLinks))}\n` : ''}${table(model.rows, model.h1, model.level, rankingOf)}

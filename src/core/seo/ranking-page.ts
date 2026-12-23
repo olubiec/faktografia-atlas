@@ -11,6 +11,7 @@ import { rankingTitle } from './ranking-title';
 import { libraryDescriptions, libraryLead, libraryExplanation, libraryLevels, libraryTitle, seeAlsoTargets, type LibraryRanking } from './library-ranking';
 import { averageText, median, rankingAnswers } from './ranking-answers';
 import { dwellingNote } from './dwelling-rankings';
+import { rankingAnswerLead } from './ranking-questions';
 import type { PageIndicator, PageLink } from './unit-page';
 
 export { median };
@@ -49,11 +50,13 @@ export interface RankingContext {
   indexGminy: boolean;
   /** Zmienne z biblioteki z plikiem wartości (W41-S11); brak = tylko wskaźniki główne. */
   library?: readonly LibraryRanking[];
+  /** Generator umie zrobić PNG do udostępnień (scripts/seo/ranking-images.mjs). */
+  images?: boolean;
   /** Średnia dla Polski (dwelling-rankings.ts → polandAverage); null = nie umiemy jej policzyć i nie pokazujemy. */
   polandAverage?: (indicatorId: string, year: number) => number | null;
 }
 
-export interface RankingRow { rank: number; name: string; path: string; value: string }
+export interface RankingRow { rank: number; name: string; path: string; value: string; /** TERYT województwa (filtr rankingu powiatów). */ woj?: string }
 
 export interface RankingPage {
   spec: RankingSpec;
@@ -80,6 +83,8 @@ export interface RankingPage {
   mapHref: string;
   /** Wartości do statycznej mapy (ranking-map); pusta dla rankingu gmin w Polsce (za duży plik). */
   mapValues: MapValue[];
+  /** Własny obrazek do udostępnień (ranking-og); brak = wspólny. */
+  image?: string;
   crumbs: PageLink[];
   related: { id: string; title: string; links: PageLink[] }[];
   indexable: boolean;
@@ -124,6 +129,7 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
     name: ctx.headings.get(r.teryt) ?? r.name,
     path: ctx.paths.pathByTeryt.get(r.teryt) ?? '',
     value: showValue(r.value, ind.unit),
+    ...(spec.level === 'pow' ? { woj: r.teryt.slice(0, 2) } : {}),
   });
   const split = !voiv && spec.level === 'gmi' && ranked.length > 2 * NATIONAL_GMINA_SHOWN;
   const top = (split ? ranked.slice(0, NATIONAL_GMINA_SHOWN) : ranked).map(row);
@@ -138,11 +144,13 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
   if (first && last && year !== null) {
     const med = median(ranked.map((r) => r.value).sort((a, b) => a - b));
     const avg = voiv ? null : averageText(ind, year, ctx.polandAverage);
-    answers.push(...rankingAnswers({ ind, short, level: spec.level, gen, where, year, high: asc ? last : first, low: asc ? first : last, median: med, average: avg, ranked, values, headings: ctx.headings }));
-    lead.push(...(lib ? [libraryLead(lib, first, year)] : []), // W41-S11: pierwsze zdanie = lider, m², rok, GUS
+    const [high, low] = asc ? [last, first] : [first, last];
+    const answer = lib ? null : rankingAnswerLead(ind.id, where, high, low, year); // D21: najpierw odpowiedź
+    answers.push(...rankingAnswers({ ind, short, level: spec.level, gen, where, year, high, low, median: med, average: avg, ranked, values, headings: ctx.headings }));
+    lead.push(...(lib ? [libraryLead(lib, first, year)] : answer ? [answer] : []), // W41-S11: pierwsze zdanie = lider, m², rok, GUS
       ...(avg === null ? [] : [`Średnia dla Polski: ${avg} (obliczona z danych GUS dla województw).`]),
-      `Liczba ${gen} ${where} z danymi GUS za ${year} r.: ${plNumber(ranked.length)}.`,
-      `Listę otwiera ${first.name} z ${asc ? 'najniższą' : 'najwyższą'} wartością (${first.value}), a zamyka ${last.name} z ${asc ? 'najwyższą' : 'najniższą'} (${last.value}).`,
+      ...(answer ? [`W rankingu: ${plNumber(ranked.length)} ${gen} ${where}.`] : [`Liczba ${gen} ${where} z danymi GUS za ${year} r.: ${plNumber(ranked.length)}.`,
+      `Listę otwiera ${first.name} z ${asc ? 'najniższą' : 'najwyższą'} wartością (${first.value}), a zamyka ${last.name} z ${asc ? 'najwyższą' : 'najniższą'} (${last.value}).`]),
       ...(med === null ? [] : [`Mediana wynosi ${showValue(med, ind.unit)}.`]),
       asc
         ? 'Przy tym wskaźniku niższa wartość jest korzystniejsza, dlatego 1. miejsce zajmuje najniższa wartość.'

@@ -31,6 +31,7 @@ export interface HighlightsContext {
 export interface HighlightCardModel {
   type: Highlight['type'];
   indicatorId: string | null;
+  theme: string | null; // „ludnosc”, „praca”, „kultura”… – kolejność kart (place-lead)
   heading: string;
   label: string;
   number: string;
@@ -137,7 +138,6 @@ function rankTitle(heading: string, shard: HighlightsShard, h: Highlight): strin
   return `${heading}: ${place}. miejsce w Polsce – ${lowerFirst(shorterName(shard, h) ?? subjectOf(shard, h))} (${h.year})`;
 }
 const RANK_TOP = 10;
-
 /**
  * Tytuł strony miejsca z faktów (S03): fakt główny, potem kolejne wyróżniki, potem krótsze nazwy wskaźników,
  * na końcu miejsce w rankingu kraju. Każda próba ≤ 65 znaków i nieużyta; null = fallback `pageTitle`.
@@ -185,6 +185,7 @@ export function highlightsSection(teryt: string, heading: string, ctx: Highlight
     return {
       type: h.type,
       indicatorId: h.indicatorId,
+      theme: indicatorOf(ctx.shard, h.indicatorId)?.[3] ?? null,
       // J łączy dwa tematy – nagłówek z etykiety („Jedyne w Polsce”), nie z pierwszego wskaźnika.
       heading: h.type === 'J' ? c.label : subject || c.label,
       label: c.label,

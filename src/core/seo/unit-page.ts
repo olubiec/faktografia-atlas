@@ -8,6 +8,7 @@ import { extremes, factLead, highlightLead, mergeLead, type PageFacts, type Twin
 import { highlightsSection, type HighlightsContext, type HighlightsSection } from './highlight-page';
 import { plainFacts } from './plain-facts';
 import { placeBasics } from './place-basics';
+import { everydayFacts, popularFirst } from './place-lead';
 import type { UnitPaths, SlugUnit } from './slug';
 import {
   changeSince,
@@ -35,7 +36,6 @@ export type PageIndicator = Pick<Indicator, 'id' | 'name' | 'unit' | 'higherIsBe
 /** Plik profilu województwa (kształt z scripts/data/build-profiles.mjs). */
 export type PageProfile = Pick<ProfileShard, 'generatedAt' | 'years' | 'units'>;
 export type PageProfileItem = ProfileShardItem;
-
 export interface UnitPageContext {
   units: readonly SlugUnit[];
   paths: UnitPaths;
@@ -79,7 +79,6 @@ export interface UnitPage {
 }
 
 const MIN_FRESH_INDICATORS = 10;
-
 const latestYear = (profile: PageProfile, item: PageProfileItem) => {
   const years = profile.years?.[item.indicatorId];
   return years?.length ? years[years.length - 1] : item.year;
@@ -119,8 +118,8 @@ function buildRows(profile: PageProfile, items: PageProfileItem[], ctx: UnitPage
   }
   return rows;
 }
-const LINKS_NEIGHBOURS = 6;
 
+const LINKS_NEIGHBOURS = 6;
 /** Linki: nadrzędne, podrzędne i 6 sąsiadów w rankingu ludności w województwie. */
 function pageLinks(unit: SlugUnit, profile: PageProfile, ctx: UnitPageContext): UnitPage['links'] {
   const link = (u: SlugUnit): PageLink => ({ teryt: u.teryt, name: unitHeading(u, ctx.units), path: ctx.paths.pathByTeryt.get(u.teryt) ?? '' });
@@ -169,13 +168,15 @@ export function buildUnitPage(unitIn: SlugUnit, profile: PageProfile, ctx: UnitP
   const bareName = unit.name.replace(/^powiat\s+/i, '');
 
   const pop = get('population');
+  const before = pop ? valueBefore(profile, pop, 10) : null;
   const { best, worst } = extremes(items, ctx);
   const fl = ctx.facts ? factLead(unit, ctx.facts, ctx) : null;
   // D19: najpierw podstawy (ludność, rodzaj, województwo); tytuł z faktu zostaje dla gmin i jako zapas.
-  const basics = ctx.highlights && pop ? placeBasics(unit, heading, { value: pop.value!, year: pop.year! }, ctx.units, ctx.highlights.usedTitles, plainFacts(items, { value: pop.value!, before: valueBefore(profile, pop, 10) })) : null;
+  const basics = ctx.highlights && pop ? placeBasics(unit, heading, { value: pop.value!, year: pop.year! }, ctx.units, ctx.highlights.usedTitles, plainFacts(items, { value: pop.value!, before })) : null;
   const hl = ctx.highlights ? highlightsSection(unit.teryt, heading, { pathByTeryt: ctx.paths.pathByTeryt, ...ctx.highlights, ...(basics?.title ? { usedTitles: undefined } : {}) }) : null;
-  const intro = populationSentence(kind, bareName, pop ? { value: pop.value!, year: pop.year!, before: valueBefore(profile, pop, 10) } : null);
-  const lead = hl ? highlightLead(intro, hl.cards, { best, worst }) : mergeLead(fl, intro, [
+  const intro = populationSentence(kind, bareName, pop ? { value: pop.value!, year: pop.year!, before } : null);
+  const everyday = hl ? everydayFacts(unit.level, items) : []; // D21: pensja i bezrobocie przed ciekawostkami
+  const lead = everyday.length ? [...(intro ? [intro] : []), ...everyday] : hl ? highlightLead(intro, hl.cards, { best, worst }) : mergeLead(fl, intro, [
     [populationRankSentence(kind, voiv?.name ?? '', {
       rank: kind === 'województwo' ? (pop?.rankNational ?? null) : (pop?.rankVoivodeship ?? null),
       total: kind === 'województwo' ? (pop?.totalNational ?? 0) : (pop?.totalVoivodeship ?? 0),
@@ -186,7 +187,6 @@ export function buildUnitPage(unitIn: SlugUnit, profile: PageProfile, ctx: UnitP
     [extremeSentence('worst', worst), worst?.id],
   ]);
 
-  const year = pop?.year ?? null;
   const ind = (id: string) => ctx.indicators.find((i) => i.id === id);
   const parts: string[] = [];
   if (pop) parts.push(`ludność ${plNumber(pop.value!)}`);
@@ -204,15 +204,15 @@ export function buildUnitPage(unitIn: SlugUnit, profile: PageProfile, ctx: UnitP
   return {
     teryt: unit.teryt,
     path: ctx.paths.pathByTeryt.get(unit.teryt) ?? '',
-    title: basics?.title ?? hl?.title ?? pageTitle(heading, year),
-    description: (hl && basics?.description(hl.cards)) || (hl?.description ?? pageDescription(heading, year, parts)),
+    title: basics?.title ?? hl?.title ?? pageTitle(heading, pop?.year ?? null),
+    description: (hl && basics?.description(hl.cards)) || (hl?.description ?? pageDescription(heading, pop?.year ?? null, parts)),
     h1: heading,
     kind,
     lead,
     rows: buildRows(profile, items, ctx),
     links: { ...pageLinks(unit, profile, ctx), ...(fl ? { around: fl.around, twin: fl.twin } : {}) },
     ...(hl ? { templates: hl.templates } : fl ? { templates: fl.templates } : {}),
-    ...(hl ? { highlights: { ...hl, similarLinks } } : {}),
+    ...(hl ? { highlights: { ...hl, cards: popularFirst(hl.cards), similarLinks } } : {}),
     indexable: fresh >= MIN_FRESH_INDICATORS,
     lastmod: profile.generatedAt,
   };
