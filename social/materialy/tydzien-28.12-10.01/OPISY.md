@@ -1,6 +1,6 @@
 # Opisy i hashtagi – 28.12–10.01
 
-Zasady: `ZASADY.md` §7. Publikacja zawsze 17:30. Oznaczenie treści AI włączone. Przypięty komentarz wszędzie: „Napisz swoją gminę, sprawdzę.” Przy N30 dopisz: „Część różnicy to poprawka po spisie z 2021 roku.”
+Zasady: `ZASADY.md` §7. Publikacja zawsze 17:30. Oznaczenie treści AI włączone. Przypięty komentarz wszędzie: „Napisz swoją gminę, sprawdzę.” Przy N30 dopisz: „Część różnicy to poprawka po spisie z 2021 roku.” Przy P09 dopisz: „Ciemne są też gminy bez danych: 189 w 2002 roku i 16 w 2025.”
 W zagadkach **bez lokalizacji i bez nazwy miejsca** w opisie, hashtagach i na okładce.
 
 | Dzień | Film | Opis | Hashtagi | Lokalizacja |
