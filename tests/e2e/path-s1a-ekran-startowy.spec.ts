@@ -94,8 +94,8 @@ test.describe('@PATH-1a nazwa „Faktografia” w tytule karty', () => {
       localStorage.setItem('fa-consent-v1', JSON.stringify({ value: 'denied', at: new Date().toISOString() }));
     });
     const titles: Record<string, RegExp> = {
-      '/': /^Faktografia$/,
-      '/mapa?e2e': /^Faktografia$/,
+      '/': /^Dane GUS o miastach, powiatach i województwach – Faktografia$/,
+      '/mapa?e2e': /^Mapa Polski z danymi GUS – Faktografia$/,
       '/o-projekcie': /Faktografia$/,
       '/nie-ma-takiej-strony': /Faktografia$/,
     };

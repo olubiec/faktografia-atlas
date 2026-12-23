@@ -5,7 +5,7 @@ import { openMap } from './helpers/open-map';
 test.describe('Home Page', () => {
   test('loads properly, displays title, panel description and map', async ({ page }) => {
     await openMap(page);
-    await expect(page).toHaveTitle(/^Faktografia$/);
+    await expect(page).toHaveTitle('Mapa Polski z danymi GUS – Faktografia');
 
     const logo = page.locator('img[alt="Faktografia"]');
     await expect(logo).toBeVisible();
