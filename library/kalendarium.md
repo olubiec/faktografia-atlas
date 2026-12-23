@@ -12,10 +12,6 @@ _Odświeża robot (2026-12-23). Treść jest podmieniana automatycznie; nie edyt
 
 | Od kiedy | Zmienna (publikacja) |
 | --- | --- |
-| od 2026-12-08 | ogółem – woda z wodociągów – na 1 korzystającego ([Energia ze źródeł odnawialnych w 2025 r.](/obszary-tematyczne/srodowisko-energia/energia/energia-ze-zrodel-odnawialnych-w-2025-r-,10,9.html)) |
-| od 2026-12-08 | ogółem – kocioł/piec na energię elektryczną ([Energia ze źródeł odnawialnych w 2025 r.](/obszary-tematyczne/srodowisko-energia/energia/energia-ze-zrodel-odnawialnych-w-2025-r-,10,9.html)) |
-| od 2026-12-08 | ogółem – ciepła woda dostarczana z elektrociepłowni, ciepłowni lub kotłowni osiedlowej ([Energia ze źródeł odnawialnych w 2025 r.](/obszary-tematyczne/srodowisko-energia/energia/energia-ze-zrodel-odnawialnych-w-2025-r-,10,9.html)) |
-| od 2026-12-08 | rowery elektryczne ([Energia ze źródeł odnawialnych w 2025 r.](/obszary-tematyczne/srodowisko-energia/energia/energia-ze-zrodel-odnawialnych-w-2025-r-,10,9.html)) |
 | od 2026-12-10 | przychodnie ogółem ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
 | od 2026-12-10 | ćwiczący ogółem ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
 | od 2026-12-10 | ćwiczący do lat 18 ogółem ([Wyniki finansowe instytucji kultury w okresie styczeń-wrzesień 2026 r. (dane wstępne)](/obszary-tematyczne/kultura-turystyka-sport/kultura/wyniki-finansowe-instytucji-kultury-w-okresie-styczen-wrzesien-2026-r-dane-wstepne,8,39.html)) |
@@ -112,8 +108,12 @@ _Odświeża robot (2026-12-23). Treść jest podmieniana automatycznie; nie edyt
 | od 2026-12-10 | 10 - 49 ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
 | od 2026-12-10 | 10 - 49 ([Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)) |
 | od 2026-12-10 | 50 - 249 ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | 50 - 249 ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
+| od 2026-12-10 | 50 - 249 ([Budownictwo w 1-3 kwartale 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/budownictwo/budownictwo-w-1-3-kwartale-2026-r-,13,32.html)) |
+| od 2026-12-10 | 250 - 999 ([Sytuacja społeczno-gospodarcza województw Nr 3/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/sytuacja-spoleczno-gospodarcza-wojewodztw-nr-32026,3,63.html)) |
+| od 2026-12-10 | 250 - 999 ([Raport SDG 2026. Rozwój regionalnie zrównoważony](/obszary-tematyczne/inne-opracowania/inne-opracowania-zbiorcze/raport-sdg-2026-rozwoj-regionalnie-zrownowazony,41,7.html)) |
 
-_i 1683 więcej_
+_i 1679 więcej_
 
 ## Pobrane
 
@@ -226,7 +226,7 @@ _i 1683 więcej_
 | 2026-12-22 | drogi miejskie o twardej nawierzchni ulepszonej – na 100 km2 | brak danych na poziomie gmin |
 | 2026-12-22 | drogi zamiejskie o twardej nawierzchni ulepszonej – na 100 km2 | brak danych na poziomie gmin |
 
-_i 9895 więcej_
+_i 9899 więcej_
 
 ## Wdrożone (na stronie)
 
