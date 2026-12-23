@@ -3,7 +3,7 @@
 **Jedyne miejsce ze statusem każdego materiału.** Po publikacji zmieniasz tylko kolumnę „status” (i dopisujesz wynik do [`wyniki.csv`](wyniki.csv)).
 
 Statusy: ✅ poszło · 🟡 gotowe, nie poszło · ✏️ szkic · ⛔ porzucone · ❓ sprawdzić
-Kolumna „plik”: folder w [`materialy/`](materialy/). Serie od 28.12: [`ZASADY.md`](ZASADY.md) §5; F1–F9 to dawne formaty.
+Kolumna „plik”: folder w [`materialy/`](materialy/). Serie od 24.12: [`ZASADY.md`](ZASADY.md) §5; F1–F9 to dawne formaty.
 
 ## Do potwierdzenia przez właściciela (sprawdź w TikTok Studio i popraw ❓)
 1. Czy wyszły filmy z **19–20.12**: N18, N22, N14, N24 (sob 19.12) oraz N16, N19, N20, N23 (nd 20.12)?

@@ -1,6 +1,6 @@
 # Zasady – jak robimy filmy (stan na 23.12.2026)
 
-Jeden plik ze wszystkimi obowiązującymi zasadami. Powstał z połączenia `USTALENIA.md` (11.12), `FORMAT.md` (9.12), starego `ZASADY.md` oraz aktualnych części `ROLKA.md`, `PRODUKCJA.md`, `PLATFORMY.md`, `PLAN-TIKTOK.md` (stare wersje są w historii git). **Gdy cokolwiek innego mówi inaczej, obowiązuje ten plik.** Rytm, długości i formaty są poglądowe: doprecyzujemy je po 4–6 tygodniach wyników (`WYNIKI.md`).
+Jeden plik ze wszystkimi obowiązującymi zasadami. **Gdy cokolwiek innego mówi inaczej, obowiązuje ten plik.** Rytm, długości i formaty są poglądowe: doprecyzujemy je po 4–6 tygodniach wyników (`WYNIKI.md`).
 
 ## 1. Kierunek
 - **Faktografia to Polska policzona, pokazana na mapie i wyjaśniona.** Nie losowe ciekawostki, tylko: pytanie → kilka liczb w kontekście → wyjaśnienie → co z tego wynika.
@@ -12,7 +12,7 @@ Jeden plik ze wszystkimi obowiązującymi zasadami. Powstał z połączenia `UST
 
 ## 2. Platformy i rytm
 - **TikTok jest główny. Ten sam czysty plik z generatora idzie na Instagram** (nigdy plik pobrany z TikToka).
-- **Jeden film dziennie, zawsze o 17:30** (od 26.12). W dniach z kilkoma filmami pierwszy wygrywał 5 razy na 6, następne odbierały sobie widzów. Stała godzina, żeby testy formatów nie mieszały się z testem godziny. Wyjątek: ważny komunikat GUS może zająć slot dnia, nie dokłada drugiego filmu.
+- **Jeden film dziennie, zawsze o 17:30** (od 24.12). W dniach z kilkoma filmami pierwszy wygrywał 5 razy na 6, następne odbierały sobie widzów. Stała godzina, żeby testy formatów nie mieszały się z testem godziny. Wyjątek: ważny komunikat GUS może zająć slot dnia, nie dokłada drugiego filmu.
 - **X, relacje IG, karuzele, YouTube Shorts – odłożone.** Wrócimy, gdy TikTok będzie miał wyniki.
 
 ## 3. Ramy stałe (nie eksperymentujemy z nimi)
@@ -39,7 +39,7 @@ Jeden plik ze wszystkimi obowiązującymi zasadami. Powstał z połączenia `UST
 7. Film **nie wyśmiewa i nie ocenia**.
 8. Długość **wynika z treści**, a nie z ambicji.
 
-## 5. Formaty (od 28.12, zastępują F1–F9)
+## 5. Formaty (od 24.12, zastępują F1–F9)
 Trzy serie, każda ma jeden rozpoznawalny ruch. Nazwy są robocze: nie trafiają na ekran ani do głosu.
 | Seria | Długość | Na czym polega | Ile w tygodniu |
 |---|---|---|---|
@@ -83,8 +83,8 @@ Trzy serie, każda ma jeden rozpoznawalny ruch. Nazwy są robocze: nie trafiają
   - Najpierw darmowy podgląd (`--podglad`), po renderze sprawdzamy klatki na telefonie.
 - **Liczb nie wpisujemy ręcznie:** generator czyta je z `public/data` (różnice: `zmiana`, zliczenia: `ile`, liczba gmin w głosie: `{zostalo}`). Liczba z komunikatu GUS tylko z polem `komunikat` (data), inaczej generator przerywa. **Brak danych to nie zero** (tak powstał błędny film N29).
 - **Tekst do nagrania bierzemy z `lektor.txt`**, który tworzy podgląd, a nie z JSON-a: tam są już wstawione liczby z danych.
-- **Wygląd = strona Faktografii w trybie nocnym** (od 26.12, wszystkie filmy: pole `motyw` = `noc`; pomarańcz oznacza „to miejsce świeci”, jasne = dużo; tokeny z `config/tokens.json`, krój Atkinson Hyperlegible Next, logo z `public/brand/`): kartogram 5 klas, jedno czerwone kółko korekty naraz, teza u góry (maks. 2 linijki, ok. 8 słów, duża, od pierwszej klatki mówi, o czym jest film; zmienia się co scenę, żeby film działał bez dźwięku), wielka liczba pod mapą, tekst do lewej, treść w bezpiecznej strefie (y 200–1560 px na 1080 × 1920, bez tekstu pod ikonami po prawej). Bez pudełek, cieni, gradientów, emoji, napisów wtopionych w obraz.
-- **Pliki:** JSON filmu w `social/materialy/<tydzień>/`. **Wideo, nagrania i obrazy nie trafiają do git** – trzymamy je na Dysku Google (`Faktografia/Rolki/`) albo w `wyjscie/` generatora.
+- **Wygląd = strona Faktografii w trybie nocnym** (od 24.12, wszystkie filmy: pole `motyw` = `noc`; pomarańcz oznacza „to miejsce świeci”, jasne = dużo; tokeny z `config/tokens.json`, krój Atkinson Hyperlegible Next, logo z `public/brand/`): kartogram 5 klas, jedno czerwone kółko korekty naraz, teza u góry (maks. 2 linijki, ok. 8 słów, duża, od pierwszej klatki mówi, o czym jest film; zmienia się co scenę, żeby film działał bez dźwięku), wielka liczba pod mapą, tekst do lewej, treść w bezpiecznej strefie (y 200–1560 px na 1080 × 1920, bez tekstu pod ikonami po prawej). Bez pudełek, cieni, gradientów, emoji, napisów wtopionych w obraz.
+- **Pliki:** JSON filmu w `social/materialy/<tydzień>/`. **Wideo, nagrania i obrazy nie trafiają do git** – trzymamy je na Dysku Google (`Faktografia – rolki`) albo w `wyjscie/` generatora.
 - **ElevenLabs:** limit odnawia się 27. dnia miesiąca. Trudną nazwę najpierw próbujemy jednym zdaniem; całego tekstu nigdy „na próbę”.
 
 ## 9. Polityka na faktach

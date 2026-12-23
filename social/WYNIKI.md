@@ -25,7 +25,7 @@ Dla porównania: rolka 01 (22 s, 1.12) – 371 wyświetleń, 41% obejrzanego cza
 3. **Pierwsza sekunda decyduje:** statyczna mapa i mały tytuł = widz odpada po 0:01.
 4. **Wygrywają pytania o całą Polskę i znane nazwy.** Wyjątek: Dobrodzień – 19 udostępnień (ktoś rozesłał lokalnie).
 5. **Quiz zbiera komentarze** (ludzie wpisują typy). Lokalizacja posta nie może zdradzać odpowiedzi.
-6. **3 filmy dziennie w przypadkowych godzinach** odbierały sobie widzów → stałe godziny 12:30 / 17:30 / 20:00.
+6. **3 filmy dziennie w przypadkowych godzinach** odbierały sobie widzów → od 24.12 jeden film dziennie o 17:30.
 
 ## 2. Co mierzymy (w kolejności ważności)
 | Metryka | Jak liczyć | Cel na styczeń |
@@ -40,10 +40,10 @@ Porównujemy **medianę**, nie średnią. Jeden film, który „wystrzeli” alb
 
 ## 3. Jak decydujemy (co niedzielę, 30 min)
 1. Uzupełnij `wyniki.csv` za filmy sprzed 48 h (osobno TikTok i IG).
-2. Porównaj formaty (F1–F9 z `ZASADY.md` §5) w grupach **po co najmniej 8 filmów**.
-3. Format z medianą udostępnień i obserwujących na 100 wyświetleń **1,5 raza lepszą** od reszty przez 2 tygodnie → dostaje dwa razy więcej miejsc w planie.
-4. Format najsłabszy 2 tygodnie z rzędu → wypada.
-5. Film **2 razy lepszy od mediany** → w ciągu 3 dni kontynuacja (ten sam format, inne miejsce).
+2. Porównaj serie (`ZASADY.md` §5). Przy mniej niż 8 filmach w serii wynik to kierunek, nie werdykt.
+3. Seria z medianą udostępnień i obserwujących na 100 wyświetleń **1,5 raza lepszą** od reszty przez 2 tygodnie → dostaje dwa razy więcej miejsc w planie.
+4. Seria najsłabsza 2 tygodnie z rzędu → wypada.
+5. Film **2 razy lepszy od mediany** → w ciągu 3 dni kontynuacja (ta sama seria, inne miejsce).
 6. Wnioski → jedna linijka tutaj, plan na kolejny tydzień → [`PLAN.md`](PLAN.md).
 
 ## 4. Kolumny `wyniki.csv`
