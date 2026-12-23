@@ -13,27 +13,28 @@ Ułożony od nowa 23.12. Zasady i serie: [`ZASADY.md`](ZASADY.md) §2 i §5. Opi
 
 **N29 (zero lasu) – nie publikować.** W danych te gminy mają brak wartości, a nie 0%.
 
-## 28.12 – 10.01 (nowe nagrania po odnowieniu limitu ElevenLabs 27.12)
+## 28.12 – 10.01 (nagrane 23.12, filmy gotowe na Dysku)
+Kleszczów i Sopot są na końcu, bo stare filmy o nich były w planie na 21 i 23.12.
+
 | Dzień | Film | Seria | Skąd wiadomo, że to prawda |
 |---|---|---|---|
 | pn 28.12 | **P01** Gdzie mieszka połowa Polski? | Światła | 232 najludniejsze gminy z 2479 mają 50,0% ludności i 7,7% powierzchni |
-| wt 29.12 | **P02** Kleszczów: budżet jak nigdzie | Jedno miejsce | 35 169 zł na mieszkańca, najwięcej w Polsce |
-| śr 30.12 | **P03** zagadka: Sopot | Światła – zagadka | 2479 → 179 → 61 → 1 |
+| wt 29.12 | **P11** Tak gasło bezrobocie | Lata lecą | powiaty z co najmniej 15%: 185 → 0 |
+| śr 30.12 | **P08** zagadka: Zakopane | Światła – zagadka | 2479 → 504 → 58 → 9 → 1 |
 | czw 31.12 | – | przerwa | |
 | pt 1.01 | **P04** Co piąty ma 65+: był 1 powiat, jest 271 | Lata lecą | 2003 i 2025 |
 | sob 2.01 | **P05** Hel: ubyła ponad jedna trzecia ludzi | Jedno miejsce | 4288 → 2666 |
 | nd 3.01 | **P06** zagadka: Białowieża | Światła – zagadka | 2479 → 217 → 78 → 15 → 1 |
 | pn 4.01 | **P07** Łódź straciła cały Bytom | Jedno miejsce | −145 244; Bytom ma 144 598 |
-| wt 5.01 | **P08** zagadka: Zakopane | Światła – zagadka | 2479 → 504 → 58 → 9 → 1 |
+| wt 5.01 | **P10** zagadka: Warszawa (z zaskoczeniem) | Światła – zagadka | 2479 → 249 → 20 → 2 → 1 |
 | śr 6.01 | **P09** Tu rodzi się więcej, niż umiera | Światła | 1278 gmin w 2002, 156 w 2025 |
-| czw 7.01 | **P10** zagadka: Warszawa (z zaskoczeniem) | Światła – zagadka | 2479 → 249 → 20 → 2 → 1 |
-| pt 8.01 | **P11** Tak gasło bezrobocie | Lata lecą | powiaty z co najmniej 15%: 185 → 0 |
-| sob 9.01 | **P12** zagadka: Ciechocinek | Światła – zagadka | 2479 → 54 → 15 → 1 |
+| czw 7.01 | **P12** zagadka: Ciechocinek | Światła – zagadka | 2479 → 54 → 15 → 1 |
+| pt 8.01 | **P02** Kleszczów: budżet jak nigdzie | Jedno miejsce | 35 169 zł na mieszkańca, najwięcej w Polsce |
+| sob 9.01 | **P03** zagadka: Sopot | Światła – zagadka | 2479 → 179 → 61 → 1 |
 | nd 10.01 | – | podsumowanie | porównanie serii i plan na kolejne 2 tygodnie |
 
-## Kolejność nagrywania
-1. Najpierw **P01, P02, P03** (27.12). Po jednym filmie z trzech serii, obejrzyj na telefonie.
-2. Jeśli grają, resztę nagraj w jednej partii.
+## Gdzie są filmy
+Dysk Google, `Faktografia – rolki` → `1. Do publikacji 26.12–9.01`: 14 filmów i plik z opisami. Nagrania: ElevenLabs, flow „Faktografia – lektor 28.12-10.01”, po jednym na film.
 
 ## Co sprawdzamy 10.01
 - Która seria ma najwyższą medianę wyświetleń i **średni czas oglądania w procentach**. Pojedynczego hitu nie liczymy jako dowodu.

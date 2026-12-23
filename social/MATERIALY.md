@@ -14,26 +14,26 @@ Kolumna „plik”: folder w [`materialy/`](materialy/). Serie od 28.12: [`ZASAD
 6. Statystyki filmów od **12.12** do `wyniki.csv` (brak od 11.12).
 
 ## Liczniki (23.12)
-✅ 20 · 🟡 4 · ✏️ 12 · ❓ 15 · ⛔ 5 wierszy + 3 grupy na dole (bez plików)
+✅ 20 · 🟡 16 · ✏️ 0 · ❓ 15 · ⛔ 5 wierszy + 3 grupy na dole (bez plików)
 
 ---
 
 ## 28.12–10.01 · `tydzien-28.12-10.01` (nowy generator, tryb nocny; opisy: `OPISY.md`)
-Scenariusze i mapy gotowe i sprawdzone z danymi. Brakuje nagrań głosu (limit ElevenLabs od 27.12).
+Filmy z głosem gotowe 23.12, leżą na Dysku w folderze „1. Do publikacji 26.12–9.01”.
 | id | temat | seria | platforma | data | status | plik | wynik |
 |---|---|---|---|---|---|---|---|
-| P12 | Zagadka: Ciechocinek | Światła – zagadka | TikTok + IG | sob 9.01, 17:30 | ✏️ | `P12-ciechocinek-swiatla.json` | – |
-| P11 | Tak gasło bezrobocie | Lata lecą | TikTok + IG | pt 8.01, 17:30 | ✏️ | `P11-bezrobocie-lata.json` | – |
-| P10 | Zagadka: Warszawa | Światła – zagadka | TikTok + IG | czw 7.01, 17:30 | ✏️ | `P10-warszawa-swiatla.json` | – |
-| P09 | Tu rodzi się więcej, niż umiera | Światła | TikTok + IG | śr 6.01, 17:30 | ✏️ | `P09-wiecej-urodzen.json` | – |
-| P08 | Zagadka: Zakopane | Światła – zagadka | TikTok + IG | wt 5.01, 17:30 | ✏️ | `P08-zakopane-swiatla.json` | – |
-| P07 | Łódź straciła cały Bytom | Jedno miejsce | TikTok + IG | pn 4.01, 17:30 | ✏️ | `P07-lodz-bytom.json` | – |
-| P06 | Zagadka: Białowieża | Światła – zagadka | TikTok + IG | nd 3.01, 17:30 | ✏️ | `P06-bialowieza-swiatla.json` | – |
-| P05 | Hel: ubyła ponad jedna trzecia ludzi | Jedno miejsce | TikTok + IG | sob 2.01, 17:30 | ✏️ | `P05-hel-ubywa.json` | – |
-| P04 | Co piąty ma 65+: rok po roku | Lata lecą | TikTok + IG | pt 1.01, 17:30 | ✏️ | `P04-starzenie-powiaty.json` | – |
-| P03 | Zagadka: Sopot | Światła – zagadka | TikTok + IG | śr 30.12, 17:30 | ✏️ | `P03-sopot-swiatla.json` | – |
-| P02 | Kleszczów: budżet jak nigdzie | Jedno miejsce | TikTok + IG | wt 29.12, 17:30 | ✏️ | `P02-kleszczow-dochody.json` | – |
-| P01 | Gdzie mieszka połowa Polski? | Światła | TikTok + IG | pn 28.12, 17:30 | ✏️ | `P01-polowa-polski.json` | – |
+| P03 | Zagadka: Sopot | Światła – zagadka | TikTok + IG | sob 9.01, 17:30 | 🟡 | `P03-sopot-swiatla.json` | – |
+| P02 | Kleszczów: budżet jak nigdzie | Jedno miejsce | TikTok + IG | pt 8.01, 17:30 | 🟡 | `P02-kleszczow-dochody.json` | – |
+| P12 | Zagadka: Ciechocinek | Światła – zagadka | TikTok + IG | czw 7.01, 17:30 | 🟡 | `P12-ciechocinek-swiatla.json` | – |
+| P09 | Tu rodzi się więcej, niż umiera | Światła | TikTok + IG | śr 6.01, 17:30 | 🟡 | `P09-wiecej-urodzen.json` | – |
+| P10 | Zagadka: Warszawa | Światła – zagadka | TikTok + IG | wt 5.01, 17:30 | 🟡 | `P10-warszawa-swiatla.json` | – |
+| P07 | Łódź straciła cały Bytom | Jedno miejsce | TikTok + IG | pn 4.01, 17:30 | 🟡 | `P07-lodz-bytom.json` | – |
+| P06 | Zagadka: Białowieża | Światła – zagadka | TikTok + IG | nd 3.01, 17:30 | 🟡 | `P06-bialowieza-swiatla.json` | – |
+| P05 | Hel: ubyła ponad jedna trzecia ludzi | Jedno miejsce | TikTok + IG | sob 2.01, 17:30 | 🟡 | `P05-hel-ubywa.json` | – |
+| P04 | Co piąty ma 65+: rok po roku | Lata lecą | TikTok + IG | pt 1.01, 17:30 | 🟡 | `P04-starzenie-powiaty.json` | – |
+| P08 | Zagadka: Zakopane | Światła – zagadka | TikTok + IG | śr 30.12, 17:30 | 🟡 | `P08-zakopane-swiatla.json` | – |
+| P11 | Tak gasło bezrobocie | Lata lecą | TikTok + IG | wt 29.12, 17:30 | 🟡 | `P11-bezrobocie-lata.json` | – |
+| P01 | Gdzie mieszka połowa Polski? | Światła | TikTok + IG | pn 28.12, 17:30 | 🟡 | `P01-polowa-polski.json` | – |
 
 ## Tydzień 21–27.12 · `tydzien-21-27.12`
 | id | temat | format | platforma | data | status | plik | wynik |
