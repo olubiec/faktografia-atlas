@@ -94,6 +94,7 @@ const rankingPrefix = (ind: Pick<HotIndicator, 'name'>) => `${rankingPath(ind, '
 /** Wskaźnik, do którego należy adres (ranking albo strona „Nowe dane”), albo null. */
 export function indicatorOfUrl(url: string, indicators: readonly HotIndicator[]): string | null {
   const p = pathOf(url);
+  if (p.startsWith('/bezrobocie/')) return indicators.some((i) => i.id === 'unemployment-rate') ? 'unemployment-rate' : null;
   for (const i of indicators) {
     if (p.startsWith(rankingPrefix(i)) || new RegExp(`^/nowe-dane/${i.id}-\\d{4}$`).test(p)) return i.id;
   }

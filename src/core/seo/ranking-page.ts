@@ -50,6 +50,8 @@ export interface RankingContext {
   indexGminy: boolean;
   /** Zmienne z biblioteki z plikiem wartości (W41-S11); brak = tylko wskaźniki główne. */
   library?: readonly LibraryRanking[];
+  /** Bezrobocie co miesiąc (monthly-page.ts): poziom → adres strony, linkowanej z rankingu rocznego. */
+  monthly?: Partial<Record<RankingLevel, string>>;
   /** Generator umie zrobić PNG do udostępnień (scripts/seo/ranking-images.mjs). */
   images?: boolean;
   /** Średnia dla Polski (dwelling-rankings.ts → polandAverage); null = nie umiemy jej policzyć i nie pokazujemy. */
@@ -145,9 +147,9 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
     const med = median(ranked.map((r) => r.value).sort((a, b) => a - b));
     const avg = voiv ? null : averageText(ind, year, ctx.polandAverage);
     const [high, low] = asc ? [last, first] : [first, last];
-    const answer = lib ? null : rankingAnswerLead(ind.id, where, high, low, year); // D21: najpierw odpowiedź
+    const answer = rankingAnswerLead(ind.id, where, high, low, year); // D21: najpierw odpowiedź
     answers.push(...rankingAnswers({ ind, short, level: spec.level, gen, where, year, high, low, median: med, average: avg, ranked, values, headings: ctx.headings }));
-    lead.push(...(lib ? [libraryLead(lib, first, year)] : answer ? [answer] : []), // W41-S11: pierwsze zdanie = lider, m², rok, GUS
+    lead.push(...(answer ? [answer] : lib ? [libraryLead(lib, first, year)] : []), // W41-S11: pierwsze zdanie = lider, m², rok, GUS
       ...(avg === null ? [] : [`Średnia dla Polski: ${avg} (obliczona z danych GUS dla województw).`]),
       ...(answer ? [`W rankingu: ${plNumber(ranked.length)} ${gen} ${where}.`] : [`Liczba ${gen} ${where} z danymi GUS za ${year} r.: ${plNumber(ranked.length)}.`,
       `Listę otwiera ${first.name} z ${asc ? 'najniższą' : 'najwyższą'} wartością (${first.value}), a zamyka ${last.name} z ${asc ? 'najwyższą' : 'najniższą'} (${last.value}).`]),
@@ -189,6 +191,8 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
         ...(spec.level === 'gmi' ? [{ id: 'wojewodztwa', title: 'Ranking gmin w województwach', links: voivLinks }] : []),
       ];
   const seeAlso = voiv ? [] : seeAlsoTargets(ind.id, spec.level, ctx.library ?? [], ctx.indicators).map((t) => ({ teryt: '', name: `${t.topic} – ${LEVELS[spec.level].label.toLowerCase()}`, path: rankingPath(t.ind, spec.level) }));
+  const monthly = !voiv && ind.id === 'unemployment-rate' ? ctx.monthly?.[spec.level] : undefined;
+  if (monthly) seeAlso.push({ teryt: '', name: 'Bezrobocie co miesiąc – najnowsze dane', path: monthly });
   const noteText = voiv ? null : dwellingNote(ind.id);
   if (seeAlso.length) related.push({ id: 'zobacz-tez', title: 'Zobacz też', links: seeAlso }); // W41-S11: biblioteka ↔ `seeAlso`
 

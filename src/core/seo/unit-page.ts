@@ -42,8 +42,8 @@ export interface UnitPageContext {
   indicators: readonly PageIndicator[];
   /** Plik faktów województwa (W26-F03); brak = `lead` tylko ze zdań S06. */
   facts?: PageFacts;
-  /** Wyróżniki województwa (H04); brak = model jak przed H04. */
-  highlights?: HighlightsContext;
+  highlights?: HighlightsContext; // wyróżniki województwa (H04); brak = model jak przed H04
+  monthly?: ReadonlyMap<string, string>; // D23: TERYT → zdanie o bezrobociu z najnowszego miesiąca
 }
 
 export interface PageRow {
@@ -175,7 +175,7 @@ export function buildUnitPage(unitIn: SlugUnit, profile: PageProfile, ctx: UnitP
   const basics = ctx.highlights && pop ? placeBasics(unit, heading, { value: pop.value!, year: pop.year! }, ctx.units, ctx.highlights.usedTitles, plainFacts(items, { value: pop.value!, before })) : null;
   const hl = ctx.highlights ? highlightsSection(unit.teryt, heading, { pathByTeryt: ctx.paths.pathByTeryt, ...ctx.highlights, ...(basics?.title ? { usedTitles: undefined } : {}) }) : null;
   const intro = populationSentence(kind, bareName, pop ? { value: pop.value!, year: pop.year!, before } : null);
-  const everyday = hl ? everydayFacts(unit.level, items) : []; // D21: pensja i bezrobocie przed ciekawostkami
+  const everyday = hl ? everydayFacts(unit.level, items, ctx.monthly?.get(unit.teryt)) : []; // D21: pensja i bezrobocie przed ciekawostkami
   const lead = everyday.length ? [...(intro ? [intro] : []), ...everyday] : hl ? highlightLead(intro, hl.cards, { best, worst }) : mergeLead(fl, intro, [
     [populationRankSentence(kind, voiv?.name ?? '', {
       rank: kind === 'województwo' ? (pop?.rankNational ?? null) : (pop?.rankVoivodeship ?? null),

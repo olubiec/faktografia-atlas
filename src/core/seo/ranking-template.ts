@@ -4,7 +4,7 @@ import type { IndicatorValues } from '../profile/profile';
 import { escapeAttr as attr, escapeHtml as text } from './html';
 import type { LdObject } from './json-ld';
 import { a, breadcrumbLd, crumbNav, H2, LINK, mapButton, renderDocument, SECTION, type PageAssets } from './page-template';
-import { libraryLevels, type LibraryRanking } from './library-ranking';
+import { comparableSeries, libraryLevels, type LibraryRanking } from './library-ranking';
 import { buildRankingPage, LEVELS, RANKING_ROOT, rankingPath, type RankingContext, type RankingPage, type RankingSpec } from './ranking-page';
 import { noteHtml } from './dwelling-rankings';
 import { rankingImageSrc, rankingImageSvg } from './ranking-og';
@@ -36,7 +36,10 @@ export function rankingHeadings(units: readonly SlugUnit[]): Map<string, string>
   return new Map(units.map((u) => [u.teryt, unitHeading(u, units)]));
 }
 
-function datasetLd(page: RankingPage): LdObject {
+type DatasetPage = Pick<RankingPage, 'h1' | 'description' | 'path' | 'lastmod' | 'scopeName' | 'indicatorName' | 'unit'>;
+
+/** Dataset dla Google; `period` = rok („2025”) albo miesiąc („2026-11”). */
+export function datasetLd(page: DatasetPage, period: string | null): LdObject {
   return {
     '@context': 'https://schema.org',
     '@type': 'Dataset',
@@ -50,7 +53,7 @@ function datasetLd(page: RankingPage): LdObject {
     publisher: { '@type': 'Organization', name: 'Faktografia', url: absoluteUrl('/') },
     isBasedOn: 'https://bdl.stat.gov.pl',
     dateModified: page.lastmod,
-    ...(page.year === null ? {} : { temporalCoverage: String(page.year) }),
+    ...(period === null ? {} : { temporalCoverage: period }),
     spatialCoverage: { '@type': 'Place', name: page.scopeName },
     variableMeasured: { '@type': 'PropertyValue', name: page.indicatorName, unitText: page.unit },
   };
@@ -95,7 +98,7 @@ ${links ? insightsSection(insights, links.headings, links.paths) : ''}
 ${rankingTable(page, filterOptions(links))}
 ${answersSection(page)}
 ${page.related.map((r) => linkList(r.id, r.title, r.links)).join('\n')}`;
-  return renderDocument({ ...page, ld: [datasetLd(page), breadcrumbLd(page.crumbs)] }, main, assets);
+  return renderDocument({ ...page, ld: [datasetLd(page, page.year === null ? null : String(page.year)), breadcrumbLd(page.crumbs)] }, main, assets);
 }
 
 type IndexIndicator = RankingContext['indicators'][number];
@@ -169,8 +172,9 @@ export function buildRankingSite(
 ): BuiltRankingPage[] {
   const pages: BuiltRankingPage[] = [];
   for (const spec of rankingSpecs(ctx.indicators, ctx.units, ctx.library)) {
-    const v = values[spec.indicatorId];
-    if (!v) throw new Error(`Brak public/data/values/${spec.indicatorId}.json`);
+    const all = values[spec.indicatorId];
+    if (!all) throw new Error(`Brak public/data/values/${spec.indicatorId}.json`);
+    const v = comparableSeries(all, ctx.library?.find((l) => l.id === spec.indicatorId));
     const page = buildRankingPage(spec, v, ctx);
     const input = mapInput(page, geo);
     const image = input && ctx.images && page.indexable ? { image: rankingImageSrc(page.path) } : {};

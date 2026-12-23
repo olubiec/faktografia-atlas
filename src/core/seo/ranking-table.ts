@@ -18,7 +18,7 @@ export type FilterOptions = readonly (readonly [string, string])[];
 
 const FIELD = 'mt-1 block min-h-[44px] w-full border border-tusz bg-arkusz px-3 text-base text-tusz focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tusz';
 
-function filterForm(options: FilterOptions, column: string): string {
+export function filterForm(options: FilterOptions, column: string): string {
   return `<form id="filtr" hidden class="mt-3 max-w-prose"><div class="flex flex-col gap-3 sm:flex-row">
 <label class="block flex-1 text-sm font-bold">Województwo<select name="woj" class="${FIELD}"><option value="">Cała Polska</option>${options
     .map(([code, name]) => `<option value="${attr(code)}">${text(name)}</option>`)

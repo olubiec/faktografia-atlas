@@ -26,11 +26,12 @@ const FACTS = [
 
 const PEERS: Partial<Record<SlugUnit['level'], string>> = { woj: 'województw', pow: 'powiatów' };
 
-/** Zdania o pensji, bezrobociu i nowych mieszkaniach; pusta lista dla gmin i gdy danych jest za mało. */
-export function everydayFacts(level: SlugUnit['level'], items: readonly Item[]): string[] {
+/** Zdania o pensji, bezrobociu i nowych mieszkaniach (`monthly` = najświeższy miesiąc bezrobocia zamiast roku); pusta lista dla gmin i gdy danych jest za mało. */
+export function everydayFacts(level: SlugUnit['level'], items: readonly Item[], monthly?: string): string[] {
   const peers = PEERS[level];
   if (!peers) return [];
   const out = FACTS.flatMap(({ id, unit, text, first }) => {
+    if (id === 'unemployment-rate' && monthly) return [monthly];
     const i = items.find((x) => x.indicatorId === id);
     if (!i || i.fromParent || i.value === null || i.year === null) return [];
     const rank = i.rankNational && i.totalNational ? ` – ${i.rankNational}. miejsce na ${plNumber(i.totalNational)} ${peers}, licząc ${first}` : '';

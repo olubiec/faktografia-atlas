@@ -60,7 +60,7 @@ Zasady tekstu: „najwyższy/najniższy”, nie „najlepszy/najgorszy”; bez w
 |---|---|
 | Newsy z cudzych portali, artykuły z AI, osobny „artykuł” dla każdej gminy | **Nie** (prawo wydawców prasy, kara Google za masową treść) |
 | Zestawienia (ok. 25 stron list, np. „Najszybciej rosnące gminy”) | **Tak** – szablon, aktualizacja raz w roku (`config/lists.json`) |
-| „Nowe dane GUS” – strona przy nowym roku wskaźnika | **Tak, z akceptacją człowieka** (robot otwiera PR, właściciel scala) |
+| „Nowe dane GUS” – strona przy nowym roku wskaźnika | **Tak, automatycznie** od 23.12.2026 (SEO.md D22): razem z danymi, po testach i kontroli liczb |
 | Kalendarz tematów | **Tak** – w danym miesiącu fakty tematu miesiąca dostają mnożnik (`config/facts.json`); właściciel dopisuje temat jedną linią |
 
 ## A7a. Trendy wyszukiwań
@@ -71,7 +71,7 @@ Zasady tekstu: „najwyższy/najniższy”, nie „najlepszy/najgorszy”; bez w
 - Przewidywalne szczyty (publikacje GUS, PIT, wrzesień – przedszkola…) z kalendarza: stronę odświeżamy 2–4 tygodnie przed szczytem.
 
 ## A7b. Układ treści (4 warstwy)
-W1 Miejsca (strony z faktami i wyróżnikami) · W2 Tematy (huby, zestawienia, rankingi) · W3 Zdarzenia („Nowe dane GUS”, odświeżenia przed szczytami – człowiek w pętli) · W4 Sygnały (Search Console → tylko kolejność faktów).
+W1 Miejsca (strony z faktami i wyróżnikami) · W2 Tematy (huby, zestawienia, rankingi) · W3 Zdarzenia („Nowe dane GUS” – automat z kontrolą liczb; odświeżenia przed szczytami) · W4 Sygnały (Search Console → tylko kolejność faktów).
 
 ## A8. SEO faktów
 Zdania z liczbą, rokiem i źródłem nadają się do cytowania przez wyszukiwarki i AI. Ryzyko: ten sam szablon zdania na zbyt wielu stronach – audyt przy `pnpm build` ostrzega, gdy szablon jest na > 30% stron.
@@ -83,7 +83,7 @@ Zdania z liczbą, rokiem i źródłem nadają się do cytowania przez wyszukiwar
 - Fakty to dane, tekst składa React (bez `dangerouslySetInnerHTML`); strony statyczne przez `escapeHtml`.
 
 ## A13. Decyzje (przyjęte 22.11.2026)
-1. „Przykłady” na starcie → „Odkrycia”. 2. Pary do porównania na starcie znikają. 3. Zapamiętanie miejsca w przeglądarce (tylko TERYT). 4. Przycisk „Użyj mojej lokalizacji”. 5. „Nowe dane GUS” tylko po akceptacji właściciela. 6. Zmiana granic nie jest ciekawostką, tylko wykluczeniem. 7. Listę zestawień wybiera właściciel. 9. 7 stałych hubów tematycznych. 10. Trend z Search Console zmienia tylko kolejność faktów.
+1. „Przykłady” na starcie → „Odkrycia”. 2. Pary do porównania na starcie znikają. 3. Zapamiętanie miejsca w przeglądarce (tylko TERYT). 4. Przycisk „Użyj mojej lokalizacji”. 5. „Nowe dane GUS” tylko po akceptacji właściciela (zmienione 23.12.2026: publikacja automatyczna, SEO.md D22). 6. Zmiana granic nie jest ciekawostką, tylko wykluczeniem. 7. Listę zestawień wybiera właściciel. 9. 7 stałych hubów tematycznych. 10. Trend z Search Console zmienia tylko kolejność faktów.
 
 ## A15. Świeże dane (W27-D02)
 - Świeży = wskaźnik, którego ostatni rok danych właśnie się zmienił. Księga `public/data/facts/fresh.json` (`{ id: { year, since } }`); `since` z danych, nie z zegara.

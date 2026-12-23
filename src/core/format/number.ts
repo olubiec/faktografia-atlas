@@ -10,6 +10,7 @@ export const UNIT_FRACTION_DIGITS: Record<string, number> = {
   'na 10 tys.': 1,
   'os./km²': 1,
   'm²': 1,
+  'kg na osobę': 0,
   'lata': 1,
   'szt.': 0,
   'ob.': 0,

@@ -211,6 +211,26 @@ jobs:
           fi
           node scripts/data/build-news.mjs calendar --lib "$RUNNER_TEMP/library"
 
+      # (D23) Bezrobocie co miesiąc: 1 zapytanie na noc, czy GUS dodał miesiąc; w niedzielę wszystkie 12 miesięcy (poprawki).
+      # Błąd albo podejrzane dane: ostrzeżenie, plik i reszta przebiegu bez zmian.
+      - name: Bezrobocie co miesiąc (public/data/monthly/)
+        id: monthly
+        if: github.event_name != 'workflow_dispatch' || github.event.inputs.only == ''
+        timeout-minutes: 20
+        continue-on-error: true
+        shell: bash
+        env:
+          BDL_CLIENT_ID: ${{ secrets.BDL_CLIENT_ID }}
+        run: |
+          ARGS=""
+          if [ "$(date -u +%u)" = "7" ]; then ARGS="--full"; fi
+          if node scripts/data/fetch-monthly.mjs $ARGS > "$RUNNER_TEMP/monthly.out" 2> "$RUNNER_TEMP/monthly.log"; then
+            grep '^changed=' "$RUNNER_TEMP/monthly.out" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::$(tail -n 1 "$RUNNER_TEMP/monthly.log" | cut -c1-400)"
+          fi
+          tail -n 1 "$RUNNER_TEMP/monthly.log" >> "$GITHUB_STEP_SUMMARY"
+
       # (W26-F05, D22) „Nowe dane GUS”: nowy rok wskaźnika względem main = pozycja w public/data/news.json w tym samym commicie.
       # Strona /nowe-dane/<id>-<rok> pojawia się więc dopiero po scaleniu danych (zielone CI). Podejrzane dane: ostrzeżenie zamiast strony.
       - name: Dopisz strony „Nowe dane GUS” (public/data/news.json)
@@ -226,12 +246,13 @@ jobs:
 
       - name: Zatwierdź i wypchnij dane (values, profiles, parts)
         id: push
-        if: always() && steps.branch.outcome == 'success' && (env.MANUAL == 'true' || steps.checks.outcome == 'success')
+        if: always() && steps.branch.outcome == 'success' && (env.MANUAL == 'true' || steps.checks.outcome == 'success' || (steps.fetch.outcome == 'skipped' && steps.monthly.outputs.changed == 'true'))
         shell: bash
         run: |
           git add public/data/values/ public/data/profiles/
           [ -f public/data/start.json ] && git add public/data/start.json
           [ -f public/data/calendar.json ] && git add public/data/calendar.json
+          [ -d public/data/monthly ] && git add public/data/monthly/
           [ -f public/data/news.json ] && git add public/data/news.json
           [ -d public/data/facts ] && git add public/data/facts/ public/data/facts-start.json
           [ -d public/data/highlights ] && git add public/data/highlights/
@@ -251,7 +272,7 @@ jobs:
 
       # Commity robota nie uruchamiają CI same z siebie, dlatego CI uruchamiamy ręcznie na gałęzi.
       - name: Otwórz PR i uruchom CI
-        if: steps.push.outputs.changed == 'true' && steps.checks.outcome == 'success'
+        if: steps.push.outputs.changed == 'true' && (steps.checks.outcome == 'success' || steps.fetch.outcome == 'skipped')
         shell: bash
         run: |
           N="$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&head=${GITHUB_REPOSITORY_OWNER}:${BRANCH}" --jq '.[0].number // empty')"

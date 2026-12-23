@@ -33,6 +33,14 @@ const PHRASES: Readonly<Record<string, Phrases>> = {
   'library-readers-per-1000': { high: 'najwięcej czytelników bibliotek na 1000 osób', low: 'najmniej czytelników bibliotek na 1000 osób', mid: 'Jaka jest typowa liczba czytelników bibliotek na 1000 osób', rise: 'wzrosła liczba czytelników bibliotek na 1000 osób' },
   'tourist-nights-per-1000': { high: 'najwięcej noclegów turystów na 1000 osób', low: 'najmniej noclegów turystów na 1000 osób', mid: 'Jaka jest typowa liczba noclegów turystów na 1000 osób', rise: 'wzrosła liczba noclegów turystów na 1000 osób' },
   'cars-per-1000': { high: 'najwięcej samochodów na 1000 osób', low: 'najmniej samochodów na 1000 osób', mid: 'Jaka jest typowa liczba samochodów na 1000 osób', rise: 'wzrosła liczba samochodów na 1000 osób' },
+  // Zmienne z biblioteki (config/seo.json → libraryRankings).
+  b149128: { high: 'najwyższe wpływy z PIT na mieszkańca', low: 'najniższe wpływy z PIT na mieszkańca', mid: 'Jakie są typowe wpływy z PIT na mieszkańca', rise: 'wzrosły wpływy z PIT na mieszkańca' },
+  b458603: { high: 'najwyższą zmianę liczby mieszkańców na 1000 osób', low: 'najniższą zmianę liczby mieszkańców na 1000 osób', mid: 'Jaka jest typowa roczna zmiana liczby mieszkańców', rise: 'wzrosła roczna zmiana liczby mieszkańców' },
+  b450540: { high: 'najwięcej urodzeń na 1000 osób', low: 'najmniej urodzeń na 1000 osób', mid: 'Jaka jest typowa liczba urodzeń na 1000 osób', rise: 'wzrosła liczba urodzeń na 1000 osób' },
+  b60583: { high: 'najwięcej osób na jedną aptekę', low: 'najmniej osób na jedną aptekę', mid: 'Ile osób przypada zwykle na jedną aptekę', rise: 'przybyło osób na jedną aptekę' },
+  b475803: { high: 'najwięcej odpadów na mieszkańca', low: 'najmniej odpadów na mieszkańca', mid: 'Ile odpadów rocznie przypada zwykle na mieszkańca', rise: 'wzrosła ilość odpadów na mieszkańca' },
+  b288082: { high: 'najwięcej dróg dla rowerów na 10 tys. osób', low: 'najmniej dróg dla rowerów na 10 tys. osób', mid: 'Ile kilometrów dróg dla rowerów przypada zwykle na 10 tys. osób', rise: 'przybyło dróg dla rowerów na 10 tys. osób' },
+  b410641: { high: 'największy odsetek dzieci w żłobkach', low: 'najmniejszy odsetek dzieci w żłobkach', mid: 'Jaki jest typowy odsetek dzieci w żłobkach', rise: 'wzrósł odsetek dzieci w żłobkach' },
 };
 
 const WHICH: Record<RankingLevel, string> = { woj: 'Które województwo', pow: 'Który powiat', gmi: 'Która gmina' };

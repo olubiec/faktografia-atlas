@@ -102,11 +102,20 @@ try {
   // D21: własny obrazek 1200×630 dla każdego indeksowanego rankingu (bez resvg = wspólny obrazek).
   const { rankingImageSrc, IMAGE_FONT } = await vite.ssrLoadModule('/src/core/seo/ranking-og.ts');
   const toPng = await pngRenderer(IMAGE_FONT);
-  const rankingCtx = { images: toPng !== null, units, paths, headings: ranking.rankingHeadings(units), indicators, explanations: explanations.items, indexGminy: config.indexGminy, library, polandAverage: (id, year) => polandAverage(id, year, values) };
+  // D23: bezrobocie co miesiąc (robot fetch-monthly.mjs); brak pliku = bez tych stron.
+  const { buildMonthlySite, monthlySentences } = await vite.ssrLoadModule('/src/core/seo/monthly-page.ts');
+  const monthlyFile = await readJson(path.join(dataDir, 'monthly/unemployment.json')).catch((e) => { if (e.code === 'ENOENT') return null; throw e; });
+  const unemployment = indicators.find((i) => i.id === 'unemployment-rate');
+  const monthlyCtx = { units, paths, headings: ranking.rankingHeadings(units), yearly: { woj: rankingPath(unemployment, 'woj'), pow: rankingPath(unemployment, 'pow') } };
+  const monthlyPages = buildMonthlySite(monthlyFile, monthlyCtx, { css });
+  if (monthlyFile) ctx.monthly = monthlySentences(monthlyFile, monthlyCtx);
+  const monthly = Object.fromEntries(['woj', 'pow'].flatMap((l) => { const p = monthlyPages.find((x) => x.path.endsWith(l === 'woj' ? 'wojewodztwa' : 'powiaty')); return p ? [[l, p.path]] : []; }));
+  console.log(`Bezrobocie co miesiąc: ${monthlyPages.length} stron${monthlyFile ? `, miesiąc ${monthlyFile.periods.at(-1)}` : ' (brak pliku robota)'}.`);
+  const rankingCtx = { monthly, images: toPng !== null, units, paths, headings: ranking.rankingHeadings(units), indicators, explanations: explanations.items, indexGminy: config.indexGminy, library, polandAverage: (id, year) => polandAverage(id, year, values) };
   // Statyczne mapy rankingów: granice z public/geo (to samo źródło co mapa na /mapa).
   const topo = await readJson(path.join(root, 'public/geo/admin.topo.json'));
   const geo = Object.fromEntries(['woj', 'pow', 'gmi'].map((l) => [l, feature(topo, topo.objects[l]).features]));
-  const rankingPages = ranking.buildRankingSite(values, rankingCtx, { css }, geo);
+  const rankingPages = [...ranking.buildRankingSite(values, rankingCtx, { css }, geo), ...monthlyPages];
   const rankingPaths = new Set(rankingPages.map((p) => p.path));
   const indicatorById = new Map(indicators.map((i) => [i.id, i]));
   const rankingOf = (id, level) => {
@@ -234,7 +243,7 @@ try {
   const discoverLastmod = discoverPages.map((p) => p.lastmod).sort().at(-1);
   sitemaps['sitemap.xml'] = ranking.withSitemapEntry(sitemaps['sitemap.xml'], discover.DISCOVER_SITEMAP, discoverLastmod);
   console.log(`Tematy i zestawienia: ${discoverPages.length} stron (indeksowane: ${discoverPages.filter((p) => p.indexable).length}).`);
-  // W26-F05: „Nowe dane GUS” – tylko pozycje zatwierdzone (scalony PR robota) w public/data/news.json.
+  // W26-F05: „Nowe dane GUS” – pozycje z public/data/news.json (dopisuje je robot razem z danymi, D22).
   const newsItems = (await readJson(path.join(dataDir, 'news.json')).catch(() => ({ items: [] }))).items ?? [];
   const newsSite = await vite.ssrLoadModule('/src/core/facts/news-page.ts');
   // W30-D10: kalendarium (public/data/calendar.json) tylko do statycznej strony /nowe-dane; brak pliku = puste sekcje.
