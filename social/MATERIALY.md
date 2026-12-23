@@ -33,7 +33,7 @@ Scenariusze i mapy gotowe i sprawdzone z danymi. Brakuje nagrań głosu (limit E
 | P04 | Co piąty ma 65+: rok po roku | Lata lecą | TikTok + IG | pt 1.01, 17:30 | ✏️ | `P04-starzenie-powiaty.json` | – |
 | P03 | Zagadka: Sopot | Światła – zagadka | TikTok + IG | śr 30.12, 17:30 | ✏️ | `P03-sopot-swiatla.json` | – |
 | P02 | Kleszczów: budżet jak nigdzie | Jedno miejsce | TikTok + IG | wt 29.12, 17:30 | ✏️ | `P02-kleszczow-dochody.json` | – |
-| P01 | Połowa Polski mieszka tutaj | Światła | TikTok + IG | pn 28.12, 17:30 | ✏️ | `P01-polowa-polski.json` | – |
+| P01 | Gdzie mieszka połowa Polski? | Światła | TikTok + IG | pn 28.12, 17:30 | ✏️ | `P01-polowa-polski.json` | – |
 
 ## Tydzień 21–27.12 · `tydzien-21-27.12`
 | id | temat | format | platforma | data | status | plik | wynik |

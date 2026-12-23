@@ -16,7 +16,7 @@ Ułożony od nowa 23.12. Zasady i serie: [`ZASADY.md`](ZASADY.md) §2 i §5. Opi
 ## 28.12 – 10.01 (nowe nagrania po odnowieniu limitu ElevenLabs 27.12)
 | Dzień | Film | Seria | Skąd wiadomo, że to prawda |
 |---|---|---|---|
-| pn 28.12 | **P01** Połowa Polski mieszka tutaj | Światła | 232 najludniejsze gminy z 2479 mają 50,0% ludności i 7,7% powierzchni |
+| pn 28.12 | **P01** Gdzie mieszka połowa Polski? | Światła | 232 najludniejsze gminy z 2479 mają 50,0% ludności i 7,7% powierzchni |
 | wt 29.12 | **P02** Kleszczów: budżet jak nigdzie | Jedno miejsce | 35 169 zł na mieszkańca, najwięcej w Polsce |
 | śr 30.12 | **P03** zagadka: Sopot | Światła – zagadka | 2479 → 179 → 61 → 1 |
 | czw 31.12 | – | przerwa | |

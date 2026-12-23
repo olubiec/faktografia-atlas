@@ -44,7 +44,7 @@ Trzy serie, każda ma jeden rozpoznawalny ruch. Nazwy są robocze: nie trafiają
 | Seria | Długość | Na czym polega | Ile w tygodniu |
 |---|---|---|---|
 | **Światła – zagadka** | 20–27 s | Świeci cała Polska. Każda wskazówka gasi gminy, które nie pasują: 2479 → 504 → 58 → 9 → 1. Potem 3 sekundy na zgadywanie i odpowiedź w tym samym filmie. | 3 |
-| **Światła** (bez zagadki) | 15–20 s | Jeden warunek i mapa tego, co zostało („Połowa Polski mieszka tutaj”). Kończy się pytaniem, czy gmina widza świeci. | 1 |
+| **Światła** (bez zagadki) | 15–20 s | Jeden warunek i mapa tego, co zostało („Gdzie mieszka połowa Polski?”). Kończy się pytaniem, czy gmina widza świeci. | 1 |
 | **Jedno miejsce** | 18–22 s | Miejscowość i jeden kontrast („Łódź straciła cały Bytom”). Nie portret z sześciu liczb. | 1–2 |
 | **Lata lecą** | 18–24 s | Mapa przewija się rok po roku, 2002/2003 → dziś. | 1 |
 
