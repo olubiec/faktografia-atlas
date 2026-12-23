@@ -1,4 +1,5 @@
 // Codzienna porcja adresów do indeksowania (S18, docs/SEO.md §9.3). Czyste funkcje, bez sieci i Reacta.
+import { isCurrent, type IndexStates } from './index-state';
 
 /** Domyślna liczba adresów na dobę (tyle da się wkleić do Search Console bez wysiłku). */
 export const DAILY_LIMIT = 10;
@@ -63,6 +64,8 @@ export interface BatchInput {
   doneDates?: ReadonlyMap<string, string>;
   /** Adres → `lastmod` z mapy strony. */
   lastmod?: ReadonlyMap<string, string>;
+  /** Stan w Google na dziś (D20): zaindeksowane odpadają; gorące zostają tylko z danymi nowszymi niż wizyta robota. */
+  states?: IndexStates;
 }
 
 /** Domyślna liczba miejsc dla gorących adresów. */
@@ -81,14 +84,14 @@ export function pickDailyBatch(input: BatchInput): string[] {
   const fresh = (u: string) => (input.lastmod?.get(u) ?? '').slice(0, 10) > (input.doneDates?.get(u) ?? '');
   for (const url of hot) {
     if (first.length >= Math.min(hotSlots, limit)) break;
-    if (!inMap.has(url) || !hotAllowed(url) || first.includes(url) || (skip.has(url) && !fresh(url))) continue;
+    if (!inMap.has(url) || !hotAllowed(url) || first.includes(url) || (skip.has(url) && !fresh(url)) || isCurrent(input.states?.get(url), input.lastmod?.get(url))) continue;
     first.push(url);
   }
   const seen = new Set<string>(first);
   const groups = new Map<number, string[]>();
   for (const url of urls) {
     const prio = priorityOf(url);
-    if (prio === null || skip.has(url) || seen.has(url)) continue;
+    if (prio === null || skip.has(url) || seen.has(url) || input.states?.get(url)?.indexed) continue;
     seen.add(url);
     const list = groups.get(prio) ?? [];
     list.push(url);

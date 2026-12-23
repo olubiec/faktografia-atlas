@@ -64,12 +64,39 @@ export async function api(token, url, body, method = body ? 'POST' : 'GET') {
   return text ? JSON.parse(text) : {};
 }
 
-/** searchanalytics.query za okres; `dimensions` puste = sumy. */
-export function searchAnalytics(token, range, dimensions) {
+/** Konto dla kroków, które działają też bez sekretu: brak albo zły format → null (bez treści sekretu), nie koniec skryptu. */
+export function optionalAccount() {
+  try {
+    const account = JSON.parse(process.env.GSC_SERVICE_ACCOUNT ?? '');
+    return account.client_email && account.private_key ? account : null;
+  } catch {
+    return null;
+  }
+}
+
+/** Inspekcja wielu adresów naraz (limit API: 2000 na dobę, 600 na minutę); po budżecie czasu zwraca to, co zdążyła. */
+export async function inspectAll(token, urls, { budgetMs, concurrency = 5, call = api, now = Date.now }) {
+  const out = [];
+  const queue = [...urls];
+  const deadline = now() + budgetMs;
+  const worker = async () => {
+    while (queue.length && now() < deadline) {
+      const url = queue.shift();
+      const result = await call(token, 'https://searchconsole.googleapis.com/v1/urlInspection/index:inspect', { inspectionUrl: url, siteUrl: SITE, languageCode: 'pl' }).catch(() => null);
+      out.push({ url, result });
+    }
+  };
+  await Promise.all(Array.from({ length: concurrency }, worker));
+  return out;
+}
+
+/** searchanalytics.query za okres; `dimensions` puste = sumy; `extra` np. `{ scope: 'generativeAi' }` (tylko odpowiedzi AI). */
+export function searchAnalytics(token, range, dimensions, extra = {}) {
   return api(token, `${WM}/searchAnalytics/query`, {
     startDate: range.start,
     endDate: range.end,
     ...(dimensions.length ? { dimensions } : {}),
     rowLimit: 1000,
+    ...extra,
   });
 }

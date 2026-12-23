@@ -100,16 +100,16 @@ describe('F06 Tematy do rozważenia', () => {
   const pages = pagesOf(current, previous);
   const list = topicCandidates(current.query, pages, keywords);
 
-  it('zapytanie z pozycją 12 bez dopasowanej strony trafia do listy; z pozycją 3 – nie', () => {
+  it('zapytania z pozycją 12 i 3 bez dopasowanej strony trafiają do listy (pakiet 1: pozycje 3–20)', () => {
     const queries = list.map((c) => c.query);
     expect(queries).toContain('lesistość gmin');
-    // pozycja 3, też bez dopasowanej strony
-    expect(queries).not.toContain('przyrost naturalny gminy');
+    // pozycja 3, też bez dopasowanej strony; krakowski ma własną stronę
+    expect(queries).toContain('przyrost naturalny gminy');
     expect(queries).not.toContain('bezrobocie powiat krakowski');
     expect(list.find((c) => c.query === 'lesistość gmin')).toMatchObject({ position: 12, topic: 'Środowisko' });
   });
 
-  it('zapytanie z dopasowaną stroną albo poza 8–30 nie trafia', () => {
+  it('zapytanie z dopasowaną stroną albo poza 3–20 nie trafia', () => {
     const queries = list.map((c) => c.query);
     // pozycja 12, ale jest /zestawienie/samochody
     expect(queries).not.toContain('samochody na 1000 mieszkańców gminy');
@@ -117,7 +117,7 @@ describe('F06 Tematy do rozważenia', () => {
     expect(queries).not.toContain('mapa gmin polski');
     // pozycja 41
     expect(queries).not.toContain('pogoda zakopane');
-    expect(queries).toEqual(['nowe mieszkania gminy', 'lesistość gmin']);
+    expect(queries).toEqual(['nowe mieszkania gminy', 'przyrost naturalny gminy', 'mieszkania oddane do użytku powiat', 'lesistość gmin']);
   });
 
   it('dopasowanie strony: wszystkie słowa adresu w zapytaniu (odmiana, polskie znaki)', () => {

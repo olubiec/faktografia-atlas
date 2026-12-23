@@ -44,7 +44,7 @@ export interface Questions { high: string; low: string; mid: string; rise: strin
 /** Cztery pytania rankingu: najwyższa i najniższa wartość, mediana, największy wzrost od 2015 r. */
 export function rankingQuestions({ id, short, level, gen, where }: QuestionInput): Questions {
   const median = `(mediana ${gen} ${where})?`;
-  // Dokładnie to pytanie przyniosło najwięcej wyświetleń w grudniu 2026 (docs/SEO.md §1b).
+  // Dokładnie to pytanie przyniosło najwięcej wyświetleń w grudniu 2026 (docs/SEO.md D20).
   if (id === 'b60572') {
     const area = 'przeciętna powierzchnia użytkowa mieszkania';
     return {

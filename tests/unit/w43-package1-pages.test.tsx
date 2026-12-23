@@ -126,8 +126,8 @@ describe('Pytania potocznym językiem', () => {
 
   it('każdy wskaźnik główny ma własne pytania, bez „wartość wskaźnika”', () => {
     for (const i of indicators) for (const q of Object.values(ask(i.id))) {
-      expect(q, i.id).not.toContain('wskaźnika');
-      expect(q, i.id).toMatch(/\?$/);
+      expect(q).not.toContain('wskaźnika');
+      expect(q).toMatch(/\?$/);
     }
     expect(ask('unemployment-rate', 'pow').low).toBe('Który powiat w Polsce ma najniższe bezrobocie?');
   });

@@ -5,7 +5,7 @@ name: Merge data
 # a przebieg CI (uruchomiony przez „Fetch data”) dla OSTATNIEGO commitu PR zakończył się pełnym sukcesem.
 # Inne PR robota (np. „Nowe dane GUS”, robot/nowe-dane-*) nigdy nie są tu scalane.
 # Uruchamia się kilka razy po nocnym pobraniu (Fetch data rusza 01:10 UTC i trwa do ok. 3 h, potem CI ok. 30 min)
-# oraz ręcznie. Każde uruchomienie robi to samo sprawdzenie, więc nic się nie dubluje.
+# oraz ręcznie. PR, który czeka dłużej niż 3 dni, dostaje jedno zgłoszenie (zamykane po scaleniu). Każde uruchomienie robi to samo sprawdzenie, więc nic się nie dubluje.
 on:
   schedule:
     - cron: '45 2,4,6,9,15 * * *'
@@ -15,6 +15,7 @@ permissions:
   contents: write
   pull-requests: write
   actions: read
+  issues: write
 
 concurrency:
   group: merge-data
@@ -54,3 +55,9 @@ jobs:
             -f commit_title="data: aktualizacja wartości wskaźników BDL (#$N)" >/dev/null \
             || { echo "::warning::GitHub odmówił scalenia PR #$N (konflikt z main albo zmieniony commit)."; exit 0; }
           echo "PR #$N scalony automatycznie po zielonym CI ($RUN_URL)." | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - uses: actions/checkout@v7
+        if: always()
+      - name: Alarm, gdy dane czekają dłużej niż 3 dni
+        if: always()
+        run: node scripts/data/stale-data-pr.mjs
