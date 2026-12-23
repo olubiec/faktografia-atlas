@@ -19,28 +19,33 @@
     "Które to miasto?"
   ],
   "dlugosc": [
-    25,
-    45
+    15,
+    30
   ],
   "sceny": [
     {
       "kamera": "polska",
-      "zagadka": true,
       "napis": "Ponad 47 tysięcy mieszkańców mniej. Tyle straciło jedno duże miasto w Polsce.",
       "lektor": "Ponad czterdzieści siedem tysięcy mieszkańców mniej. Tyle straciło jedno duże miasto w Polsce.",
       "wycinek": [
         0.0,
         6.0
-      ]
+      ],
+      "gas": {
+        "wskaznik": "population",
+        "min": 100000
+      }
     },
     {
       "kamera": "24",
-      "zagadka": true,
       "lektor": "Zgadnij które. Podpowiedź: Śląsk. Masz trzy sekundy.",
       "wycinek": [
         6.0,
         9.6
-      ]
+      ],
+      "gas": {
+        "woj": "24"
+      }
     },
     {
       "kamera": "24",
@@ -66,7 +71,12 @@
       "wycinek": [
         12.6,
         13.23
-      ]
+      ],
+      "gas": {
+        "wskaznik": "population",
+        "min": 144598,
+        "max": 144598
+      }
     },
     {
       "kamera": "2462011",
@@ -111,82 +121,27 @@
       "lektor": "Prawie co czwarty mniej.",
       "wycinek": [
         20.46,
-        22.22
-      ]
-    },
-    {
-      "teza": [
-        "Zabrze"
-      ],
-      "kamera": "2478011",
-      "zakresl": "2478011",
-      "liczba": {
-        "zmiana": [
-          "2478011",
-          2002,
-          2025
-        ],
-        "podpis": "mieszkańców od 2002 roku, Zabrze",
-        "zaokraglenie": 1
-      },
-      "napis": "Tuż obok Zabrze: minus 22%.",
-      "lektor": "Tuż obok Zabrze: minus dwadzieścia dwa procent.",
-      "wycinek": [
-        22.22,
-        25.22
-      ]
-    },
-    {
-      "teza": [
-        "Sosnowiec"
-      ],
-      "kamera": "2475011",
-      "zakresl": "2475011",
-      "liczba": {
-        "zmiana": [
-          "2475011",
-          2002,
-          2025
-        ],
-        "podpis": "mieszkańców od 2002 roku, Sosnowiec"
-      },
-      "napis": "Sosnowiec: minus 21.",
-      "lektor": "Sosnowiec: minus dwadzieścia jeden.",
-      "wycinek": [
-        25.22,
-        27.52
+        22.1
       ]
     },
     {
       "teza": [
         "Dlaczego?"
       ],
-      "kamera": "24",
-      "zakresl": null,
-      "liczba": null,
+      "kamera": "2462011",
+      "zakresl": "2462011",
+      "liczba": {
+        "zmiana": [
+          "2462011",
+          2002,
+          2025
+        ],
+        "podpis": "mieszkańców mniej niż w 2002 roku"
+      },
       "lektor": "Jedno z wyjaśnień: zamknięto kopalnie, ubyło pracy i młodzi wyjechali.",
       "wycinek": [
-        27.52,
-        32.36
-      ]
-    },
-    {
-      "napis": "Część różnicy to też poprawka po spisie w 2021 roku.",
-      "lektor": "Część różnicy to też poprawka po spisie w dwa tysiące dwudziestym pierwszym roku.",
-      "wycinek": [
-        32.36,
-        36.84
-      ]
-    },
-    {
-      "teza": [
-        "A u ciebie?"
-      ],
-      "kamera": "polska",
-      "lektor": "Twoje miasto rośnie czy maleje? Napisz.",
-      "wycinek": [
-        36.84,
-        39.81
+        27.4,
+        32.33
       ]
     }
   ],
@@ -195,5 +150,8 @@
     "model": "eleven_v4",
     "wariant": "A naturalny (bez znaczników)"
   },
-  "motyw": "noc"
+  "motyw": "noc",
+  "odsiew": {
+    "odpowiedz": "2462011"
+  }
 }

@@ -8,8 +8,8 @@ Ułożony od nowa 23.12. Zasady i serie: [`ZASADY.md`](ZASADY.md) §2 i §5. Opi
 |---|---|---|
 | śr 23.12 | **N28** Sierakowice | jeśli jeszcze nie wyszedł: wyrenderuj nową wersję |
 | czw–pt 24–25.12 | – | przerwa |
-| sob 26.12 | **N31** Dobra – wieś urosła ponad 3 razy | nowy render, w miejsce N29 |
-| nd 27.12 | **N30** Bytom – co czwarty ubył | nowy render |
+| sob 26.12 | **N31** Dobra – wieś urosła ponad 3 razy | gotowy, 24 s, w miejsce N29 |
+| nd 27.12 | **N30** Bytom – co czwarty ubył | gotowy, 28 s; w przypiętym komentarzu zdanie o spisie |
 
 **N29 (zero lasu) – nie publikować.** W danych te gminy mają brak wartości, a nie 0%.
 

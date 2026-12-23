@@ -19,8 +19,8 @@
     "ponad trzy razy"
   ],
   "dlugosc": [
-    25,
-    45
+    15,
+    30
   ],
   "sceny": [
     {
@@ -80,24 +80,11 @@
       "lektor": "Prawie tak samo Dopiewo pod Poznaniem: z jedenastu do ponad trzydziestu siedmiu tysięcy.",
       "wycinek": [
         10.38,
-        15.96
-      ]
-    },
-    {
-      "kamera": [
-        "2211052",
-        "2814112"
+        15.72
       ],
-      "zakresl": null,
-      "etykiety": [
-        "2211052",
-        "2814112"
-      ],
-      "liczba": null,
-      "lektor": "Zaraz za nimi Kosakowo pod Gdynią i Stawiguda pod Olsztynem.",
-      "wycinek": [
-        15.96,
-        19.96
+      "teza": [
+        "Dopiewo",
+        "urosło podobnie"
       ]
     },
     {
@@ -116,19 +103,9 @@
       "wycinek": [
         19.96,
         27.0
-      ]
-    },
-    {
-      "teza": [
-        "A u ciebie?"
       ],
-      "kamera": "polska",
-      "etykiety": [],
-      "lektor": "Twoja gmina rośnie czy maleje? Napisz.",
-      "wycinek": [
-        27.0,
-        29.88
-      ]
+      "zakresl": "3211012",
+      "liczba": null
     }
   ],
   "glos": {

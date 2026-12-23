@@ -38,8 +38,8 @@ Scenariusze i mapy gotowe i sprawdzone z danymi. Brakuje nagrań głosu (limit E
 ## Tydzień 21–27.12 · `tydzien-21-27.12`
 | id | temat | format | platforma | data | status | plik | wynik |
 |---|---|---|---|---|---|---|---|
-| N31 | Dobra – wieś urosła ponad 3 razy | F6 | TikTok + IG | sob 26.12, 17:30 | 🟡 | `N31-dobra-wies-x3.json` (nowy render) | – |
-| N30 | Bytom – zgadnij miasto (ubytek ludności) | F7 | TikTok + IG | nd 27.12, 17:30 | 🟡 | `N30-bytom-zgadnij.json` (nowy render) | – |
+| N31 | Dobra – wieś urosła ponad 3 razy | F6 | TikTok + IG | sob 26.12, 17:30 | 🟡 | `N31-dobra-wies-x3.json` (nowy render z głosem, 24 s) | – |
+| N30 | Bytom – zgadnij miasto (ubytek ludności) | F7 | TikTok + IG | nd 27.12, 17:30 | 🟡 | `N30-bytom-zgadnij.json` (nowy render z głosem, 28 s) | – |
 | N29 | Zero lasu – zgadnij gminy | F7 | TikTok + IG | – | ⛔ | `N29-zero-lasu-zgadnij.json` (błąd: brak danych pokazany jako 0%) | – |
 | N28 | Sierakowice – zgadnij gminę (przyrost naturalny) | F7 | TikTok + IG | śr 23.12, 12:30 | 🟡 | `N28-sierakowice-zgadnij.json` | – |
 | N27 | Lubin – najwyższe pensje, nie w Warszawie | F3 | TikTok + IG | wt 22.12, 20:00 | ❓ | `N27-lubin-pensje.json` | – |
