@@ -22,7 +22,7 @@ _Odświeża robot (2026-12-23). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 |   | [**1**](#2026-12-01)<br> | [**2**](#2026-12-02)<br> | [**3**](#2026-12-03)<br> | [**4**](#2026-12-04)<br> | 5 | 6 |
 | [**7**](#2026-12-07)<br>🤖 | [**8**](#2026-12-08)<br> | [**9**](#2026-12-09)<br>⚠️ | [**10**](#2026-12-10)<br>⏳⚠️ | [**11**](#2026-12-11)<br>⏳⚠️ | [**12**](#2026-12-12)<br>⚠️ | [**13**](#2026-12-13)<br>⚠️ |
 | [**14**](#2026-12-14)<br>⚠️ | [**15**](#2026-12-15)<br>⏳⚠️ | [**16**](#2026-12-16)<br>⏳⚠️ | [**17**](#2026-12-17)<br>⚠️ | [**18**](#2026-12-18)<br>⚠️ | [**19**](#2026-12-19)<br>⚠️ | [**20**](#2026-12-20)<br>⚠️ |
-| [**21**](#2026-12-21)<br>⏳📣⚠️ | [**22**](#2026-12-22)<br>⏳📣🤖 | [**23**](#2026-12-23)<br>📣🤖 | 24 | 25 | 26 | 27 |
+| [**21**](#2026-12-21)<br>⏳📣⚠️ | [**22**](#2026-12-22)<br>⏳📣🤖 | [**23**](#2026-12-23)<br>⏳📅📣🤖 | 24 | 25 | 26 | 27 |
 | [**28**](#2026-12-28)<br>🤖 | 29 | 30 | 31 |   |   |   |
 
 ### styczeń 2027
@@ -185,6 +185,198 @@ _poniedziałek_
 
 _środa_
 
+**GUS publikuje:** [Bezrobotni zarejestrowani i stopa bezrobocia. Stan w końcu listopada 2026 r.](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/bezrobotni-zarejestrowani-i-stopa-bezrobocia-stan-w-koncu-listopada-2026-r-,2,172.html)
+
+<details><summary>⏳ 3 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ kobiety (2026-12-23)
+- ⏳ mężczyźni (2026-12-23)
+- ⏳ ogółem (2026-12-23)
+- 📅 Stopa bezrobocia rejestrowanego (%)
+- 📅 Udział bezrobotnych w ludności w wieku produkcyjnym (%)
+
+</details>
+
+**GUS publikuje:** [Biuletyn Statystyczny Nr 11/2026](https://stat.gov.pl/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-112026,4,180.html)
+
+<details><summary>⏳ 263 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳  farmaceuci (2026-12-23)
+- ⏳ 0 - 9 (2026-12-23)
+- ⏳ 10 - 49 (2026-12-23)
+- ⏳ 1000 i więcej (2026-12-23)
+- ⏳ 250 - 999 (2026-12-23)
+- ⏳ 50 - 249 (2026-12-23)
+- ⏳ apteki (2026-12-23)
+- ⏳ beneficjenci środowiskowej pomocy społecznej na 10 tys. ludności (2026-12-23)
+- ⏳ biblioteki publiczne na 10 tys. ludności (2026-12-23)
+- ⏳ boiska do gier małych na 10 tys. ludności (2026-12-23)
+- ⏳ boiska do gier wielkich na 10 tys. ludności (2026-12-23)
+- ⏳ boiska uniwersalne (wielozadaniowe) na 10 tys. ludności (2026-12-23)
+- ⏳ budynki biurowe (PKOB 122) (2026-12-23)
+- ⏳ budynki handlowo-usługowe (PKOB 123) (2026-12-23)
+- ⏳ budynki mieszkalne jednorodzinne (PKOB 1110 i 1121) (2026-12-23)
+- ⏳ budynki mieszkalne ogółem (PKOB 11) (2026-12-23)
+- ⏳ budynki mieszkalne wielorodzinne (PKOB 1122) (2026-12-23)
+- ⏳ budynki niemieszkalne ogółem (PKOB 12) (2026-12-23)
+- ⏳ budynki przemysłowe i magazynowe (PKOB 125) (2026-12-23)
+- ⏳ budynki transportu i łączności (PKOB 124) (2026-12-23)
+- ⏳ czytelnicy bibliotek publicznych na 1000 ludności (2026-12-23)
+- ⏳ dzieci objęte opieką w żłobkach – ogółem (2026-12-23)
+- ⏳ dzieci przebywające w ciągu roku w klubach dziecięcych (2026-12-23)
+- ⏳ dzieci przebywające w ciągu roku w oddziałach żłobkowych (2026-12-23)
+- ⏳ dzieci przebywające w ciągu roku w żłobkach (2026-12-23)
+- ⏳ dzieci w klubach dziecięcych stan w dniu 31 grudnia (2026-12-23)
+- ⏳ dzieci w oddziałach żłobkowych stan w dniu 31 grudnia (2026-12-23)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-5 lat (2026-12-23)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 3-6 lat (2026-12-23)
+- ⏳ dzieci w przedszkolach i innych formach wychowania przedszkolnego na 1 tys. dzieci w wieku 6 lat (2026-12-23)
+- ⏳ dzieci w wieku 0 lat (łącznie z klubami dziecięcymi) (2026-12-23)
+- ⏳ dzieci w wieku 0 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-23)
+- ⏳ dzieci w wieku 1 lat (łącznie z klubami dziecięcymi) (2026-12-23)
+- ⏳ dzieci w wieku 1 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-23)
+- ⏳ dzieci w wieku 2 lat (łącznie z klubami dziecięcymi) (2026-12-23)
+- ⏳ dzieci w wieku 2 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-23)
+- ⏳ dzieci w wieku 3 lat (łącznie z klubami dziecięcymi) (2026-12-23)
+- ⏳ dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-23)
+- ⏳ dzieci w wieku 3-5 lat przypadająca na jedną placówkę wychowania przedszkolnego (2026-12-23)
+- ⏳ dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego (2026-12-23)
+- … i 225 kolejnych
+
+</details>
+
+**GUS publikuje:** [Liczba bezrobotnych zarejestrowanych w latach 1990-2026](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/liczba-bezrobotnych-zarejestrowanych-w-latach-1990-2026,6,1.html)
+
+<details><summary>⏳ 3 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ kobiety (2026-12-23)
+- ⏳ mężczyźni (2026-12-23)
+- ⏳ ogółem (2026-12-23)
+- 📅 Stopa bezrobocia rejestrowanego (%)
+- 📅 Udział bezrobotnych w ludności w wieku produkcyjnym (%)
+
+</details>
+
+**GUS publikuje:** [Podstawowe dane z Badania Aktywności Ekonomicznej Ludności wyrównane sezonowo w latach 2010-2026](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/podstawowe-dane-z-badania-aktywnosci-ekonomicznej-ludnosci-wyrownane-sezonowo-w-latach-2010-2026,16,8.html)
+
+<details><summary>⏳ 3 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ w wieku poprodukcyjnym (2026-12-23)
+- ⏳ w wieku produkcyjnym (2026-12-23)
+- ⏳ w wieku przedprodukcyjnym (2026-12-23)
+- 📅 Stopa bezrobocia rejestrowanego (%)
+
+</details>
+
+**GUS publikuje:** [Produkcja ważniejszych wyrobów przemysłowych w listopadzie 2026 r.](https://stat.gov.pl/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-wazniejszych-wyrobow-przemyslowych-w-listopadzie-2026-r-,2,176.html)
+
+<details><summary>⏳ 34 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ 1000 i więcej (2026-12-23)
+- ⏳ indywidualne – powierzchnia użytkowa mieszkań (2026-12-23)
+- ⏳ komunalne – powierzchnia użytkowa mieszkań (2026-12-23)
+- ⏳ lesistość w % (2026-12-23)
+- ⏳ liczba mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności (2026-12-23)
+- ⏳ liczba nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-23)
+- ⏳ liczba osób, którym przyznano zasiłek rodzinny (średniomiesięczna) (2026-12-23)
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym (2026-12-23)
+- ⏳ odpady komunalne wytworzone przez jednego mieszkańca (2026-12-23)
+- ⏳ ogółem – kocioł/piec dwu- lub więcej paliwowy (2026-12-23)
+- ⏳ ogółem – powierzchnia użytkowa mieszkań (2026-12-23)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym (2026-12-23)
+- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym (2026-12-23)
+- ⏳ podmioty gospodarki narodowej o liczbie pracujących powyżej 49 osób na 10 tys. mieszkańców (2026-12-23)
+- ⏳ podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców (2026-12-23)
+- ⏳ podmioty na 1000 mieszkańców w wieku produkcyjnym (2026-12-23)
+- ⏳ podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym (2026-12-23)
+- ⏳ powierzchnia nowych budynków niemieszkalnych objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 100 km2 powierzchni (2026-12-23)
+- ⏳ powierzchnia użytkowa mieszkań objętych wydanymi decyzjami o pozwoleniu na budowę lub przyjętymi zgłoszeniami budowy z projektem budowlanym (do których nie wniesiono sprzeciwu) w przeliczeniu na 1000 ludności (2026-12-23)
+- ⏳ powierzchnia użytkowa mieszkań oddanych do użytkowania na 1 mieszkańca (2026-12-23)
+- ⏳ powierzchnia użytkowa mieszkań oddanych do użytkowania na 1000 ludności (2026-12-23)
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 lipca 2019 do 31 grudnia 2019 (2026-12-23)
+- ⏳ przeciętna miesięczna liczba dzieci, na które rodziny otrzymują świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-23)
+- ⏳ przeciętna miesięczna liczba rodzin otrzymujących świadczenie wychowawcze w okresie od 1 stycznia 2019 do 30 czerwca 2019 (2026-12-23)
+- ⏳ przeciętna powierzchnia użytkowa 1 mieszkania oddanego do użytkowania (2026-12-23)
+- ⏳ przeznaczone na sprzedaż lub wynajem – mieszkania (2026-12-23)
+- ⏳ przeznaczone na sprzedaż lub wynajem – powierzchnia użytkowa mieszkań (2026-12-23)
+- ⏳ społeczne czynszowe – powierzchnia użytkowa mieszkań (2026-12-23)
+- ⏳ spółdzielcze – powierzchnia użytkowa mieszkań (2026-12-23)
+- ⏳ styczeń – mediana wieku – ogółem (2026-12-23)
+- ⏳ udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym (2026-12-23)
+- ⏳ udział podmiotów gospodarki narodowej o liczbie pracujących do 9 osób w ogólnej liczbie podmiotów wpisanych do rejestru REGON (2026-12-23)
+- ⏳ w wieku przedprodukcyjnym (2026-12-23)
+- ⏳ zakładowe – powierzchnia użytkowa mieszkań (2026-12-23)
+
+</details>
+
+**GUS publikuje:** [Rocznik Statystyczny Rolnictwa 2026](https://stat.gov.pl/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-rolnictwa-2026,6,20.html)
+
+<details><summary>⏳ 8 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ ludność w wieku poprodukcyjnym na 100 osób w wieku przedprodukcyjnym (2026-12-23)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw (2026-12-23)
+- ⏳ maksymalna cena wskaźnikowa za 1 m3 odprowadzanych ścieków dla przedsiębiorstw (2026-12-23)
+- ⏳ udział wydatków na ścieki w dochodzie rozporządzalnym (2026-12-23)
+- ⏳ udział wydatków na wodę w dochodzie rozporządzalnym (2026-12-23)
+- ⏳ w wieku poprodukcyjnym (2026-12-23)
+- ⏳ w wieku produkcyjnym (2026-12-23)
+- ⏳ w wieku przedprodukcyjnym (2026-12-23)
+
+</details>
+
+**GUS publikuje:** [Stopa bezrobocia rejestrowanego w latach 1990-2026](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html)
+
+<details><summary>⏳ 3 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ kobiety (2026-12-23)
+- ⏳ mężczyźni (2026-12-23)
+- ⏳ ogółem (2026-12-23)
+- 📅 Stopa bezrobocia rejestrowanego (%)
+- 📅 Udział bezrobotnych w ludności w wieku produkcyjnym (%)
+
+</details>
+
+**GUS publikuje:** [Turyści w bazie noclegowej. Październik 2026 r.](https://stat.gov.pl/obszary-tematyczne/kultura-turystyka-sport/turystyka/turysci-w-bazie-noclegowej-pazdziernik-2026-r-,5,172.html)
+
+<details><summary>⏳ 3 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ hotele i budynki zakwaterowania turystycznego (PKOB 121) (2026-12-23)
+- ⏳ odsetek obiektów rekreacyjno-sportowych posiadających dostęp do miejsc parkingowych (2026-12-23)
+- ⏳ odsetek obiektów rekreacyjno-sportowych posiadających homologację (2026-12-23)
+- 📅 Noclegi udzielone turystom na 1000 ludności
+
+</details>
+
+**GUS publikuje:** [Wylęgi drobiu w listopadzie 2026 r.](https://stat.gov.pl/obszary-tematyczne/rolnictwo-lesnictwo/produkcja-zwierzeca-zwierzeta-gospodarskie/wylegi-drobiu-w-listopadzie-2026-r-,12,34.html)
+
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
+
+
+</details>
+
+**GUS publikuje:** [Wyrównania sezonowe - Bezrobotni zarejestrowani od 2011](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/wyrownania-sezonowe-bezrobotni-zarejestrowani-od-2011,5,7.html)
+
+<details><summary>⏳ 3 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ kobiety (2026-12-23)
+- ⏳ mężczyźni (2026-12-23)
+- ⏳ ogółem (2026-12-23)
+- 📅 Stopa bezrobocia rejestrowanego (%)
+- 📅 Udział bezrobotnych w ludności w wieku produkcyjnym (%)
+
+</details>
+
+**GUS publikuje:** [Zużycie paliw i nośników energii w 2025 r.](https://stat.gov.pl/obszary-tematyczne/srodowisko-energia/energia/zuzycie-paliw-i-nosnikow-energii-w-2025-r-,6,20.html)
+
+<details><summary>⏳ 4 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+
+- ⏳ ogółem – ciepła woda dostarczana z elektrociepłowni, ciepłowni lub kotłowni osiedlowej (2026-12-23)
+- ⏳ ogółem – kocioł/piec na energię elektryczną (2026-12-23)
+- ⏳ ogółem – kocioł/piec na paliwo ciekłe (2026-12-23)
+- ⏳ ogółem – woda z wodociągów – na 1 korzystającego (2026-12-23)
+
+</details>
+
 **🤖 Nasze działania tego dnia:**
 
 - ✅ zrobione:
@@ -193,20 +385,25 @@ _środa_
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-- 🕐 jeszcze nie było przebiegu:
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51324589724)
-- ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51294026648)
-- ✅ Odświeżenie tego kalendarza · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51195291042)
+- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51324589724)
+- ✅ Merge data · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51294026648)
+- ✅ Odświeżenie tego kalendarza · 3 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51195291042)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51273382637)
+- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51395819265)
 - ✅ SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51322510484)
+- ✅ Testy (CI) · 2 przebiegi · pull request · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51450864296)
 
 **📣 Pomysły na media w dniu premiery:**
 
-- Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **211,3 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021)) · GUS, BDL, 2025
+- Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **14 874 zł** ([mapa](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211)) · GUS, BDL, 2025
+- Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **9 518,0 na 10 tys.** ([mapa](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011)) · GUS, BDL, 2025
+- Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa wartość z 367 powiatów w Polsce. — **81 629,8 na 1000** ([mapa](https://faktografia.eu/mapa?i=tourist-nights-per-1000&y=2025&u=3208)) · GUS, BDL, 2025
+- Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **16,6 %** ([mapa](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022)) · GUS, BDL, 2025
+- Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **22,1 %** ([mapa](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430)) · GUS, BDL, 2025
 
 ### 2026-12-22
 
@@ -487,7 +684,7 @@ _wtorek_
 
 **📣 Pomysły na media w dniu premiery:**
 
-- Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **22,1 %** ([mapa](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430)) · GUS, BDL, 2025
+- Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **36,2 %** ([mapa](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052)) · GUS, BDL, 2025
 
 ### 2026-12-21
 
@@ -944,17 +1141,13 @@ _poniedziałek_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50880780213)
-- ⚠️ Odświeżenie tego kalendarza · 158 przebiegów (✅ 139, ❌ 19) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50833262781)
+- ⚠️ Odświeżenie tego kalendarza · 140 przebiegów (✅ 124, ❌ 16) · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50839337146)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50885998393)
 
 **📣 Pomysły na media w dniu premiery:**
 
-- Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **14 874 zł** ([mapa](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211)) · GUS, BDL, 2025
 - Mieszkania oddane do użytku na 1000 ludności: 0,1 na 1000 w 2025 r. – najniższa wartość z 2 412 gmin w Polsce. — **0,1 na 1000** ([mapa](https://faktografia.eu/mapa?i=dwellings-per-1000&y=2025&u=3002011)) · GUS, BDL, 2025
 - Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **97,1 m²** ([mapa](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013)) · GUS, BDL, 2025
-- Samochody osobowe na 1000 ludności: 1 020,5 na 1000 w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **1 020,5 na 1000** ([mapa](https://faktografia.eu/mapa?i=cars-per-1000&y=2025&u=1432)) · GUS, BDL, 2025
-- Czytelnicy bibliotek publicznych na 1000 ludności: 6,0 na 1000 w 2025 r. – najniższa wartość z 2 448 gmin w Polsce. — **6,0 na 1000** ([mapa](https://faktografia.eu/mapa?i=library-readers-per-1000&y=2025&u=0225052)) · GUS, BDL, 2025
-- Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **16,6 %** ([mapa](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022)) · GUS, BDL, 2025
 
 ### 2026-12-20
 
