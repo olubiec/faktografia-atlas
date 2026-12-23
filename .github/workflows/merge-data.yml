@@ -3,7 +3,7 @@ name: Merge data
 # Automatyczne scalanie nocnego PR robota z danymi GUS (gałąź data/nightly → main), zgoda właściciela z 13.12.2026.
 # Scala tylko, gdy: PR jest otwarty, pochodzi od github-actions[bot], gałąź to dokładnie data/nightly,
 # a przebieg CI (uruchomiony przez „Fetch data”) dla OSTATNIEGO commitu PR zakończył się pełnym sukcesem.
-# Inne PR robota (np. „Nowe dane GUS”, robot/nowe-dane-*) nigdy nie są tu scalane.
+# Inne PR robota nigdy nie są tu scalane. Strony „Nowe dane GUS” są częścią tego PR (zgoda właściciela z 23.12.2026, docs/SEO.md D22).
 # Uruchamia się kilka razy po nocnym pobraniu (Fetch data rusza 01:10 UTC i trwa do ok. 3 h, potem CI ok. 30 min)
 # oraz ręcznie. PR, który czeka dłużej niż 3 dni, dostaje jedno zgłoszenie (zamykane po scaleniu). Każde uruchomienie robi to samo sprawdzenie, więc nic się nie dubluje.
 on:
