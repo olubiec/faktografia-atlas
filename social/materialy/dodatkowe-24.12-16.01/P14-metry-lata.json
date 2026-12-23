@@ -1,0 +1,86 @@
+{
+  "nr": "P14",
+  "slug": "metry-lata",
+  "seria": "Lata lecą",
+  "publikacja": "pt 25.12, 17:30",
+  "motyw": "noc",
+  "rok": 2025,
+  "teza": [
+    "Ciasno",
+    "przy stole?"
+  ],
+  "dlugosc": [
+    14,
+    30
+  ],
+  "wskaznik": "dwelling-area-per-person",
+  "poziom": "gmina",
+  "zaokraglenie": 1,
+  "podtytul": "Metry mieszkania na osobę, gminy",
+  "przedzialy": [
+    20,
+    25,
+    30,
+    35
+  ],
+  "sceny": [
+    {
+      "kamera": "polska",
+      "rok": 2002,
+      "liczba": {
+        "ile": {
+          "min": 30
+        },
+        "podpis": "gminy, gdzie na osobę jest 30 m² lub więcej"
+      },
+      "lektor": "Ciasno dziś przy stole? W dwa tysiące drugim było ciaśniej."
+    },
+    {
+      "teza": [
+        "Było: 52 gminy"
+      ],
+      "lektor": "Co najmniej trzydzieści metrów mieszkania na osobę miały tylko pięćdziesiąt dwie gminy."
+    },
+    {
+      "teza": [
+        "Jasne: więcej",
+        "metrów na osobę"
+      ],
+      "lata": [
+        2002,
+        2025
+      ],
+      "liczba": {
+        "ile": {
+          "min": 30
+        },
+        "podpis": "metry mieszkania na osobę"
+      },
+      "lektor": "Patrz, jak przybywa miejsca. Rok po roku."
+    },
+    {
+      "teza": [
+        "Dziś: 1799 gmin"
+      ],
+      "liczba": {
+        "ile": {
+          "min": 30
+        },
+        "podpis": "gmin z 2479 ma 30 m² na osobę lub więcej"
+      },
+      "lektor": "Dziś takich gmin jest tysiąc siedemset dziewięćdziesiąt dziewięć."
+    },
+    {
+      "teza": [
+        "Ile osób",
+        "było u was?"
+      ],
+      "lektor": "A ile osób było przy waszym stole?"
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

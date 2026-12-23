@@ -1,0 +1,118 @@
+{
+  "nr": "P13",
+  "slug": "mikolajki-swiatla",
+  "seria": "Światła – zagadka",
+  "publikacja": "czw 24.12, 12:30",
+  "motyw": "noc",
+  "rok": 2025,
+  "teza": [
+    "Zgadnij gminę",
+    "z grudniową nazwą"
+  ],
+  "dlugosc": [
+    14,
+    30
+  ],
+  "odsiew": {
+    "odpowiedz": "2810023"
+  },
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Zgadnij gminę, której nazwa pasuje do grudnia.",
+      "wycinek": [
+        0,
+        3.2
+      ]
+    },
+    {
+      "teza": [
+        "Najwyżej 30 osób",
+        "na km²"
+      ],
+      "gas": {
+        "wskaznik": "density",
+        "max": 30
+      },
+      "lektor": "Jest tu luźno: najwyżej trzydzieści osób na kilometr.",
+      "wycinek": [
+        3.2,
+        6.6
+      ]
+    },
+    {
+      "teza": [
+        "Miasto i wsie"
+      ],
+      "gas": {
+        "rodzaj": "miejsko-wiejska"
+      },
+      "lektor": "To miasto razem z wsiami.",
+      "wycinek": [
+        6.6,
+        8.6
+      ]
+    },
+    {
+      "teza": [
+        "Warmia i Mazury"
+      ],
+      "gas": {
+        "woj": "28"
+      },
+      "lektor": "Leży na Warmii i Mazurach.",
+      "wycinek": [
+        8.6,
+        10.38
+      ]
+    },
+    {
+      "teza": [
+        "Dużo firm",
+        "na mieszkańca"
+      ],
+      "gas": {
+        "wskaznik": "regon-per-10k",
+        "min": 1400
+      },
+      "pauza": 2.2,
+      "zagadka": true,
+      "lektor": "I ma najwięcej firm na mieszkańca z tych, które zostały. Trzy sekundy.",
+      "wycinek": [
+        10.38,
+        15.25
+      ]
+    },
+    {
+      "teza": [
+        "Mikołajki"
+      ],
+      "kamera": "2810023",
+      "zakresl": "2810023",
+      "liczba": {
+        "teryt": "2810023",
+        "podpis": "mieszkańców"
+      },
+      "lektor": "Mikołajki. Tak, te od żagli.",
+      "wycinek": [
+        15.25,
+        17.75
+      ]
+    },
+    {
+      "teza": [
+        "Wesołych Świąt!"
+      ],
+      "lektor": "Wesołych Świąt!",
+      "wycinek": [
+        17.75,
+        18.91
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}

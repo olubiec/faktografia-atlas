@@ -14,12 +14,27 @@ Kolumna „plik”: folder w [`materialy/`](materialy/). Serie od 28.12: [`ZASAD
 6. Statystyki filmów od **12.12** do `wyniki.csv` (brak od 11.12).
 
 ## Liczniki (23.12)
-✅ 20 · 🟡 16 · ✏️ 0 · ❓ 15 · ⛔ 5 wierszy + 3 grupy na dole (bez plików)
+✅ 20 · 🟡 26 · ✏️ 0 · ❓ 15 · ⛔ 5 wierszy + 3 grupy na dole (bez plików)
 
 ---
 
+## Dodatkowe 24.12–16.01 · `dodatkowe-24.12-16.01` (opisy: `OPISY.md`)
+Filmy z głosem gotowe 23.12, w tym samym folderze na Dysku.
+| id | temat | seria | platforma | data | status | plik | wynik |
+|---|---|---|---|---|---|---|---|
+| P22 | Zagadka: Jastarnia | Światła – zagadka | TikTok + IG | sob 16.01, 17:30 | 🟡 | `P22-jastarnia-swiatla.json` | – |
+| P21 | Tu ludzie się wprowadzają | Światła | TikTok + IG | pt 15.01, 17:30 | 🟡 | `P21-dokad-przeprowadzki.json` | – |
+| P20 | Zagadka: Suwałki | Światła – zagadka | TikTok + IG | czw 14.01, 17:30 | 🟡 | `P20-suwalki-swiatla.json` | – |
+| P19 | Kanalizacja rok po roku | Lata lecą | TikTok + IG | śr 13.01, 17:30 | 🟡 | `P19-kanalizacja-lata.json` | – |
+| P18 | Zagadka: Wisła | Światła – zagadka | TikTok + IG | wt 12.01, 17:30 | 🟡 | `P18-wisla-swiatla.json` | – |
+| P17 | Dziwnów: 97 metrów na osobę | Jedno miejsce | TikTok + IG | pn 11.01, 17:30 | 🟡 | `P17-dziwnow-metry.json` | – |
+| P16 | Zagadka: Kraków | Światła – zagadka | TikTok + IG | nd 10.01, 17:30 | 🟡 | `P16-krakow-swiatla.json` | – |
+| P15 | Gdzie Sylwester będzie najcichszy? | Światła | TikTok + IG | czw 31.12, 17:30 | 🟡 | `P15-sylwester-cisza.json` | – |
+| P14 | Ciasno przy stole? | Lata lecą | TikTok + IG | pt 25.12, 17:30 | 🟡 | `P14-metry-lata.json` | – |
+| P13 | Zagadka: Mikołajki | Światła – zagadka | TikTok + IG | czw 24.12, 12:30 | 🟡 | `P13-mikolajki-swiatla.json` | – |
+
 ## 28.12–10.01 · `tydzien-28.12-10.01` (nowy generator, tryb nocny; opisy: `OPISY.md`)
-Filmy z głosem gotowe 23.12, leżą na Dysku w folderze „1. Do publikacji 26.12–9.01”.
+Filmy z głosem gotowe 23.12, leżą na Dysku w folderze „1. Do publikacji 24.12–16.01”.
 | id | temat | seria | platforma | data | status | plik | wynik |
 |---|---|---|---|---|---|---|---|
 | P03 | Zagadka: Sopot | Światła – zagadka | TikTok + IG | sob 9.01, 17:30 | 🟡 | `P03-sopot-swiatla.json` | – |
