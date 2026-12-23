@@ -1,6 +1,6 @@
 # Kalendarium: miesiąc po miesiącu
 
-_Odświeża robot (2026-12-22). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
+_Odświeża robot (2026-12-23). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
 
 ✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media · 🤖 nasze działania (zrobione / tygodniowe) · ⚠️ coś się nie wykonało
 
@@ -20,9 +20,9 @@ _Odświeża robot (2026-12-22). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |   | [**1**](#2026-12-01)<br> | [**2**](#2026-12-02)<br> | [**3**](#2026-12-03)<br> | [**4**](#2026-12-04)<br> | 5 | 6 |
-| [**7**](#2026-12-07)<br>🤖 | [**8**](#2026-12-08)<br>⏳⚠️ | [**9**](#2026-12-09)<br>⚠️ | [**10**](#2026-12-10)<br>⏳⚠️ | [**11**](#2026-12-11)<br>⏳⚠️ | [**12**](#2026-12-12)<br>⚠️ | [**13**](#2026-12-13)<br>⚠️ |
+| [**7**](#2026-12-07)<br>🤖 | [**8**](#2026-12-08)<br>⏳ | [**9**](#2026-12-09)<br>⚠️ | [**10**](#2026-12-10)<br>⏳⚠️ | [**11**](#2026-12-11)<br>⏳⚠️ | [**12**](#2026-12-12)<br>⚠️ | [**13**](#2026-12-13)<br>⚠️ |
 | [**14**](#2026-12-14)<br>⚠️ | [**15**](#2026-12-15)<br>⏳⚠️ | [**16**](#2026-12-16)<br>⏳⚠️ | [**17**](#2026-12-17)<br>⚠️ | [**18**](#2026-12-18)<br>⚠️ | [**19**](#2026-12-19)<br>⚠️ | [**20**](#2026-12-20)<br>⚠️ |
-| [**21**](#2026-12-21)<br>⏳📣⚠️ | [**22**](#2026-12-22)<br>⏳📅📣🤖 | 23 | 24 | 25 | 26 | 27 |
+| [**21**](#2026-12-21)<br>⏳📣⚠️ | [**22**](#2026-12-22)<br>⏳📣🤖 | [**23**](#2026-12-23)<br>📣🤖 | 24 | 25 | 26 | 27 |
 | [**28**](#2026-12-28)<br>🤖 | 29 | 30 | 31 |   |   |   |
 
 ### styczeń 2027
@@ -180,6 +180,29 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
+
+### 2026-12-23
+
+_środa_
+
+**🤖 Nasze działania tego dnia:**
+
+- ✅ zrobione:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+- 🕐 jeszcze nie było przebiegu:
+  - 02:10 · Pobranie danych GUS do mapy
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+
+**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
+
+- ✅ Odświeżenie tego kalendarza · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51195291042)
+
+**📣 Pomysły na media w dniu premiery:**
+
+- Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **211,3 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021)) · GUS, BDL, 2025
 
 ### 2026-12-22
 
@@ -341,7 +364,7 @@ _wtorek_
 
 **GUS publikuje:** [Podmioty ekonomii społecznej w 2025 r.](https://stat.gov.pl/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/podmioty-ekonomii-spolecznej-w-2025-r-,23,3.html)
 
-<details><summary>⏳ 50 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 50 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ dzieci przebywające w ciągu roku w oddziałach żłobkowych (2026-12-22)
 - ⏳ dzieci w oddziałach żłobkowych stan w dniu 31 grudnia (2026-12-22)
@@ -383,7 +406,7 @@ _wtorek_
 - ⏳ udział nowo zarejestrowanych podmiotów sektora medycznego w liczbie nowo zarejestrowanych podmiotów ogółem (2026-12-22)
 - ⏳ udział nowo zarejestrowanych podmiotów sektora przetwórstwa rolno-spożywczego w ogólnej liczbie nowo zarejestrowanych podmiotów ogółem (2026-12-22)
 - ⏳ udział osób fizycznych prowadzących działalność gospodarczą w liczbie podmiotów gospodarki narodowej ogółem (2026-12-22)
-- … i 11 kolejnych
+- … i 10 kolejnych
 
 </details>
 
@@ -461,7 +484,6 @@ _wtorek_
 **📣 Pomysły na media w dniu premiery:**
 
 - Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w Polsce. — **22,1 %** ([mapa](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430)) · GUS, BDL, 2025
-- Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **211,3 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021)) · GUS, BDL, 2025
 
 ### 2026-12-21
 
@@ -918,7 +940,7 @@ _poniedziałek_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50880780213)
-- ⚠️ Odświeżenie tego kalendarza · 165 przebiegów (✅ 146, ❌ 19) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50833262781)
+- ⚠️ Odświeżenie tego kalendarza · 164 przebiegi (✅ 145, ❌ 19) · po innym robocie, harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50833262781)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50885998393)
 
 **📣 Pomysły na media w dniu premiery:**
@@ -1812,13 +1834,6 @@ _środa_
   - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-- ↪ przeniesione z 2026-12-08 (tam się nie wykonały):
-  - Odświeżenie tego kalendarza
-  - Pobranie danych GUS do mapy
-  - Merge data
-  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
-  - Biblioteka zmiennych BDL: kolejne pobrania
-  - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-08
 
@@ -1841,16 +1856,6 @@ _wtorek_
 - ⏳ rowery elektryczne (2026-12-08)
 
 </details>
-
-**🤖 Nasze działania tego dnia:**
-
-- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
-  - 02:10 · Pobranie danych GUS do mapy
-  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
-  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-07
 

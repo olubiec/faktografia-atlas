@@ -1,20 +1,12 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-22). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-23). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| 2026-12-22 | [Ceny produktów rolnych w listopadzie 2026 r.](/obszary-tematyczne/ceny-handel/ceny/ceny-produktow-rolnych-w-listopadzie-2026-r-,4,175.html) | pobierzemy: 12 zmiennych biblioteki |
-| 2026-12-22 | [Ruch graniczny oraz wydatki cudzoziemców w Polsce i Polaków za granicą w 3 kwartale 2026 r.](/obszary-tematyczne/ceny-handel/handel/ruch-graniczny-oraz-wydatki-cudzoziemcow-w-polsce-i-polakow-za-granica-w-3-kwartale-2026-r-,13,53.html) | pobierzemy: 30 zmiennych biblioteki |
-| 2026-12-22 | [Sprzedaż detaliczna w listopadzie 2026 r.](/obszary-tematyczne/ceny-handel/handel/sprzedaz-detaliczna-w-listopadzie-2026-r-,14,145.html) | pobierzemy: 80 zmiennych biblioteki |
-| 2026-12-22 | [Podmioty ekonomii społecznej w 2025 r.](/obszary-tematyczne/gospodarka-spoleczna-wolontariat/gospodarka-spoleczna-trzeci-sektor/podmioty-ekonomii-spolecznej-w-2025-r-,23,3.html) | pobierzemy: 1 wskaźnik główny, 213 zmiennych biblioteki |
-| 2026-12-22 | [Koniunktura gospodarcza - grudzień 2026 r.](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-grudzien-2026-r-,3,169.html) | pobierzemy: 141 zmiennych biblioteki |
-| 2026-12-22 | [Wyspecjalizowane segmenty rynku finansowego 2025](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-finansowe/wyspecjalizowane-segmenty-rynku-finansowego-2025,18,11.html) | pobierzemy: 65 zmiennych biblioteki |
-| 2026-12-22 | [Działalność gospodarcza przedsiębiorstw z kapitałem zagranicznym w 2025 r.](/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/przedsiebiorstwa-niefinansowe/dzialalnosc-gospodarcza-przedsiebiorstw-z-kapitalem-zagranicznym-w-2025-r-,4,21.html) | pobierzemy: 273 zmienne biblioteki |
-| 2026-12-22 | [Zeszyt metodologiczny. Notyfikacja fiskalna deficytu i długu sektora instytucji rządowych i samorządowych](/obszary-tematyczne/rachunki-narodowe/rachunki-regionalne/zeszyt-metodologiczny-notyfikacja-fiskalna-deficytu-i-dlugu-sektora-instytucji-rzadowych-i-samorzadowych,10,1.html) | pobierzemy: 50 zmiennych biblioteki |
-| 2026-12-22 | [Energia ze źródeł odnawialnych w 2025 r.](/obszary-tematyczne/srodowisko-energia/energia/energia-ze-zrodel-odnawialnych-w-2025-r-,3,20.html) | pobierzemy: 203 zmienne biblioteki |
+| — | | |
 
 ## Czeka na BDL
 
