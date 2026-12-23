@@ -7,6 +7,7 @@ import type { LdObject } from './json-ld';
 import { a, breadcrumbLd, crumbNav, H2, LINK, mapButton, renderDocument, SECTION, type PageAssets } from './page-template';
 import { libraryLevels, type LibraryRanking } from './library-ranking';
 import { buildRankingPage, LEVELS, RANKING_ROOT, rankingPath, type RankingContext, type RankingPage, type RankingRow, type RankingSpec } from './ranking-page';
+import { noteHtml } from './dwelling-rankings';
 import { insightsFor, insightsSection, type RankingInsight } from './ranking-insights';
 import { rankingMapAlt, rankingMapFigure, rankingMapSrc, rankingMapSvg } from './ranking-map';
 import { shortIndicatorName, unitHeading } from './sentences';
@@ -102,13 +103,12 @@ type InsightLinks = Pick<RankingContext, 'paths' | 'headings'>;
 export function renderRankingPage(page: RankingPage, assets: PageAssets, insights: readonly RankingInsight[] = [], links?: InsightLinks): string {
   const ex = page.explanation;
   const about = [ex.short, ex.howToRead].filter((s): s is string => !!s).map((s) => `<p class="mt-3 max-w-prose">${text(s)}</p>`);
-  const definition = ex.definitionUrl
-    ? `<p class="mt-3"><a href="${attr(ex.definitionUrl)}" class="${LINK}" rel="noopener">Definicja GUS</a></p>`
+  const definition = ex.definitionUrl ? `<p class="mt-3"><a href="${attr(ex.definitionUrl)}" class="${LINK}" rel="noopener">Definicja GUS</a></p>`
     : '';
   const main = `${crumbNav(page.crumbs)}
 <h1 class="${H1}">${text(page.h1)}</h1>
 <p class="mt-4 max-w-prose">${page.lead.map(text).join(' ')}</p>
-${mapButton(page.mapHref, 'Zobacz na mapie')}
+${noteHtml(page.note)}${mapButton(page.mapHref, 'Zobacz na mapie')}
 ${mapFigure(page)}
 ${about.length || definition ? `<section aria-labelledby="o-wskazniku" class="${SECTION}"><h2 id="o-wskazniku" class="${H2}">O wskaźniku</h2>${about.join('')}${definition}</section>` : ''}
 ${links ? insightsSection(insights, links.headings, links.paths) : ''}

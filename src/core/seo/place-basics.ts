@@ -4,6 +4,7 @@
 import { TITLE_MAX, DESCRIPTION_MAX, DESCRIPTION_MIN } from './audit';
 import { firstClause, type HighlightCardModel } from './highlight-page';
 import { placeIn, plNumber, unitKind } from './sentences';
+import { PLAIN_INDICATORS } from './plain-facts';
 import type { SlugUnit } from './slug';
 
 /** Siedziby władz województw (nazwy, nie liczby): dwa miasta tam, gdzie wojewoda i sejmik są w różnych. */
@@ -72,14 +73,16 @@ export function whereSentence(unit: SlugUnit, units: readonly SlugUnit[]): strin
 }
 
 /**
- * Opis 70–160 znaków: „<Nazwa>: <N> mieszkańców (GUS <rok>). <rodzaj i położenie>.” i najmocniejszy wyróżnik (różny na każdej stronie).
+ * Opis 70–160 znaków: „<Nazwa>: <N> mieszkańców (GUS <rok>). <rodzaj i położenie>.” i jeden fakt zrozumiały bez definicji (D20).
  * null = fallback (opis z faktu albo szablon).
  */
-export function basicsDescription(heading: string, pop: Population, where: string, cards: readonly HighlightCardModel[]): string | null {
+export function basicsDescription(heading: string, pop: Population, where: string, cards: readonly HighlightCardModel[], plain: readonly string[] = []): string | null {
   const base = `${heading}: ${plNumber(pop.value)} ${residents(pop.value)} (GUS ${pop.year}).${where ? ` ${where}.` : ''}`;
   // Wyróżnik o ludności powtórzyłby pierwsze zdanie – pomijamy go.
   const facts = cards.filter((c) => c.type !== 'T' && c.type !== 'P' && c.indicatorId !== null && c.indicatorId !== 'population');
-  const options = facts.flatMap((c) => [`${base} ${c.sentence}`, `${base} ${firstClause(c.sentence)}`]);
+  const withCards = (list: readonly HighlightCardModel[]) => list.flatMap((c) => [`${base} ${c.sentence}`, `${base} ${firstClause(c.sentence)}`]);
+  // Najpierw wyróżnik zrozumiały bez definicji, potem płaca, bezrobocie i zmiana ludności, a na końcu dowolny wyróżnik.
+  const options = [...withCards(facts.filter((c) => PLAIN_INDICATORS.has(c.indicatorId ?? ''))), ...plain.map((x) => `${base} ${x}`), ...withCards(facts)];
   return options.find((d) => d.length >= DESCRIPTION_MIN && d.length <= DESCRIPTION_MAX) ?? null;
 }
 
@@ -87,10 +90,10 @@ export function basicsDescription(heading: string, pop: Population, where: strin
  * Podstawy strony z wyróżnikami (W40-S03): tytuł (dopisany do użytych) i opis z najmocniejszym wyróżnikiem.
  * title null = tytuł z faktu (H04) albo szablon; description null = opis z faktu albo szablon.
  */
-export function placeBasics(unit: SlugUnit, heading: string, pop: Population, units: readonly SlugUnit[], used?: Set<string>) {
+export function placeBasics(unit: SlugUnit, heading: string, pop: Population, units: readonly SlugUnit[], used?: Set<string>, plain: readonly string[] = []) {
   const voiv = units.find((u) => u.teryt === unit.teryt.slice(0, 2))?.name ?? '';
   const title = basicsTitle(unit, heading, pop, voiv, used);
   if (title) used?.add(title);
   const where = whereSentence(unit, units);
-  return { title, description: (cards: readonly HighlightCardModel[]) => basicsDescription(heading, pop, where, cards) };
+  return { title, description: (cards: readonly HighlightCardModel[]) => basicsDescription(heading, pop, where, cards, plain) };
 }

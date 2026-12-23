@@ -6,6 +6,7 @@ import type { Indicator } from '../profile/profile';
 import { isCityCounty } from '../units/label';
 import { extremes, factLead, highlightLead, mergeLead, type PageFacts, type TwinLink } from './fact-lead';
 import { highlightsSection, type HighlightsContext, type HighlightsSection } from './highlight-page';
+import { plainFacts } from './plain-facts';
 import { placeBasics } from './place-basics';
 import type { UnitPaths, SlugUnit } from './slug';
 import {
@@ -118,7 +119,6 @@ function buildRows(profile: PageProfile, items: PageProfileItem[], ctx: UnitPage
   }
   return rows;
 }
-
 const LINKS_NEIGHBOURS = 6;
 
 /** Linki: nadrzędne, podrzędne i 6 sąsiadów w rankingu ludności w województwie. */
@@ -172,7 +172,7 @@ export function buildUnitPage(unitIn: SlugUnit, profile: PageProfile, ctx: UnitP
   const { best, worst } = extremes(items, ctx);
   const fl = ctx.facts ? factLead(unit, ctx.facts, ctx) : null;
   // D19: najpierw podstawy (ludność, rodzaj, województwo); tytuł z faktu zostaje dla gmin i jako zapas.
-  const basics = ctx.highlights && pop ? placeBasics(unit, heading, { value: pop.value!, year: pop.year! }, ctx.units, ctx.highlights.usedTitles) : null;
+  const basics = ctx.highlights && pop ? placeBasics(unit, heading, { value: pop.value!, year: pop.year! }, ctx.units, ctx.highlights.usedTitles, plainFacts(items, { value: pop.value!, before: valueBefore(profile, pop, 10) })) : null;
   const hl = ctx.highlights ? highlightsSection(unit.teryt, heading, { pathByTeryt: ctx.paths.pathByTeryt, ...ctx.highlights, ...(basics?.title ? { usedTitles: undefined } : {}) }) : null;
   const intro = populationSentence(kind, bareName, pop ? { value: pop.value!, year: pop.year!, before: valueBefore(profile, pop, 10) } : null);
   const lead = hl ? highlightLead(intro, hl.cards, { best, worst }) : mergeLead(fl, intro, [

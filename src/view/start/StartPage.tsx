@@ -10,7 +10,8 @@ import { organizationLd, websiteLd } from '@/core/seo/json-ld';
 import { Button } from '@/components/ui/button';
 import { homeSearch } from '@/core/url/home';
 import { Discoveries } from './Discoveries';
-import { START_SITE_NAME, START_TAGLINE } from '@/core/start/copy';
+import { SiteLinks } from './SiteLinks';
+import { START_SITE_NAME, START_TAGLINE, START_TITLE } from '@/core/start/copy';
 import { removeStartShell } from '@/core/seo/start-shell';
 
 const STEPS = [
@@ -72,7 +73,7 @@ export function StartPage() {
   return (
     <SiteLayout
       meta={{
-        title: 'Faktografia',
+        title: START_TITLE,
         description: 'Sprawdź dane swojej miejscowości i okolicy na tle całej Polski, na danych GUS.',
       }}
     >
@@ -111,6 +112,7 @@ export function StartPage() {
           </div>
 
           <Discoveries to={to} onWarm={warm} />
+          <SiteLinks />
         </div>
       </div>
     </SiteLayout>

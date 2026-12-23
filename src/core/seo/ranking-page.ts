@@ -9,8 +9,11 @@ import { indicatorSlug, slugify, type SlugUnit, type UnitPaths } from './slug';
 import type { MapValue } from './ranking-map';
 import { rankingTitle } from './ranking-title';
 import { libraryDescriptions, libraryLead, libraryExplanation, libraryLevels, libraryTitle, seeAlsoTargets, type LibraryRanking } from './library-ranking';
+import { averageText, median, rankingAnswers } from './ranking-answers';
+import { dwellingNote } from './dwelling-rankings';
 import type { PageIndicator, PageLink } from './unit-page';
 
+export { median };
 export type RankingLevel = Unit['level'];
 export const RANKING_ROOT = '/ranking';
 /** Ranking gmin w Polsce: tyle pozycji z góry i z dołu tabeli (warunek S10). */
@@ -46,6 +49,8 @@ export interface RankingContext {
   indexGminy: boolean;
   /** Zmienne z biblioteki z plikiem wartości (W41-S11); brak = tylko wskaźniki główne. */
   library?: readonly LibraryRanking[];
+  /** Średnia dla Polski (dwelling-rankings.ts → polandAverage); null = nie umiemy jej policzyć i nie pokazujemy. */
+  polandAverage?: (indicatorId: string, year: number) => number | null;
 }
 
 export interface RankingRow { rank: number; name: string; path: string; value: string }
@@ -57,6 +62,8 @@ export interface RankingPage {
   description: string;
   h1: string;
   lead: string[];
+  /** Wyjaśnienie różnicy między rankingami mieszkań (D20) z linkiem do drugiego; null przy innych wskaźnikach. */
+  note: { text: string; more: string; link: PageLink | null } | null;
   /** „Pytania i odpowiedzi” (D12): najwyższa, najniższa, mediana, zmiana od 2015 r.; pusta bez danych. */
   answers: { q: string; a: string }[];
   /** Krótko (short) i „jak czytać” z explanations.json oraz link do definicji GUS. */
@@ -95,21 +102,6 @@ function latestYear(values: IndicatorValues, scope: readonly SlugUnit[]): number
   return null;
 }
 
-export function median(sorted: readonly number[]): number | null {
-  if (sorted.length === 0) return null;
-  const mid = Math.floor(sorted.length / 2);
-  return sorted.length % 2 ? sorted[mid]! : (sorted[mid - 1]! + sorted[mid]!) / 2;
-}
-
-const WHICH: Record<RankingLevel, string> = { woj: 'Które województwo', pow: 'Który powiat', gmi: 'Która gmina' };
-/** Jednostka z największym wzrostem od 2015 r. (różnica w jednostce wskaźnika), gdy 2015 r. ma ≥ 90% jednostek z rankingu. */
-function biggestRise(values: IndicatorValues, ranked: readonly RankedUnit[], year: number) {
-  const from = year > 2015 ? values.years.indexOf(2015) : -1;
-  const changes = from < 0 ? [] : ranked.flatMap((r) => { const old = values.values[r.teryt]?.[from]; return typeof old === 'number' ? [{ r, old, diff: r.value - old }] : []; });
-  const best = changes.length >= 0.9 * ranked.length ? changes.reduce<(typeof changes)[number] | null>((m, c) => (!m || c.diff > m.diff ? c : m), null) : null;
-  return best && best.diff > 0 ? best : null;
-}
-
 const pick = (options: string[], max: number) => options.find((o) => o.length <= max) ?? options[options.length - 1]!;
 
 /** Buduje model jednej strony rankingu. */
@@ -145,17 +137,10 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
   const answers: RankingPage['answers'] = [];
   if (first && last && year !== null) {
     const med = median(ranked.map((r) => r.value).sort((a, b) => a - b));
-    // „Pytania i odpowiedzi” (D12): kierunek według wartości, nie higherIsBetter; liczby te same co w tabeli i leadzie.
-    const [high, low, gus, about] = [asc ? last : first, asc ? first : last, `(GUS, ${year})`, `wartość wskaźnika „${short}”`];
-    const rise = biggestRise(values, ranked, year);
-    const by = rise && (ind.unit === '%' ? `${plNumber(rise.diff, 1)} pkt proc.` : showValue(rise.diff, ind.unit));
-    answers.push(
-      { q: `${WHICH[spec.level]} ${where} ma najwyższą ${about}?`, a: `Najwyższą wartość ma ${high.name}: ${high.value} ${gus}.` },
-      { q: `${WHICH[spec.level]} ${where} ma najniższą ${about}?`, a: `Najniższą wartość ma ${low.name}: ${low.value} ${gus}.` },
-      ...(med === null ? [] : [{ q: `Ile wynosi „${short}” ${where} (mediana ${gen})?`, a: `Mediana dla ${plNumber(ranked.length)} ${gen} ${where} wynosi ${showValue(med, ind.unit)} ${gus}.` }]),
-      ...(rise ? [{ q: `Gdzie ${about} wzrosła najbardziej od 2015 r.?`, a: `Największy wzrost: ${ctx.headings.get(rise.r.teryt) ?? rise.r.name} – o ${by}, z ${showValue(rise.old, ind.unit)} do ${showValue(rise.r.value, ind.unit)} ${gus}.` }] : []),
-    );
+    const avg = voiv ? null : averageText(ind, year, ctx.polandAverage);
+    answers.push(...rankingAnswers({ ind, short, level: spec.level, gen, where, year, high: asc ? last : first, low: asc ? first : last, median: med, average: avg, ranked, values, headings: ctx.headings }));
     lead.push(...(lib ? [libraryLead(lib, first, year)] : []), // W41-S11: pierwsze zdanie = lider, m², rok, GUS
+      ...(avg === null ? [] : [`Średnia dla Polski: ${avg} (obliczona z danych GUS dla województw).`]),
       `Liczba ${gen} ${where} z danymi GUS za ${year} r.: ${plNumber(ranked.length)}.`,
       `Listę otwiera ${first.name} z ${asc ? 'najniższą' : 'najwyższą'} wartością (${first.value}), a zamyka ${last.name} z ${asc ? 'najwyższą' : 'najniższą'} (${last.value}).`,
       ...(med === null ? [] : [`Mediana wynosi ${showValue(med, ind.unit)}.`]),
@@ -196,10 +181,12 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
         ...(spec.level === 'gmi' ? [{ id: 'wojewodztwa', title: 'Ranking gmin w województwach', links: voivLinks }] : []),
       ];
   const seeAlso = voiv ? [] : seeAlsoTargets(ind.id, spec.level, ctx.library ?? [], ctx.indicators).map((t) => ({ teryt: '', name: `${t.topic} – ${LEVELS[spec.level].label.toLowerCase()}`, path: rankingPath(t.ind, spec.level) }));
+  const noteText = voiv ? null : dwellingNote(ind.id);
   if (seeAlso.length) related.push({ id: 'zobacz-tez', title: 'Zobacz też', links: seeAlso }); // W41-S11: biblioteka ↔ `seeAlso`
 
   return {
     spec, path: spec.path, title, description, h1, lead, answers,
+    note: noteText && { ...noteText, link: seeAlso[0] ?? null },
     explanation: { short: ex?.short ?? null, howToRead: ex?.howToRead ?? null, definitionUrl: ex?.definitionUrl ?? null },
     year, total: ranked.length, top, bottom,
     indicatorName: short, unit: ind.unit,
