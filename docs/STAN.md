@@ -1,6 +1,6 @@
-# Stan – 23.12.2026
+# Stan – 24.12.2026
 
-Krótko: strona działa na faktografia.eu. Fale W36–W42 są zrobione i scalone. CI na `main` jest zielone od 22.12, robot biblioteki GUS znów działa. Czeka tylko nocny PR z danymi #795 (opis niżej). Social: filmy gotowe na każdy dzień do 16.01.
+Krótko: strona działa na faktografia.eu. Fale W36–W42 są zrobione i scalone. Testy na `main` są zielone od 22.12, robot biblioteki GUS znów działa. 24.12 weszły pakiet 1 SEO (#798) oraz filmy i porządki (#797). Czekają dwa PR-y: #799 (pakiety 2 i 3 SEO) i nocny z danymi #795. Social: filmy gotowe na każdy dzień do 16.01.
 
 ## Co działa
 | Co | Gdzie zobaczyć |
@@ -25,13 +25,18 @@ Krótko: strona działa na faktografia.eu. Fale W36–W42 są zrobione i scalone
 | W41 | „N. miejsce w Polsce” w zdaniach, sito jakości wyróżników, ranking powierzchni 1 mieszkania (60572), strona miejsca na jednym silniku, karty na stronie miejsca | #781, #782, #791 |
 | W42 | typ J „jedyne w Polsce”, cała biblioteka dla gmin, „Co ciekawego w tym rankingu”, H10 jakość faktów gminnych | #782 |
 | SEO | wysyłka mapy strony do Google po wdrożeniu i co dobę | #793 |
+| SEO, pakiet 1 (D20) | strona główna z opisowym tytułem i stałymi linkami, jaśniejsze rankingi mieszkań, alarmy o skokach wyświetleń i zaległych danych, szkic do redakcji | #798 (24.12) |
+| Social | plan od nowa, 24 filmy na 24.12–16.01, skrócona wiedza, aktualny STAN | #797 (24.12) |
 
-## Awarie i naprawy (stan na 23.12)
+**Czeka na decyzję właściciela – #799** (otwarty 24.12, inna sesja): pakiety 2 i 3 SEO, czyli bezrobocie co miesiąc, 7 nowych rankingów, zrozumiałe nazwy ok. 1300 wskaźników i nowe początki stron miejsc. Co obejrzeć na podglądzie: opis tego PR. Po scaleniu trzeba sprawdzić pierwszą noc robota, bo miesięcznego bezrobocia nie wypróbowano na żywym GUS.
+
+## Awarie i naprawy (stan na 24.12)
 1. **Czerwone testy przeglądarkowe – naprawione** (było ok. 60). Limit czasu podniesiony z 20 do 30 minut (decyzja właściciela 22.12). Pełny przebieg na `main` 22.12 jest zielony.
 2. **Pętla Kalendarium – naprawiona:** „Calendar board” działa co 6 godzin, a nie po każdym innym robocie (było ok. 650 commitów dziennie).
 3. **Robot biblioteki stał od 16.12 – naprawiony i potwierdzony:** cztery kolejne przebiegi „Fetch library” 22–23.12 są zielone, `library/calendar.json` ma ok. 0,9 MB (limit GitHuba to 100 MB).
 4. **Nocny PR z danymi #795 czeka.** Jego testy poszły 20.12, przed naprawami, i nie powtórzą się same: robot uruchamia je tylko, gdy zapisze nowe dane. W PR są wyłącznie odświeżone wyróżniki miejsc (16 plików), nie nowe liczby GUS. Najbliższe pełne odświeżenie: niedziela 27.12, wtedy robot buduje PR od nowa z aktualnego `main`. Alarm skanera sekretów w tym PR (8 trafień) jest fałszywy: to nazwy plików z napisami w starych commitach, na `main` już wykluczone.
 5. PR Dependabota #794 (24 pakiety) – zamknięty bez scalania: psuje testy i start strony jest za ciężki.
+6. **Drżące napisy w filmach – naprawione 24.12.** W 4 z 24 filmów drżał tytuł na początku (P12, P13, P15, P18), w 4 innych migał napis przy skali (N31, P02, P07, P17). Na Dysku są nowe wersje z dopiskiem „(POPRAWIONY)”, stare trafiły do kosza. Generator sam przerywa pracę, gdy napisy by drżały.
 
 ## Porządki 22–23.12.2026
 - Gałęzie: na stałe zostają `main`, `data/library` i `data/nightly`; zbędne usuwa właściciel (lista niżej). Materiały social z 3 gałęzi scalone do `main`; szkic „Inflacja w województwach” opisany w `tasks/POMYSLY.md` (INF).
@@ -43,14 +48,18 @@ Krótko: strona działa na faktografia.eu. Fale W36–W42 są zrobione i scalone
 
 ## Do zrobienia przez właściciela
 1. Usunąć na GitHubie ([Branches](https://github.com/olubiec/faktografia-atlas/branches/all)) stare gałęzie `claude/…`, `dependabot/…` i `data/bdl-fixtures`. **Zostawić:** `main`, `data/library`, `data/nightly` oraz:
-   - `claude/lucid-bohr-qcctsp` – filmy 24.12–16.01 i porządki z 23.12, jeszcze nie na `main`,
+   - `claude/lucid-einstein-k9pkgn` – otwarty PR #799, do czasu scalenia,
    - `claude/S19` – strona `/kalendarium` z kalendarzem miesięcznym, niescalona; zdecydować, czy ją chcemy,
-   - `claude/inflacja-wojewodztwa` – szkic INF, do decyzji z punktu 6.
-2. Po niedzieli 27.12 sprawdzić, że nocny PR z danymi (#795 albo nowszy) scalił się sam. Zielony przebieg „Merge data” tego nie dowodzi, trzeba spojrzeć na listę PR-ów.
-3. Zamknąć stare zgłoszenia: awarie #447 i #756 oraz raporty „SEO – tydzień” #670, #671, #778 i #792 (najnowszy, #796, zostaje).
-4. Vercel **nadal próbuje budować** `data/library` przy każdym commicie robota i za każdym razem kończy się to błędem (sprawdzone 23.12). Blokada z `vercel.json` na `main` tam nie działa, bo na tej gałęzi nie ma tego pliku. Strona na tym nie cierpi, ale każda próba zużywa dzienny limit wdrożeń (100). Naprawa to małe zadanie: robot dopisuje `vercel.json` z tą samą blokadą na `data/library`. Do zlecenia.
-5. Dalej co dzień: lista dnia (`docs/SEO.md` §9.3); co tydzień: zgłoszenie „SEO – tydzień”.
-6. Zdecydować: inflacja (INF) – biblioteka czy wskaźniki główne; kolejne zadania z „Gotowe do zlecenia” w `tasks/POMYSLY.md`.
+   - `claude/inflacja-wojewodztwa` – szkic INF, do decyzji z punktu 7.
+
+   W prywatnym repo `rolki` **nie usuwać** `claude/lucid-bohr-qcctsp`: jest tam nowy generator filmów z poprawką drżenia, jeszcze nie na `main` tamtego repo. Tak samo nazwana gałąź w tym repo jest już na `main`.
+2. Obejrzeć podgląd #799 i zdecydować o scaleniu.
+3. Po niedzieli 27.12 sprawdzić, że nocny PR z danymi (#795 albo nowszy) scalił się sam. Zielony przebieg „Merge data” tego nie dowodzi, trzeba spojrzeć na listę PR-ów.
+4. Zamknąć stare zgłoszenia: awarie #447 i #756 oraz raporty „SEO – tydzień” #670, #671, #778 i #792 (najnowszy, #796, zostaje).
+5. Vercel **nadal próbuje budować** `data/library` przy każdym commicie robota i za każdym razem kończy się to błędem (sprawdzone 24.12). Blokada z `vercel.json` na `main` tam nie działa, bo na tej gałęzi nie ma tego pliku. Strona na tym nie cierpi, ale każda próba zużywa dzienny limit wdrożeń (100). Naprawa to małe zadanie: robot dopisuje `vercel.json` z tą samą blokadą na `data/library`. Do zlecenia.
+6. Dalej co dzień: lista dnia (`docs/SEO.md` §9.3); co tydzień: zgłoszenie „SEO – tydzień”.
+7. Zdecydować: inflacja (INF) – biblioteka czy wskaźniki główne; kolejne zadania z „Gotowe do zlecenia” w `tasks/POMYSLY.md`.
+8. Social: codziennie wrzucić film z Dysku (`social/PLAN.md`); ok. 10.01 przesłać statystyki TikToka do oceny nowych serii.
 
 ## Do sprawdzenia na stronie (telefon)
 - `/` – wybór miejsca → „Co wyróżnia…”: czy karty mają różne, sensowne fakty i czy jest karta „Jedyne w Polsce”.
@@ -58,6 +67,7 @@ Krótko: strona działa na faktografia.eu. Fale W36–W42 są zrobione i scalone
 - `/ranking/przecietna-pow-uzytkowa-1-mieszkania/wojewodztwa` (60572) – pytania i odpowiedzi, „Co ciekawego”.
 
 ## Decyzje (najnowsze na górze, 1 linia, kto)
+- 23.12.2026 · **SEO, D20:** pakiet 1 – strona główna, rankingi mieszkań, automaty (właściciel, `docs/SEO.md`)
 - 23.12.2026 · **Social:** plan i generator filmów od nowa – jeden film dziennie o 17:30, tryb nocny, serie „Światła”, „Jedno miejsce”, „Lata lecą” (`social/ZASADY.md`; na polecenie właściciela)
 - 22.12.2026 · **Strony i telefon:** `/biblioteka` przekierowuje na wybór danych na mapie; `/porownaj` zostaje osobną stroną; na telefonie pasek wskaźnika stoi nad paskiem zgody (właściciel)
 - 22.12.2026 · **Porządki:** wszystko tylko na `main` (porządki bez PR, na polecenie właściciela); gałęzie robotów `data/library` i `data/nightly` zostają; szkic inflacji – do pomysłów; martwy kod, stare dokumenty i zrobione zadania usunięte (Claude, na polecenie właściciela)
