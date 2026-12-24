@@ -1,22 +1,12 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-23). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-24). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| 2026-12-23 | [Biuletyn Statystyczny Nr 11/2026](/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-112026,4,180.html) | pobierzemy: 2 wskaźniki główne, 832 zmienne biblioteki |
-| 2026-12-23 | [Turyści w bazie noclegowej. Październik 2026 r.](/obszary-tematyczne/kultura-turystyka-sport/turystyka/turysci-w-bazie-noclegowej-pazdziernik-2026-r-,5,172.html) | pobierzemy: 1 wskaźnik główny, 41 zmiennych biblioteki |
-| 2026-12-23 | [Produkcja ważniejszych wyrobów przemysłowych w listopadzie 2026 r.](/obszary-tematyczne/przemysl-budownictwo-srodki-trwale/przemysl/produkcja-wazniejszych-wyrobow-przemyslowych-w-listopadzie-2026-r-,2,176.html) | pobierzemy: 126 zmiennych biblioteki |
-| 2026-12-23 | [Rocznik Statystyczny Rolnictwa 2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-rolnictwa-2026,6,20.html) | pobierzemy: 132 zmienne biblioteki |
-| 2026-12-23 | [Wylęgi drobiu w listopadzie 2026 r.](/obszary-tematyczne/rolnictwo-lesnictwo/produkcja-zwierzeca-zwierzeta-gospodarskie/wylegi-drobiu-w-listopadzie-2026-r-,12,34.html) | pobierzemy: — |
-| 2026-12-23 | [Bezrobotni zarejestrowani i stopa bezrobocia. Stan w końcu listopada 2026 r.](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/bezrobotni-zarejestrowani-i-stopa-bezrobocia-stan-w-koncu-listopada-2026-r-,2,172.html) | pobierzemy: 2 wskaźniki główne, 57 zmiennych biblioteki |
-| 2026-12-23 | [Liczba bezrobotnych zarejestrowanych w latach 1990-2026](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/liczba-bezrobotnych-zarejestrowanych-w-latach-1990-2026,6,1.html) | pobierzemy: 2 wskaźniki główne, 32 zmienne biblioteki |
-| 2026-12-23 | [Stopa bezrobocia rejestrowanego w latach 1990-2026](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html) | pobierzemy: 2 wskaźniki główne, 57 zmiennych biblioteki |
-| 2026-12-23 | [Wyrównania sezonowe - Bezrobotni zarejestrowani od 2011](/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/wyrownania-sezonowe-bezrobotni-zarejestrowani-od-2011,5,7.html) | pobierzemy: 2 wskaźniki główne, 32 zmienne biblioteki |
-| 2026-12-23 | [Podstawowe dane z Badania Aktywności Ekonomicznej Ludności wyrównane sezonowo w latach 2010-2026](/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/podstawowe-dane-z-badania-aktywnosci-ekonomicznej-ludnosci-wyrownane-sezonowo-w-latach-2010-2026,16,8.html) | pobierzemy: 1 wskaźnik główny, 52 zmienne biblioteki |
-| 2026-12-23 | [Zużycie paliw i nośników energii w 2025 r.](/obszary-tematyczne/srodowisko-energia/energia/zuzycie-paliw-i-nosnikow-energii-w-2025-r-,6,20.html) | pobierzemy: 38 zmiennych biblioteki |
+| — | | |
 
 ## Czeka na BDL
 

@@ -1,6 +1,6 @@
 # Kalendarium: miesiąc po miesiącu
 
-_Odświeża robot (2026-12-23). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
+_Odświeża robot (2026-12-24). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
 
 ✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media · 🤖 nasze działania (zrobione / tygodniowe) · ⚠️ coś się nie wykonało
 
@@ -20,9 +20,9 @@ _Odświeża robot (2026-12-23). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |   | [**1**](#2026-12-01)<br> | [**2**](#2026-12-02)<br> | [**3**](#2026-12-03)<br> | [**4**](#2026-12-04)<br> | 5 | 6 |
-| [**7**](#2026-12-07)<br>🤖 | [**8**](#2026-12-08)<br> | [**9**](#2026-12-09)<br>⚠️ | [**10**](#2026-12-10)<br>⏳⚠️ | [**11**](#2026-12-11)<br>⏳⚠️ | [**12**](#2026-12-12)<br>⚠️ | [**13**](#2026-12-13)<br>⚠️ |
+| [**7**](#2026-12-07)<br>🤖 | [**8**](#2026-12-08)<br> | 9 | [**10**](#2026-12-10)<br>⏳⚠️ | [**11**](#2026-12-11)<br>⏳⚠️ | [**12**](#2026-12-12)<br>⚠️ | [**13**](#2026-12-13)<br>⚠️ |
 | [**14**](#2026-12-14)<br>⚠️ | [**15**](#2026-12-15)<br>⏳⚠️ | [**16**](#2026-12-16)<br>⏳⚠️ | [**17**](#2026-12-17)<br>⚠️ | [**18**](#2026-12-18)<br>⚠️ | [**19**](#2026-12-19)<br>⚠️ | [**20**](#2026-12-20)<br>⚠️ |
-| [**21**](#2026-12-21)<br>⏳📣⚠️ | [**22**](#2026-12-22)<br>⏳📣🤖 | [**23**](#2026-12-23)<br>⏳📅📣🤖 | 24 | 25 | 26 | 27 |
+| [**21**](#2026-12-21)<br>⏳📣⚠️ | [**22**](#2026-12-22)<br>⏳📣🤖 | [**23**](#2026-12-23)<br>⏳📣🤖 | [**24**](#2026-12-24)<br>🤖 | 25 | 26 | 27 |
 | [**28**](#2026-12-28)<br>🤖 | 29 | 30 | 31 |   |   |   |
 
 ### styczeń 2027
@@ -181,25 +181,42 @@ _poniedziałek_
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
 
+### 2026-12-24
+
+_czwartek_
+
+**🤖 Nasze działania tego dnia:**
+
+- ✅ zrobione:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+- 🕐 jeszcze nie było przebiegu:
+  - 02:10 · Pobranie danych GUS do mapy
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+
+**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
+
+- ✅ Odświeżenie tego kalendarza · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51460563583)
+
 ### 2026-12-23
 
 _środa_
 
 **GUS publikuje:** [Bezrobotni zarejestrowani i stopa bezrobocia. Stan w końcu listopada 2026 r.](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/bezrobotni-zarejestrowani-i-stopa-bezrobocia-stan-w-koncu-listopada-2026-r-,2,172.html)
 
-<details><summary>⏳ 3 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 3 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ kobiety (2026-12-23)
 - ⏳ mężczyźni (2026-12-23)
 - ⏳ ogółem (2026-12-23)
-- 📅 Stopa bezrobocia rejestrowanego (%)
-- 📅 Udział bezrobotnych w ludności w wieku produkcyjnym (%)
 
 </details>
 
 **GUS publikuje:** [Biuletyn Statystyczny Nr 11/2026](https://stat.gov.pl/obszary-tematyczne/inne-opracowania/informacje-o-sytuacji-spoleczno-gospodarczej/biuletyn-statystyczny-nr-112026,4,180.html)
 
-<details><summary>⏳ 263 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 263 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳  farmaceuci (2026-12-23)
 - ⏳ 0 - 9 (2026-12-23)
@@ -241,30 +258,27 @@ _środa_
 - ⏳ dzieci w wieku 3 lat (łącznie z oddziałami i klubami dziecięcymi) (2026-12-23)
 - ⏳ dzieci w wieku 3-5 lat przypadająca na jedną placówkę wychowania przedszkolnego (2026-12-23)
 - ⏳ dzieci w wieku 3-5 lat przypadające na jedno miejsce w placówce wychowania przedszkolnego (2026-12-23)
-- … i 225 kolejnych
+- … i 223 kolejnych
 
 </details>
 
 **GUS publikuje:** [Liczba bezrobotnych zarejestrowanych w latach 1990-2026](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/liczba-bezrobotnych-zarejestrowanych-w-latach-1990-2026,6,1.html)
 
-<details><summary>⏳ 3 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 3 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ kobiety (2026-12-23)
 - ⏳ mężczyźni (2026-12-23)
 - ⏳ ogółem (2026-12-23)
-- 📅 Stopa bezrobocia rejestrowanego (%)
-- 📅 Udział bezrobotnych w ludności w wieku produkcyjnym (%)
 
 </details>
 
 **GUS publikuje:** [Podstawowe dane z Badania Aktywności Ekonomicznej Ludności wyrównane sezonowo w latach 2010-2026](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/pracujacy-bezrobotni-bierni-zawodowo-wg-bael/podstawowe-dane-z-badania-aktywnosci-ekonomicznej-ludnosci-wyrownane-sezonowo-w-latach-2010-2026,16,8.html)
 
-<details><summary>⏳ 3 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 3 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ w wieku poprodukcyjnym (2026-12-23)
 - ⏳ w wieku produkcyjnym (2026-12-23)
 - ⏳ w wieku przedprodukcyjnym (2026-12-23)
-- 📅 Stopa bezrobocia rejestrowanego (%)
 
 </details>
 
@@ -326,24 +340,21 @@ _środa_
 
 **GUS publikuje:** [Stopa bezrobocia rejestrowanego w latach 1990-2026](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/stopa-bezrobocia-rejestrowanego-w-latach-1990-2026,4,1.html)
 
-<details><summary>⏳ 3 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 3 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ kobiety (2026-12-23)
 - ⏳ mężczyźni (2026-12-23)
 - ⏳ ogółem (2026-12-23)
-- 📅 Stopa bezrobocia rejestrowanego (%)
-- 📅 Udział bezrobotnych w ludności w wieku produkcyjnym (%)
 
 </details>
 
 **GUS publikuje:** [Turyści w bazie noclegowej. Październik 2026 r.](https://stat.gov.pl/obszary-tematyczne/kultura-turystyka-sport/turystyka/turysci-w-bazie-noclegowej-pazdziernik-2026-r-,5,172.html)
 
-<details><summary>⏳ 3 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 3 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ hotele i budynki zakwaterowania turystycznego (PKOB 121) (2026-12-23)
 - ⏳ odsetek obiektów rekreacyjno-sportowych posiadających dostęp do miejsc parkingowych (2026-12-23)
 - ⏳ odsetek obiektów rekreacyjno-sportowych posiadających homologację (2026-12-23)
-- 📅 Noclegi udzielone turystom na 1000 ludności
 
 </details>
 
@@ -356,13 +367,11 @@ _środa_
 
 **GUS publikuje:** [Wyrównania sezonowe - Bezrobotni zarejestrowani od 2011](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/bezrobocie-rejestrowane/wyrownania-sezonowe-bezrobotni-zarejestrowani-od-2011,5,7.html)
 
-<details><summary>⏳ 3 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 3 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ kobiety (2026-12-23)
 - ⏳ mężczyźni (2026-12-23)
 - ⏳ ogółem (2026-12-23)
-- 📅 Stopa bezrobocia rejestrowanego (%)
-- 📅 Udział bezrobotnych w ludności w wieku produkcyjnym (%)
 
 </details>
 
@@ -1141,7 +1150,7 @@ _poniedziałek_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50880780213)
-- ⚠️ Odświeżenie tego kalendarza · 140 przebiegów (✅ 124, ❌ 16) · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50839337146)
+- ⚠️ Odświeżenie tego kalendarza · 139 przebiegów (✅ 124, ❌ 15) · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50842339360)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50885998393)
 
 **📣 Pomysły na media w dniu premiery:**
@@ -2000,27 +2009,6 @@ _czwartek_
 - ⏳ udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym (2026-12-10)
 
 </details>
-
-**🤖 Nasze działania tego dnia:**
-
-- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
-  - 02:10 · Pobranie danych GUS do mapy
-  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
-  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-- ↪ przeniesione z 2026-12-09 (tam się nie wykonały):
-  - Odświeżenie tego kalendarza
-  - Pobranie danych GUS do mapy
-  - Merge data
-  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
-  - Biblioteka zmiennych BDL: kolejne pobrania
-  - Premiery GUS z dnia: sprawdzenie i pobranie
-
-### 2026-12-09
-
-_środa_
 
 **🤖 Nasze działania tego dnia:**
 
