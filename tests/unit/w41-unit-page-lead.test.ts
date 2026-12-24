@@ -29,7 +29,7 @@ const page = (teryt: string, s: HighlightsShard = shard, p: PageProfile = profil
 
 // Od D21 (powiaty, miasta) i D24 (gminy) wstęp zaczyna się od pensji, budżetu, mieszkań i pracy. Wyróżniki są we wstępie wtedy,
 // gdy GUS nie podaje tych danych – ten plik sprawdza ten przypadek na profilu bez nich; wstęp z danymi: w46-page-value.
-const EVERYDAY = new Set(['income-per-capita', 'dwellings-per-1000', 'unemployed-share-working-age']);
+const EVERYDAY = new Set(['dwellings-per-1000', 'unemployed-share-working-age', 'income-per-capita']);
 const withoutEveryday: PageProfile = { ...profile, units: Object.fromEntries(Object.entries(profile.units).map(([t, list]) => [t, t.length === 7 ? list.filter((i) => !EVERYDAY.has(i.indicatorId)) : list])) };
 const PAGES = Object.keys(profile.units).filter((t) => shard.u[t] && t.length === 7 && !/^\d{2}[67]/.test(t));
 
