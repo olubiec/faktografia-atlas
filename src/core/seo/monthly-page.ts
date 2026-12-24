@@ -101,7 +101,7 @@ export function buildMonthlyPage(file: MonthlyFile, level: MonthlyLevel, ctx: Mo
 <h1 class="${H1}">${text(title)}</h1>
 <p class="mt-4 max-w-prose">${lead.map(text).join(' ')}</p>
 <section aria-labelledby="tabela" class="${SECTION}"><h2 id="tabela" class="${H2}">Tabela</h2>
-${level === 'pow' ? `${filterForm(voivodeships, column)}\n` : ''}<div class="mt-3 overflow-x-auto"><table class="${TABLE} max-sm:[&_td]:px-1.5 max-sm:[&_th]:px-1.5">
+${level === 'pow' ? `${filterForm(voivodeships, column)}\n` : ''}<div class="mt-3 overflow-x-auto"><table class="${TABLE}">
 <caption class="pb-2 text-left text-olowek">Miejsca od najniższej stopy bezrobocia. Zmiany w punktach procentowych.</caption>
 <thead><tr><th scope="col">Nr</th><th scope="col">${column}</th><th scope="col">Stopa</th><th scope="col" class="max-sm:hidden">W miesiąc</th><th scope="col">W rok</th></tr></thead>
 <tbody>

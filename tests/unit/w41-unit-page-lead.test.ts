@@ -27,13 +27,16 @@ const base = { units, paths, indicators, facts };
 const page = (teryt: string, s: HighlightsShard = shard, p: PageProfile = profile) =>
   buildUnitPage(unit(teryt), p, { ...base, highlights: { shard: s, names, index } });
 
-// Od D21 strony powiatów i miast mają na górze pensję i bezrobocie (w44-package2-pages), więc wyróżniki we wstępie zostają gminom.
+// Od D21 (powiaty, miasta) i D24 (gminy) wstęp zaczyna się od pensji, budżetu, mieszkań i pracy. Wyróżniki są we wstępie wtedy,
+// gdy GUS nie podaje tych danych – ten plik sprawdza ten przypadek na profilu bez nich; wstęp z danymi: w46-page-value.
+const EVERYDAY = new Set(['income-per-capita', 'dwellings-per-1000', 'unemployed-share-working-age']);
+const withoutEveryday: PageProfile = { ...profile, units: Object.fromEntries(Object.entries(profile.units).map(([t, list]) => [t, t.length === 7 ? list.filter((i) => !EVERYDAY.has(i.indicatorId)) : list])) };
 const PAGES = Object.keys(profile.units).filter((t) => shard.u[t] && t.length === 7 && !/^\d{2}[67]/.test(t));
 
 describe('W41-S11 wstęp z wyróżników', () => {
   it('wstęp ma ≤ 3 zdania: ludność, potem zdania z wyróżników jednostki (bez karty głównej)', () => {
     for (const t of PAGES) {
-      const p = page(t);
+      const p = page(t, shard, withoutEveryday);
       const cards = highlightCards(shard, p.teryt, names);
       const main = mainHighlight(cards)!;
       const sentences = cards.map((c) => c.sentence);
@@ -48,7 +51,7 @@ describe('W41-S11 wstęp z wyróżników', () => {
   });
 
   it('bez zdań starego silnika faktów i „Najlepsze/Najsłabsze miejsce w kraju”, gdy wyróżników wystarcza', () => {
-    const p = page('1219053');
+    const p = page('1219053', shard, withoutEveryday);
     expect(p.lead).toHaveLength(3);
     expect(p.lead.join(' ')).not.toMatch(/Najlepsze miejsce w kraju|Najsłabsze miejsce w kraju|Pod względem liczby ludności/);
   });

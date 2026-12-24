@@ -19,6 +19,8 @@ const MAX_RANKING_BYTES = 120 * 1024;
 const MAX_MAP_BYTES = 200 * 1024;
 /** Limit obrazka rankingu do udostępnień (PNG 1200×630). */
 const MAX_IMAGE_BYTES = 300 * 1024;
+/** Plik „Znajdź swoją gminę” (wczytywany dopiero po dotknięciu pola). */
+const MAX_FINDER_BYTES = 280 * 1024;
 
 const readJson = async (file) => JSON.parse(await readFile(file, 'utf8'));
 const started = performance.now();
@@ -135,6 +137,16 @@ try {
   const unitNames = new Map(units.map((u) => [u.teryt, u.name]));
   const usedTitles = new Set();
 
+  // D24: mediany kraju do tabeli „Dane GUS” i linki do rankingu od razu z tym miejscem.
+  const { typicalValues } = await vite.ssrLoadModule('/src/core/seo/unit-rows.ts');
+  const { finderFile, withPlace } = await vite.ssrLoadModule('/src/core/seo/place-finder.ts');
+  ctx.typical = typicalValues(values, units, indicators);
+  const finderPaths = new Set(rankingPages.filter((p) => p.finder).map((p) => p.path));
+  const rankingFor = (teryt) => (id, level) => {
+    const p = rankingOf(id, level);
+    return p && finderPaths.has(p) ? withPlace(p, teryt) : p;
+  };
+
   const profileFiles = (await readdir(path.join(dataDir, 'profiles'))).filter((f) => /^\d{2}\.json$/.test(f)).sort();
   for (const file of profileFiles) {
     const profile = await readJson(path.join(dataDir, 'profiles', file));
@@ -146,7 +158,7 @@ try {
       if (teryt.slice(0, 2) !== woj) continue;
       const unit = byTeryt.get(teryt);
       const shard = highlightShards.get(woj);
-      const highlights = shard ? { shard, names: unitNames, index: mainIndex, rankingPath: rankingOf, usedTitles } : undefined;
+      const highlights = shard ? { shard, names: unitNames, index: mainIndex, rankingPath: rankingFor(teryt), usedTitles } : undefined;
       const page = buildUnitPage(unit, profile, { ...ctx, facts, highlights });
       const indexable = isIndexed({ level: unit.level, indexable: page.indexable }, config);
       const html = renderUnitPage(
@@ -159,7 +171,7 @@ try {
         },
         { css },
         // W40-S04: nazwa wskaźnika w tabeli → ranking na poziomie strony (tylko istniejące strony rankingów).
-        rankingOf,
+        rankingFor(teryt),
       );
       const bytes = Buffer.byteLength(html, 'utf8');
       if (unit.level === 'gmi' && bytes > maxGmina.bytes) maxGmina = { bytes, path: urlPath };
@@ -193,6 +205,7 @@ try {
 
   const rankingMap = await vite.ssrLoadModule('/src/core/seo/ranking-map.ts');
   let maxRanking = { bytes: 0, path: '' };
+  let maxFinder = 0;
   let maxImage = { bytes: 0, count: 0 };
   let maxMap = { bytes: 0, path: '', count: 0 };
   for (const page of rankingPages) {
@@ -215,8 +228,14 @@ try {
       maxImage.count++;
       await writeFile(path.join(dist, rankingImageSrc(page.path)), png);
     }
+    if (page.finder) {
+      maxFinder = Math.max(maxFinder, Buffer.byteLength(page.finder, 'utf8'));
+      await writeFile(path.join(dist, finderFile(page.path)), page.finder);
+    }
     auditList.push(readPage(page.path, page.html));
   }
+  if (maxFinder > MAX_FINDER_BYTES) throw new Error(`Plik wyszukiwarki miejsca ma ${maxFinder} B (limit ${MAX_FINDER_BYTES} B).`);
+  console.log(`Wyszukiwarka miejsc: ${finderPaths.size} plików; największy ${(maxFinder / 1024).toFixed(1)} KB.`);
   console.log(`Obrazki rankingów: ${maxImage.count} plików PNG; największy ${(maxImage.bytes / 1024).toFixed(1)} KB.`);
   console.log(`Mapy rankingów: ${maxMap.count} plików SVG; największa ${maxMap.path} ${(maxMap.bytes / 1024).toFixed(1)} KB.`);
   const rankingLastmod = rankingPages.map((p) => p.lastmod).sort().at(-1);

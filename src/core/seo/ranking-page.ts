@@ -8,7 +8,9 @@ import { placeIn, plNumber, shortIndicatorName, showValue } from './sentences';
 import { indicatorSlug, slugify, type SlugUnit, type UnitPaths } from './slug';
 import type { MapValue } from './ranking-map';
 import { rankingTitle } from './ranking-title';
-import { libraryDescriptions, libraryLead, libraryExplanation, libraryLevels, libraryTitle, seeAlsoTargets, type LibraryRanking } from './library-ranking';
+import { rankingDescriptions } from './ranking-description';
+import { bareChange, baseYear, changeFrom, changeHeader } from './ranking-background';
+import { libraryLead, libraryExplanation, libraryLevels, libraryTitle, seeAlsoTargets, type LibraryRanking } from './library-ranking';
 import { averageText, median, rankingAnswers } from './ranking-answers';
 import { dwellingNote } from './dwelling-rankings';
 import { rankingAnswerLead } from './ranking-questions';
@@ -58,7 +60,7 @@ export interface RankingContext {
   polandAverage?: (indicatorId: string, year: number) => number | null;
 }
 
-export interface RankingRow { rank: number; name: string; path: string; value: string; /** TERYT województwa (filtr rankingu powiatów). */ woj?: string }
+export interface RankingRow { rank: number; name: string; path: string; value: string; /** Zmiana od roku `changeSince` (D24). */ change?: string | null; /** TERYT województwa (filtr rankingu powiatów). */ woj?: string }
 
 export interface RankingPage {
   spec: RankingSpec;
@@ -79,6 +81,8 @@ export interface RankingPage {
   top: RankingRow[];
   /** 100 ostatnich (tylko ranking gmin w Polsce z więcej niż 200 gminami), inaczej pusta. */
   bottom: RankingRow[];
+  /** Nagłówek kolumny zmiany („zmiana od 2015 r. (pkt proc.)”); null, gdy brakuje porównywalnego roku. */
+  changeHeader: string | null;
   indicatorName: string;
   unit: string;
   scopeName: string;
@@ -126,11 +130,13 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
     year === null
       ? []
       : [...rankUnits({ values, units: scope as unknown as Unit[] /* rankUnits czyta tylko teryt, name, level, parent */, level: spec.level, year, parentTeryt: voiv?.teryt, higherIsBetter: ind.higherIsBetter })];
+  const since = year === null ? null : baseYear(values, ranked.map((r) => r.teryt), year);
   const row = (r: RankedUnit): RankingRow => ({
     rank: r.rank,
     name: ctx.headings.get(r.teryt) ?? r.name,
     path: ctx.paths.pathByTeryt.get(r.teryt) ?? '',
     value: showValue(r.value, ind.unit),
+    ...(since === null ? {} : { change: bareChange(changeFrom(values, r.teryt, r.value, since, ind.unit) ?? '–') }),
     ...(spec.level === 'pow' ? { woj: r.teryt.slice(0, 2) } : {}),
   });
   const split = !voiv && spec.level === 'gmi' && ranked.length > 2 * NATIONAL_GMINA_SHOWN;
@@ -139,7 +145,6 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
   const first = top[0];
   const last = bottom.at(-1) ?? top.at(-1);
   const asc = ind.higherIsBetter === false;
-  const y = year === null ? '' : ` ${year}`;
 
   const lead: string[] = [];
   const answers: RankingPage['answers'] = [];
@@ -166,14 +171,7 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
 
   const libTitle = lib && libraryTitle(lib, spec.level, year); // W41-S11: tytuł = H1 z potocznego tematu
   const { h1, title } = libTitle ? { h1: libTitle, title: libTitle } : rankingTitle({ ind, short, level: spec.level, gen, where, voivName: voiv?.name ?? null, year });
-  // Opis: najpierw sama odpowiedź („gdzie najwięcej/najmniej”, W39-S01) z wiersza `first`; dalej warianty zapasowe.
-  const descriptions = first && last ? [
-    ...(lib && year !== null ? libraryDescriptions(lib, first, year, { count: plNumber(ranked.length), gen, where, short }) : []),
-    `${asc ? 'Najmniej' : 'Najwięcej'}: ${first.name} – ${first.value} (GUS,${y}). Ranking ${plNumber(ranked.length)} ${gen} ${where} według wskaźnika „${short}”.`,
-    `Ranking ${plNumber(ranked.length)} ${gen} ${where} według wskaźnika „${short}” (GUS,${y}): 1. ${first.name} – ${first.value}, ostatnie ${last.name} – ${last.value}.`,
-    `${short}: ranking ${plNumber(ranked.length)} ${gen} ${where} według danych GUS za${y} r. Miejsca, wartości i mediana.`,
-  ]
-  : [`${short}: ranking ${gen} ${where}. GUS nie podaje tego wskaźnika dla ${gen} – zobacz ranking powiatów.`];
+  const descriptions = rankingDescriptions({ lib, first, last, asc, year, count: plNumber(ranked.length), gen, where, short });
   let description = pick(descriptions, DESC_MAX).slice(0, DESC_MAX);
   if (description.length < DESC_MIN) description = `${description} Źródło: GUS, Bank Danych Lokalnych.`;
 
@@ -201,6 +199,7 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
     note: noteText && { ...noteText, link: seeAlso[0] ?? null },
     explanation: { short: ex?.short ?? null, howToRead: ex?.howToRead ?? null, definitionUrl: ex?.definitionUrl ?? null },
     year, total: ranked.length, top, bottom,
+    changeHeader: since === null ? null : changeHeader(since, ind.unit),
     indicatorName: short, unit: ind.unit,
     scopeName: voiv ? `województwo ${voiv.name}` : 'Polska',
     mapHref: `/mapa?i=${encodeURIComponent(ind.id)}&l=${spec.level}`,

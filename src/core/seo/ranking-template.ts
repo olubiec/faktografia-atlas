@@ -1,13 +1,17 @@
 // Statyczne dokumenty HTML rankingów (S10) i ich mapa strony. Ten sam szkielet co strony miejsc (page-template).
 import type { Feature } from 'geojson';
 import type { IndicatorValues } from '../profile/profile';
-import { escapeAttr as attr, escapeHtml as text } from './html';
+import { escapeHtml as text } from './html';
 import type { LdObject } from './json-ld';
-import { a, breadcrumbLd, crumbNav, H2, LINK, mapButton, renderDocument, SECTION, type PageAssets } from './page-template';
+import { a, breadcrumbLd, crumbNav, H2, mapButton, renderDocument, SECTION, type PageAssets } from './page-template';
 import { comparableSeries, libraryLevels, type LibraryRanking } from './library-ranking';
 import { buildRankingPage, LEVELS, RANKING_ROOT, rankingPath, type RankingContext, type RankingPage, type RankingSpec } from './ranking-page';
 import { noteHtml } from './dwelling-rankings';
 import { rankingImageSrc, rankingImageSvg } from './ranking-og';
+import { areasSection, scaleBlock, trendSection } from './background-html';
+import { aboutSection } from './list-extras';
+import { finderForm } from './place-finder';
+import { rankingExtras, type RankingExtras } from './ranking-extras';
 import { insightsFor, insightsSection, type RankingInsight } from './ranking-insights';
 import { rankingMapAlt, rankingMapFigure, rankingMapSrc, rankingMapSvg, type RankingMapInput } from './ranking-map';
 import { rankingTable, TABLE, type FilterOptions } from './ranking-table';
@@ -82,21 +86,26 @@ function mapFigure(page: RankingPage): string {
 type InsightLinks = Pick<RankingContext, 'paths' | 'headings'> & Partial<Pick<RankingContext, 'units'>>;
 const filterOptions = (links?: InsightLinks): FilterOptions => (links?.units ?? []).filter((u) => u.level === 'woj').map((u) => [u.teryt, u.name]);
 
-/** Pełny dokument strony rankingu; `insights` (W42-S13) to sekcja „Co ciekawego” nad tabelą. */
-export function renderRankingPage(page: RankingPage, assets: PageAssets, insights: readonly RankingInsight[] = [], links?: InsightLinks): string {
-  const ex = page.explanation;
-  const about = [ex.short, ex.howToRead].filter((s): s is string => !!s).map((s) => `<p class="mt-3 max-w-prose">${text(s)}</p>`);
-  const definition = ex.definitionUrl ? `<p class="mt-3"><a href="${attr(ex.definitionUrl)}" class="${LINK}" rel="noopener">Definicja GUS</a></p>`
-    : '';
+/** Pełny dokument strony rankingu; `insights` (W42-S13) to sekcja „Co ciekawego”. Długa tabela (powiaty, gminy) jest na końcu, 16 województw – zaraz pod mapą. */
+export function renderRankingPage(page: RankingPage, assets: PageAssets, insights: readonly RankingInsight[] = [], links?: InsightLinks, extras?: RankingExtras): string {
+  const [b, level] = [extras?.background, page.spec.level];
+  const table = rankingTable(page, filterOptions(links));
+  const insightsHtml = links ? insightsSection(insights, links.headings, links.paths) : '';
+  const long = level !== 'woj' && table !== '';
   const main = `${crumbNav(page.crumbs)}
 <h1 class="${H1}">${text(page.h1)}</h1>
 <p class="mt-4 max-w-prose">${page.lead.map(text).join(' ')}</p>
-${noteHtml(page.note)}${mapButton(page.mapHref, 'Zobacz na mapie')}
+${noteHtml(page.note)}${extras?.finder && level !== 'woj' ? finderForm(level, extras.finder) : ''}
+${b ? scaleBlock(b) : ''}
+<p class="mt-6 flex flex-wrap gap-x-6 gap-y-3">${mapButton(page.mapHref, 'Zobacz na mapie', 'mt-0')}${long ? a('#tabela', 'Przejdź do tabeli') : ''}</p>
 ${mapFigure(page)}
-${about.length || definition ? `<section aria-labelledby="o-wskazniku" class="${SECTION}"><h2 id="o-wskazniku" class="${H2}">O wskaźniku</h2>${about.join('')}${definition}</section>` : ''}
-${links ? insightsSection(insights, links.headings, links.paths) : ''}
-${rankingTable(page, filterOptions(links))}
+${long ? '' : `${insightsHtml}\n${table}`}
+${aboutSection(page.explanation, 'O wskaźniku')}
+${b ? trendSection(b) : ''}
+${b ? areasSection(b) : ''}
+${long ? insightsHtml : ''}
 ${answersSection(page)}
+${long ? table : ''}
 ${page.related.map((r) => linkList(r.id, r.title, r.links)).join('\n')}`;
   return renderDocument({ ...page, ld: [datasetLd(page, page.year === null ? null : String(page.year)), breadcrumbLd(page.crumbs)] }, main, assets);
 }
@@ -148,6 +157,8 @@ export interface BuiltRankingPage {
   mapSvg?: string;
   /** Rysunek SVG obrazka do udostępnień; generator zamienia go na PNG pod `rankingImageSrc(path)`. */
   imageSvg?: string;
+  /** Plik wyszukiwarki miejsca (JSON) do zapisania pod `finderFile(path)`: rankingi powiatów i gmin w Polsce. */
+  finder?: string;
 }
 
 /** Granice jednostek według poziomu (TopoJSON public/geo/admin.topo.json rozpakowany w generatorze). */
@@ -178,9 +189,10 @@ export function buildRankingSite(
     const page = buildRankingPage(spec, v, ctx);
     const input = mapInput(page, geo);
     const image = input && ctx.images && page.indexable ? { image: rankingImageSrc(page.path) } : {};
+    const { extras, finder } = rankingExtras(page, v, ctx);
     // Bez pliku mapy strona nie pokazuje obrazka (żadnych linków do nieistniejących plików).
-    const html = renderRankingPage(input ? { ...page, ...image } : { ...page, mapValues: [] }, assets, insightsFor(spec, page.year, v, { ...ctx, indicators: [...ctx.indicators, ...(ctx.library ?? [])] }), ctx);
-    pages.push({ path: page.path, html, indexable: page.indexable, lastmod: page.lastmod, level: spec.level, ...(input ? { mapSvg: rankingMapSvg(input) } : {}), ...(input && 'image' in image ? { imageSvg: rankingImageSvg(input) } : {}) });
+    const html = renderRankingPage(input ? { ...page, ...image } : { ...page, mapValues: [] }, assets, insightsFor(spec, page.year, v, { ...ctx, indicators: [...ctx.indicators, ...(ctx.library ?? [])] }), ctx, extras);
+    pages.push({ path: page.path, html, indexable: page.indexable, lastmod: page.lastmod, level: spec.level, ...(input ? { mapSvg: rankingMapSvg(input) } : {}), ...(input && 'image' in image ? { imageSvg: rankingImageSvg(input) } : {}), ...(finder ? { finder } : {}) });
   }
   const lastmod = pages.map((p) => p.lastmod).sort().at(-1) ?? new Date(0).toISOString();
   pages.push({ path: RANKING_ROOT, html: renderRankingIndex(ctx.indicators, lastmod, assets, ctx.library), indexable: true, lastmod, level: null });

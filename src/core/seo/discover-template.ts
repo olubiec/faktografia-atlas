@@ -2,7 +2,9 @@
 // Klasy tylko z istniejących szablonów (Tailwind skanuje src); każda wartość przez escapeHtml / escapeAttr.
 import { escapeAttr as attr, escapeHtml as text } from './html';
 import type { LdObject } from './json-ld';
+import { aboutSection, leadersSection } from './list-extras';
 import type { ListPage, ListRow } from './list-page';
+import { finderForm } from './place-finder';
 import { a, breadcrumbLd, crumbNav, H2, mapButton, renderDocument, SECTION, type PageAssets } from './page-template';
 import { H1, TABLE } from './ranking-template';
 import { absoluteUrl } from './site';
@@ -79,9 +81,12 @@ export function renderListPage(page: ListPage, assets: PageAssets): string {
   const main = `${crumbNav(page.crumbs)}
 <h1 class="${H1}">${text(page.h1)}</h1>
 <p class="mt-4 max-w-prose">${page.lead.map(text).join(' ')}${page.page > 1 ? ` ${a(page.firstPath, 'Wstęp i objaśnienia są na pierwszej stronie zestawienia.')}` : ''}</p>
+${page.finder ? finderForm(page.def.level, page.finder) : ''}
 <p class="mt-6 flex flex-wrap gap-3">${mapButton(page.mapHref, 'Zobacz na mapie', 'mt-0')}${a(DISCOVER_INDEX, DISCOVER_INDEX_NAME, BTN)}</p>
+${aboutSection(page.about)}
 ${listTable(page)}
 ${pager(page, 'strony-dol')}
+${leadersSection(page.leaders)}
 ${section('zobacz-tez', 'Zobacz też', ul(page.related))}`;
   return renderDocument({ ...page, ld: [itemListLd(page), breadcrumbLd(page.crumbs)] }, main, assets);
 }
@@ -89,7 +94,7 @@ ${section('zobacz-tez', 'Zobacz też', ul(page.related))}`;
 function measures(page: TopicPage): string {
   const items = page.indicators.map(
     (i) =>
-      `<li class="mt-4"><h3 class="font-bold">${text(i.name)}</h3>${i.about ? `<p class="max-w-prose">${text(i.about)}</p>` : ''}<span class="flex flex-wrap gap-x-6">${i.rankings
+      `<li class="mt-4"><h3 class="font-bold">${text(i.name)}</h3>${i.about ? `<p class="max-w-prose">${text(i.about)}</p>` : ''}${i.typical ? `<p class="mt-2 max-w-prose font-bold">${text(i.typical)}</p>` : ''}<span class="flex flex-wrap gap-x-6">${i.rankings
         .map((r) => a(r.path, r.name))
         .join('')}</span></li>`,
   );
@@ -123,8 +128,8 @@ export function renderTopicPage(page: TopicPage, assets: PageAssets): string {
 <h1 class="${H1}">${text(page.h1)}</h1>
 <p class="mt-4 max-w-prose">${page.lead.map(text).join(' ')}</p>
 ${mapButton(page.mapHref, 'Zobacz na mapie')}
-${section('co-mierzymy', 'Co mierzymy', measures(page))}
 ${section('najwyzej-najnizej', 'Najwyżej i najniżej', extremesTable(page))}
+${section('co-mierzymy', 'Co mierzymy', measures(page))}
 ${section('fakty', 'Najmocniejsze fakty', facts)}
 ${section('zestawienia', 'Zestawienia', page.lists.length ? ul(page.lists) : '')}
 ${section('inne-tematy', 'Inne tematy', ul(page.others))}`;
