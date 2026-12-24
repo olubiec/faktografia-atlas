@@ -1,0 +1,121 @@
+{
+  "nr": "P22",
+  "slug": "jastarnia-swiatla",
+  "seria": "Światła – zagadka",
+  "publikacja": "sob 16.01, 17:30",
+  "motyw": "noc",
+  "rok": 2025,
+  "teza": [
+    "Zgadnij gminę",
+    "przed końcem"
+  ],
+  "dlugosc": [
+    14,
+    30
+  ],
+  "odsiew": {
+    "odpowiedz": "2211023"
+  },
+  "sceny": [
+    {
+      "kamera": "polska",
+      "lektor": "Zgadnij gminę, zanim zgaśnie reszta.",
+      "wycinek": [
+        0,
+        2.62
+      ]
+    },
+    {
+      "teza": [
+        "Więcej osób",
+        "wyjeżdża"
+      ],
+      "gas": {
+        "wskaznik": "migration-balance",
+        "max": -5
+      },
+      "lektor": "Więcej ludzi stąd wyjeżdża, niż przyjeżdża.",
+      "wycinek": [
+        2.62,
+        5.45
+      ]
+    },
+    {
+      "teza": [
+        "Ponad 12 tysięcy zł",
+        "na mieszkańca"
+      ],
+      "gas": {
+        "wskaznik": "income-per-capita",
+        "min": 12000
+      },
+      "lektor": "Ale gmina jest bogata.",
+      "wycinek": [
+        5.45,
+        7.14
+      ]
+    },
+    {
+      "teza": [
+        "Ponad 40 m²",
+        "na osobę"
+      ],
+      "gas": {
+        "wskaznik": "dwelling-area-per-person",
+        "min": 40
+      },
+      "lektor": "Mieszkania są duże.",
+      "wycinek": [
+        7.14,
+        8.6
+      ]
+    },
+    {
+      "teza": [
+        "Las: najwyżej 5%"
+      ],
+      "gas": {
+        "wskaznik": "forest-cover",
+        "max": 5
+      },
+      "pauza": 2.2,
+      "zagadka": true,
+      "lektor": "A lasu prawie nie ma. Trzy sekundy.",
+      "wycinek": [
+        8.6,
+        11.22
+      ]
+    },
+    {
+      "teza": [
+        "Jastarnia"
+      ],
+      "kamera": "polska",
+      "zakresl": "2211023",
+      "liczba": {
+        "teryt": "2211023",
+        "podpis": "mieszkańców"
+      },
+      "lektor": "Jastarnia.",
+      "wycinek": [
+        11.22,
+        12.26
+      ]
+    },
+    {
+      "teza": [
+        "Trafione?"
+      ],
+      "lektor": "Trafione?",
+      "wycinek": [
+        12.26,
+        13.17
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}
