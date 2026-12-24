@@ -4,6 +4,7 @@
 // Powłoka leży nad #root (position:absolute), więc zawartość React pod nią nie przesuwa układu (CLS). Klasy są te same co w Header i StartPage, więc wygląd i układ się zgadzają (brak migotania i przesunięć).
 import { START_SITE_NAME, START_TAGLINE } from '../start/copy';
 import { escapeHtml } from './html';
+import { organizationLd, serializeLd, websiteLd } from './json-ld';
 
 /** Identyfikator elementu powłoki (wspólny dla szablonu, skryptu i `removeStartShell`). */
 export const START_SHELL_ID = 'start-shell';
@@ -33,6 +34,8 @@ export function renderStartShell(): string {
   const tagline = escapeHtml(START_TAGLINE);
   return (
     `<div id="${START_SHELL_ID}" aria-hidden="true" class="absolute inset-x-0 top-0 z-30 min-h-screen bg-kalka text-tusz">` +
+    // D21: nazwa serwisu i organizacja dla Google już w surowym HTML; ze zdjęciem powłoki dane wstawia StartPage (bez powtórzeń).
+    `<script type="application/ld+json">${serializeLd([websiteLd(), organizationLd()])}</script>` +
     `<noscript><style>#${START_SHELL_ID}{display:none}</style></noscript>` +
     `<header class="relative z-20 flex h-14 shrink-0 items-center justify-between gap-2 border-b border-linia bg-kalka px-4 text-tusz md:h-18 md:px-8">` +
     `<div class="flex min-h-11 shrink-0 items-center">` +

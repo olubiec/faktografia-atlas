@@ -8,6 +8,7 @@ import type { SlugUnit } from './slug';
 import { twinIntro } from './fact-lead';
 import { footer, HEADER } from './page-chrome';
 import { highlightsHtml } from './highlight-page';
+import { compareSection } from './place-compare';
 import type { PageLink, PageRow, UnitPage } from './unit-page';
 
 /** Model strony z S06 uzupełniony o to, czego potrzebuje dokument. */
@@ -26,9 +27,7 @@ export interface PageAssets {
   entry?: string;
 }
 
-/** Najwyżej tyle nazw miejscowości na stronie gminy. */
-export const MAX_LOCALITIES = 150;
-
+export const MAX_LOCALITIES = 150; // tyle nazw miejscowości na stronie gminy
 /** Adres mapy z zaznaczoną jednostką: `/mapa?u=<teryt>&l=<poziom>`. */
 export const mapLink = (teryt: string, level: SlugUnit['level']) => `/mapa?u=${teryt}&l=${level}`;
 
@@ -42,7 +41,6 @@ export function dataDate(iso: string): string {
 export const LINK = 'inline-flex min-h-[44px] items-center text-tusz underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-tusz';
 export const H2 = 'text-xl font-bold text-tusz';
 export const SECTION = 'mt-12 md:mt-16';
-
 export const a = (href: string, label: string, cls = LINK) => `<a href="${attr(href)}" class="${cls}">${text(label)}</a>`;
 const valid = (links: readonly PageLink[]) => links.filter((l) => l.path);
 
@@ -88,6 +86,7 @@ export interface DocumentHead {
   description: string;
   indexable: boolean;
   ld: readonly LdObject[];
+  image?: string; // obrazek do udostępnień 1200×630; brak = wspólny
 }
 
 function head(doc: DocumentHead, assets: PageAssets): string {
@@ -100,7 +99,7 @@ function head(doc: DocumentHead, assets: PageAssets): string {
     '<script src="/theme-init.js"></script>',
     `<title>${text(doc.title)}</title>`,
     meta('name', 'description', doc.description),
-    meta('name', 'robots', doc.indexable ? 'index,follow' : 'noindex,follow'),
+    meta('name', 'robots', doc.indexable ? 'index,follow,max-image-preview:large' : 'noindex,follow'),
     `<link rel="canonical" href="${attr(url)}">`,
     '<link rel="icon" type="image/svg+xml" href="/brand/faktografia-favicon.svg">',
     ...assets.css.map((href) => `<link rel="stylesheet" href="${attr(href)}">`),
@@ -111,7 +110,7 @@ function head(doc: DocumentHead, assets: PageAssets): string {
     meta('property', 'og:title', doc.title),
     meta('property', 'og:description', doc.description),
     meta('property', 'og:url', url),
-    meta('property', 'og:image', absoluteUrl(OG_IMAGE_PATH)),
+    meta('property', 'og:image', absoluteUrl(doc.image ?? OG_IMAGE_PATH)),
     meta('property', 'og:image:width', OG_IMAGE_WIDTH),
     meta('property', 'og:image:height', OG_IMAGE_HEIGHT),
     meta('name', 'twitter:card', 'summary_large_image'),
@@ -137,17 +136,17 @@ const cell = (v: string | null, extra = '') =>
 function table(rows: readonly PageRow[], h1: string, level: SlugUnit['level'], rankingOf?: RankingOf): string {
   if (rows.length === 0) return '';
   const name = (r: PageRow, href = rankingOf?.(r.indicatorId, level)) => (href ? a(href, r.name) : text(r.name));
-  const th = (label: string) => `<th scope="col" class="border-b border-tusz px-3 py-2 text-left align-bottom font-bold">${label}</th>`;
+  const th = (label: string, extra = '') => `<th scope="col" class="${extra} border-b border-tusz px-3 py-2 text-left align-bottom font-bold">${label}</th>`;
   const body = rows.map(
     (r) =>
       `<tr><th scope="row" class="border-b border-linia px-3 py-2 text-left align-top font-normal">${name(r)}${
-        r.fromParent ? ' <span class="text-olowek">(dane jednostki nadrzędnej)</span>' : ''
-      }</th>${cell(r.value, 'font-mono tabular-nums whitespace-nowrap')}${cell(String(r.year), 'font-mono tabular-nums')}${cell(r.rankVoivodeship)}${cell(r.rankNational)}${cell(r.change10 ?? r.change5)}</tr>`,
+        r.fromParent ? ' <span class="text-olowek">(dane dla powiatu)</span>' : ''
+      }</th><td class="border-b border-linia px-3 py-2 align-top"><span class="font-mono tabular-nums whitespace-nowrap">${text(r.value)}</span>${r.typical ? `<span class="block text-xs text-olowek">${text(r.typical)}</span>` : ''}${r.rankNational ? `<span class="block text-xs text-olowek sm:hidden">${text(r.rankNational.replace(' z ', ' miejsce z '))}</span>` : ''}</td>${cell(r.rankNational, 'max-sm:hidden')}${cell(r.rankVoivodeship)}${cell(r.change10 ?? r.change5)}${cell(String(r.year), 'font-mono tabular-nums')}</tr>`,
   );
   return `<section aria-labelledby="dane" class="${SECTION}"><h2 id="dane" class="${H2}">Dane GUS</h2>
 <div class="mt-3 overflow-x-auto"><table class="w-full border-collapse text-sm">
 <caption class="pb-2 text-left text-olowek">${text(h1)}: ostatnie dostępne wartości wskaźników, miejsce w rankingu i zmiana w czasie</caption>
-<thead><tr>${th('Wskaźnik')}${th('Wartość')}${th('Rok')}${th('Miejsce w województwie')}${th('Miejsce w Polsce')}${th('Zmiana')}</tr></thead>
+<thead><tr>${th('Wskaźnik')}${th('Wartość')}${th('Miejsce w Polsce', 'max-sm:hidden')}${th('Miejsce w województwie')}${th('Zmiana')}${th('Rok')}</tr></thead>
 <tbody>${body.join('\n')}</tbody></table></div></section>`;
 }
 
@@ -210,10 +209,9 @@ ${model.lead.map((s) => `<p class="mt-4 max-w-prose">${text(s)}</p>`).join('\n')
 ${mapButton(mapLink(model.teryt, model.level), 'Otwórz na mapie')}
 ${model.highlights ? `${highlightsHtml(model.highlights, model.h1, valid(model.highlights.similarLinks))}\n` : ''}${table(model.rows, model.h1, model.level, rankingOf)}
 ${localitiesSection(model.localities)}
-${linkSection('podrzedne', model.level === 'woj' ? 'Powiaty i miasta' : 'Gminy', model.links.children)}
+${model.compare ? compareSection(model.compare) : linkSection('podrzedne', model.level === 'woj' ? 'Powiaty i miasta' : 'Gminy', model.links.children)}
 ${linkSection('okolica', AROUND_TITLE[model.level], model.links.around ?? [])}
 ${twinSection(model.links.twin)}
 ${linkSection('podobne', 'Podobne pod względem liczby ludności', model.links.neighbours)}`;
-  const ld = [placeLd(model), breadcrumbLd(crumbs)];
-  return renderDocument({ ...model, ld }, main, assets);
+  return renderDocument({ ...model, ld: [placeLd(model), breadcrumbLd(crumbs)] }, main, assets);
 }

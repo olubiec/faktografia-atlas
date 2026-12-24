@@ -57,6 +57,8 @@ export interface Highlight {
   compare: HighlightCompare;
   /** Punkty po wagach i karach (KONCEPT §3). */
   score: number;
+  /** Ile procent pozostałych jednostek kraju ma wartość niższą i wyższą (K/R/T/J); brak w starszych plikach. */
+  share?: [below: number, above: number];
 }
 
 /**
@@ -105,6 +107,11 @@ export interface HighlightsBuild {
   meta: Map<string, SourceMeta>;
   /** Rozkład kraju (wskaźnik → poziom → [mediana, p1, p99, 20 przedziałów]) – pasek „Na tle kraju”. */
   dist: Map<string, Partial<Record<Level, DistTuple>>>;
+  /** Wartości kraju i miejsca na końcach skali (wskaźnik → poziom) – do „wyżej niż X% gmin” (§C9). */
+  scale?: Map<string, Partial<Record<Level, { sorted: readonly number[]; ends: EndsTuple }>>>;
 }
 
-export type DistTuple = [median: number, lo: number, hi: number, bins: number[]];
+/** Końce skali: [miejsce z najniższą wartością albo liczba miejsc przy remisie, wartość, miejsce z najwyższą albo liczba, wartość]. */
+export type EndsTuple = [low: string | number, lowValue: number, high: string | number, highValue: number];
+
+export type DistTuple = [median: number, p1: number, p99: number];

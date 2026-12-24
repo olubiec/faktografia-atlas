@@ -3,7 +3,9 @@ import { readFileSync } from 'node:fs';
 import indicators from '../../config/indicators.json';
 import profileData from '../fixtures/seo/profile-12.json';
 import unitsData from '../fixtures/seo/units.json';
+import indicatorNames from '../../config/indicator-names.json';
 import { withShortNames } from '../../src/core/data/load-highlights';
+import { withCardNames } from '../../src/core/highlights/names';
 import type { HighlightsShard } from '../../src/core/highlights/codec';
 import type { Highlight } from '../../src/core/highlights/types';
 import { highlightVisual, highlightsSection, type HighlightVisual } from '../../src/core/seo/highlight-page';
@@ -15,7 +17,7 @@ import { buildUnitPage, type PageProfile } from '../../src/core/seo/unit-page';
 const profile = profileData as unknown as PageProfile;
 const units = unitsData as SlugUnit[];
 const paths = buildUnitPaths(units);
-const shard = withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard);
+const shard = withCardNames(withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard), indicatorNames);
 const names = new Map(units.map((u) => [u.teryt, u.name]));
 const unit = (teryt: string) => units.find((u) => u.teryt === teryt)!;
 const render = (teryt: string) => {
@@ -73,18 +75,20 @@ describe('W41-S12 highlightVisual (czysta logika)', () => {
     expect(v.rows.every((r) => r.width === null)).toBe(true);
   });
 
-  it('K z miejscem 1 – kropka na brzegu „najwięcej”; ostatnie miejsce – na brzegu „najmniej”', () => {
+  it('K z miejscem 1 – pasek do brzegu „najwięcej”; ostatnie miejsce – na brzegu „najmniej”', () => {
     const first = scale(highlightVisual(hl({ kind: 'K', dir: 1, rank: 1, total: 300, beyond: 0 }, 9), '', 'Gmina A', null));
-    expect(first.left).toBeGreaterThanOrEqual(98);
-    expect(first.left).toBeLessThanOrEqual(100);
+    expect(first.at).toBeGreaterThanOrEqual(98);
+    expect(first.at).toBeLessThanOrEqual(100);
     const low = scale(highlightVisual(hl({ kind: 'K', dir: -1, rank: 1, total: 300, beyond: 0 }, 1), '', 'Gmina A', null));
-    expect(low.left).toBeLessThanOrEqual(2);
-    expect(low.left).toBeGreaterThanOrEqual(0);
+    expect(low.at).toBeLessThanOrEqual(2);
+    expect(low.at).toBeGreaterThanOrEqual(0);
   });
 
-  it('R/T bez rozkładu i z rozkładem: pozycja w polu 0–100', () => {
-    expect(scale(highlightVisual(hl({ kind: 'T', median: 5 }, 5), '', 'Gmina A', null)).left).toBeCloseTo(50, 0);
-    expect(scale(highlightVisual(hl({ kind: 'R', dir: 1, threshold: 1, count: 2, total: 300 }, 5), '', 'Gmina A', [2, 0, 10])).left).toBeCloseTo(50, 0);
+  it('T bez udziałów: połowa skali; R z progu: „wyżej niż” tylko o tych, którzy na pewno mają mniej', () => {
+    expect(scale(highlightVisual(hl({ kind: 'T', median: 5 }, 5), '', 'Gmina A', null)).at).toBe(50);
+    const r = scale(highlightVisual(hl({ kind: 'R', dir: 1, threshold: 1, count: 30, total: 300 }, 5), '', 'Gmina A', { dist: [2, 0, 10], ends: null }));
+    expect(r.at).toBe(90);
+    expect(r.headline).toBe('Wyżej niż 90% porównanych gmin w Polsce');
   });
 });
 

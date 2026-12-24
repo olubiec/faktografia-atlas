@@ -5,13 +5,15 @@ import { StaticRouter } from 'react-router';
 import { pickRoles } from '../../src/core/facts/roles';
 import { findViolations } from '../../src/core/facts/tone-guard';
 import type { HighlightsShard } from '../../src/core/highlights/codec';
+import indicatorNames from '../../config/indicator-names.json';
 import { resetHighlightsCache, withShortNames } from '../../src/core/data/load-highlights';
+import { withCardNames } from '../../src/core/highlights/names';
 import { loadPlaceHighlights } from '../../src/core/start/load-discoveries';
 import type { FactsFile } from '../../src/core/start/discoveries';
 import { PlacePanel } from '../../src/view/start/PlaceFacts';
 
 // H05: stan B strony startowej – te same karty wyróżników co profil (fixture tests/fixtures/highlights/shard-12.json).
-const shard = withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard);
+const shard = withCardNames(withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard), indicatorNames);
 const facts12: FactsFile = { woj: '12', generatedAt: '2026-11-27T00:00:00.000Z', units: {}, near: { '1219053': ['1219011'], '1217': ['1211', '1207'], '12': ['24'] } };
 const names = new Map([
   ['12', 'małopolskie'],

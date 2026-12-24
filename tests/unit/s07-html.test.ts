@@ -122,7 +122,7 @@ describe('S07 strona powiatu z fixture', () => {
 
   it('indeksowana strona nie ma noindex', () => {
     expect(page.indexable).toBe(true);
-    expect(html).toContain('<meta name="robots" content="index,follow">');
+    expect(html).toContain('<meta name="robots" content="index,follow,max-image-preview:large">');
     expect(html).not.toContain('noindex');
   });
 });

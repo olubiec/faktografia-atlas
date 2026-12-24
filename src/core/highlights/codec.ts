@@ -4,9 +4,11 @@
 //   Z: kierunek, rok początku, wartość początku, miejsce, z ilu, różnica(1)/względna(0) · S: kierunek, ilu sąsiadów, min, max
 //   W: kierunek, miejsce, z ilu w województwie · T: mediana · P: ile typowych, z ilu wskaźników
 //   J: kierunek, indeks drugiego wskaźnika w `ind`, jego kierunek, rok, wartość, ile jednostek ma oba, z ilu, |r| × 100
+// Po porównaniu K/R/T/J: ile % pozostałych jednostek kraju ma wartość niższą i ile wyższą.
 import type { Level } from '../facts/types';
 import { levelOfTeryt } from './prepare';
-import type { Dir, DistTuple, Highlight, HighlightCompare, HighlightsBuild, HighlightType, SourceMeta } from './types';
+import { shareOf } from './scale';
+import type { Dir, DistTuple, EndsTuple, Highlight, HighlightCompare, HighlightsBuild, HighlightType, SourceMeta } from './types';
 
 /** Opis wskaźnika w pliku: [id, nazwa, jednostka, kategoria, kierunek „u”/„d”/„”, przeliczony z liczby mieszkańców 0/1]. */
 export type ShardIndicator = [id: string, name: string, unit: string, category: string, valence: 'u' | 'd' | '', derived: 0 | 1];
@@ -18,6 +20,8 @@ export interface HighlightsShard {
   ind: ShardIndicator[];
   /** Rozkład kraju dla par wskaźnik × poziom użytych w pliku: poziom → indeks w `ind` → [mediana, p1, p99, przedziały]. */
   dist: Partial<Record<Level, Record<string, DistTuple>>>;
+  /** Końce skali K/R/T/J: poziom → indeks w `ind` → [miejsce albo liczba miejsc, wartość, miejsce albo liczba, wartość]; brak w starszych plikach. */
+  ends?: Partial<Record<Level, Record<string, EndsTuple>>>;
   u: Record<string, (string | number)[][]>;
 }
 
@@ -77,6 +81,8 @@ function decodeCompare(type: HighlightType, x: number[], idAt: (i: number) => st
   }
 }
 
+/** Ile liczb zajmuje porównanie typów ze skalą – za nimi stoją udziały `share`. */
+const SCALE_LENGTH: Partial<Record<HighlightType, number>> = { K: 4, R: 4, T: 1, J: 8 };
 const DIST_TYPES = new Set<HighlightType>(['K', 'R', 'M', 'T', 'J']);
 
 /** Pliki województw z wyniku buildHighlights; `generatedAt` z danych (najnowsze fetchedAt), nie z zegara. */
@@ -103,7 +109,9 @@ export function encodeShards(build: HighlightsBuild, generatedAt: string): Recor
       const i = h.indicatorId === null ? -1 : idOf(h.indicatorId);
       const d = h.indicatorId === null ? undefined : build.dist.get(h.indicatorId)?.[level];
       if (DIST_TYPES.has(h.type) && d) (sh.dist[level] ??= {})[String(i)] = d;
-      return [h.type, i, h.year, roundValue(h.value), Math.round(h.score * 100), ...encodeCompare(h.compare, idOf)];
+      const s = h.indicatorId !== null && h.type in SCALE_LENGTH ? build.scale?.get(h.indicatorId)?.[level] : undefined;
+      if (s) ((sh.ends ??= {})[level] ??= {})[String(i)] = [s.ends[0], roundValue(s.ends[1]), s.ends[2], roundValue(s.ends[3])];
+      return [h.type, i, h.year, roundValue(h.value), Math.round(h.score * 100), ...encodeCompare(h.compare, idOf), ...(s ? shareOf(s.sorted, h.value) : [])];
     });
   }
   return shards;
@@ -117,6 +125,7 @@ export function decodeHighlights(shard: HighlightsShard | null | undefined, tery
   return rows.map((e) => {
     const type = e[0] as HighlightType;
     const i = Number(e[1]);
+    const [below, above] = e.slice(5 + (SCALE_LENGTH[type] ?? e.length)) as number[];
     return {
       type,
       indicatorId: i >= 0 ? (shard.ind[i]?.[0] ?? null) : null,
@@ -125,6 +134,7 @@ export function decodeHighlights(shard: HighlightsShard | null | undefined, tery
       value: Number(e[3]),
       score: Number(e[4]) / 100,
       compare: decodeCompare(type, e.slice(5) as number[], (x) => shard.ind[x]?.[0] ?? ''),
+      ...(below !== undefined && above !== undefined ? { share: [below, above] as [number, number] } : {}),
     };
   });
 }
@@ -132,4 +142,10 @@ export function decodeHighlights(shard: HighlightsShard | null | undefined, tery
 /** Opis wskaźnika z pliku (nazwa, jednostka, kategoria) – do zdań i kart. */
 export function indicatorOf(shard: HighlightsShard, id: string | null): ShardIndicator | null {
   return id === null ? null : (shard.ind.find((x) => x[0] === id) ?? null);
+}
+
+/** Mediana, rozkład i końce skali wskaźnika karty – do „Na tle kraju”. */
+export function contextOf(shard: HighlightsShard, h: Highlight): { dist: DistTuple | null; ends: EndsTuple | null } {
+  const i = h.indicatorId === null ? -1 : shard.ind.findIndex((x) => x[0] === h.indicatorId);
+  return { dist: shard.dist[h.level]?.[String(i)] ?? null, ends: shard.ends?.[h.level]?.[String(i)] ?? null };
 }

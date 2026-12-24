@@ -1,6 +1,6 @@
 // „Nowe dane GUS” (W26-F05, docs/CIEKAWOSTKI.md §A7): strona `/nowe-dane/<wskaźnik>-<rok>` po nowym roku wskaźnika.
-// Robot (scripts/data/build-news.mjs) dopisuje pozycję do public/data/news.json w osobnym PR – strona powstaje
-// dopiero, gdy właściciel go scali. Liczby wyłącznie z public/data/values; zdania ze stałych szablonów, bez AI.
+// Robot (scripts/data/build-news.mjs) dopisuje pozycję do public/data/news.json razem z nowymi danymi (D22),
+// a news-guard.ts zatrzymuje podejrzane. Liczby wyłącznie z public/data/values; zdania ze stałych szablonów, bez AI.
 // Pułapki (§2): małe gminy pomijamy progiem ludności, jednostki ze zmianą granic – detektorem z boundaries.ts.
 import { boundaryChangeYears, impliedArea } from './boundaries';
 import { medianOf } from './lists';

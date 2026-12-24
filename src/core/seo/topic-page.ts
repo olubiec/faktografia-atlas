@@ -5,6 +5,8 @@ import { factSentence } from '../facts/sentences';
 import type { Fact } from '../facts/types';
 import type { DiscoverContext } from './list-page';
 import { LEVELS, rankingPath } from './ranking-page';
+import { rankingAnswerLead } from './ranking-questions';
+import { rankingBackground, trendSentences, type RankingBackground } from './ranking-background';
 import { shortIndicatorName, showValue } from './sentences';
 import { DISCOVER_INDEX, DISCOVER_INDEX_NAME, fitText, listPath, plural, type Topic } from './topics';
 import type { PageLink } from './unit-page';
@@ -28,6 +30,8 @@ export interface TopicIndicatorView {
   about: string | null;
   rankings: PageLink[];
   year: number | null;
+  /** „Typowy powiat: 10,3 % w 2015 r. i 7,3 % w 2025 r. (−3,0 pkt proc.).” (D24); null bez danych. */
+  typical: string | null;
   /** Najwyższa i najniższa wartość wśród powiatów i miast na prawach powiatu. */
   high: Extreme | null;
   low: Extreme | null;
@@ -69,6 +73,16 @@ function extremes(ctx: DiscoverContext, id: string, unit: string): Pick<TopicInd
   return { year: data.years[idx] ?? null, high: view(rows[0]), low: view(rows.at(-1)) };
 }
 
+/** Typowy powiat dziś i na początku okresu porównania. */
+function typicalSentence(ctx: DiscoverContext, ind: Topic['indicators'][number]): string | null {
+  const values = ctx.values[ind.id];
+  const idx = values ? referenceIndex(values, ctx.units.filter((u) => u.level === 'pow')) : -1;
+  if (!values || idx < 0) return null;
+  const year = values.years[idx]!;
+  const b: RankingBackground | null = rankingBackground({ values, units: ctx.units as DiscoverContext['units'] & Parameters<typeof rankingBackground>[0]['units'], level: 'pow', voivodeship: null, year, ind, headings: ctx.headings, pathByTeryt: ctx.paths.pathByTeryt });
+  return b && (trendSentences(b)[0] ?? `Typowy powiat: ${b.typical} w ${year} r.`);
+}
+
 /** 3 najsilniejsze fakty krajowe tematu: różne jednostki i różne wskaźniki. */
 export function topicFacts(topic: Topic, facts: readonly Fact[], ctx: DiscoverContext): TopicFact[] {
   const ids = new Set(topic.indicators.map((i) => i.id));
@@ -102,7 +116,7 @@ export function buildTopicPage(topic: Topic, all: readonly Topic[], facts: reado
   const indicators = topic.indicators.map((ind) => {
     const about = ctx.explanations.find((e) => e.indicatorId === ind.id)?.short ?? null;
     const rankings = (['woj', 'pow', 'gmi'] as const).map((l) => ({ teryt: '', name: `Ranking ${LEVELS[l].gen}`, path: rankingPath(ind, l) }));
-    return { id: ind.id, name: shortIndicatorName(ind.name, ind.unit), about, rankings, ...extremes(ctx, ind.id, ind.unit) };
+    return { id: ind.id, name: shortIndicatorName(ind.name, ind.unit), about, rankings, typical: typicalSentence(ctx, ind), ...extremes(ctx, ind.id, ind.unit) };
   });
   const years = indicators.map((i) => i.year).filter((y): y is number => y !== null);
   const year = years.length ? Math.max(...years) : null;
@@ -111,9 +125,9 @@ export function buildTopicPage(topic: Topic, all: readonly Topic[], facts: reado
     .map((l) => ({ teryt: '', name: l.h1, path: listPath(l.slug) }));
   const lower = names.map((n, i) => (i === 0 ? n : n.charAt(0).toLowerCase() + n.slice(1)));
   const lead = [
+    ...indicators.slice(0, 1).flatMap((i) => (i.high && i.low && i.year ? (rankingAnswerLead(i.id, 'wśród powiatów i miast', i.high, i.low, i.year) ?? []) : [])),
     `Temat „${topic.name}” to ${plural(names.length, 'wskaźnik', 'wskaźniki', 'wskaźników')} z Banku Danych Lokalnych GUS: ${lower.join(', ')}.`,
     ...(year === null ? [] : [`Najnowsze dane są za ${year} r.`]),
-    `Poniżej: co mierzymy, najwyższe i najniższe wartości wśród powiatów, najmocniejsze fakty i ${plural(lists.length, 'zestawienie', 'zestawienia', 'zestawień')}.`,
   ];
   const variants = names.map((_, k) => `${topic.name} według GUS: ${lower.slice(0, names.length - k).join(', ')} – rankingi, zestawienia i fakty o gminach i powiatach.`);
   let description = fitText(variants, DESC_MAX).slice(0, DESC_MAX);

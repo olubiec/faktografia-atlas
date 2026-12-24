@@ -20,7 +20,7 @@ export function stem(word: string): string {
   return w.slice(0, w.length <= 5 ? w.length - 1 : Math.max(4, w.length - 3));
 }
 
-type Doc = { key: string; entry: CatalogEntry; section: string; group: string; weight: number; name: string; topic: string };
+type Doc = { key: string; entry: CatalogEntry; section: string; group: string; weight: number; name: string; topic: string; gus: string };
 const engines = new WeakMap<CatalogTree, MiniSearch<Doc>>();
 
 function engineFor(tree: CatalogTree): MiniSearch<Doc> {
@@ -28,7 +28,7 @@ function engineFor(tree: CatalogTree): MiniSearch<Doc> {
   if (cached) return cached;
   const engine = new MiniSearch<Doc>({
     idField: 'key',
-    fields: ['name', 'topic', 'group', 'section'],
+    fields: ['name', 'topic', 'group', 'section', 'gus'],
     storeFields: ['entry', 'section', 'group', 'weight'],
     processTerm: (term) => stem(term) || null,
   });
@@ -37,7 +37,7 @@ function engineFor(tree: CatalogTree): MiniSearch<Doc> {
       s.groups.flatMap((g) =>
         g.entries.map((entry) => ({
           key: `${s.id}|${g.id}|${entry.id}`, entry, section: s.name, group: g.name,
-          weight: s.weight, name: entry.name, topic: entry.topic,
+          weight: s.weight, name: entry.name, topic: entry.topic, gus: entry.gus ?? '',
         })),
       ),
     ),

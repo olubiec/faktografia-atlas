@@ -98,7 +98,7 @@ export function describe(src: HighlightSource, config: HighlightsConfig): Source
   const v = valenceFromName(src.id, src.name);
   return {
     id: src.id,
-    name: displayName(src.name, src.unit),
+    name: src.label ?? displayName(src.name, src.unit),
     unit: src.unit,
     topic: src.topic,
     category,

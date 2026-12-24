@@ -2,6 +2,7 @@
 // jako wskaźniki tymczasowe `b<varId>` – tylko fakty krajowe, tylko do Odkrycia dnia i zestawień.
 // Czyste funkcje, bez sieci i bez zegara („teraz” to generatedAt z danych). Pliki województw się nie zmieniają:
 // zmienne biblioteki mają osobny FactsBuild, którego buildShards nie widzi.
+import { clearName, hasClearName, type NameRules } from '../catalog/clear-name';
 import { effectiveUnit } from '../catalog/effective-unit';
 import { standaloneName } from '../catalog/standalone-name';
 import { mergeLevels } from '../indicators/load-any-values';
@@ -69,10 +70,10 @@ export const isSupportedUnit = (unit: string): boolean => SUPPORTED_UNITS.has(un
 const GROUPLESS = 'Biblioteka GUS';
 
 /** Wskaźnik tymczasowy `b<varId>`: nazwa i jednostka z available.json, grupa z pierwszego członu ścieżki tematu. */
-export function libraryIndicator(v: AvailableVariable, minLevel: FactIndicator['minLevel']): FactIndicator {
+export function libraryIndicator(v: AvailableVariable, minLevel: FactIndicator['minLevel'], names?: NameRules | null): FactIndicator {
   return {
     id: libraryIndicatorId(v.id),
-    name: standaloneName(v.n, v.c),
+    name: names ? clearName(v, names) : standaloneName(v.n, v.c),
     unit: effectiveUnit(v.n, v.u),
     group: (v.c ?? '').split(' > ')[0] || GROUPLESS,
     minLevel,
@@ -96,6 +97,8 @@ export interface PrepareInput {
   units: Unit[];
   generatedAt: string;
   config: Pick<FactsConfig, 'fresh'>;
+  /** Słownik zrozumiałych nazw (§C10); wskaźnik bez zrozumiałej nazwy nie trafia na start. */
+  names?: NameRules | null;
   /** Zasada „nie niszowe” (ta sama funkcja co w księdze: premieres.mjs → factsFromValues); true = wypada. */
   isNiche?: (varId: string, raw: LibraryValues, v: AvailableVariable) => boolean;
 }
@@ -114,13 +117,14 @@ export function prepareLibraryFresh(input: PrepareInput): LibraryFresh {
     const v = variables.get(varId);
     const raw = v ? input.readValues(varId) : null;
     if (!v || !raw || input.isNiche?.(varId, raw, v)) continue;
+    if (input.names && !hasClearName(v, input.names)) continue;
     const present = LEVELS.filter(([key]) => raw[key]);
     if (present.length === 0) continue;
     const parts = present.map(([, level]) => valuesByTeryt(raw, level, input.units));
     const merged = mergeLevels(parts);
     const year = lastDataYear(merged);
     if (year === null) continue;
-    const indicator = libraryIndicator(v, present.some(([, l]) => l === 'gmi') ? 'gmi' : present.some(([, l]) => l === 'pow') ? 'pow' : 'woj');
+    const indicator = libraryIndicator(v, present.some(([, l]) => l === 'gmi') ? 'gmi' : present.some(([, l]) => l === 'pow') ? 'pow' : 'woj', input.names);
     if (!isSupportedUnit(indicator.unit)) {
       out.droppedUnits.push({ id: indicator.id, unit: indicator.unit });
       continue;

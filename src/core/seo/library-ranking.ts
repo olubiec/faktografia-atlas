@@ -1,5 +1,6 @@
 // Rankingi zmiennych z biblioteki (W41-S11, docs/SEO.md D13, D19): wpisy `libraryRankings` z config/seo.json.
 // Tylko województwa i powiaty (do `minLevel`), bez mapy i profilu; tytuł z potocznego tematu, opis od lidera.
+import type { IndicatorValues } from '../profile/profile';
 import type { Unit } from '../units/types';
 import { shortIndicatorName } from './sentences';
 import { searchTitles, searchTopic } from './ranking-title';
@@ -18,6 +19,18 @@ export interface LibraryRanking extends PageIndicator {
   leader: string;
   /** Rankingi wskaźników głównych na tym samym poziomie, linkowane w obie strony („Zobacz też”). */
   seeAlso: string[];
+  /** Zdania do „O wskaźniku”: co to znaczy i na co uważać. */
+  explain?: string;
+  howToRead?: string;
+  /** Pierwszy rok porównywalny z obecnymi zasadami liczenia; wcześniejszych lat strona nie używa. */
+  seriesFrom?: number;
+}
+
+/** Dane bez lat sprzed zmiany zasad (`seriesFrom`): żadnych „od 2015 r.” ani awansów przez taką zmianę. */
+export function comparableSeries(values: IndicatorValues, lib: Pick<LibraryRanking, 'seriesFrom'> | undefined): IndicatorValues {
+  const from = lib?.seriesFrom === undefined ? 0 : values.years.findIndex((y) => y >= lib.seriesFrom!);
+  if (from <= 0) return values;
+  return { ...values, years: values.years.slice(from), values: Object.fromEntries(Object.entries(values.values).map(([t, row]) => [t, row.slice(from)])) };
 }
 
 const ALL = ['woj', 'pow', 'gmi'] as const;
@@ -45,8 +58,8 @@ export function libraryDescriptions(lib: LibraryRanking, leader: Leader, year: n
 /** Sekcja „O wskaźniku”, gdy explanations.json nie ma wpisu: nazwa urzędowa i numer zmiennej BDL. */
 export const libraryExplanation = (lib: LibraryRanking) => ({
   indicatorId: lib.id,
-  short: `${shortIndicatorName(lib.name, lib.unit)} (${lib.unit}) – zmienna ${lib.bdlVarId} z Banku Danych Lokalnych GUS.`,
-  howToRead: null,
+  short: lib.explain ? `${lib.explain} Zmienna ${lib.bdlVarId} z Banku Danych Lokalnych GUS.` : `${shortIndicatorName(lib.name, lib.unit)} (${lib.unit}) – zmienna ${lib.bdlVarId} z Banku Danych Lokalnych GUS.`,
+  howToRead: lib.howToRead ?? null,
   definitionUrl: null,
 });
 

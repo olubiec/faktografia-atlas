@@ -11,4 +11,5 @@ regexes = ['''SECRET_KLUCZ_API_99999''', '''d9fe4b466204d8fc98feac4c8127b969''']
 paths = ['''^social/.*\.srt$''', '''^social/.*\.md$''', '''^public/d9fe4b466204d8fc98feac4c8127b969\.txt$''']
 # Dwa commity z gałęzi Jules (CC6.4b) zawierają fałszywy klucz w teście (`SECRET_KLUCZ_API_99999`);
 # gitleaks skanuje całą historię, więc czerwienił wszystkie PR-y. Klucz jest fałszywy.
-commits = ["631f01c39a81d57d7409ccec371ab7fee51a4ecd", "eeca2c2ea6f551627ff3ada9ce06a3031112da63"]
+# Trzeci commit (PR 799): nazwa wskaźnika `dwellings-per-1000` w teście wzięta za klucz API; w tym commicie skaner nie znalazł nic innego.
+commits = ["631f01c39a81d57d7409ccec371ab7fee51a4ecd", "eeca2c2ea6f551627ff3ada9ce06a3031112da63", "4c5c9a8beee4ecdf0e4f581ee800181bd89d94a0"]

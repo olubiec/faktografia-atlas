@@ -4,7 +4,7 @@ name: Fetch data
 # Uruchamia się: (1) ręcznie (Run workflow, NIE Re-run), (2) nocą, (3) po zmianie skryptu pobierania lub config/indicators.json na main.
 # Dane NIGDY nie trafiają prosto na main: workflow zapisuje je na osobną gałąź i sam otwiera PR, ale tylko
 # gdy przeszły test kontraktu i liczby kontrolne oraz zmieniło się coś poza znacznikami czasu.
-# PR z gałęzi data/nightly scala osobny workflow „Merge data” – tylko przy zielonym CI. PR „Nowe dane GUS” czekają na właściciela.
+# PR z gałęzi data/nightly scala osobny workflow „Merge data” – tylko przy zielonym CI. Strony „Nowe dane GUS” jadą w tym samym PR (D22).
 # Ręczne uruchomienie jest wznawialne: gotowe pliki są pomijane (--skip-existing), więc jeśli krok nie zdąży, uruchom jeszcze raz.
 on:
   workflow_dispatch:
@@ -211,14 +211,49 @@ jobs:
           fi
           node scripts/data/build-news.mjs calendar --lib "$RUNNER_TEMP/library"
 
+      # (D23) Bezrobocie co miesiąc: 1 zapytanie na noc, czy GUS dodał miesiąc; w niedzielę wszystkie 12 miesięcy (poprawki).
+      # Błąd albo podejrzane dane: ostrzeżenie, plik i reszta przebiegu bez zmian.
+      - name: Bezrobocie co miesiąc (public/data/monthly/)
+        id: monthly
+        if: github.event_name != 'workflow_dispatch' || github.event.inputs.only == ''
+        timeout-minutes: 20
+        continue-on-error: true
+        shell: bash
+        env:
+          BDL_CLIENT_ID: ${{ secrets.BDL_CLIENT_ID }}
+        run: |
+          ARGS=""
+          if [ "$(date -u +%u)" = "7" ]; then ARGS="--full"; fi
+          if node scripts/data/fetch-monthly.mjs $ARGS > "$RUNNER_TEMP/monthly.out" 2> "$RUNNER_TEMP/monthly.log"; then
+            grep '^changed=' "$RUNNER_TEMP/monthly.out" >> "$GITHUB_OUTPUT"
+          else
+            echo "::warning::$(tail -n 1 "$RUNNER_TEMP/monthly.log" | cut -c1-400)"
+          fi
+          tail -n 1 "$RUNNER_TEMP/monthly.log" >> "$GITHUB_STEP_SUMMARY"
+
+      # (W26-F05, D22) „Nowe dane GUS”: nowy rok wskaźnika względem main = pozycja w public/data/news.json w tym samym commicie.
+      # Strona /nowe-dane/<id>-<rok> pojawia się więc dopiero po scaleniu danych (zielone CI). Podejrzane dane: ostrzeżenie zamiast strony.
+      - name: Dopisz strony „Nowe dane GUS” (public/data/news.json)
+        if: steps.checks.outcome == 'success'
+        continue-on-error: true
+        shell: bash
+        run: |
+          node scripts/data/build-news.mjs publish --base origin/main | tee -a "$GITHUB_STEP_SUMMARY" "$RUNNER_TEMP/news.md"
+          if grep -q '⚠️' "$RUNNER_TEMP/news.md"; then echo "::warning::Część stron „Nowe dane GUS” wstrzymana (szczegóły w podsumowaniu przebiegu)."; fi
+          # Kalendarz tematów: szczyty za 2–4 tygodnie – wtedy warto odświeżyć stronę tematu.
+          PEAKS="$(node scripts/data/build-news.mjs peaks || true)"
+          if [ -n "$PEAKS" ]; then { echo "### Kalendarz tematów: szczyty za 2–4 tygodnie"; echo "$PEAKS"; } >> "$GITHUB_STEP_SUMMARY"; fi
+
       - name: Zatwierdź i wypchnij dane (values, profiles, parts)
         id: push
-        if: always() && steps.branch.outcome == 'success' && (env.MANUAL == 'true' || steps.checks.outcome == 'success')
+        if: always() && steps.branch.outcome == 'success' && (env.MANUAL == 'true' || steps.checks.outcome == 'success' || (steps.fetch.outcome == 'skipped' && steps.monthly.outputs.changed == 'true'))
         shell: bash
         run: |
           git add public/data/values/ public/data/profiles/
           [ -f public/data/start.json ] && git add public/data/start.json
           [ -f public/data/calendar.json ] && git add public/data/calendar.json
+          [ -d public/data/monthly ] && git add public/data/monthly/
+          [ -f public/data/news.json ] && git add public/data/news.json
           [ -d public/data/facts ] && git add public/data/facts/ public/data/facts-start.json
           [ -d public/data/highlights ] && git add public/data/highlights/
           for d in data/parts public/data/parts; do [ -d "$d" ] && git add "$d"; done
@@ -237,7 +272,7 @@ jobs:
 
       # Commity robota nie uruchamiają CI same z siebie, dlatego CI uruchamiamy ręcznie na gałęzi.
       - name: Otwórz PR i uruchom CI
-        if: steps.push.outputs.changed == 'true' && steps.checks.outcome == 'success'
+        if: steps.push.outputs.changed == 'true' && (steps.checks.outcome == 'success' || steps.fetch.outcome == 'skipped')
         shell: bash
         run: |
           N="$(gh api "repos/$GITHUB_REPOSITORY/pulls?state=open&head=${GITHUB_REPOSITORY_OWNER}:${BRANCH}" --jq '.[0].number // empty')"
@@ -246,6 +281,7 @@ jobs:
             BODY="Zakres: public/data/values/*.json, public/data/profiles/*.json oraz części miasto/wieś (data/parts/*.json, public/data/parts/*.json) (z workflow „Fetch data”, przebieg $GITHUB_RUN_ID).
 
           Test kontraktu i liczby kontrolne (16 województw, ≥ 2470 gmin, suma ludności 36–39 mln) przeszły. Zmienione wskaźniki: ${LISTA:-wszystkie}.
+          Strony „Nowe dane GUS” w tym PR: $(grep -oE '/nowe-dane/[a-z0-9-]+' "$RUNNER_TEMP/news.md" 2>/dev/null | sort -u | tr '\n' ' ' || true).
           PR scali się sam (workflow „Merge data”), gdy CI na ostatnim commicie będzie zielone."
             N="$(gh api -X POST "repos/$GITHUB_REPOSITORY/pulls" -f title="data: aktualizacja wartości wskaźników BDL" -f head="$BRANCH" -f base=main -f body="$BODY" --jq .number)" \
               || { echo "::warning::Nie udało się otworzyć PR (Settings → Actions → General → zaznacz „Allow GitHub Actions to create and approve pull requests”). Gałąź $BRANCH jest wypchnięta, PR otwórz ręcznie."; exit 0; }
@@ -253,37 +289,6 @@ jobs:
           echo "PR #$N" >> "$GITHUB_STEP_SUMMARY"
           gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yml/dispatches" -f ref="$BRANCH" \
             || echo "::warning::Nie udało się uruchomić CI na $BRANCH (uruchom CI ręcznie: Actions → CI → Run workflow na tej gałęzi)."
-
-      # (W26-F05) „Nowe dane GUS”: dla każdego wskaźnika z nowym rokiem (względem main) osobna gałąź
-      # robot/nowe-dane-<id>-<rok> od commitu z danymi + pozycja w public/data/news.json i PR. Bez auto-scalania:
-      # strona /nowe-dane/<id>-<rok> powstaje dopiero, gdy właściciel scali PR po obejrzeniu podglądu.
-      - name: Strony „Nowe dane GUS” (osobne PR do akceptacji)
-        if: steps.push.outputs.changed == 'true' && steps.checks.outcome == 'success'
-        continue-on-error: true
-        shell: bash
-        run: |
-          DATA_SHA="$(git rev-parse HEAD)"
-          git fetch origin main
-          node scripts/data/build-news.mjs detect --base origin/main > "$RUNNER_TEMP/news.txt" || { echo "::warning::Wykrywanie nowych lat nie powiodło się."; exit 0; }
-          echo "Nowe lata: $(tr '\n' ' ' < "$RUNNER_TEMP/news.txt")"
-          while read -r ID YEAR; do
-            [ -z "$ID" ] && continue
-            NB="robot/nowe-dane-$ID-$YEAR"
-            if git ls-remote --exit-code --heads origin "$NB" >/dev/null 2>&1; then echo "$NB już istnieje."; continue; fi
-            git checkout -q -B "$NB" "$DATA_SHA"
-            node scripts/data/build-news.mjs add "$ID" "$YEAR" > "$RUNNER_TEMP/news-body.md" || { echo "::warning::$NB: brak strony."; continue; }
-            git add public/data/news.json
-            git commit -q -m "nowe dane: $ID za $YEAR (strona /nowe-dane/$ID-$YEAR)"
-            git push origin "HEAD:refs/heads/$NB" || { echo "::warning::Nie udało się wypchnąć $NB."; continue; }
-            N="$(gh api -X POST "repos/$GITHUB_REPOSITORY/pulls" -f title="Nowe dane GUS: $ID za $YEAR" -f head="$NB" -f base=main -F body=@"$RUNNER_TEMP/news-body.md" --jq .number)" \
-              || { echo "::warning::Nie udało się otworzyć PR dla $NB (otwórz ręcznie)."; continue; }
-            echo "Nowe dane: PR #$N ($NB)" >> "$GITHUB_STEP_SUMMARY"
-            gh api -X POST "repos/$GITHUB_REPOSITORY/actions/workflows/ci.yml/dispatches" -f ref="$NB" || true
-          done < "$RUNNER_TEMP/news.txt"
-          git checkout -q -B "$BRANCH" "$DATA_SHA"
-          # Kalendarz tematów: szczyty za 2–4 tygodnie – wtedy warto odświeżyć stronę tematu.
-          PEAKS="$(node scripts/data/build-news.mjs peaks || true)"
-          if [ -n "$PEAKS" ]; then { echo "### Kalendarz tematów: szczyty za 2–4 tygodnie"; echo "$PEAKS"; } >> "$GITHUB_STEP_SUMMARY"; fi
 
       - name: Zgłoszenie błędu nocnego pobierania
         if: failure() && github.event_name != 'workflow_dispatch'

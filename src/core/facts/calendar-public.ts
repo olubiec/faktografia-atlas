@@ -5,6 +5,7 @@ import { escapeAttr as attr, escapeHtml as text } from '../seo/html';
 import { H2, LINK, SECTION } from '../seo/page-template';
 
 export const CALENDAR_DAYS = 14;
+export const PUBLISHED_DAYS = 7;
 export const CALENDAR_MAX_BYTES = 5000;
 export const TITLE_MAX = 120;
 export const EMPTY_SENTENCE = 'Na razie nic nowego – zajrzyj po najbliższej publikacji GUS.';
@@ -21,9 +22,15 @@ export interface PublicDone {
   id: string;
   year: number;
 }
+/** Publikacja GUS o temacie wskaźnika głównego z ostatnich 7 dni (temat na czasie, nawet gdy dane roczne się nie zmieniły). */
+export interface PublicTopic {
+  date: string;
+  id: string;
+}
 export interface PublicCalendar {
   planned: PublicPlanned[];
   done: PublicDone[];
+  published?: PublicTopic[];
 }
 
 const DAY = 86_400_000;
@@ -66,6 +73,8 @@ export interface BuildCalendarInput {
   available?: { variables?: { id: string | number; n: string; y?: number[] }[] } | null;
   fresh?: Record<string, { year: number; since: string }> | null;
   indicators?: readonly { id: string; name: string }[];
+  /** Tytuł publikacji → id wskaźników głównych (premieres.mjs → matchPublication). */
+  matchTitle?: (title: string) => readonly string[];
 }
 
 /** Z księgi, świeżości i katalogu biblioteki składa publiczne kalendarium: zaplanowane i pobrane w 14 dni. */
@@ -95,12 +104,18 @@ export function buildPublicCalendar(input: BuildCalendarInput): PublicCalendar {
     done.push({ date: since, name: names.get(id) ?? id, id, year: f.year });
   }
   done.sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
-  return { planned, done: done.filter((d, i) => done.findIndex((x) => x.id === d.id && x.year === d.year) === i) };
+  const topics = new Map<string, string>();
+  for (const e of entries) {
+    if (!input.matchTitle || e.date > today || dayDiff(e.date, today) > PUBLISHED_DAYS) continue;
+    for (const id of input.matchTitle(e.title)) if ((topics.get(id) ?? '') < e.date) topics.set(id, e.date);
+  }
+  const published = [...topics].map(([id, date]) => ({ date, id })).sort((a, b) => b.date.localeCompare(a.date) || a.id.localeCompare(b.id));
+  return { planned, done: done.filter((d, i) => done.findIndex((x) => x.id === d.id && x.year === d.year) === i), ...(published.length ? { published } : {}) };
 }
 
 /** Plik bez wcięć; przy przekroczeniu 5 KB ucina najstarsze pozycje (najpierw pobrane, potem najdalsze zaplanowane). */
 export function serializeCalendar(cal: PublicCalendar, maxBytes = CALENDAR_MAX_BYTES): string {
-  const c: PublicCalendar = { planned: [...cal.planned], done: [...cal.done] };
+  const c: PublicCalendar = { ...cal, planned: [...cal.planned], done: [...cal.done] };
   let out = JSON.stringify(c);
   while (new TextEncoder().encode(out).length > maxBytes && (c.done.length > 0 || c.planned.length > 0)) {
     if (c.done.length > 0) c.done.pop();
@@ -122,7 +137,10 @@ export function parsePublicCalendar(raw: unknown): PublicCalendar | null {
   const done = list(r.done)
     .filter((d) => str(d.date) && ISO.test(d.date) && str(d.name) && str(d.id) && Number.isInteger(d.year))
     .map((d) => ({ date: d.date as string, name: d.name as string, id: d.id as string, year: d.year as number }));
-  return { planned, done };
+  const published = list(r.published)
+    .filter((d) => str(d.date) && ISO.test(d.date) && str(d.id))
+    .map((d) => ({ date: d.date as string, id: d.id as string }));
+  return { planned, done, ...(published.length ? { published } : {}) };
 }
 
 const li = (inner: string) => `<li class="mt-3">${inner}</li>`;

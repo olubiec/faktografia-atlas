@@ -25,6 +25,8 @@ export interface ExtremesView {
   scope: string;
   low: PoleView;
   high: PoleView;
+  /** Typowa jednostka (mediana): podpis i położenie na osi 0–100; null w starszych plikach. */
+  typical: { label: string; text: string; at: number } | null;
   /** „Różnica między skrajnościami: 10 lat.” albo „Najwyższa wartość jest 1 657 razy większa od najniższej.” */
   contrast: string | null;
 }
@@ -41,6 +43,14 @@ export interface DiscoveryView {
 
 /** Jednostki poziomu w dopełniaczu liczby mnogiej („wśród 380 powiatów”). */
 const PEERS: Record<Level, string> = { gmi: 'gmin', pow: 'powiatów', woj: 'województw' };
+
+const TYPICAL: Record<Level, string> = { gmi: 'Typowa gmina', pow: 'Typowy powiat', woj: 'Typowe województwo' };
+
+/** Miejsce mediany na osi od najniższej do najwyższej wartości (skala liniowa, bez upiększania). */
+function typicalOf(m: number | undefined, low: number, high: number, unit: string, level: Level): ExtremesView['typical'] {
+  if (m === undefined || !(high > low) || m < low || m > high) return null;
+  return { label: TYPICAL[level], text: (unit === '%' ? `${formatValue(m, null, getFractionDigits(unit))}%` : formatValue(m, unit)).replace(/^-/u, '−'), at: Math.round(((m - low) / (high - low)) * 1000) / 10 };
+}
 
 /** Wskaźniki, dla których „X razy więcej” ma sens (liczby i kwoty, nie udziały ani lata). */
 const RATIO_UNITS = new Set(['osoba', 'zł', 'm²', 'os./km²', 'na 1000', 'na 10 tys.']);
@@ -90,6 +100,7 @@ export function extremesView(a: { entry: DailyEntry; fact: Fact }, b: { entry: D
     scope: `Skrajne wartości wśród ${plNumber(a.fact.compare.total)} ${PEERS[level]} w Polsce, ${when}`,
     low: pole(lo.entry, lo.fact, ind.unit),
     high: pole(hi.entry, hi.fact, ind.unit),
+    typical: typicalOf(a.entry.m ?? b.entry.m, lo.fact.value, hi.fact.value, ind.unit, level),
     contrast: contrastSentence(lo.fact.value, hi.fact.value, ind.unit),
   };
 }

@@ -6,6 +6,7 @@ import { shortIndicatorName } from './sentences';
 export const TITLE_NAME_MAX = 31;
 
 const COMPACT: Readonly<Record<string, string>> = {
+  population: 'Ludność',
   'natural-increase': 'Przyrost naturalny',
   'migration-balance': 'Saldo migracji',
   'unemployed-share-working-age': 'Udział bezrobotnych',
@@ -21,7 +22,8 @@ const COMPACT: Readonly<Record<string, string>> = {
   'cars-per-1000': 'Samochody na 1000 osób',
 };
 
-/** Nazwa do tytułu: krótka z listy, a gdy jej brak – nazwa bez dopisku jednostki. */
+/** Nazwa do tytułu: krótka z listy, a gdy jej brak – nazwa bez dopisku jednostki; z biblioteki także bez dopowiedzenia w nawiasie. */
 export function titleIndicatorName(ind: { id: string; name: string; unit: string }): string {
-  return COMPACT[ind.id] ?? shortIndicatorName(ind.name, ind.unit);
+  const name = COMPACT[ind.id] ?? shortIndicatorName(ind.name, ind.unit);
+  return ind.id.startsWith('b') ? name.replace(/\s*\([^)]*\)$/u, '') : name;
 }

@@ -4,7 +4,9 @@ import indicators from '../../config/indicators.json';
 import factsData from '../fixtures/facts/shard-12.json';
 import profileData from '../fixtures/seo/profile-12.json';
 import unitsData from '../fixtures/seo/units.json';
+import indicatorNames from '../../config/indicator-names.json';
 import { withShortNames } from '../../src/core/data/load-highlights';
+import { withCardNames } from '../../src/core/highlights/names';
 import { highlightCards } from '../../src/core/highlights/cards';
 import type { HighlightsShard } from '../../src/core/highlights/codec';
 import type { PageFacts } from '../../src/core/seo/fact-lead';
@@ -17,7 +19,7 @@ const profile = profileData as unknown as PageProfile;
 const units = unitsData as SlugUnit[];
 const facts = factsData as unknown as PageFacts;
 const paths = buildUnitPaths(units);
-const shard = withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard);
+const shard = withCardNames(withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard), indicatorNames);
 const names = new Map(units.map((u) => [u.teryt, u.name]));
 const index = buildMainIndex([shard]);
 const unit = (teryt: string) => units.find((u) => u.teryt === teryt)!;
@@ -25,12 +27,16 @@ const base = { units, paths, indicators, facts };
 const page = (teryt: string, s: HighlightsShard = shard, p: PageProfile = profile) =>
   buildUnitPage(unit(teryt), p, { ...base, highlights: { shard: s, names, index } });
 
-const PAGES = Object.keys(profile.units).filter((t) => shard.u[t]);
+// Od D21 (powiaty, miasta) i D24 (gminy) wstęp zaczyna się od pensji, budżetu, mieszkań i pracy. Wyróżniki są we wstępie wtedy,
+// gdy GUS nie podaje tych danych – ten plik sprawdza ten przypadek na profilu bez nich; wstęp z danymi: w46-page-value.
+const EVERYDAY = new Set(['dwellings-per-1000', 'unemployed-share-working-age', 'income-per-capita']);
+const withoutEveryday: PageProfile = { ...profile, units: Object.fromEntries(Object.entries(profile.units).map(([t, list]) => [t, t.length === 7 ? list.filter((i) => !EVERYDAY.has(i.indicatorId)) : list])) };
+const PAGES = Object.keys(profile.units).filter((t) => shard.u[t] && t.length === 7 && !/^\d{2}[67]/.test(t));
 
 describe('W41-S11 wstęp z wyróżników', () => {
   it('wstęp ma ≤ 3 zdania: ludność, potem zdania z wyróżników jednostki (bez karty głównej)', () => {
     for (const t of PAGES) {
-      const p = page(t);
+      const p = page(t, shard, withoutEveryday);
       const cards = highlightCards(shard, p.teryt, names);
       const main = mainHighlight(cards)!;
       const sentences = cards.map((c) => c.sentence);
@@ -45,7 +51,7 @@ describe('W41-S11 wstęp z wyróżników', () => {
   });
 
   it('bez zdań starego silnika faktów i „Najlepsze/Najsłabsze miejsce w kraju”, gdy wyróżników wystarcza', () => {
-    const p = page('1206');
+    const p = page('1219053', shard, withoutEveryday);
     expect(p.lead).toHaveLength(3);
     expect(p.lead.join(' ')).not.toMatch(/Najlepsze miejsce w kraju|Najsłabsze miejsce w kraju|Pod względem liczby ludności/);
   });
@@ -68,7 +74,8 @@ describe('W41-S11 „Najlepsze/Najsłabsze miejsce w kraju” tylko w skrajnych 
     ...profile,
     units: {
       ...profile.units,
-      [T]: profile.units[T].map((i) => ({
+      // Bez pensji i bezrobocia (D21) wstęp wraca do wyróżników i miejsc w kraju.
+      [T]: profile.units[T].filter((i) => i.indicatorId !== 'avg-wage' && i.indicatorId !== 'unemployment-rate').map((i) => ({
         ...i,
         rankNational: i.indicatorId === 'natural-increase' ? best : i.indicatorId === 'forest-cover' ? worst : 190,
         totalNational: 380,

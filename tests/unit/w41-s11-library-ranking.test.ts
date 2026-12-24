@@ -17,9 +17,8 @@ const num = (v: string) => Number(v.replace(/[^\d,−-]/g, '').replace(',', '.')
 // Bez sieci: odpowiedzi BDL podaje zmyślony fetchFn; sprawdzamy tylko, o co robot pyta.
 
 describe('W41-S11 config/seo.json – lista libraryRankings', () => {
-  it('jeden wpis b60572: zmienna 60572, poziomy woj i pow (minLevel pow), temat i lider do tytułu', () => {
+  it('pierwszy wpis b60572 (dalsze: w45-package3): zmienna 60572, poziomy woj i pow (minLevel pow), temat i lider do tytułu', () => {
     expect(seo.indexGminy).toBe(false);
-    expect(seo.libraryRankings).toHaveLength(1);
     const entry = seo.libraryRankings[0]!;
     expect(entry).toMatchObject({ id: 'b60572', bdlVarId: 60572, unit: 'm²', minLevel: 'pow', topic: 'Powierzchnia mieszkania', leader: 'Największe mieszkania' });
     expect(entry.seeAlso).toEqual(['dwelling-area-per-person']);
@@ -32,9 +31,9 @@ describe('W41-S11 config/seo.json – lista libraryRankings', () => {
 });
 
 describe('W41-S11 fetchList – co pobiera robot', () => {
-  it('bez --only: wszystkie wskaźniki z indicators.json i b60572 (bez powtórzeń)', () => {
+  it('bez --only: wszystkie wskaźniki z indicators.json i zmienne z biblioteki (bez powtórzeń)', () => {
     const list = fetchList(indicators, seo, null);
-    expect(list.map((i) => i.id)).toEqual([...indicators.map((i) => i.id), 'b60572']);
+    expect(list.map((i) => i.id)).toEqual([...indicators.map((i) => i.id), ...seo.libraryRankings.map((l) => l.id)]);
   });
 
   it('--only=b60572 zostawia tylko zmienną z biblioteki; --only=population tylko wskaźnik główny', () => {

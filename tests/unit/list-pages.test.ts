@@ -74,7 +74,7 @@ describe('pełne zestawienie: strony po 50 pozycji', () => {
     expect(first!.lead.join(' ')).toContain('Mediana');
     expect(second!.lead).toHaveLength(1);
     expect(renderListPage(second!, ASSETS)).toContain('content="noindex,follow"');
-    expect(renderListPage(first!, ASSETS)).toContain('content="index,follow"');
+    expect(renderListPage(first!, ASSETS)).toContain('content="index,follow,max-image-preview:large"');
   });
 
   it('nawigacja: zwykłe linki, aria-current, pierwsza i ostatnia strona, pola ≥ 44 px; bez nawigacji przy jednej stronie', () => {

@@ -1,4 +1,4 @@
-// Nocna sonda: dla każdego wskaźnika z config/indicators.json jedno zapytanie o rok po ostatnim pobranym.
+// Nocna sonda: dla każdego wskaźnika z config/indicators.json i rankingu z biblioteki (config/seo.json → libraryRankings) jedno zapytanie o rok po ostatnim pobranym.
 // Wypisuje po przecinku id do pobrania tej nocy: najpierw wskaźniki z nowym rokiem, potem zaległe (bez pliku wartości)
 // w kolejności z config/indicators.json, do limitu porcji (library-plan.mjs). Puste = nic do pobrania.
 // Raport po polsku trafia na stderr i (gdy ustawiono PROBE_SUMMARY_FILE) do pliku dla podsumowania w Actions.
@@ -6,7 +6,7 @@
 import { readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { fetchWithRetry } from './fetch-values.mjs';
+import { fetchList, fetchWithRetry } from './fetch-values.mjs';
 import { describeNightly, hasNewYear, planNightly, yearProbeUrl } from './library-plan.mjs';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..');
@@ -38,7 +38,8 @@ async function main() {
     console.error('Brak BDL_CLIENT_ID.');
     process.exit(1);
   }
-  const indicators = JSON.parse(await readFile(path.join(root, 'config/indicators.json'), 'utf8'));
+  const config = async (name) => JSON.parse(await readFile(path.join(root, 'config', name), 'utf8'));
+  const indicators = fetchList(await config('indicators.json'), await config('seo.json'), null);
   const readYears = async (id) => {
     try {
       return JSON.parse(await readFile(path.join(root, `public/data/values/${id}.json`), 'utf8')).years;

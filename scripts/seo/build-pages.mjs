@@ -6,6 +6,7 @@ import path from 'node:path';
 import { performance } from 'node:perf_hooks';
 import { feature } from 'topojson-client';
 import { createServer } from 'vite';
+import { pngRenderer } from './ranking-images.mjs';
 
 const root = path.resolve(import.meta.dirname, '../..');
 const dist = path.join(root, 'dist');
@@ -16,56 +17,10 @@ const MAX_GMINA_BYTES = 80 * 1024;
 const MAX_RANKING_BYTES = 120 * 1024;
 /** Limit pliku statycznej mapy rankingu (SVG bez kompresji). */
 const MAX_MAP_BYTES = 200 * 1024;
-
-/**
- * Statyczny dokument `/miejsca` (indeksowany). Klasy tylko te, które ma już page-template.ts (skanowany przez Tailwind).
- * Każda nazwa i adres przechodzą przez escapeHtml / escapeAttr.
- */
-function renderPlacesPage(voivodeships, { css, escapeAttr: attr, escapeHtml: text, absoluteUrl }, extra = '') {
-  const title = 'Miejsca: województwa, powiaty i miasta – Faktografia';
-  const description = 'Spis 16 województw z powiatami i miastami na prawach powiatu. Każde miejsce ma stronę z danymi GUS.';
-  const url = absoluteUrl('/miejsca');
-  const LINK = 'inline-flex min-h-[44px] items-center text-tusz underline underline-offset-4 focus-visible:outline-2 focus-visible:outline-tusz';
-  const a = (href, label) => `<a href="${attr(href)}" class="${LINK}">${text(label)}</a>`;
-  const sections = voivodeships.map(
-    (v) => `<section aria-labelledby="w${attr(v.teryt)}" class="mt-12 md:mt-16"><h2 id="w${attr(v.teryt)}" class="text-xl font-bold text-tusz">${a(v.path, v.name)}</h2>
-<ul class="mt-3 flex flex-wrap gap-x-6">${v.children.map((c) => `<li>${a(c.path, c.name)}</li>`).join('')}</ul></section>`,
-  );
-  return `<!doctype html>
-<html lang="pl">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<script src="/theme-init.js"></script>
-<title>${text(title)}</title>
-<meta name="description" content="${attr(description)}">
-<meta name="robots" content="index,follow">
-<link rel="canonical" href="${attr(url)}">
-<link rel="icon" type="image/svg+xml" href="/brand/faktografia-favicon.svg">
-${css.map((href) => `<link rel="stylesheet" href="${attr(href)}">`).join('\n')}
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="Faktografia">
-<meta property="og:locale" content="pl_PL">
-<meta property="og:title" content="${attr(title)}">
-<meta property="og:description" content="${attr(description)}">
-<meta property="og:url" content="${attr(url)}">
-</head>
-<body class="min-h-screen bg-kalka text-tusz">
-<header class="flex h-14 md:h-18 items-center border-b border-linia px-4 md:px-8"><a href="/" aria-label="Faktografia – strona główna" class="flex min-h-[44px] items-center"><picture><source srcset="/brand/faktografia-logo-jasne.svg" media="(prefers-color-scheme: dark)"><img src="/brand/faktografia-logo-granat.svg" alt="Faktografia" class="h-10 md:h-12 w-auto -ml-3 md:-ml-3.5"></picture></a></header>
-<main id="main-content" class="mx-auto max-w-5xl px-4 py-8 md:px-8 md:py-12">
-<h1 class="mt-6 text-3xl md:text-4xl font-extrabold leading-tight break-words">Miejsca w Polsce</h1>
-<p class="mt-4 max-w-prose">Województwa, powiaty i miasta na prawach powiatu. Gminy są na stronach powiatów.</p>
-<a href="/mapa" class="mt-6 inline-flex min-h-[44px] items-center border border-tusz bg-tusz px-4 py-2 font-bold text-arkusz focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-tusz">Otwórz mapę</a>
-${sections.join('\n')}
-${extra}
-</main>
-<footer class="border-t border-linia bg-arkusz px-4 py-8 md:px-8">
-<p class="mx-auto max-w-5xl text-sm text-olowek">Źródło: GUS, Bank Danych Lokalnych, CC BY 4.0</p>
-</footer>
-</body>
-</html>
-`;
-}
+/** Limit obrazka rankingu do udostępnień (PNG 1200×630). */
+const MAX_IMAGE_BYTES = 300 * 1024;
+/** Plik „Znajdź swoją gminę” (wczytywany dopiero po dotknięciu pola). */
+const MAX_FINDER_BYTES = 280 * 1024;
 
 const readJson = async (file) => JSON.parse(await readFile(file, 'utf8'));
 const started = performance.now();
@@ -86,7 +41,6 @@ try {
   const { renderUnitPage } = await vite.ssrLoadModule('/src/core/seo/page-template.ts');
   const { buildSitemaps, isIndexed } = await vite.ssrLoadModule('/src/core/seo/sitemap.ts');
   const { placesIndex } = await vite.ssrLoadModule('/src/core/seo/unit-link.ts');
-  const { escapeAttr, escapeHtml } = await vite.ssrLoadModule('/src/core/seo/html.ts');
   const { absoluteUrl } = await vite.ssrLoadModule('/src/core/seo/site.ts');
   const { auditPages, readPage, summarize } = await vite.ssrLoadModule('/src/core/seo/audit.ts');
 
@@ -147,11 +101,23 @@ try {
     const v = await readJson(path.join(dataDir, 'values', `${lib.id}.json`)).catch((e) => { if (e.code === 'ENOENT') return null; throw e; });
     if (v) { values[lib.id] = v; library.push(lib); } else console.log(`Ranking ${lib.id}: brak pliku wartości – pomijam.`);
   }
-  const rankingCtx = { units, paths, headings: ranking.rankingHeadings(units), indicators, explanations: explanations.items, indexGminy: config.indexGminy, library, polandAverage: (id, year) => polandAverage(id, year, values) };
+  // D21: własny obrazek 1200×630 dla każdego indeksowanego rankingu (bez resvg = wspólny obrazek).
+  const { rankingImageSrc, IMAGE_FONT } = await vite.ssrLoadModule('/src/core/seo/ranking-og.ts');
+  const toPng = await pngRenderer(IMAGE_FONT);
+  // D23: bezrobocie co miesiąc (robot fetch-monthly.mjs); brak pliku = bez tych stron.
+  const { buildMonthlySite, monthlySentences } = await vite.ssrLoadModule('/src/core/seo/monthly-page.ts');
+  const monthlyFile = await readJson(path.join(dataDir, 'monthly/unemployment.json')).catch((e) => { if (e.code === 'ENOENT') return null; throw e; });
+  const unemployment = indicators.find((i) => i.id === 'unemployment-rate');
+  const monthlyCtx = { units, paths, headings: ranking.rankingHeadings(units), yearly: { woj: rankingPath(unemployment, 'woj'), pow: rankingPath(unemployment, 'pow') } };
+  const monthlyPages = buildMonthlySite(monthlyFile, monthlyCtx, { css });
+  if (monthlyFile) ctx.monthly = monthlySentences(monthlyFile, monthlyCtx);
+  const monthly = Object.fromEntries(['woj', 'pow'].flatMap((l) => { const p = monthlyPages.find((x) => x.path.endsWith(l === 'woj' ? 'wojewodztwa' : 'powiaty')); return p ? [[l, p.path]] : []; }));
+  console.log(`Bezrobocie co miesiąc: ${monthlyPages.length} stron${monthlyFile ? `, miesiąc ${monthlyFile.periods.at(-1)}` : ' (brak pliku robota)'}.`);
+  const rankingCtx = { monthly, images: toPng !== null, units, paths, headings: ranking.rankingHeadings(units), indicators, explanations: explanations.items, indexGminy: config.indexGminy, library, polandAverage: (id, year) => polandAverage(id, year, values) };
   // Statyczne mapy rankingów: granice z public/geo (to samo źródło co mapa na /mapa).
   const topo = await readJson(path.join(root, 'public/geo/admin.topo.json'));
   const geo = Object.fromEntries(['woj', 'pow', 'gmi'].map((l) => [l, feature(topo, topo.objects[l]).features]));
-  const rankingPages = ranking.buildRankingSite(values, rankingCtx, { css }, geo);
+  const rankingPages = [...ranking.buildRankingSite(values, rankingCtx, { css }, geo), ...monthlyPages];
   const rankingPaths = new Set(rankingPages.map((p) => p.path));
   const indicatorById = new Map(indicators.map((i) => [i.id, i]));
   const rankingOf = (id, level) => {
@@ -163,11 +129,23 @@ try {
   const { withShortNames } = await vite.ssrLoadModule('/src/core/data/load-highlights.ts');
   const { buildMainIndex } = await vite.ssrLoadModule('/src/core/seo/highlight-page.ts');
   const highlightFiles = (await readdir(path.join(dataDir, 'highlights')).catch(() => [])).filter((f) => /^\d{2}\.json$/.test(f));
+  const { withCardNames } = await vite.ssrLoadModule('/src/core/highlights/names.ts');
+  const clearNames = await readJson(path.join(root, 'config/indicator-names.json'));
   const highlightShards = new Map();
-  for (const f of highlightFiles) highlightShards.set(f.slice(0, 2), withShortNames(await readJson(path.join(dataDir, 'highlights', f))));
+  for (const f of highlightFiles) highlightShards.set(f.slice(0, 2), withCardNames(withShortNames(await readJson(path.join(dataDir, 'highlights', f))), clearNames));
   const mainIndex = buildMainIndex([...highlightShards.values()]);
   const unitNames = new Map(units.map((u) => [u.teryt, u.name]));
   const usedTitles = new Set();
+
+  // D24: mediany kraju do tabeli „Dane GUS” i linki do rankingu od razu z tym miejscem.
+  const { typicalValues } = await vite.ssrLoadModule('/src/core/seo/unit-rows.ts');
+  const { finderFile, withPlace } = await vite.ssrLoadModule('/src/core/seo/place-finder.ts');
+  ctx.typical = typicalValues(values, units, indicators);
+  const finderPaths = new Set(rankingPages.filter((p) => p.finder).map((p) => p.path));
+  const rankingFor = (teryt) => (id, level) => {
+    const p = rankingOf(id, level);
+    return p && finderPaths.has(p) ? withPlace(p, teryt) : p;
+  };
 
   const profileFiles = (await readdir(path.join(dataDir, 'profiles'))).filter((f) => /^\d{2}\.json$/.test(f)).sort();
   for (const file of profileFiles) {
@@ -180,7 +158,7 @@ try {
       if (teryt.slice(0, 2) !== woj) continue;
       const unit = byTeryt.get(teryt);
       const shard = highlightShards.get(woj);
-      const highlights = shard ? { shard, names: unitNames, index: mainIndex, rankingPath: rankingOf, usedTitles } : undefined;
+      const highlights = shard ? { shard, names: unitNames, index: mainIndex, rankingPath: rankingFor(teryt), usedTitles } : undefined;
       const page = buildUnitPage(unit, profile, { ...ctx, facts, highlights });
       const indexable = isIndexed({ level: unit.level, indexable: page.indexable }, config);
       const html = renderUnitPage(
@@ -193,7 +171,7 @@ try {
         },
         { css },
         // W40-S04: nazwa wskaźnika w tabeli → ranking na poziomie strony (tylko istniejące strony rankingów).
-        rankingOf,
+        rankingFor(teryt),
       );
       const bytes = Buffer.byteLength(html, 'utf8');
       if (unit.level === 'gmi' && bytes > maxGmina.bytes) maxGmina = { bytes, path: urlPath };
@@ -215,7 +193,9 @@ try {
   const { topicsSection } = await vite.ssrLoadModule('/src/core/seo/discover-template.ts');
   const { topicsOf } = await vite.ssrLoadModule('/src/core/seo/topics.ts');
   const placesExtra = `${ranking.rankingIndexSection(indicators, 'rankingi', library)}\n${topicsSection(topicsOf(indicators))}`;
-  const placesHtml = renderPlacesPage(placesIndex(units), { css, escapeAttr, escapeHtml, absoluteUrl }, placesExtra);
+  const { renderPlacesPage } = await vite.ssrLoadModule('/src/core/seo/places-page.ts');
+  const placesLastmod = sitemapPages.map((p) => p.lastmod).sort().at(-1);
+  const placesHtml = renderPlacesPage(placesIndex(units), placesLastmod, { css }, placesExtra);
   await mkdir(path.join(dist, 'miejsca'), { recursive: true });
   await writeFile(path.join(dist, 'miejsca', 'index.html'), placesHtml);
   auditList.push(readPage('/miejsca', placesHtml));
@@ -225,6 +205,8 @@ try {
 
   const rankingMap = await vite.ssrLoadModule('/src/core/seo/ranking-map.ts');
   let maxRanking = { bytes: 0, path: '' };
+  let maxFinder = 0;
+  let maxImage = { bytes: 0, count: 0 };
   let maxMap = { bytes: 0, path: '', count: 0 };
   for (const page of rankingPages) {
     const bytes = Buffer.byteLength(page.html, 'utf8');
@@ -239,8 +221,22 @@ try {
       maxMap.count++;
       await writeFile(path.join(dist, rankingMap.rankingMapSrc(page.path)), page.mapSvg);
     }
+    if (page.imageSvg) {
+      const png = toPng(page.imageSvg);
+      if (png.length > maxImage.bytes) maxImage = { ...maxImage, bytes: png.length };
+      if (png.length > MAX_IMAGE_BYTES) throw new Error(`Obrazek ${page.path} ma ${png.length} B (limit ${MAX_IMAGE_BYTES} B).`);
+      maxImage.count++;
+      await writeFile(path.join(dist, rankingImageSrc(page.path)), png);
+    }
+    if (page.finder) {
+      maxFinder = Math.max(maxFinder, Buffer.byteLength(page.finder, 'utf8'));
+      await writeFile(path.join(dist, finderFile(page.path)), page.finder);
+    }
     auditList.push(readPage(page.path, page.html));
   }
+  if (maxFinder > MAX_FINDER_BYTES) throw new Error(`Plik wyszukiwarki miejsca ma ${maxFinder} B (limit ${MAX_FINDER_BYTES} B).`);
+  console.log(`Wyszukiwarka miejsc: ${finderPaths.size} plików; największy ${(maxFinder / 1024).toFixed(1)} KB.`);
+  console.log(`Obrazki rankingów: ${maxImage.count} plików PNG; największy ${(maxImage.bytes / 1024).toFixed(1)} KB.`);
   console.log(`Mapy rankingów: ${maxMap.count} plików SVG; największa ${maxMap.path} ${(maxMap.bytes / 1024).toFixed(1)} KB.`);
   const rankingLastmod = rankingPages.map((p) => p.lastmod).sort().at(-1);
   sitemaps[ranking.RANKING_SITEMAP] = ranking.rankingSitemap(rankingPages);
@@ -268,7 +264,7 @@ try {
   const discoverLastmod = discoverPages.map((p) => p.lastmod).sort().at(-1);
   sitemaps['sitemap.xml'] = ranking.withSitemapEntry(sitemaps['sitemap.xml'], discover.DISCOVER_SITEMAP, discoverLastmod);
   console.log(`Tematy i zestawienia: ${discoverPages.length} stron (indeksowane: ${discoverPages.filter((p) => p.indexable).length}).`);
-  // W26-F05: „Nowe dane GUS” – tylko pozycje zatwierdzone (scalony PR robota) w public/data/news.json.
+  // W26-F05: „Nowe dane GUS” – pozycje z public/data/news.json (dopisuje je robot razem z danymi, D22).
   const newsItems = (await readJson(path.join(dataDir, 'news.json')).catch(() => ({ items: [] }))).items ?? [];
   const newsSite = await vite.ssrLoadModule('/src/core/facts/news-page.ts');
   // W30-D10: kalendarium (public/data/calendar.json) tylko do statycznej strony /nowe-dane; brak pliku = puste sekcje.

@@ -27,7 +27,7 @@ export function priorityOf(url: string): number | null {
   if (p === '/' || p === '/mapa' || p === '/miejsca') return 0;
   if (p.startsWith('/wojewodztwo/')) return 1;
   if (p.startsWith('/powiat/') || p.startsWith('/miasto/')) return 2;
-  if (p === '/ranking' || p.startsWith('/ranking/')) return 3;
+  if (p === '/ranking' || p.startsWith('/ranking/') || p.startsWith('/bezrobocie/')) return 3;
   if (p.startsWith('/temat/') || p === '/zestawienia' || p.startsWith('/zestawienie/')) return 4;
   if (p === '/o-projekcie' || p === '/zrodla') return 5;
   return null;

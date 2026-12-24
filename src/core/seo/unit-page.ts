@@ -8,22 +8,23 @@ import { extremes, factLead, highlightLead, mergeLead, type PageFacts, type Twin
 import { highlightsSection, type HighlightsContext, type HighlightsSection } from './highlight-page';
 import { plainFacts } from './plain-facts';
 import { placeBasics } from './place-basics';
+import { everydayFacts, popularFirst } from './place-lead';
 import type { UnitPaths, SlugUnit } from './slug';
+import { compareTable, type CompareTable } from './place-compare';
+import { buildRows, latestYear, valueBefore, type PageRow, type TypicalValues } from './unit-rows';
 import {
-  changeSince,
   extremeSentence,
   pageDescription,
   pageTitle,
-  showValue,
   plNumber,
   populationRankSentence,
   populationSentence,
-  shortIndicatorName,
   unitHeading,
   unitKind,
   type UnitKind,
 } from './sentences';
 
+export type { PageRow };
 export interface PageLink {
   teryt: string;
   name: string;
@@ -35,28 +36,15 @@ export type PageIndicator = Pick<Indicator, 'id' | 'name' | 'unit' | 'higherIsBe
 /** Plik profilu województwa (kształt z scripts/data/build-profiles.mjs). */
 export type PageProfile = Pick<ProfileShard, 'generatedAt' | 'years' | 'units'>;
 export type PageProfileItem = ProfileShardItem;
-
 export interface UnitPageContext {
   units: readonly SlugUnit[];
   paths: UnitPaths;
   indicators: readonly PageIndicator[];
   /** Plik faktów województwa (W26-F03); brak = `lead` tylko ze zdań S06. */
   facts?: PageFacts;
-  /** Wyróżniki województwa (H04); brak = model jak przed H04. */
-  highlights?: HighlightsContext;
-}
-
-export interface PageRow {
-  indicatorId: string;
-  name: string;
-  value: string;
-  year: number;
-  rankVoivodeship: string | null;
-  rankNational: string | null;
-  change5: string | null;
-  change10: string | null;
-  /** TERYT jednostki nadrzędnej, gdy GUS podaje wskaźnik tylko dla niej (np. powiatu). */
-  fromParent?: string;
+  highlights?: HighlightsContext; // wyróżniki województwa (H04); brak = model jak przed H04
+  typical?: TypicalValues; // D24: mediany kraju do kolumny „Typowa gmina”
+  monthly?: ReadonlyMap<string, string>; // D23: TERYT → zdanie o bezrobociu z najnowszego miesiąca
 }
 
 export interface UnitPage {
@@ -68,6 +56,8 @@ export interface UnitPage {
   kind: UnitKind;
   lead: string[];
   rows: PageRow[];
+  /** D24: gminy powiatu albo powiaty województwa obok siebie. */
+  compare?: CompareTable | null;
   /** W26-F03: `around` – sąsiedzi na mapie (wspólna granica), `twin` – bliźniak z innego województwa (F8). */
   links: { parents: PageLink[]; children: PageLink[]; neighbours: PageLink[]; around?: PageLink[]; twin?: TwinLink | null };
   /** Szablony zdań faktów w `lead` (audyt S08). */
@@ -79,48 +69,7 @@ export interface UnitPage {
 }
 
 const MIN_FRESH_INDICATORS = 10;
-
-const latestYear = (profile: PageProfile, item: PageProfileItem) => {
-  const years = profile.years?.[item.indicatorId];
-  return years?.length ? years[years.length - 1] : item.year;
-};
-
-/** Wartość z serii sprzed `back` lat (gdy jest). */
-function valueBefore(profile: PageProfile, item: PageProfileItem, back: number) {
-  const years = profile.years?.[item.indicatorId];
-  if (!years || item.year === null) return null;
-  const idx = years.indexOf(item.year - back);
-  const value = idx >= 0 ? item.series[idx] : null;
-  return value === null || value === undefined ? null : { value, year: item.year - back };
-}
-
-function changeText(profile: PageProfile, item: PageProfileItem, unit: string, back: number): string | null {
-  const before = valueBefore(profile, item, back);
-  return before && item.value !== null ? changeSince(item.value, before, unit) : null;
-}
-
-function buildRows(profile: PageProfile, items: PageProfileItem[], ctx: UnitPageContext): PageRow[] {
-  const byId = new Map(items.map((i) => [i.indicatorId, i]));
-  const rows: PageRow[] = [];
-  for (const ind of ctx.indicators) {
-    const item = byId.get(ind.id);
-    if (!item || item.value === null || item.year === null) continue;
-    rows.push({
-      indicatorId: ind.id,
-      name: shortIndicatorName(ind.name, ind.unit),
-      value: showValue(item.value, ind.unit),
-      year: item.year,
-      rankVoivodeship: item.rankVoivodeship && item.totalVoivodeship ? `${item.rankVoivodeship}. z ${plNumber(item.totalVoivodeship)} w województwie` : null,
-      rankNational: item.rankNational && item.totalNational ? `${item.rankNational}. z ${plNumber(item.totalNational)} w Polsce` : null,
-      change5: changeText(profile, item, ind.unit, 5),
-      change10: changeText(profile, item, ind.unit, 10),
-      ...(item.fromParent ? { fromParent: item.fromParent } : {}),
-    });
-  }
-  return rows;
-}
 const LINKS_NEIGHBOURS = 6;
-
 /** Linki: nadrzędne, podrzędne i 6 sąsiadów w rankingu ludności w województwie. */
 function pageLinks(unit: SlugUnit, profile: PageProfile, ctx: UnitPageContext): UnitPage['links'] {
   const link = (u: SlugUnit): PageLink => ({ teryt: u.teryt, name: unitHeading(u, ctx.units), path: ctx.paths.pathByTeryt.get(u.teryt) ?? '' });
@@ -169,13 +118,15 @@ export function buildUnitPage(unitIn: SlugUnit, profile: PageProfile, ctx: UnitP
   const bareName = unit.name.replace(/^powiat\s+/i, '');
 
   const pop = get('population');
+  const before = pop ? valueBefore(profile, pop, 10) : null;
   const { best, worst } = extremes(items, ctx);
   const fl = ctx.facts ? factLead(unit, ctx.facts, ctx) : null;
   // D19: najpierw podstawy (ludność, rodzaj, województwo); tytuł z faktu zostaje dla gmin i jako zapas.
-  const basics = ctx.highlights && pop ? placeBasics(unit, heading, { value: pop.value!, year: pop.year! }, ctx.units, ctx.highlights.usedTitles, plainFacts(items, { value: pop.value!, before: valueBefore(profile, pop, 10) })) : null;
+  const basics = ctx.highlights && pop ? placeBasics(unit, heading, { value: pop.value!, year: pop.year! }, ctx.units, ctx.highlights.usedTitles, plainFacts(items, { value: pop.value!, before })) : null;
   const hl = ctx.highlights ? highlightsSection(unit.teryt, heading, { pathByTeryt: ctx.paths.pathByTeryt, ...ctx.highlights, ...(basics?.title ? { usedTitles: undefined } : {}) }) : null;
-  const intro = populationSentence(kind, bareName, pop ? { value: pop.value!, year: pop.year!, before: valueBefore(profile, pop, 10) } : null);
-  const lead = hl ? highlightLead(intro, hl.cards, { best, worst }) : mergeLead(fl, intro, [
+  const intro = populationSentence(kind, bareName, pop ? { value: pop.value!, year: pop.year!, before } : null);
+  const everyday = hl ? everydayFacts(unit.level, items, ctx.monthly?.get(unit.teryt)) : []; // D21: pensja i bezrobocie przed ciekawostkami
+  const lead = everyday.length ? [...(intro ? [intro] : []), ...everyday] : hl ? highlightLead(intro, hl.cards, { best, worst }) : mergeLead(fl, intro, [
     [populationRankSentence(kind, voiv?.name ?? '', {
       rank: kind === 'województwo' ? (pop?.rankNational ?? null) : (pop?.rankVoivodeship ?? null),
       total: kind === 'województwo' ? (pop?.totalNational ?? 0) : (pop?.totalVoivodeship ?? 0),
@@ -186,7 +137,6 @@ export function buildUnitPage(unitIn: SlugUnit, profile: PageProfile, ctx: UnitP
     [extremeSentence('worst', worst), worst?.id],
   ]);
 
-  const year = pop?.year ?? null;
   const ind = (id: string) => ctx.indicators.find((i) => i.id === id);
   const parts: string[] = [];
   if (pop) parts.push(`ludność ${plNumber(pop.value!)}`);
@@ -200,19 +150,21 @@ export function buildUnitPage(unitIn: SlugUnit, profile: PageProfile, ctx: UnitP
     return i.value !== null && i.year !== null && latest !== null && i.year >= latest - 1;
   }).length;
 
+  const links = pageLinks(unit, profile, ctx);
   const similarLinks = (hl?.similar ?? []).flatMap((x) => (byTeryt.has(x.teryt) ? [{ teryt: x.teryt, name: unitHeading(byTeryt.get(x.teryt)!, ctx.units), path: x.path }] : []));
   return {
     teryt: unit.teryt,
     path: ctx.paths.pathByTeryt.get(unit.teryt) ?? '',
-    title: basics?.title ?? hl?.title ?? pageTitle(heading, year),
-    description: (hl && basics?.description(hl.cards)) || (hl?.description ?? pageDescription(heading, year, parts)),
+    title: basics?.title ?? hl?.title ?? pageTitle(heading, pop?.year ?? null),
+    description: (hl && basics?.description(hl.cards)) || (hl?.description ?? pageDescription(heading, pop?.year ?? null, parts)),
     h1: heading,
     kind,
     lead,
-    rows: buildRows(profile, items, ctx),
-    links: { ...pageLinks(unit, profile, ctx), ...(fl ? { around: fl.around, twin: fl.twin } : {}) },
+    rows: buildRows(profile, items, ctx, unit.level),
+    compare: compareTable(unit.level, links.children, profile),
+    links: { ...links, ...(fl ? { around: fl.around, twin: fl.twin } : {}) },
     ...(hl ? { templates: hl.templates } : fl ? { templates: fl.templates } : {}),
-    ...(hl ? { highlights: { ...hl, similarLinks } } : {}),
+    ...(hl ? { highlights: { ...hl, cards: popularFirst(hl.cards), similarLinks } } : {}),
     indexable: fresh >= MIN_FRESH_INDICATORS,
     lastmod: profile.generatedAt,
   };

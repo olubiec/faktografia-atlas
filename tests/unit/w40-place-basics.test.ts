@@ -3,7 +3,9 @@ import { readFileSync } from 'node:fs';
 import indicators from '../../config/indicators.json';
 import profileData from '../fixtures/seo/profile-12.json';
 import unitsData from '../fixtures/seo/units.json';
+import indicatorNames from '../../config/indicator-names.json';
 import { withShortNames } from '../../src/core/data/load-highlights';
+import { withCardNames } from '../../src/core/highlights/names';
 import type { HighlightsShard } from '../../src/core/highlights/codec';
 import { highlightsSection } from '../../src/core/seo/highlight-page';
 import { basicsTitle, residents, roundedPopulation } from '../../src/core/seo/place-basics';
@@ -12,7 +14,7 @@ import { buildUnitPaths, type SlugUnit } from '../../src/core/seo/slug';
 import { buildUnitPage, type PageProfile } from '../../src/core/seo/unit-page';
 
 // W40-S03 po zmianie kierunku (#778): tytuł i opis strony miejsca zaczynają się od ludności, rodzaju i województwa (GUS, rok).
-const shard = withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard);
+const shard = withCardNames(withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard), indicatorNames);
 const units = unitsData as SlugUnit[];
 const profile = profileData as unknown as PageProfile;
 const unit = (t: string) => units.find((u) => u.teryt === t)!;
