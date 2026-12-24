@@ -20,7 +20,7 @@ import { absoluteUrl } from './site';
 import type { SlugUnit } from './slug';
 
 const LICENSE_URL = 'https://creativecommons.org/licenses/by/4.0/';
-export const H1 = 'mt-6 text-2xl sm:text-3xl md:text-4xl font-extrabold leading-tight break-words';
+export const H1 = 'mt-6 text-3xl md:text-4xl font-extrabold leading-tight break-words';
 export { TABLE };
 
 /** Wszystkie rankingi: 3 poziomy na wskaźnik + ranking gmin w każdym województwie; zmienne z biblioteki tylko do `minLevel`, w Polsce. */

@@ -204,7 +204,7 @@ ${footer(dataDate(doc.lastmod))}
 export function renderUnitPage(model: RenderModel, assets: PageAssets, rankingOf?: RankingOf): string {
   const crumbs = breadcrumbs(model);
   const main = `${crumbNav(crumbs)}
-<h1 class="mt-6 text-2xl sm:text-3xl md:text-4xl font-extrabold leading-tight break-words">${text(model.h1)}</h1>
+<h1 class="mt-6 text-3xl md:text-4xl font-extrabold leading-tight break-words">${text(model.h1)}</h1>
 ${model.lead.map((s) => `<p class="mt-4 max-w-prose">${text(s)}</p>`).join('\n')}
 ${mapButton(mapLink(model.teryt, model.level), 'Otwórz na mapie')}
 ${model.highlights ? `${highlightsHtml(model.highlights, model.h1, valid(model.highlights.similarLinks))}\n` : ''}${table(model.rows, model.h1, model.level, rankingOf)}

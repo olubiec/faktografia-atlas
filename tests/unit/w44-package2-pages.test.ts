@@ -120,8 +120,8 @@ describe('3. Obrazek rankingu', () => {
 });
 
 describe('4. Ramka stron', () => {
-  it('nagłówek miejsca na telefonie jest mniejszy niż na komputerze', () => {
-    expect(renderUnitPage({ ...page('1206'), level: 'pow', centroid: null }, ASSETS)).toMatch(/<h1 class="mt-6 text-2xl sm:text-3xl md:text-4xl/);
+  it('nagłówek miejsca ma ten sam rozmiar co przed zmianami (styl serwisu zostaje)', () => {
+    expect(renderUnitPage({ ...page('1206'), level: 'pow', centroid: null }, ASSETS)).toMatch(/<h1 class="mt-6 text-3xl md:text-4xl/);
   });
 
   it('/miejsca ma wspólne menu, obrazek i datę danych', () => {

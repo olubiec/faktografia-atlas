@@ -40,7 +40,7 @@ const AREAS =
 /** „Województwa”: typowa, najwyższa i najniższa wartość w każdym województwie. */
 export function areasSection(b: RankingBackground): string {
   if (b.areas.length === 0) return '';
-  const value = (v: string, cls = '') => `<span class="block tabular-nums ${cls}">${text(v)}</span>`;
+  const value = (v: string, cls = '') => `<span class="block font-mono max-sm:text-xs tabular-nums ${cls}">${text(v)}</span>`;
   const rows = b.areas.map((x) => `<tr><td>${link({ ...x.place, name: x.place.name.replace(/^Województwo /u, '').replace('zachodniop', 'zachodnio\u00adp') })}${value(x.typical, 'font-bold')}</td><td>${link(x.high.place)}${value(x.high.value)}</td><td>${link(x.low.place)}${value(x.low.value)}</td></tr>`);
   return `<section aria-labelledby="wojewodztwa-h" class="${SECTION}"><h2 id="wojewodztwa-h" class="${H2}">Województwa</h2>
 <div class="mt-3"><table class="${AREAS}"><caption class="pb-2 text-left text-olowek">Pod nazwą województwa: ${TYPICAL[b.level]} (mediana). Obok miejsca z najwyższą i najniższą wartością.</caption>

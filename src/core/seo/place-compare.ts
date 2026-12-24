@@ -47,7 +47,7 @@ const shortName = (name: string) => name.replace(/^Gmina (miejska|wiejska|miejsk
 const TABLE =
   'w-full border-collapse text-sm [&_td]:border-b [&_td]:border-linia [&_td]:py-1 [&_td]:pr-2 [&_td]:align-middle [&_th]:border-b [&_th]:border-tusz [&_th]:py-2 [&_th]:pr-2 [&_th]:text-left [&_th]:align-bottom [&_th]:font-bold ' +
   '[&_a]:inline-flex [&_a]:min-h-[44px] [&_a]:items-center [&_a]:underline [&_a]:underline-offset-4 ' +
-  '[&_td+td]:tabular-nums [&_td+td]:whitespace-nowrap';
+  '[&_td+td]:font-mono max-sm:[&_td+td]:text-xs [&_td+td]:tabular-nums [&_td+td]:whitespace-nowrap';
 
 /** Sekcja „Gminy obok siebie” / „Powiaty i miasta obok siebie”; zastępuje samą listę linków. */
 export function compareSection(t: CompareTable): string {
