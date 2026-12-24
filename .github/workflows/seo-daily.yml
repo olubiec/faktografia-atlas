@@ -9,7 +9,9 @@ name: SEO – co dzień
 # - sitemap (S14): wysyłka mapy strony do Search Console. Także po udanym wdrożeniu produkcji: Vercel zgłasza je
 #   jako status commita („Vercel”) na main. Statusy z innych gałęzi są pomijane (gałęzie data/* Vercel nie buduje: vercel.json).
 # - daily-list (S18): do 10 priorytetowych adresów → IndexNow i JEDNO stałe zgłoszenie z etykietą seo-dzien
-#   (panel z etykietą kalendarium, przypinany ręcznie). Odhaczone adresy nie wracają.
+#   (panel z etykietą kalendarium, przypinany ręcznie). Odhaczone adresy nie wracają. Codziennie sprawdza stan
+#   wszystkich adresów w Google i pokazuje tylko brakujące. W tym samym zadaniu: alarm o skoku lub spadku
+#   wyświetleń (etykieta seo-skok) i szkic wiadomości do redakcji po nowych danych GUS (etykieta seo-redakcje).
 # Sekret GSC_SERVICE_ACCOUNT trafia tylko do zmiennej środowiska kroku skryptu. Brak sekretu = komunikat, zielony przebieg.
 on:
   schedule:
@@ -157,7 +159,7 @@ jobs:
   daily-list:
     if: github.event_name != 'status'
     runs-on: ubuntu-24.04
-    timeout-minutes: 10
+    timeout-minutes: 20
     # issues: write – zgłoszenie seo-dzien (tworzenie, edycja, zamykanie duplikatów).
     permissions:
       contents: read
@@ -183,6 +185,8 @@ jobs:
       - run: pnpm install --frozen-lockfile
 
       - name: Wylicz listę dnia i wyślij do IndexNow
+        env:
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
         run: node scripts/seo/daily-batch.mjs --out-dir "$RUNNER_TEMP/daily"
 
       - name: Zgłoszenie z listą dnia (jedno stałe, nadpisywane)
@@ -209,3 +213,14 @@ jobs:
           for N in $(echo "$OPEN" | tail -n +2); do
             gh issue close "$N" --repo "$GITHUB_REPOSITORY" --comment "Lista SEO jest teraz w przypiętym panelu #$KEEP. Odhaczone adresy zostały przeniesione." || true
           done
+
+      # Oba kroki działają też wtedy, gdy lista dnia się nie udała, i same zakładają zgłoszenia (bez duplikatów).
+      - name: Alarm o skoku lub spadku wyświetleń w Google
+        if: ${{ !cancelled() }}
+        env:
+          GSC_SERVICE_ACCOUNT: ${{ secrets.GSC_SERVICE_ACCOUNT }}
+        run: node scripts/seo/gsc-spike.mjs
+
+      - name: Szkic wiadomości do redakcji po nowych danych GUS
+        if: ${{ !cancelled() }}
+        run: node scripts/seo/press-draft.mjs

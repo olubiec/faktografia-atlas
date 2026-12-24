@@ -1,5 +1,8 @@
 // Tygodniowy raport z Google Search Console (S12, docs/SEO.md §8). Czyste funkcje: odpowiedzi API → Markdown.
+// Wynik bez największej strony, odpowiedzi AI i niski CTR: gsc-parts.ts.
 // Sieć, podpis JWT i tworzenie zgłoszenia są w scripts/seo/gsc-report.mjs.
+
+import { lowCtr, lowCtrFlag, renderAi, renderWithoutTop, withoutTopPage, type AiWeeks } from './gsc-parts';
 
 export interface GscRow { keys?: string[]; clicks: number; impressions: number; ctr?: number; position: number }
 export interface GscAnalytics { rows?: GscRow[] }
@@ -27,6 +30,8 @@ export interface ReportInput {
   sitemaps: { sitemap?: GscSitemap[] };
   inspections: InspectedUrl[];
   previousState: ReportState | null;
+  /** Odpowiedzi AI wg strony; null albo brak = API nie odpowiedziało. */
+  ai?: AiWeeks | null;
 }
 export interface Totals { clicks: number; impressions: number; position: number }
 export interface Drop { page: string; before: number; after: number; change: number }
@@ -124,6 +129,7 @@ export function buildReport(input: ReportInput) {
   const flags: string[] = [];
   const pct = (x: number) => `${Math.round(Math.abs(x) * 100)} %`;
   for (const d of drops) flags.push(`Spadek kliknięć o ${pct(d.change)} na ${d.page} (${d.before} → ${d.after}).`);
+  for (const r of lowCtr(input.current.query).slice(0, 5)) flags.push(lowCtrFlag(r));
   const prevShare = input.previousState?.indexedShare;
   if (prevShare && state.indexedShare !== null && (prevShare - state.indexedShare) / prevShare > 0.2)
     flags.push(`Spadek zaindeksowanych stron o ${pct((prevShare - state.indexedShare) / prevShare)} w tydzień (próbka ${state.sampleSize} adresów: ${pct(prevShare)} → ${pct(state.indexedShare)}).`);
@@ -136,7 +142,7 @@ export function buildReport(input: ReportInput) {
   for (const s of input.sitemaps.sitemap ?? [])
     if (num(s.errors) > 0) flags.push(`Mapa strony ${s.path}: ${num(s.errors)} błędów.`);
 
-  return { window: input.window, totals, previousTotals, drops, fresh, sitemaps: input.sitemaps.sitemap ?? [], coverage, state, flags, current: input.current };
+  return { window: input.window, totals, previousTotals, drops, fresh, sitemaps: input.sitemaps.sitemap ?? [], coverage, state, flags, current: input.current, ai: input.ai, split: withoutTopPage(input.current.page, input.previous.page) };
 }
 
 export type Report = ReturnType<typeof buildReport>;
@@ -174,6 +180,7 @@ export function renderMarkdown(r: Report): string {
       line('Średnia pozycja', t.position, q?.position, true),
     ]));
   }
+  out.push('', renderWithoutTop(r.split), '', renderAi(r.ai));
   out.push('', '## Strony ze spadkiem kliknięć > 50 %', '');
   if (!r.previousTotals) out.push('Za mało danych z poprzedniego tygodnia.');
   else out.push(r.drops.length ? table(['Strona', 'Przedtem', 'Teraz', 'Zmiana'], r.drops.map((d) => [d.page, String(d.before), String(d.after), change(d.after, d.before)])) : 'Brak.');

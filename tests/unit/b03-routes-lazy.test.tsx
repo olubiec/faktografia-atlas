@@ -69,7 +69,7 @@ describe('nazwa „Faktografia” (B03)', () => {
       expect(html).not.toContain('Faktografia Atlas');
     }
   });
-  it('index.html ma tytuł „Faktografia”', () => {
-    expect(readFileSync('index.html', 'utf8')).toContain('<title>Faktografia</title>');
+  it('index.html ma tytuł z nazwą „Faktografia” (pakiet 1: opisowy tytuł strony głównej)', () => {
+    expect(readFileSync('index.html', 'utf8')).toContain('<title>Dane GUS o miastach, powiatach i województwach – Faktografia</title>');
   });
 });

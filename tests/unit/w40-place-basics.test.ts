@@ -74,12 +74,13 @@ describe('W40-S03 opis: najpierw podstawy, potem najmocniejszy wyróżnik', () =
     }
   });
 
-  it('drugie zdanie to wyróżnik tej jednostki (nie ludność) – opisy różne na różnych stronach', () => {
+  it('drugie zdanie to zrozumiały wyróżnik albo płaca, bezrobocie i zmiana ludności (D20); inny wyróżnik tylko w braku danych – opisy różne', () => {
     const ts = ['12', '1206', '1219', '1261', '1219053', '1201011', '1206162'];
     for (const t of ts) {
       const cards = highlightsSection(t, 'X', { shard })!.cards.filter((c) => c.type !== 'T' && c.type !== 'P' && c.indicatorId && c.indicatorId !== 'population');
       const rest = desc(t).split(' (GUS 2025). ')[1];
-      expect(cards.some((c) => rest.includes(c.sentence.replace(/\.$/, '').split(' (')[0]))).toBe(true);
+      const isPlain = /średnia pensja|bezrobocie|(przybyło|ubyło) [\d,]+% mieszkańców/i.test(rest);
+      expect(isPlain || cards.some((c) => rest.includes(c.sentence.replace(/\.$/, '').split(' (')[0]))).toBe(true);
       expect(rest).not.toMatch(/^Ludność/);
     }
     expect(new Set(ts.map(desc)).size).toBe(ts.length);

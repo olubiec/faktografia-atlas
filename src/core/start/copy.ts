@@ -6,3 +6,6 @@ export const START_SITE_NAME = 'Faktografia';
 
 /** Hasło na banerze: o miejscowości i okolicy użytkownika. */
 export const START_TAGLINE = 'Sprawdź swoją miejscowość i okolicę.';
+
+/** Tytuł `/` w wyszukiwarce: co tu jest, potem nazwa. Ten sam tekst ma index.html (test pakietu 1 pilnuje zgodności). */
+export const START_TITLE = 'Dane GUS o miastach, powiatach i województwach – Faktografia';

@@ -104,6 +104,7 @@ D1–D10 obowiązują dalej. D11–D17 są nowe w v2: domyślnie przyjęte, a te
 | D17 | Nowe źródła spoza obecnego spisu: **zatwierdzone przez właściciela 13.12.2026** (najpierw sprawdzenie źródeł) | Mediana ceny 1 m² mieszkań (BDL, powiaty) i miesięczne bezrobocie w powiatach (komunikaty GUS). Najpierw sprawdzenie w BDL i stat.gov.pl, potem robot. | Ceny mieszkań to temat o największym popycie bez dobrej odpowiedzi. Miesięczne dane dają świeżość. |
 | D18 | Automat „na czasie” (decyzja właściciela 13.12.2026) | Indeksowanie i pozycjonowanie idą za kalendarzem: premiery GUS (wyszły w ostatnich 7 dniach), zapowiedzi z **Kalendarza rocznego GUS** (`stat.gov.pl/kalendarz-roczny`, daty na cały rok, sprawdzone 13.12.2026; POTWIERDZONE), coroczne szczyty popytu (Dzień Ziemi, PIT, matury, wakacje, Wszystkich Świętych…) i tematy rosnące w Search Console. Strony takiego tematu dostają do 5 z 10 miejsc na liście dnia i w IndexNow **do 4 tygodni przed szczytem**. Na stronach-hubach pojawia się blok „Na czasie”, a ranking odpowiada na pytanie „kiedy nowe dane GUS”. Bez sztucznego odświeżania dat: `lastmod` zmienia się tylko przy nowych liczbach. | Google potrzebuje tygodni na ponowne odczytanie strony. Kto zgłosi ją przed szczytem, jest w wynikach, gdy ludzie zaczynają pytać. |
 | D19 | Strony miast i powiatów: najpierw podstawy (decyzja właściciela 14.12.2026, dane z #778) | Tytuł „<Nazwa> – <N> tys. mieszkańców, woj. <x> (GUS <rok>)”, opis: liczba mieszkańców, status (miasto na prawach powiatu / powiat w woj.), potem najmocniejszy wyróżnik jednostki. Rankingi: potoczna nazwa tematu bez skrótów, rok i „GUS” w tytule (slugi bez zmian). Zmienia kierunek W40-S03 (tytuł z faktu). | Ludzie pytają o liczbę mieszkańców i przynależność; spełnia D11, drugim zdaniem zostaje wyróżnik (brak masowej treści z szablonu). |
+| D20 | Pakiet 1 (decyzja właściciela 23.12.2026) | Strona główna: opisowy tytuł i stałe linki do rankingów, zestawień i 16 województw. Rankingi mieszkań: na górze różnica „całe mieszkanie / na osobę” i link do drugiego. Pytania potocznym językiem. Średnia dla Polski tam, gdzie da się ją rzetelnie policzyć (na razie dwa rankingi mieszkań). Opis miejsca: płaca, bezrobocie, zmiana ludności, mieszkania. | W grudniu 2026 jedno pytanie o powierzchnię mieszkania dało większość wyświetleń, a `/` nie linkowała żadnej strony statycznej. Średnią liczymy z ludności i metrażu 16 województw; dla 2025 r. daje 75,7 m², tyle co GUS. Inne wskaźniki czekają na wartość krajową z BDL. |
 
 ## 4. Plan (fale)
 
@@ -142,6 +143,8 @@ Dochodzi w v2:
   - odpowiedź „Kiedy GUS poda nowe dane?” na rankingu.
 
   Właściciel dopisuje nowe wydarzenie jedną linią w `config/facts.json`.
+
+- **Pakiet 1 (D20, 23.12.2026) – działa:** stan wszystkich adresów w Google codziennie, tematy z pozycji 3–20, alarm „dużo wyświetleń, mało kliknięć”, raport bez największej strony i z osobną tabelą AI, alarm o skokach, alarm o zaległych danych GUS, szkic do redakcji. Opis: §9.1.
 
 ## 5a. Czego nie robimy
 - Teksty pisane przez AI na tysiącach stron; „artykuły” generowane automatycznie.
@@ -211,7 +214,10 @@ Granica: żaden automat nie „przyspiesza” Google na siłę. Google nie ma do
 
 ### 9.1 Co robi automat
 - **Po wdrożeniu i co dobę:** wysłanie mapy strony do Google (Search Console), zmienione adresy do Binga (IndexNow), kontrola produkcji: `robots.txt` i mapa odpowiadają 200, brak `noindex` na stronach indeksowanych, brak obcych skryptów, ukrytych linków i przekierowań. Problem = zgłoszenie z etykietą `seo-alert`.
-- **Co poniedziałek:** raport „SEO – tydzień”: wyświetlenia, kliknięcia, zapytania, stan indeksowania (obracana próbka adresów), status map, czerwone flagi (§8).
+- **Co dzień, alarm o skoku lub spadku:** ostatni dzień z danymi co najmniej 2 razy wyższy albo niższy niż mediana poprzednich 14 dni (i różnica ≥ 100 wyświetleń) = zgłoszenie `seo-skok` z zapytaniem i stroną, które za tym stoją. Ta sama fala = jedno zgłoszenie na 7 dni. Dane Google mają 2–3 dni opóźnienia.
+- **Po scaleniu strony „Nowe dane GUS”:** zgłoszenie `seo-redakcje` ze szkicem wiadomości i liczbami dla 16 województw. Wysyłasz Ty, automat niczego nie wysyła.
+- **Dane GUS czekające ponad 3 dni:** jedno zgłoszenie z przyczyną; zamyka się po scaleniu (`merge-data.yml`).
+- **Co poniedziałek:** raport „SEO – tydzień”: wynik bez największej strony, odpowiedzi AI osobno (API `scope: generativeAi`, bez zapytań i pozycji), wyświetlenia, kliknięcia, zapytania, stan indeksowania (obracana próbka adresów), status map, czerwone flagi (§8).
 - **Po aktualizacji danych GUS:** nowe strony, nowy `lastmod`, mapa i IndexNow idą razem (przez build).
 - **Na czasie (D18):** codziennie lista gorących tematów z czterech źródeł (premiery GUS z 7 dni, kalendarz roczny GUS na 21 dni, coroczne szczyty popytu na 28 dni, tematy rosnące w Search Console). Ich strony zajmują do 5 z 10 miejsc na liście dnia (§9.3) i idą do Binga.
 
@@ -223,7 +229,8 @@ Granica: żaden automat nie „przyspiesza” Google na siłę. Google nie ma do
 **Co miesiąc (30 min + 1 akcja):** sesja Claude „przeanalizuj raporty SEO z ostatniego miesiąca” (razem z rutyną wyróżników, §9.4); jedna akcja z linkami (§6).
 
 ### 9.3 Lista dnia: 10 adresów dziennie
-- Automat co rano wybiera do 10 najważniejszych nieodhaczonych adresów (strona główna, województwa, powiaty, rankingi, tematy; nigdy gminy, miejscowości i porównania gmin), wysyła je do Binga i nadpisuje **jedno stałe zgłoszenie** z etykietą `seo-dzien` („SEO – do zgłoszenia w Google”).
+- Automat co rano sprawdza w Google wszystkie adresy z mapy strony (limit Google: 2000 dziennie) i pokazuje tylko te, których brakuje. Nad listą jest zdanie „W Google jest X z Y”. Bez sekretu lista działa jak dawniej.
+- Automat wybiera do 10 najważniejszych nieodhaczonych adresów (strona główna, województwa, powiaty, rankingi, tematy; nigdy gminy, miejscowości i porównania gmin), wysyła je do Binga i nadpisuje **jedno stałe zgłoszenie** z etykietą `seo-dzien` („SEO – do zgłoszenia w Google”).
 - Ty: otwórz przypięte zgłoszenie → dla każdego adresu Search Console → Sprawdzanie adresu URL → „Poproś o zindeksowanie” → odznacz kratkę. Odhaczony adres nie wraca (chyba że dostanie nowe dane).
 - Nie zdążyłeś? Nieodhaczone adresy wracają następnego dnia. Zgłoszenie przypinasz raz ręcznie (⋯ → „Pin issue”).
 

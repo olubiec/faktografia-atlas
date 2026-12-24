@@ -28,7 +28,7 @@ for (const width of [390, 1280]) {
       });
 
       await page.goto('/?e2e');
-      await expect(page).toHaveTitle('Faktografia');
+      await expect(page).toHaveTitle('Dane GUS o miastach, powiatach i województwach – Faktografia');
       await expect(page.getByRole('heading', { level: 1, name: 'Faktografia' })).toBeVisible();
       await expect(page.getByText('Sprawdź swoją miejscowość i okolicę.')).toBeVisible();
       await expect(page.getByText('1. Wybierz dane, np. bezrobocie albo ludność.')).toBeVisible();
@@ -94,8 +94,8 @@ test.describe('@PATH-1a nazwa „Faktografia” w tytule karty', () => {
       localStorage.setItem('fa-consent-v1', JSON.stringify({ value: 'denied', at: new Date().toISOString() }));
     });
     const titles: Record<string, RegExp> = {
-      '/': /^Faktografia$/,
-      '/mapa?e2e': /^Faktografia$/,
+      '/': /^Dane GUS o miastach, powiatach i województwach – Faktografia$/,
+      '/mapa?e2e': /^Mapa Polski z danymi GUS – Faktografia$/,
       '/o-projekcie': /Faktografia$/,
       '/nie-ma-takiej-strony': /Faktografia$/,
     };

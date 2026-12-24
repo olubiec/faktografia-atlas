@@ -1,4 +1,4 @@
-// „Tematy do rozważenia” (W26-F06, docs/CIEKAWOSTKI.md §A7a pkt 3): zapytania z wyświetleniami, pozycją 8–30
+// „Tematy do rozważenia” (W26-F06, docs/CIEKAWOSTKI.md §A7a pkt 3): zapytania z wyświetleniami, pozycją 3–20
 // i bez dopasowanej strony. Tylko lista w raporcie tygodniowym – strona powstaje dopiero po decyzji człowieka.
 import { normalize, queryTopic, type QueryRows, type TopicKeywords, type TopicTrend } from './trend-boost';
 
@@ -10,7 +10,7 @@ export interface TopicCandidate {
   topic: string | null;
 }
 
-export const CANDIDATE_POSITION = { min: 8, max: 30 } as const;
+export const CANDIDATE_POSITION = { min: 3, max: 20 } as const;
 export const MAX_CANDIDATES = 10;
 
 /** Słowa adresu (ostatni segment ścieżki, bez liczb i słów krótszych niż 3 znaki). */
@@ -44,12 +44,20 @@ export function pageMatchesQuery(url: string, query: string): boolean {
   return page.every((p) => words.some((w) => sameStem(p, w)));
 }
 
-/** Do 10 zapytań z pozycją 8–30 bez dopasowanej strony, od największej liczby wyświetleń. */
+/** Śmieci: nazwa serwisu, pojedyncze krótkie słowo („tak”, „nr5”), operatory wyszukiwarki i adresy stron. */
+export function isJunkQuery(query: string): boolean {
+  const q = normalize(query);
+  const words = q.split(' ').filter(Boolean);
+  if (/\b(site|inurl|intitle|cache|related):|https?:|www\.|\.(pl|com|eu|org)\b/i.test(query)) return true;
+  return q.includes('faktografia') || (words.length <= 1 && q.length < 5) || !/\p{L}{3}/u.test(q);
+}
+
+/** Do 10 zapytań z pozycją 3–20 bez dopasowanej strony, od największej liczby wyświetleń. */
 export function topicCandidates(current: QueryRows, pages: readonly string[], dict: TopicKeywords): TopicCandidate[] {
   return (current.rows ?? [])
     .filter((r) => r.impressions > 0 && r.position >= CANDIDATE_POSITION.min && r.position <= CANDIDATE_POSITION.max)
     .map((r) => ({ query: r.keys?.[0] ?? '', impressions: r.impressions, clicks: r.clicks, position: r.position }))
-    .filter((r) => r.query && !pages.some((p) => pageMatchesQuery(p, r.query)))
+    .filter((r) => r.query && !isJunkQuery(r.query) && !pages.some((p) => pageMatchesQuery(p, r.query)))
     .sort((a, b) => b.impressions - a.impressions || a.query.localeCompare(b.query, 'pl'))
     .slice(0, MAX_CANDIDATES)
     .map((r) => ({ ...r, topic: queryTopic(r.query, dict) }));
@@ -61,7 +69,7 @@ const cell = (s: string) => s.replace(/\|/g, '\\|');
 /** Sekcja Markdown do raportu tygodniowego (S12). */
 export function renderSignals(trends: TopicTrend[], candidates: TopicCandidate[]): string {
   const out = ['## Tematy do rozważenia', ''];
-  out.push('Zapytania, na które się wyświetlamy (pozycja 8–30), a nie mamy pod nie strony. Nic nie powstaje automatycznie: napisz „rób <temat>”, a sesja zbuduje zestawienie albo sekcję huba w zwykłym PR.', '');
+  out.push('Zapytania, na które się wyświetlamy (pozycja 3–20), a nie mamy pod nie strony. Nic nie powstaje automatycznie: napisz „rób <temat>”, a sesja zbuduje zestawienie albo sekcję huba w zwykłym PR.', '');
   if (candidates.length === 0) out.push('Brak zapytań spełniających warunki w tym tygodniu.');
   else {
     out.push('| Zapytanie | Wyświetlenia | Kliknięcia | Pozycja | Temat |', '|---|---:|---:|---:|---|');

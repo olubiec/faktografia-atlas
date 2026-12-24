@@ -74,6 +74,11 @@ try {
   const token = await accessToken(account);
   const current = await week(token, range.current);
   const previous = await week(token, range.previous);
+  // Odpowiedzi AI osobno (API od grudnia 2026); błąd = sekcja „brak danych”, raport idzie dalej.
+  const aiWeek = (r) => searchAnalytics(token, r, ['page'], { type: 'web', scope: 'generativeAi' });
+  const ai = await Promise.all([aiWeek(range.current), aiWeek(range.previous)])
+    .then(([now, before]) => ({ current: now, previous: before }))
+    .catch((err) => { console.log(`::warning::Odpowiedzi AI: ${err.message}`); return null; });
   const sitemaps = await api(token, `${WM}/sitemaps`);
   let urls = [];
   try {
@@ -111,7 +116,7 @@ try {
   const pages = [...urls, ...(current.page.rows ?? []).map((r) => r.keys?.[0] ?? '')];
   const signals = renderSignals(trend.topicTrends(current.query, previous.query, keywords), topicCandidates(current.query, pages, keywords));
   // previousState: null – porównanie spadku robi teraz S15 (na stanie z całej mapy), nie stara flaga z jednej próbki.
-  const report = core.buildReport({ window: range, current, previous, sitemaps, inspections, previousState: null });
+  const report = core.buildReport({ window: range, current, previous, sitemaps, inspections, previousState: null, ai });
   const toPath = (u) => u.replace(SITE_URL, '') || '/';
   const inspected = Object.fromEntries(inspections.filter((i) => i.result?.inspectionResult?.indexStatusResult).map((i) => [toPath(i.url), i.result.inspectionResult.indexStatusResult.verdict === 'PASS' ? 'i' : 'n']));
   const known = new Set(urls.map(toPath));

@@ -135,6 +135,7 @@ try {
 
   // Rankingi liczymy przed stronami miejsc: karty wyróżników (H04) i tabela „Dane GUS” (W40-S04) linkują tylko do istniejących stron rankingów.
   const ranking = await vite.ssrLoadModule('/src/core/seo/ranking-template.ts');
+  const { polandAverage } = await vite.ssrLoadModule('/src/core/seo/dwelling-rankings.ts');
   const { rankingPath } = await vite.ssrLoadModule('/src/core/seo/ranking-page.ts');
   // Rankingi wskaźników (S10): 380 stron + spis /ranking, własna mapa strony dopisana do indeksu.
   const explanations = await readJson(path.join(dataDir, 'explanations.json'));
@@ -146,7 +147,7 @@ try {
     const v = await readJson(path.join(dataDir, 'values', `${lib.id}.json`)).catch((e) => { if (e.code === 'ENOENT') return null; throw e; });
     if (v) { values[lib.id] = v; library.push(lib); } else console.log(`Ranking ${lib.id}: brak pliku wartości – pomijam.`);
   }
-  const rankingCtx = { units, paths, headings: ranking.rankingHeadings(units), indicators, explanations: explanations.items, indexGminy: config.indexGminy, library };
+  const rankingCtx = { units, paths, headings: ranking.rankingHeadings(units), indicators, explanations: explanations.items, indexGminy: config.indexGminy, library, polandAverage: (id, year) => polandAverage(id, year, values) };
   // Statyczne mapy rankingów: granice z public/geo (to samo źródło co mapa na /mapa).
   const topo = await readJson(path.join(root, 'public/geo/admin.topo.json'));
   const geo = Object.fromEntries(['woj', 'pow', 'gmi'].map((l) => [l, feature(topo, topo.objects[l]).features]));

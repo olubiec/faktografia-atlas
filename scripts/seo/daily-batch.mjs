@@ -11,6 +11,7 @@ import { appendFile, mkdir, readFile, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import { pathToFileURL } from 'node:url';
 import { parseArgs, promisify } from 'node:util';
+import { accessToken, inspectAll, optionalAccount } from './gsc-client.mjs';
 import { fetchSitemap, findKey, keyIsLive, submit } from './indexnow.mjs';
 
 const root = path.resolve(import.meta.dirname, '../..');
@@ -25,6 +26,25 @@ async function issueBodies(label) {
   } catch (err) {
     warn(`nie udało się odczytać dotychczasowych zgłoszeń (${err.message}); lista bez odhaczeń.`);
     return [];
+  }
+}
+
+// Zadanie w CI ma 15 min; po 8 min lista powstaje z tego, co udało się sprawdzić.
+const INSPECT_BUDGET_MS = 8 * 60_000;
+
+/** Stan wszystkich adresów z mapy w Google (D20). Brak sekretu lub błąd → pusta mapa: lista jak dawniej. */
+async function googleStates(vite, urls) {
+  const { indexStates } = await vite.ssrLoadModule('/src/core/seo/index-state.ts');
+  const account = optionalAccount();
+  if (!account || urls.length === 0) {
+    warn('stan w Google nieznany (brak sekretu GSC_SERVICE_ACCOUNT albo mapy strony); lista bez sprawdzenia indeksu.');
+    return new Map();
+  }
+  try {
+    return indexStates(await inspectAll(await accessToken(account), urls, { budgetMs: INSPECT_BUDGET_MS }));
+  } catch (err) {
+    warn(`stan w Google nieznany (${err.message}); lista bez sprawdzenia indeksu.`);
+    return new Map();
   }
 }
 
@@ -97,9 +117,12 @@ async function main() {
     const done = bodies.flatMap((b) => db.parseCheckedUrls(b));
     const doneDates = db.parseDoneDates(bodies, date);
     const hot = await hotPages(vite, urls, date);
-    const batch = db.pickDailyBatch({ urls, done, date, hot: hot?.hot ?? [], doneDates, lastmod });
+    const states = args['dry-run'] ? new Map() : await googleStates(vite, urls);
+    const { indexNote } = await vite.ssrLoadModule('/src/core/seo/index-state.ts');
+    const batch = db.pickDailyBatch({ urls, done, date, hot: hot?.hot ?? [], doneDates, lastmod, states });
     const today = new Set(hot ? batch.map((u) => hot.hp.indicatorOfUrl(u, hot.indicators)).filter(Boolean) : []);
-    const note = hot ? hot.hp.hotNote(hot.topics, hot.indicators, today) : '';
+    const hotNote = hot ? hot.hp.hotNote(hot.topics, hot.indicators, today) : '';
+    const note = [indexNote(states, urls, done), hotNote].filter(Boolean).join('\n\n');
 
     const out = args['out-dir'];
     await mkdir(out, { recursive: true });
@@ -109,7 +132,7 @@ async function main() {
     await writeFile(path.join(out, 'title.txt'), db.issueTitleUpdated(date));
 
     const bing = args['dry-run'] ? 'dry-run' : await sendIndexNow(batch, SITE_URL);
-    const line = `Lista dnia ${date}: ${batch.length} adresów (w mapie ${urls.length}, odhaczonych ${new Set(done).size}, gorących ${hot?.hot.length ?? 0}); IndexNow: ${bing}.`;
+    const line = `Lista dnia ${date}: ${batch.length} adresów (w mapie ${urls.length}, sprawdzonych w Google ${states.size}, odhaczonych ${new Set(done).size}, gorących ${hot?.hot.length ?? 0}); IndexNow: ${bing}.`;
     console.log(line);
     if (process.env.GITHUB_STEP_SUMMARY) await appendFile(process.env.GITHUB_STEP_SUMMARY, `${line}\n`);
   } finally {
