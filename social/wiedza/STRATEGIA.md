@@ -1,70 +1,42 @@
 # Strategia
 
-> **Tło (30.11).** Kierunek doprecyzowany 11.12 – aktualny jest [`../ZASADY.md`](../ZASADY.md) §1 („jedna rolka = jedna liczba” już nie obowiązuje).
+Tło: skąd wziął się kierunek i jaki mamy ton. Obowiązujące zasady: [`../ZASADY.md`](../ZASADY.md). Skrócone 23.12.2026, pełna wersja z 30.11 jest w historii git.
 
-## 1. Diagnoza (stan na 30.11.2026)
-Pierwsza rolka („Gęstość zaludnienia”): **średni czas oglądania 1 s**. Instagram: 78 wyświetleń, 0 polubień, 0 udostępnień. TikTok: 163 wyświetlenia, 5 polubień.
-
-1 s średniego czasu znaczy, że **przegrywamy w pierwszej klatce**. Ludzie nie odrzucają treści – w ogóle do niej nie dochodzą.
-
-| Problem | Co widział widz | Dlaczego to zabija zasięg |
-|---|---|---|
-| Temat zamiast tezy | „Gęstość zaludnienia. Osoby na km²” | Nagłówek z rocznika. Nie ma pytania, na które widz chce znać odpowiedź. |
-| Oczywisty wniosek | Śląsk i Małopolska najciemniejsze | Każdy to wie. Mapa potwierdza wiedzę zamiast ją burzyć. |
-| Najlepsza informacja schowana | „od 18 w powiecie bieszczadzkim…” w opisie | Opisu prawie nikt nie czyta. Ciekawa rzecz musi być na ekranie. |
-| Za dużo naraz | 16 województw, 5 przedziałów, legenda, źródło | Oko nie wie, gdzie patrzeć. Brak jednego punktu skupienia. |
-| Za grube dane | Poziom województw | Uśrednienie ukrywa anomalie. Ciekawe rzeczy są w gminach i powiatach. |
-| Słaby kontrast | 5 odcieni bladego niebieskiego na szarym | W feedzie wygląda jak slajd z prezentacji. |
-| Brak ruchu i głosu na starcie | Statyczna mapa + trendowa muzyka | Nic się nie dzieje w pierwszej sekundzie. |
-| Brak „ja” widza | Polska jako abstrakcja | Widz nie widzi w tym siebie, swojego miasta, swojej pensji. |
-| Za długo | 53 s | Przy tej skali konta tracimy widza po kilku sekundach, reszta nie ma znaczenia. |
-
-**Do zachowania:** pytanie „Którą gminę sprawdzić następną?” (bez „jutro” – decyzja 1.12). To zalążek serii „Sprawdzam Twoją gminę”.
-
-**Korekta diagnozy (30.11 wieczór, po porównaniu z wersją na ciemnym tle):** styl pierwszej rolki był dobry – wyglądała jak strona, a nie jak szablon z generatora AI, i jej lektor mówił naturalną polszczyzną. Zostają więc: **wygląd strony** (jasna kalka, kartogram, czerwona korekta), **sposób mówienia** lektora i **płynna kamera**. Poprawiamy to, co naprawdę zabiło pierwszą sekundę: brak tezy na ekranie, 53 s zamiast 20, brak jednego punktu skupienia (teraz kamera na jednym miejscu + kółko korekty) i brak „ja” widza (pytanie o jego gminę). Szczegóły: `ROLKA.md`.
+## 1. Czego nauczyła nas pierwsza rolka (30.11, średni czas oglądania 1 s)
+| Problem | Dlaczego zabija zasięg |
+|---|---|
+| Temat zamiast tezy („Gęstość zaludnienia”) | nie ma pytania, na które widz chce znać odpowiedź |
+| Oczywisty wniosek | mapa potwierdza to, co każdy wie |
+| Najlepsza informacja w opisie | opisu prawie nikt nie czyta |
+| Za dużo naraz: 16 województw, legenda, źródło | oko nie wie, gdzie patrzeć |
+| Poziom województw | uśrednienie ukrywa anomalie, ciekawe rzeczy są w gminach i powiatach |
+| Brak ruchu i głosu na starcie | nic się nie dzieje w pierwszej sekundzie |
+| Brak „ja” widza | Polska jako abstrakcja |
+| 53 sekundy | widz odpada po kilku |
 
 ## 2. Pozycjonowanie
-**Faktografia = Polska, której nie znasz, policzona przez GUS.**
-Pokazujemy rzeczy, które brzmią jak plotka albo mit, i rozstrzygamy je twardą liczbą.
+**Faktografia to Polska policzona, pokazana na mapie i wyjaśniona.**
 
-**Obietnica dla widza:** *„W 20 sekund dowiesz się czegoś o Polsce, czym zaskoczysz znajomych – i to jest prawda, bo to dane GUS.”*
-
-**Bio (IG i TikTok):**
-```
-Polska, której nie znasz – policzona przez GUS.
-Sprawdź swoją gminę ↓  faktografia.eu
-Lektor: głos syntetyczny
-```
-
-| Było | Jest |
-|---|---|
-| Temat („Gęstość zaludnienia”) | Teza („W Lutowiskach 4 osoby na km². W Ząbkach ponad 4 tysiące”) |
-| Cała Polska naraz, bez punktu skupienia | Kartogram jak na stronie, ale kamera na jednym miejscu i jedno kółko korekty |
-| Województwa | Gminy, powiaty, miasta, konkretne miejsca |
-| Statystyka sama w sobie | Liczba jako dowód w sporze lub zaskoczeniu |
-| Muzyka trendowa | Głos lektora (naturalna polszczyzna), dźwięk z trendów cicho w tle |
-| Ciekawostka w opisie | Ciekawostka w pierwszej klatce |
-| 53 s „małej analizy” | 18–30 s, jedna liczba |
-| „Którą gminę sprawdzić następną?” (bez „jutro” – decyzja 1.12) w komentarzu | Seria „Sprawdzam Twoją gminę” jako silnik zaangażowania |
+Czym różnimy się od kont z ciekawostkami:
+1. każda liczba ma rok i da się ją sprawdzić,
+2. schodzimy do gminy, czyli do miejsca widza,
+3. gmina z komentarza trafia do planu,
+4. na faktografia.eu każdy sprawdzi swoją gminę sam.
 
 ## 3. Ton
-Rzeczowy, z lekkim przymrużeniem oka. **Jak znajomy, który zna liczby i spokojnie mówi przy stole, jak jest naprawdę.** Nie jak spiker, nie jak influencer krzyczący „NIE UWIERZYSZ”.
+**Jak znajomy, który zna liczby i spokojnie mówi przy stole, jak jest naprawdę.** Nie spiker i nie influencer. Zaskakuje fakt, a nie krzykliwe słowo.
+- Krótkie zdania, jedna myśl w zdaniu.
+- „Tu”, „tam”, „u ciebie”, a nie „w jednostce terytorialnej”.
+- Ironia tak, pogarda nie.
 
-- Krótkie zdania. Jedno zdanie = jedna myśl.
-- Mówimy „tu”, „tam”, „u ciebie” – nie „w jednostce terytorialnej”.
-- Ironia tak, pogarda nie (szczegóły: `ZASADY.md` §2).
+| Zamiast | Piszemy | Dlaczego |
+|---|---|---|
+| „Szok! Nie uwierzysz, ile aut jest pod Warszawą” | „Tu jest więcej aut niż mieszkańców” | liczba wystarczy |
+| „Kraków kontra Wrocław – które lepsze?” | „Gdzie więcej mieszkań: Kraków czy Wrocław?” | jedno pytanie, bez hejtu na miasto |
+| „Wymierające miasto” | „Ubył tu co czwarty mieszkaniec” | opisujemy liczbę, nie ludzi |
+| „Najbogatsza gmina w Polsce” | „Najwyższe dochody budżetu gminy na mieszkańca” | mówimy tyle, ile mierzy wskaźnik |
+| „Najstarszy powiat” | „Najwięcej seniorów wśród powiatów” | odsetek 65+ to nie mediana wieku |
 
 ## 4. Czego uczymy się od kont z tej samej niszy (np. krajopis)
-Robią to samo co my (mapy + dane publiczne), ale sprzedają **wniosek, nie temat**. Każda miniatura w ich siatce czyta się jak zdanie, które chcesz powtórzyć znajomemu.
-
-Bierzemy **mechanikę**:
-1. **Teza na ekranie na górze, od pierwszej klatki.** Widz zna puentę, zanim zacznie oglądać, i zostaje, żeby zobaczyć dowód.
-2. **Obalanie przekonań.** Konflikt z tym, co widz myśli, że wie.
-3. **„Ty” w centrum.** Temat dotyczy widza osobiście.
-4. **Jedna liczba pod mapą.** Dowód krótki i konkretny.
-5. **Liczba na ekranie w każdej scenie.** Kto ogląda bez dźwięku, i tak rozumie (u nas liczba pod mapą i etykiety na mapie, napisy automatyczne platformy).
-6. **Szczegółowe dane.** Gminy, miejscowości, pojedyncze punkty – tam są anomalie.
-7. **Jedna rozpoznawalna estetyka.** Ten sam układ, ten sam font – każda rolka wygląda jak część serii. U nas to wygląd strony (`ROLKA.md` §3).
-8. **Tematy z emocją:** pieniądze, tożsamość, duma lokalna, nostalgia.
-
-**Nie kopiujemy:** ich tematyki (imiona, historia, przyroda), wyglądu mapy fizycznej ani formy ich nagłówków 1:1. Nasze pole to **liczby GUS o codziennym życiu**: pieniądze, praca, mieszkania, demografia, porównania między miejscami. Nasza estetyka to wygląd strony: jasna kalka, granatowy kartogram i czerwony „długopis korektora” z logo (`ROLKA.md` §3).
+Sprzedają wniosek, nie temat: ich miniatury czyta się jak zdanie, które chcesz powtórzyć znajomemu. Bierzemy mechanikę: tezę od pierwszej klatki, konflikt z tym, co widz myśli, że wie, liczbę w każdej scenie, szczegółowe dane i jedną rozpoznawalną estetykę.
+**Nie kopiujemy** ich tematów (imiona, historia, przyroda) ani wyglądu. Nasze pole to liczby GUS o codziennym życiu.

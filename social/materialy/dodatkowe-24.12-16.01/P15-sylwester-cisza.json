@@ -1,0 +1,95 @@
+{
+  "nr": "P15",
+  "slug": "sylwester-cisza",
+  "seria": "Światła",
+  "publikacja": "czw 31.12, 17:30",
+  "motyw": "noc",
+  "rok": 2025,
+  "teza": [
+    "Tu Sylwester",
+    "będzie najcichszy?"
+  ],
+  "dlugosc": [
+    14,
+    30
+  ],
+  "wskaznik": "density",
+  "odsiew": {
+    "podpis": "Gęstość zaludnienia, 2025"
+  },
+  "sceny": [
+    {
+      "kamera": "polska",
+      "gas": {
+        "wskaznik": "density",
+        "max": 20
+      },
+      "lektor": "Gdzie Sylwester może być najcichszy? Może tutaj.",
+      "wycinek": [
+        0,
+        3.6
+      ]
+    },
+    {
+      "teza": [
+        "Najwyżej 20 osób",
+        "na km²"
+      ],
+      "lektor": "W tych gminach na kilometr kwadratowy przypada najwyżej dwadzieścia osób.",
+      "wycinek": [
+        3.6,
+        7.9
+      ]
+    },
+    {
+      "teza": [
+        "Najwyżej 10 osób",
+        "na km²"
+      ],
+      "gas": {
+        "wskaznik": "density",
+        "max": 10
+      },
+      "lektor": "A tu najwyżej dziesięć. Zostało {zostalo} {gmin}.",
+      "wycinek": [
+        7.9,
+        11.66
+      ]
+    },
+    {
+      "teza": [
+        "Lutowiska:",
+        "najpuściej w Polsce"
+      ],
+      "kamera": "1801052",
+      "zakresl": "1801052",
+      "liczba": {
+        "teryt": "1801052",
+        "podpis": "osoby na km²"
+      },
+      "lektor": "Najluźniej jest w Lutowiskach, w Bieszczadach. Cztery osoby na kilometr.",
+      "wycinek": [
+        11.66,
+        16.2
+      ]
+    },
+    {
+      "teza": [
+        "Cisza czy",
+        "fajerwerki?"
+      ],
+      "kamera": "polska",
+      "zakresl": null,
+      "lektor": "Wolisz ciszę czy fajerwerki?",
+      "wycinek": [
+        16.2,
+        18.6
+      ]
+    }
+  ],
+  "glos": {
+    "voice_id": "emx2zGfwHEge0NfDgmgA",
+    "model": "eleven_v4",
+    "wariant": "A naturalny (bez znaczników)"
+  }
+}
