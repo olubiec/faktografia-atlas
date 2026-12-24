@@ -38,7 +38,11 @@ function validate(data: unknown): AvailableFile | null {
 /** Spis z nazwami dla czytelnika (docs/CIEKAWOSTKI.md §C10); bez słownika zostają nazwy z automatu. */
 export function withClearNames(file: AvailableFile | null, names: NameRules | null): AvailableFile | null {
   if (!file || !names) return file;
-  return { ...file, variables: file.variables.map((v) => ({ ...v, t: clearName(v, names), ...(hasClearName(v, names) ? {} : { x: true }) })) };
+  const variables = file.variables.map((v) => {
+    const t = clearName(v, names);
+    return { ...v, t, ...(hasClearName(v, names, t) ? {} : { x: true }) };
+  });
+  return { ...file, variables };
 }
 
 /**
