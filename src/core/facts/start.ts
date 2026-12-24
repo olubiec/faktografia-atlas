@@ -1,8 +1,9 @@
 // public/data/facts-start.json (≤ 5 KB): Odkrycie dnia na 30 dni i 4 zestawienia (docs/CIEKAWOSTKI.md §A9).
 // Zestawienie: 5 pozycji w kierunku `dir` i 5 z drugiego końca skali (decyzja właściciela 26.11.2026).
 import type { FactsBuild } from './build';
-import { encodeFact, type EncodedFact } from './codec';
+import { decodeFact, encodeFact, type EncodedFact } from './codec';
 import { markNew } from './fresh-label';
+import { median } from './rank';
 import { compareFacts } from './select';
 import { calendarBoost } from './strength';
 import type { Direction, Fact, Level } from './types';
@@ -15,6 +16,8 @@ export interface DailyEntry {
   f: EncodedFact;
   /** Tylko wskaźnik z biblioteki (`b<varId>`, W29-D09): [nazwa, jednostka] – rejestr strony go nie zna bez pobrania katalogu. */
   i?: [string, string];
+  /** Tylko przy pierwszej karcie z pary skrajności: mediana kraju (typowa gmina) w roku faktu. */
+  m?: number;
 }
 
 export interface StartList {
@@ -173,6 +176,26 @@ export function buildFreshList(build: FactsBuild, library?: FactsBuild | null): 
   return null;
 }
 
+/** Dopisuje medianę kraju pierwszemu wpisowi każdej pary skrajności („typowa gmina” na osi karty); drugi biegun jej nie powtarza. */
+function addMedians(daily: DailyEntry[], build: FactsBuild, library?: FactsBuild | null): void {
+  const waiting = new Map<string, DailyEntry>();
+  for (const entry of daily) {
+    const f = decodeFact(entry.u, entry.f);
+    if (f.type !== 'F1') continue;
+    const level = entry.u.length === 2 ? 'woj' : entry.u.length === 4 ? 'pow' : 'gmi';
+    const key = `${f.indicatorId}|${level}|${f.year}`;
+    const first = waiting.get(key);
+    if (!first) {
+      waiting.set(key, entry);
+      continue;
+    }
+    const { ctx } = library?.ctx.indicators.has(f.indicatorId) ? library : build;
+    const idx = ctx.input.values[f.indicatorId]?.years.indexOf(f.year) ?? -1;
+    const m = idx < 0 ? null : median(ctx.sortedAt(f.indicatorId, level, idx));
+    if (m !== null) first.m = Number(m.toPrecision(4));
+  }
+}
+
 /**
  * `newYears` (id wskaźnika → najnowszy rok, tylko wskaźniki nowe ≤ fresh.labelDays dni; newMainYears) dopisuje
  * kartom Odkrycia dnia flagę „Nowość” (opcjonalny ostatni element zapisu). Bez niego plik jest taki sam jak dotąd.
@@ -185,6 +208,7 @@ export function buildStart(build: FactsBuild, generatedAt: string, newYears?: Re
     return ind ? { i: [ind.name, ind.unit] } : undefined;
   };
   const daily = markNew(pickDailyWithFresh(build, generatedAt, library), newYears).map((f) => ({ u: f.teryt, n: ctx.units.get(f.teryt)?.name ?? f.teryt, f: encodeFact(f), ...meta(f.indicatorId) }));
+  addMedians(daily, build, library);
   const configured = ctx.input.config.start.lists;
   const freshList = buildFreshList(build, library);
   const lists = (freshList ? configured.slice(1) : configured)

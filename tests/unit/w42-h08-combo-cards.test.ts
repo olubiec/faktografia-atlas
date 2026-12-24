@@ -6,7 +6,9 @@ import config from '../../config/highlights.json';
 import indicators from '../../config/indicators.json';
 import profileData from '../fixtures/seo/profile-12.json';
 import unitsData from '../fixtures/seo/units.json';
+import indicatorNames from '../../config/indicator-names.json';
 import { withShortNames } from '@/core/data/load-highlights';
+import { withCardNames } from '../../src/core/highlights/names';
 import { findViolations } from '@/core/facts/tone-guard';
 import type { Level } from '@/core/facts/types';
 import { highlightCards } from '@/core/highlights/cards';
@@ -159,7 +161,7 @@ describe('W42-H08 J: liczba kart bez zmian', () => {
 
 describe('W42-H08 J na stronie miejsca', () => {
   const units = unitsData as SlugUnit[];
-  const shard0 = withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard);
+  const shard0 = withCardNames(withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard), indicatorNames);
   // Ostatni wyróżnik Wieliczki zastąpiony J (wskaźniki z pliku: pierwszy i drugi z listy).
   const rows = shard0.u['1219053'];
   const jRow = ['J', 0, 2025, 9.1, 900, 1, 1, -1, 2025, 2.1, 1, 2479, 12];

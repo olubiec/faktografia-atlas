@@ -52,12 +52,20 @@ export function ExtremesCard({ extremes: x, fact, to, onWarm, extra }: ExtremesC
           <span>{x.low.label}</span>
           <span>{x.high.label}</span>
         </div>
-        {/* Oś od najmniejszej do największej wartości: dwa znaczniki tuszem na końcach kreski. */}
+        {/* Oś od najmniejszej do największej wartości; kreska w środku to typowa jednostka (mediana) w prawdziwej proporcji. */}
         <div className="relative h-3" aria-hidden="true">
           <span className="absolute inset-x-0 top-1/2 border-t border-tusz" />
+          {x.typical && <span data-slot="extremes-typical" className="absolute -inset-y-1 w-1 -translate-x-1/2 bg-tusz" style={{ left: `${x.typical.at}%` }} />}
           <span className="absolute left-0 top-0 size-3 bg-tusz" />
           <span className="absolute right-0 top-0 size-3 bg-tusz" />
         </div>
+        {x.typical && (
+          <p className="m-0 flex text-sm text-tusz">
+            <span className="relative" style={{ left: `${x.typical.at}%`, transform: `translateX(-${x.typical.at}%)` }}>
+              {x.typical.label}: <strong className="tabular-nums">{x.typical.text}</strong>
+            </span>
+          </p>
+        )}
         <div className="grid grid-cols-2 gap-4">
           <section aria-label={x.low.label} className="min-w-0">
             <Pole pole={x.low} end={false} to={to} onWarm={onWarm} />

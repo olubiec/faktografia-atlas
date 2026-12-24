@@ -189,6 +189,14 @@ Karta: etykieta typu, tytuł = krótka nazwa wskaźnika, duża liczba, zdanie, �
 - **Strona miejsca:** wstęp, tytuł (≤ 65 znaków) i opis z wyróżników; dla miast, powiatów i województw najpierw liczba mieszkańców i województwo (D19 w `SEO.md`); sekcja „Co wyróżnia {nazwa}” z tymi samymi wykresami (W41-S12), linki do rankingów, sąsiadów i podobnych miejsc. Strażnicy audytu: `SEO.md` §9.4.
 - **Ranking:** sekcja „Co ciekawego w tym rankingu” (W42-S13, `ranking-insights.ts`).
 
+Skala karty K/R/T/J (`scale.ts`, 24.12.2026): pasek wypełniony do miejsca w stawce z nagłówkiem „Wyżej niż 94% gmin w Polsce”, kreska typowej gminy (mediana) w połowie, na końcach miejsca z najniższą i najwyższą wartością (przy remisie liczba miejsc). W pliku: `ends` oraz dwa udziały na końcu wpisu. Karta „Odkrycie dnia” ma na osi liniowej typową gminę (`m` w `facts-start.json`).
+
+## C10. Nazwy wskaźników
+- Jedno źródło: `config/indicator-names.json`. Kolejność w `src/core/catalog/clear-name.ts`: gotowa nazwa (`ids`) → szablon tematu (`topics`, działa też dla nowych wskaźników) → nazwa z automatu po poprawkach (`replace`).
+- Nazwa ma być zrozumiała bez znajomości tabel GUS: bez kodów (PKOB, PKD, sekcja X), urwanych początków i wyliczanek, do 90 znaków (`nameProblem`).
+- Nowy wskaźnik bez zrozumiałej nazwy zostaje w wyszukiwarce i menu, ale nie trafia do „Zestawień” na starcie ani do kart miejsc.
+- Robot biblioteki prowadzi zgłoszenie „Wskaźniki GUS bez zrozumiałej nazwy”: aktualizuje listę i zamyka je, gdy jest pusta. Ręcznie: `node scripts/data/library-names.mjs <available.json> [--all]`.
+
 ## C11. Decyzje (przyjęte 02.12.2026)
 1. Cała biblioteka GUS po sicie + 20 głównych; ten sam mechanizm wszędzie.
 2. Wagi w `config/highlights.json`; miesięczna rutyna SEO proponuje najwyżej 3 zmiany, decyduje właściciel.

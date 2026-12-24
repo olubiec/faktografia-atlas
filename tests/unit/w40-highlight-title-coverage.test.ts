@@ -1,7 +1,9 @@
 import { describe, expect, it } from 'vitest';
 import { readFileSync } from 'node:fs';
 import unitsData from '../fixtures/seo/units.json';
+import indicatorNames from '../../config/indicator-names.json';
 import { withShortNames } from '../../src/core/data/load-highlights';
+import { withCardNames } from '../../src/core/highlights/names';
 import type { HighlightsShard } from '../../src/core/highlights/codec';
 import { highlightCards } from '../../src/core/highlights/cards';
 import { highlightsSection, highlightTitle, mainHighlight, placeTitle } from '../../src/core/seo/highlight-page';
@@ -10,7 +12,7 @@ import type { SlugUnit } from '../../src/core/seo/slug';
 
 // W40-S03: tytuły stron miejsc z faktu – kolejne wyróżniki, krótsze nazwy, miejsce w rankingu (nagrany plik woj. małopolskiego).
 const units = unitsData as SlugUnit[];
-const shard = withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard);
+const shard = withCardNames(withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard), indicatorNames);
 const teryts = Object.keys(shard.u).sort();
 const heading = (teryt: string) => unitHeading(units.find((u) => u.teryt === teryt)!, units);
 

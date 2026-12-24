@@ -124,7 +124,7 @@ export function buildAnomalies(inp: AnomalyInput): Record<string, AnomalyShard> 
     let i = idx.get(p.src.id);
     if (i === undefined) {
       i = sh.m.length;
-      const meta: AnomalyMeta = [p.src.id, p.src.name, p.src.unit, p.year, p.valence, p.src.derived ? 1 : 0, p.dist];
+      const meta: AnomalyMeta = [p.src.id, p.src.label ?? p.src.name, p.src.unit, p.year, p.valence, p.src.derived ? 1 : 0, p.dist];
       sh.m.push(meta);
       idx.set(p.src.id, i);
     }

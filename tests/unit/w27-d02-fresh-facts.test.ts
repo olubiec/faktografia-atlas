@@ -6,6 +6,7 @@ import { buildFacts } from '../../src/core/facts/build';
 import { decodeFact } from '../../src/core/facts/codec';
 import { boostFresh, freshYears, isFresh, NEVER_FRESH, updateLedger } from '../../src/core/facts/fresh';
 import { buildStart, dailyIndex } from '../../src/core/facts/start';
+import type { FactsStart } from '../../src/core/facts/start';
 import type { Fact, FactIndicator, FactsConfig, FactsInput, FactUnit, IndicatorValues } from '../../src/core/facts/types';
 
 const cfg = config as unknown as FactsConfig;
@@ -100,9 +101,12 @@ describe('W27-D02 siła faktów', () => {
   });
 });
 
+/** Mediana kraju (`m`, oś „Odkrycia dnia”) doszła do zapisu później niż nagrany plik; reszta ma być identyczna. */
+const withoutMedians = (start: FactsStart): FactsStart => ({ ...start, daily: start.daily.map(({ m: _m, ...d }) => d) });
+
 describe('W27-D02 Odkrycie dnia i zestawienia', () => {
   it('bez świeżych wskaźników buildStart daje wynik identyczny z dotychczasowym kodem', () => {
-    expect(JSON.parse(JSON.stringify(buildStart(buildFacts(input()), GEN)))).toEqual(baseline);
+    expect(withoutMedians(buildStart(buildFacts(input()), GEN))).toEqual(baseline);
   });
 
   const build = buildFacts(freshInput);
@@ -157,6 +161,6 @@ describe('W27-D02 wagi nowych wskaźników', () => {
   it('wagi wskaźników, których nie ma w danych, niczego nie psują', () => {
     const out = buildFacts(input());
     expect(out.byUnit.size).toBe(fixture.units.length);
-    expect(JSON.stringify(buildStart(out, GEN))).toBe(JSON.stringify(baseline));
+    expect(JSON.stringify(withoutMedians(buildStart(out, GEN)))).toBe(JSON.stringify(baseline));
   });
 });

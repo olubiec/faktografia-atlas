@@ -5,7 +5,9 @@ import indicators from '../../config/indicators.json';
 import profileData from '../fixtures/seo/profile-12.json';
 import unitsData from '../fixtures/seo/units.json';
 import { pngRenderer, woffToSfnt } from '../../scripts/seo/ranking-images.mjs';
+import indicatorNames from '../../config/indicator-names.json';
 import { withShortNames } from '../../src/core/data/load-highlights';
+import { withCardNames } from '../../src/core/highlights/names';
 import type { HighlightsShard } from '../../src/core/highlights/codec';
 import type { IndicatorValues } from '../../src/core/profile/profile';
 import { renderPlacesPage } from '../../src/core/seo/places-page';
@@ -23,7 +25,7 @@ import { buildUnitPage, type PageProfile } from '../../src/core/seo/unit-page';
 const units = unitsData as SlugUnit[];
 const paths = buildUnitPaths(units);
 const profile = profileData as unknown as PageProfile;
-const shard = withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard);
+const shard = withCardNames(withShortNames(JSON.parse(readFileSync('tests/fixtures/highlights/shard-12.json', 'utf8')) as HighlightsShard), indicatorNames);
 const ASSETS = { css: ['/assets/index.css'] };
 const page = (teryt: string) => buildUnitPage(units.find((u) => u.teryt === teryt)!, profile, { units, paths, indicators, highlights: { shard, names: new Map(units.map((u) => [u.teryt, u.name])) } });
 

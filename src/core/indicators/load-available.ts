@@ -1,3 +1,5 @@
+import { clearName, hasClearName, type NameRules } from '../catalog/clear-name';
+import { loadClearNames } from '../catalog/load-clear-names';
 import { libraryBase } from '../library/config';
 import type { AvailableFile, AvailableVariable } from './registry';
 
@@ -33,6 +35,12 @@ function validate(data: unknown): AvailableFile | null {
   return base;
 }
 
+/** Spis z nazwami dla czytelnika (docs/CIEKAWOSTKI.md §C10); bez słownika zostają nazwy z automatu. */
+export function withClearNames(file: AvailableFile | null, names: NameRules | null): AvailableFile | null {
+  if (!file || !names) return file;
+  return { ...file, variables: file.variables.map((v) => ({ ...v, t: clearName(v, names), ...(hasClearName(v, names) ? {} : { x: true }) })) };
+}
+
 /**
  * Pobiera spis pobranych wskaźników (<base>/available.json) jednym żądaniem.
  * Wynik (także null po błędzie, 404 lub timeoucie 8 s) jest zapamiętany na czas sesji strony.
@@ -55,6 +63,7 @@ export function loadAvailable(
     .then(() => fetchImpl(url, controller ? { signal: controller.signal } : undefined))
     .then((res) => (res.ok ? res.json() : null))
     .then(validate)
+    .then(async (file) => (file ? withClearNames(file, await loadClearNames()) : null))
     .catch(() => null);
 
   const attempt: Promise<AvailableFile | null> = Promise.race([request, timeout]).then((result) => {

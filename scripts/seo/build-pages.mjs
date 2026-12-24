@@ -127,8 +127,10 @@ try {
   const { withShortNames } = await vite.ssrLoadModule('/src/core/data/load-highlights.ts');
   const { buildMainIndex } = await vite.ssrLoadModule('/src/core/seo/highlight-page.ts');
   const highlightFiles = (await readdir(path.join(dataDir, 'highlights')).catch(() => [])).filter((f) => /^\d{2}\.json$/.test(f));
+  const { withCardNames } = await vite.ssrLoadModule('/src/core/highlights/names.ts');
+  const clearNames = await readJson(path.join(root, 'config/indicator-names.json'));
   const highlightShards = new Map();
-  for (const f of highlightFiles) highlightShards.set(f.slice(0, 2), withShortNames(await readJson(path.join(dataDir, 'highlights', f))));
+  for (const f of highlightFiles) highlightShards.set(f.slice(0, 2), withCardNames(withShortNames(await readJson(path.join(dataDir, 'highlights', f))), clearNames));
   const mainIndex = buildMainIndex([...highlightShards.values()]);
   const unitNames = new Map(units.map((u) => [u.teryt, u.name]));
   const usedTitles = new Set();

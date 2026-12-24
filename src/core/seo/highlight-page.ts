@@ -5,11 +5,11 @@ import config from '../../../config/highlights.json';
 import { times } from '../facts/human-scale';
 import type { Level } from '../facts/types';
 import { highlightCards, type HighlightCard } from '../highlights/cards';
-import { indicatorOf, type HighlightsShard } from '../highlights/codec';
+import { contextOf, indicatorOf, type HighlightsShard } from '../highlights/codec';
 import { changeText, levelWords, valueText } from '../highlights/sentences';
 import type { Highlight } from '../highlights/types';
 import { TITLE_MAX } from './audit';
-import { distOf, highlightVisual, type HighlightVisual } from './highlight-html';
+import { highlightVisual, type HighlightVisual } from './highlight-html';
 import { similarUnits } from './highlight-index';
 import { titleIndicatorName } from './title-names';
 
@@ -193,7 +193,7 @@ export function highlightsSection(teryt: string, heading: string, ctx: Highlight
       sentence: c.sentence,
       source: c.source,
       ranking: h.indicatorId && ctx.rankingPath ? ctx.rankingPath(h.indicatorId, h.level) : null,
-      visual: highlightVisual(h, unitOf(ctx.shard, h), heading, distOf(ctx.shard, h)),
+      visual: highlightVisual(h, unitOf(ctx.shard, h), heading, contextOf(ctx.shard, h)),
     };
   });
   const properties = cards.flatMap((c): PropertyValue[] => {
