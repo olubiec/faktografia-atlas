@@ -42,7 +42,7 @@ export function pressDraft(x: PressInput): PressDraft | null {
     'Dzień dobry,', '',
     `GUS opublikował dane za ${x.entry.year} r. (${x.topic.charAt(0).toLowerCase()}${x.topic.slice(1)}). W województwie [WOJEWÓDZTWO] to [WARTOŚĆ], [MIEJSCE] w Polsce od najwyższej wartości.`,
     `Najwyższa wartość: ${tied(high.now)} (${show(high.now)}), najniższa: ${tied(low.now)} (${show(low.now)}).`, '',
-    `Wszystkie powiaty i mapa: ${x.rankingUrl}`, `Co się zmieniło w rok: ${x.newsUrl}`, '',
+    `Wszystkie powiaty i mapa: ${x.rankingUrl}`, `Tabela i mapa do pobrania: ${x.rankingUrl}#pobierz`, `Co się zmieniło w rok: ${x.newsUrl}`, '',
     'Dane i mapę można wykorzystać bezpłatnie z podaniem źródła (GUS, opracowanie faktografia.eu, CC BY 4.0).', '',
     'Pozdrawiam', '```', '',
     '## Liczby dla województw', '', `| Województwo | ${x.entry.year} | ${x.entry.year - 1} | Miejsce (od najwyższej wartości) |`, '|---|---:|---:|---:|', ...regional, '',

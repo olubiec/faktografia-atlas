@@ -41,3 +41,21 @@ export function indexNote(states: IndexStates, urls: readonly string[], done: re
     'Na liście są tylko adresy, których brakuje, oraz tematy na czasie z danymi nowszymi niż ostatnia wizyta Google.',
   ].join(' ');
 }
+
+/** Warunek D7: tyle stron powiatów i miast ma być w Google, zanim wejdą gminy. */
+const READY_SHARE = 0.8;
+
+/** Codzienne zdanie, czy można wpuścić pierwszą partię gmin (D7, D10); robot tylko informuje, włącza właściciel. */
+export function gminyNote(states: IndexStates, urls: readonly string[]): string {
+  if (urls.some((u) => u.includes('/gmina/'))) return '';
+  const counties = urls.filter((u) => /\/(powiat|miasto)\//.test(u));
+  const checked = counties.filter((u) => states.has(u));
+  if (checked.length === 0) return '';
+  const inGoogle = checked.filter((u) => states.get(u)?.indexed).length;
+  const have = `Powiaty i miasta w Google: ${inGoogle} z ${checked.length} sprawdzonych (wszystkich jest ${counties.length}).`;
+  // Bez sprawdzenia większości stron udział mógłby wyjść wysoki przypadkiem.
+  const ready = checked.length >= counties.length * READY_SHARE && inGoogle >= checked.length * READY_SHARE;
+  return ready
+    ? `**${have} Można włączyć pierwszą partię gmin – napisz do Claude „włącz gminy”.**`
+    : `${have} Gminy czekają, aż będzie to co najmniej ${READY_SHARE * 100}%.`;
+}
