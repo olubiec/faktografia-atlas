@@ -1,6 +1,6 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-24). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-25). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
@@ -226,7 +226,7 @@ _i 2006 więcej_
 | 2026-12-23 | miejsca noclegowe na 1000 ludności – hotele, motele, pensjonaty, inne obiekty hotelowe | brak danych na poziomie gmin |
 | 2026-12-23 | udzielone noclegi na 1000 ludności – hotele, motele, pensjonaty, inne obiekty hotelowe | brak danych na poziomie gmin |
 
-_i 10971 więcej_
+_i 10546 więcej_
 
 ## Wdrożone (na stronie)
 
