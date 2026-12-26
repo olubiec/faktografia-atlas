@@ -121,7 +121,7 @@ export function buildUnitPage(unitIn: SlugUnit, profile: PageProfile, ctx: UnitP
   const before = pop ? valueBefore(profile, pop, 10) : null;
   const { best, worst } = extremes(items, ctx);
   const fl = ctx.facts ? factLead(unit, ctx.facts, ctx) : null;
-  // D19: najpierw podstawy (ludność, rodzaj, województwo); tytuł z faktu zostaje dla gmin i jako zapas.
+  // D19: najpierw podstawy (ludność, rodzaj, województwo); tytuł z faktu zostaje jako zapas (D26: gminy też od ludności).
   const basics = ctx.highlights && pop ? placeBasics(unit, heading, { value: pop.value!, year: pop.year! }, ctx.units, ctx.highlights.usedTitles, plainFacts(items, { value: pop.value!, before })) : null;
   const hl = ctx.highlights ? highlightsSection(unit.teryt, heading, { pathByTeryt: ctx.paths.pathByTeryt, ...ctx.highlights, ...(basics?.title ? { usedTitles: undefined } : {}) }) : null;
   const intro = populationSentence(kind, bareName, pop ? { value: pop.value!, year: pop.year!, before } : null);

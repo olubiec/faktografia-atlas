@@ -1,5 +1,8 @@
 {
-  "indexGminy": false,
+  "indexGminy": {
+    "minPopulation": 10000,
+    "minHighlights": 6
+  },
   "libraryRankings": [
     {
       "id": "b60572",
