@@ -137,8 +137,15 @@ test.describe('Mobile Profile Sheet W2.6 (@S15)', () => {
     const search = await page.evaluate(() => window.location.search);
     expect(search).not.toContain('u=');
 
+    // Zamknięcie uruchamia przelot powrotny (nowy ślad, zaczyna się od mapy podniesionej nad arkusz). Czekamy na jego
+    // koniec, a nie określoną liczbę sekund: bez karty graficznej jedna klatka mapy potrafi trwać blisko sekundę.
+    await page.waitForFunction((before) => {
+      const camera = (window as any).__atlas?.camera;
+      return camera?.animating === false && camera.trace[0]?.zoom !== before;
+    }, initialZoom);
+
     // Weryfikacja niezmienionego poziomu powiększenia mapy
-    await expect.poll(() => page.evaluate(() => (window as any).__atlas?.viewState?.zoom)).toEqual(initialZoom);
+    expect(await page.evaluate(() => (window as any).__atlas?.viewState?.zoom)).toEqual(initialZoom);
   });
 
   test('map above sheet responds to touch/pointer interactions (@S15)', async ({ page }) => {
