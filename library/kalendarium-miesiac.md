@@ -20,7 +20,7 @@ _Odświeża robot (2026-12-26). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |   | [**1**](#2026-12-01)<br> | [**2**](#2026-12-02)<br> | [**3**](#2026-12-03)<br> | [**4**](#2026-12-04)<br> | 5 | 6 |
-| [**7**](#2026-12-07)<br>🤖 | [**8**](#2026-12-08)<br> | 9 | [**10**](#2026-12-10)<br> | [**11**](#2026-12-11)<br>⏳ | [**12**](#2026-12-12)<br>⚠️ | [**13**](#2026-12-13)<br>⚠️ |
+| [**7**](#2026-12-07)<br>🤖 | [**8**](#2026-12-08)<br> | 9 | [**10**](#2026-12-10)<br> | [**11**](#2026-12-11)<br> | [**12**](#2026-12-12)<br>⚠️ | [**13**](#2026-12-13)<br>⚠️ |
 | [**14**](#2026-12-14)<br>⚠️ | [**15**](#2026-12-15)<br>⏳⚠️ | [**16**](#2026-12-16)<br>⏳⚠️ | [**17**](#2026-12-17)<br>⚠️ | [**18**](#2026-12-18)<br>⚠️ | [**19**](#2026-12-19)<br>⚠️ | [**20**](#2026-12-20)<br>⚠️ |
 | [**21**](#2026-12-21)<br>⏳📣⚠️ | [**22**](#2026-12-22)<br>⏳📣🤖 | [**23**](#2026-12-23)<br>⏳📣🤖 | [**24**](#2026-12-24)<br>🤖 | [**25**](#2026-12-25)<br>🤖 | [**26**](#2026-12-26)<br>🤖 | 27 |
 | [**28**](#2026-12-28)<br>🤖 | 29 | 30 | 31 |   |   |   |
@@ -187,13 +187,23 @@ _sobota_
 
 **🤖 Nasze działania tego dnia:**
 
-- 🕐 jeszcze nie było przebiegu:
+- ✅ zrobione:
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
   - 02:10 · Pobranie danych GUS do mapy
   - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+- 🕐 jeszcze nie było przebiegu:
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+
+**🧾 Wykonano (wszystkie przebiegi z tego dnia):**
+
+- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51939698444)
+- ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51925801487)
+- ✅ Odświeżenie tego kalendarza · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51907095385)
+- ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51913969739)
+- ✅ SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696) · 3 przebiegi · harmonogram, status · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51927873259)
+- ⚠️ Testy (CI) · 4 przebiegi (✅ 3, ❌ 1) · pull request, push · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51927520099)
 
 ### 2026-12-25
 
@@ -1194,7 +1204,7 @@ _poniedziałek_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50880780213)
-- ⚠️ Odświeżenie tego kalendarza · 93 przebiegi (✅ 83, ❌ 10) · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50857762418)
+- ⚠️ Odświeżenie tego kalendarza · 81 przebiegów (✅ 72, ❌ 9) · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50860932112)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50885998393)
 
 **📣 Pomysły na media w dniu premiery:**
@@ -1657,49 +1667,8 @@ _piątek_
 
 **GUS publikuje:** [Miesięczna informacja o podmiotach gospodarki narodowej w rejestrze REGON - listopad 2026](https://stat.gov.pl/obszary-tematyczne/podmioty-gospodarcze-wyniki-finansowe/zmiany-strukturalne-grup-podmiotow/miesieczna-informacja-o-podmiotach-gospodarki-narodowej-w-rejestrze-regon-listopad-2026,4,119.html)
 
-<details><summary>⏳ 47 czeka na BDL (kliknij, żeby rozwinąć)</summary>
+<details><summary>brak zmiennych (kliknij, żeby rozwinąć)</summary>
 
-- ⏳ 0 - 9 (2026-12-11)
-- ⏳ 10 - 49 (2026-12-11)
-- ⏳ 1000 i więcej (2026-12-11)
-- ⏳ 250 - 999 (2026-12-11)
-- ⏳ 50 - 249 (2026-12-11)
-- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 10 tys. mieszkańców (2026-12-11)
-- ⏳ fundacje, stowarzyszenia i organizacje społeczne na 1000 mieszkańców (2026-12-11)
-- ⏳ instytucje otoczenia biznesu na 10 tys. podmiotów gospodarki narodowej (2026-12-11)
-- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 10 tys. ludności (2026-12-11)
-- ⏳ jednostki nowo zarejestrowane w rejestrze REGON na 1000 ludności (2026-12-11)
-- ⏳ jednostki wykreślone z rejestru REGON na 10 tys. ludności (2026-12-11)
-- ⏳ kobiety (2026-12-11)
-- ⏳ mężczyźni (2026-12-11)
-- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 10 tys. mieszkańców (2026-12-11)
-- ⏳ nowo zarejestrowane fundacje, stowarzyszenia, organizacje społeczne na 1000 mieszkańców (2026-12-11)
-- ⏳ nowo zarejestrowane podmioty gospodarki narodowej w sektorze prywatnym na 10 tys. mieszkańców (2026-12-11)
-- ⏳ ogółem (2026-12-11)
-- ⏳ ogółem (2026-12-11)
-- ⏳ ogółem (2026-12-11)
-- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 10 tys. mieszkańców (2026-12-11)
-- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 osób w wieku produkcyjnym (2026-12-11)
-- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 100 tys. osób w wieku produkcyjnym (2026-12-11)
-- ⏳ osoby fizyczne prowadzące działalność gospodarczą na 1000 ludności (2026-12-11)
-- ⏳ osoby fizyczne prowadzące działalność gospodarczą nowo zarejestrowane w relacji do wyrejestrowanych w rejestrze REGON (2026-12-11)
-- ⏳ podmioty gospodarcze w sekcjach J-N na 1000 mieszkańców (2026-12-11)
-- ⏳ podmioty gospodarcze w usługach wyższego rzędu (sekcje J-R) na 1000 ludności (2026-12-11)
-- ⏳ podmioty gospodarki narodowej działające w sektorze rolno-spożywczym (2026-12-11)
-- ⏳ podmioty gospodarki narodowej o liczbie pracujących powyżej 49 osób na 10 tys. mieszkańców (2026-12-11)
-- ⏳ podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców (2026-12-11)
-- ⏳ podmioty na 1000 mieszkańców w wieku produkcyjnym (2026-12-11)
-- ⏳ podmioty nowo zarejestrowane na 10 tys. ludności w wieku produkcyjnym (2026-12-11)
-- ⏳ podmioty wpisane do rejestru na 1000 ludności (2026-12-11)
-- ⏳ podmioty wpisane do rejestru REGON na 10 tys. ludności (2026-12-11)
-- ⏳ pozostałe budynki niemieszkalne (PKOB 127) (2026-12-11)
-- ⏳ spółki handlowe z udziałem kapitału zagranicznego na 10 tys. ludności (2026-12-11)
-- ⏳ styczeń – mediana wieku – ogółem (2026-12-11)
-- ⏳ udział fundacji, stowarzyszeń i organizacji społecznych w ogólnej liczbie podmiotów gospodarki narodowej (2026-12-11)
-- ⏳ udział mieszkań oddanych do użytkowania w nowych budynkach jednorodzinnych w łącznej liczbie mieszkań oddanych do użytkowania w nowych budynkach mieszkalnych (2026-12-11)
-- ⏳ udział mieszkań oddanych do użytkowania w nowych budynkach wielorodzinnych w łącznej liczbie mieszkań oddanych do użytkowania w nowych budynkach mieszkalnych (2026-12-11)
-- ⏳ udział nowo zarejestrowanych podmiotów sektora kreatywnego w liczbie nowo zarejestrowanych podmiotów ogółem (2026-12-11)
-- … i 7 kolejnych
 
 </details>
 
