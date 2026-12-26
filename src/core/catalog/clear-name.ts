@@ -16,16 +16,21 @@ export interface NameRules {
 
 export type NamedVariable = { id: string; n: string; c?: string };
 
-const compiled = new WeakMap<NameRules, [RegExp, string][]>();
-function rulesOf(names: NameRules): [RegExp, string][] {
+interface Compiled { replace: [RegExp, string][]; topics: { start: string; rule: string[] }[] }
+/** Słownik przygotowany raz: nazwy dostaje naraz ok. 3700 wskaźników, a strona nie może w tym czasie stanąć. */
+const compiled = new WeakMap<NameRules, Compiled>();
+function rulesOf(names: NameRules): Compiled {
   const hit = compiled.get(names);
   if (hit) return hit;
-  const list = names.replace.map(([re, to]): [RegExp, string] => [new RegExp(re!, 'gu'), to!]);
+  const list: Compiled = {
+    replace: names.replace.map(([re, to]) => [new RegExp(re!, 'gu'), to!]),
+    topics: names.topics.map((rule) => ({ start: normalize(rule[0]!), rule })),
+  };
   compiled.set(names, list);
   return list;
 }
 
-const polish = (s: string, names: NameRules) => rulesOf(names).reduce((t, [re, to]) => t.replace(re, to), s).replace(/\s{2,}/g, ' ').trim();
+const polish = (s: string, names: NameRules) => rulesOf(names).replace.reduce((t, [re, to]) => t.replace(re, to), s).replace(/\s{2,}/g, ' ').trim();
 const upperFirst = (s: string) => s.charAt(0).toLocaleUpperCase('pl') + s.slice(1);
 
 /** „ogółem – do 40 m²” → „do 40 m²”; „rynek wtórny – ogółem” → „rynek wtórny”; samo „ogółem” → pusty napis. */
@@ -35,7 +40,7 @@ const withoutTotals = (s: string) =>
 /** Nazwa z szablonu tematu albo null, gdy temat go nie ma. */
 function fromTopic(v: NamedVariable, names: NameRules): string | null {
   const topic = normalize((v.c ?? '').split(' > ').pop() ?? '');
-  const rule = names.topics.find(([start]) => topic.startsWith(normalize(start!)));
+  const rule = rulesOf(names).topics.find(({ start }) => topic.startsWith(start))?.rule;
   if (!rule) return null;
   const inner = withoutTotals(polish(v.n, names));
   if (!inner) return rule[2] ?? null;
@@ -64,7 +69,7 @@ export function nameProblem(name: string): string | null {
 }
 
 /** Nazwa ręcznie sprawdzona przechodzi zawsze, pozostałe – gdy nie mają cech tabeli GUS. */
-export const hasClearName = (v: NamedVariable, names: NameRules): boolean => v.id in names.ids || nameProblem(clearName(v, names)) === null;
+export const hasClearName = (v: NamedVariable, names: NameRules, name = clearName(v, names)): boolean => v.id in names.ids || nameProblem(name) === null;
 
 const PER = /\s+na (?:1000|10 tys\.|100 tys\.) (?:mieszkańców|osób w wieku produkcyjnym)$/u;
 /** Nazwa na kartę wyróżnika: jednostka stoi już przy liczbie, a karty przeliczają „na 10 tys.” na „na 1000”. */

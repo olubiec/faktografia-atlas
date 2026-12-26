@@ -4,7 +4,9 @@ import { escapeAttr as attr, escapeHtml as text } from './html';
 import { a, breadcrumbLd, crumbNav, H2, renderDocument, SECTION, type PageAssets } from './page-template';
 import { median, LEVELS } from './ranking-page';
 import { filterForm, TABLE } from './ranking-table';
-import { datasetLd, H1 } from './ranking-template';
+import { datasetLd } from './dataset-ld';
+import { csvSrc, downloadsSection, monthlyCsv } from './downloads';
+import { H1 } from './ranking-template';
 import { plNumber, showValue } from './sentences';
 import type { SlugUnit, UnitPaths } from './slug';
 
@@ -62,7 +64,7 @@ export function monthlySentences(file: MonthlyFile, ctx: Pick<MonthlyContext, 'u
   return out;
 }
 
-export interface MonthlyPage { path: string; title: string; description: string; lead: string[]; answers: { q: string; a: string }[]; rows: MonthlyRow[]; period: string; html: string; indexable: boolean; lastmod: string }
+export interface MonthlyPage { path: string; title: string; description: string; lead: string[]; answers: { q: string; a: string }[]; rows: MonthlyRow[]; period: string; html: string; indexable: boolean; lastmod: string; csv: string }
 
 /** Jedna strona; null, gdy w pliku nie ma danych tego poziomu. */
 export function buildMonthlyPage(file: MonthlyFile, level: MonthlyLevel, ctx: MonthlyContext, assets: PageAssets): MonthlyPage | null {
@@ -109,12 +111,13 @@ ${rows.map(tr).join('\n')}
 </tbody></table></div></section>
 <section aria-labelledby="pytania-h" class="${SECTION}"><h2 id="pytania-h" class="${H2}">Pytania i odpowiedzi</h2>
 ${answers.map((x) => `<h3 class="mt-6 font-bold">${text(x.q)}</h3><p class="mt-2 max-w-prose">${text(x.a)}</p>`).join('\n')}</section>
+${downloadsSection({ path, title, period: now, map: null })}
 <section aria-labelledby="o-danych" class="${SECTION}"><h2 id="o-danych" class="${H2}">O danych</h2>
 <p class="mt-3 max-w-prose">Stopa bezrobocia rejestrowanego to udział osób zarejestrowanych w urzędach pracy wśród aktywnych zawodowo. Zimą zwykle rośnie, a latem spada, dlatego najlepiej porównywać ten sam miesiąc rok do roku. Strona pokazuje najnowszy miesiąc, który GUS udostępnił w Banku Danych Lokalnych.</p>
 <ul class="mt-3 flex flex-wrap gap-x-6"><li>${a(monthlyPath(other), `Bezrobocie ${WHERE[other]} co miesiąc`)}</li><li>${a(ctx.yearly[level], 'Ranking roczny i mapa')}</li></ul></section>`;
-  const ld = datasetLd({ h1: title, description, path, lastmod: file.fetchedAt, scopeName: 'Polska', indicatorName: 'Stopa bezrobocia rejestrowanego', unit: file.unit }, period);
+  const ld = datasetLd({ h1: title, description, path, lastmod: file.fetchedAt, scopeName: 'Polska', indicatorName: 'Stopa bezrobocia rejestrowanego', unit: file.unit }, period, csvSrc(path));
   const doc = { path, title, description, indexable: true, lastmod: file.fetchedAt, ld: [ld, breadcrumbLd(crumbs)] };
-  return { path, title, description, lead, answers, rows, period, html: renderDocument(doc, main, assets), indexable: true, lastmod: file.fetchedAt };
+  return { path, title, description, lead, answers, rows, period, html: renderDocument(doc, main, assets), indexable: true, lastmod: file.fetchedAt, csv: monthlyCsv(rows, file, ctx.units, level) };
 }
 
 /** Obie strony; bez pliku robota (pierwsza noc po wdrożeniu) – żadnej. */

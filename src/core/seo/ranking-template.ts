@@ -2,7 +2,9 @@
 import type { Feature } from 'geojson';
 import type { IndicatorValues } from '../profile/profile';
 import { escapeHtml as text } from './html';
-import type { LdObject } from './json-ld';
+import { datasetLd } from './dataset-ld';
+import { csvSrc, downloadsSection, MAPS_PATH, rankingCsv, type DownloadFiles } from './downloads';
+import { renderMapsPage, type MapEntry } from './maps-page';
 import { a, breadcrumbLd, crumbNav, H2, mapButton, renderDocument, SECTION, type PageAssets } from './page-template';
 import { comparableSeries, libraryLevels, type LibraryRanking } from './library-ranking';
 import { buildRankingPage, LEVELS, RANKING_ROOT, rankingPath, type RankingContext, type RankingPage, type RankingSpec } from './ranking-page';
@@ -19,9 +21,8 @@ import { shortIndicatorName, unitHeading } from './sentences';
 import { absoluteUrl } from './site';
 import type { SlugUnit } from './slug';
 
-const LICENSE_URL = 'https://creativecommons.org/licenses/by/4.0/';
 export const H1 = 'mt-6 text-3xl md:text-4xl font-extrabold leading-tight break-words';
-export { TABLE };
+export { datasetLd, TABLE };
 
 /** Wszystkie rankingi: 3 poziomy na wskaźnik + ranking gmin w każdym województwie; zmienne z biblioteki tylko do `minLevel`, w Polsce. */
 export function rankingSpecs(indicators: RankingContext['indicators'], units: readonly SlugUnit[], library: readonly LibraryRanking[] = []): RankingSpec[] {
@@ -38,29 +39,6 @@ export function rankingSpecs(indicators: RankingContext['indicators'], units: re
 /** Nagłówki wszystkich jednostek (powtórzone nazwy gmin z rodzajem i powiatem). */
 export function rankingHeadings(units: readonly SlugUnit[]): Map<string, string> {
   return new Map(units.map((u) => [u.teryt, unitHeading(u, units)]));
-}
-
-type DatasetPage = Pick<RankingPage, 'h1' | 'description' | 'path' | 'lastmod' | 'scopeName' | 'indicatorName' | 'unit'>;
-
-/** Dataset dla Google; `period` = rok („2025”) albo miesiąc („2026-11”). */
-export function datasetLd(page: DatasetPage, period: string | null): LdObject {
-  return {
-    '@context': 'https://schema.org',
-    '@type': 'Dataset',
-    name: page.h1,
-    description: page.description,
-    url: absoluteUrl(page.path),
-    license: LICENSE_URL,
-    isAccessibleForFree: true,
-    inLanguage: 'pl-PL',
-    creator: { '@type': 'Organization', name: 'Główny Urząd Statystyczny', url: 'https://stat.gov.pl' },
-    publisher: { '@type': 'Organization', name: 'Faktografia', url: absoluteUrl('/') },
-    isBasedOn: 'https://bdl.stat.gov.pl',
-    dateModified: page.lastmod,
-    ...(period === null ? {} : { temporalCoverage: period }),
-    spatialCoverage: { '@type': 'Place', name: page.scopeName },
-    variableMeasured: { '@type': 'PropertyValue', name: page.indicatorName, unitText: page.unit },
-  };
 }
 
 /** „Pytania i odpowiedzi” (D12): zwykłe h3 + p, bez znaczników FAQPage. */
@@ -87,7 +65,7 @@ type InsightLinks = Pick<RankingContext, 'paths' | 'headings'> & Partial<Pick<Ra
 const filterOptions = (links?: InsightLinks): FilterOptions => (links?.units ?? []).filter((u) => u.level === 'woj').map((u) => [u.teryt, u.name]);
 
 /** Pełny dokument strony rankingu; `insights` (W42-S13) to sekcja „Co ciekawego”. Długa tabela (powiaty, gminy) jest na końcu, 16 województw – zaraz pod mapą. */
-export function renderRankingPage(page: RankingPage, assets: PageAssets, insights: readonly RankingInsight[] = [], links?: InsightLinks, extras?: RankingExtras): string {
+export function renderRankingPage(page: RankingPage, assets: PageAssets, insights: readonly RankingInsight[] = [], links?: InsightLinks, extras?: RankingExtras, files?: DownloadFiles): string {
   const [b, level] = [extras?.background, page.spec.level];
   const table = rankingTable(page, filterOptions(links));
   const insightsHtml = links ? insightsSection(insights, links.headings, links.paths) : '';
@@ -97,7 +75,7 @@ export function renderRankingPage(page: RankingPage, assets: PageAssets, insight
 <p class="mt-4 max-w-prose">${page.lead.map(text).join(' ')}</p>
 ${noteHtml(page.note)}${extras?.finder && level !== 'woj' ? finderForm(level, extras.finder) : ''}
 ${b ? scaleBlock(b) : ''}
-<p class="mt-6 flex flex-wrap gap-x-6 gap-y-3">${mapButton(page.mapHref, 'Zobacz na mapie', 'mt-0')}${long ? a('#tabela', 'Przejdź do tabeli') : ''}</p>
+<p class="mt-6 flex flex-wrap gap-x-6 gap-y-3">${mapButton(page.mapHref, 'Zobacz na mapie', 'mt-0')}${long ? a('#tabela', 'Przejdź do tabeli') : ''}${files ? a('#pobierz', files.map ? 'Pobierz mapę i tabelę' : 'Pobierz tabelę') : ''}</p>
 ${mapFigure(page)}
 ${long ? '' : `${insightsHtml}\n${table}`}
 ${aboutSection(page.explanation, 'O wskaźniku')}
@@ -105,9 +83,10 @@ ${b ? trendSection(b) : ''}
 ${b ? areasSection(b) : ''}
 ${long ? insightsHtml : ''}
 ${answersSection(page)}
+${files ? downloadsSection(files) : ''}
 ${long ? table : ''}
 ${page.related.map((r) => linkList(r.id, r.title, r.links)).join('\n')}`;
-  return renderDocument({ ...page, ld: [datasetLd(page, page.year === null ? null : String(page.year)), breadcrumbLd(page.crumbs)] }, main, assets);
+  return renderDocument({ ...page, ld: [datasetLd(page, page.year === null ? null : String(page.year), files && csvSrc(page.path)), breadcrumbLd(page.crumbs)] }, main, assets);
 }
 
 type IndexIndicator = RankingContext['indicators'][number];
@@ -125,7 +104,7 @@ export function rankingIndexSection(indicators: readonly IndexIndicator[], headi
 }
 
 /** Spis rankingów `/ranking`. */
-export function renderRankingIndex(indicators: readonly IndexIndicator[], lastmod: string, assets: PageAssets, library: readonly LibraryRanking[] = []): string {
+export function renderRankingIndex(indicators: readonly IndexIndicator[], lastmod: string, assets: PageAssets, library: readonly LibraryRanking[] = [], maps = false): string {
   const count = indicators.length + library.length;
   const crumbs = [
     { teryt: '', name: 'Faktografia', path: '/' },
@@ -133,7 +112,7 @@ export function renderRankingIndex(indicators: readonly IndexIndicator[], lastmo
   ];
   const main = `${crumbNav(crumbs)}
 <h1 class="${H1}">Rankingi wskaźników GUS</h1>
-<p class="mt-4 max-w-prose">Ranking województw, powiatów i gmin dla ${count} wskaźników z Banku Danych Lokalnych GUS: ludność, rynek pracy, budżety gmin, mieszkania, środowisko i kultura.</p>
+<p class="mt-4 max-w-prose">Ranking województw, powiatów i gmin dla ${count} wskaźników z Banku Danych Lokalnych GUS: ludność, rynek pracy, budżety gmin, mieszkania, środowisko i kultura.</p>${maps ? `\n<p class="mt-3">${a(MAPS_PATH, 'Mapy Polski do pobrania (PNG i tabele)')}</p>` : ''}
 ${rankingIndexSection(indicators, 'lista', library)}`;
   const doc = {
     path: RANKING_ROOT,
@@ -157,6 +136,8 @@ export interface BuiltRankingPage {
   mapSvg?: string;
   /** Rysunek SVG obrazka do udostępnień; generator zamienia go na PNG pod `rankingImageSrc(path)`. */
   imageSvg?: string;
+  /** Tabela do pobrania pod `csvSrc(path)` (D25). */
+  csv?: string;
   /** Plik wyszukiwarki miejsca (JSON) do zapisania pod `finderFile(path)`: rankingi powiatów i gmin w Polsce. */
   finder?: string;
 }
@@ -182,6 +163,7 @@ export function buildRankingSite(
   geo?: RankingGeo,
 ): BuiltRankingPage[] {
   const pages: BuiltRankingPage[] = [];
+  const maps: MapEntry[] = [];
   for (const spec of rankingSpecs(ctx.indicators, ctx.units, ctx.library)) {
     const all = values[spec.indicatorId];
     if (!all) throw new Error(`Brak public/data/values/${spec.indicatorId}.json`);
@@ -190,12 +172,16 @@ export function buildRankingSite(
     const input = mapInput(page, geo);
     const image = input && ctx.images && page.indexable ? { image: rankingImageSrc(page.path) } : {};
     const { extras, finder } = rankingExtras(page, v, ctx);
+    const ind = ctx.indicators.find((i) => i.id === spec.indicatorId) ?? ctx.library!.find((l) => l.id === spec.indicatorId)!;
+    const files: DownloadFiles | undefined = page.year === null ? undefined : { path: page.path, title: page.h1, period: String(page.year), map: !input ? null : 'image' in image ? 'png' : 'svg', ...(input ? { alt: rankingMapAlt(input) } : {}) };
+    if (files?.map && spec.level !== 'gmi') maps.push({ ...files, name: page.indicatorName, group: (ind as { group?: string }).group ?? null, level: spec.level });
     // Bez pliku mapy strona nie pokazuje obrazka (żadnych linków do nieistniejących plików).
-    const html = renderRankingPage(input ? { ...page, ...image } : { ...page, mapValues: [] }, assets, insightsFor(spec, page.year, v, { ...ctx, indicators: [...ctx.indicators, ...(ctx.library ?? [])] }), ctx, extras);
-    pages.push({ path: page.path, html, indexable: page.indexable, lastmod: page.lastmod, level: spec.level, ...(input ? { mapSvg: rankingMapSvg(input) } : {}), ...(input && 'image' in image ? { imageSvg: rankingImageSvg(input) } : {}), ...(finder ? { finder } : {}) });
+    const html = renderRankingPage(input ? { ...page, ...image } : { ...page, mapValues: [] }, assets, insightsFor(spec, page.year, v, { ...ctx, indicators: [...ctx.indicators, ...(ctx.library ?? [])] }), ctx, extras, files);
+    pages.push({ path: page.path, html, indexable: page.indexable, lastmod: page.lastmod, level: spec.level, ...(input ? { mapSvg: rankingMapSvg(input) } : {}), ...(input && 'image' in image ? { imageSvg: rankingImageSvg(input) } : {}), ...(finder ? { finder } : {}), ...(files ? { csv: rankingCsv(page, v, ctx, ind.higherIsBetter) } : {}) });
   }
   const lastmod = pages.map((p) => p.lastmod).sort().at(-1) ?? new Date(0).toISOString();
-  pages.push({ path: RANKING_ROOT, html: renderRankingIndex(ctx.indicators, lastmod, assets, ctx.library), indexable: true, lastmod, level: null });
+  if (maps.length) pages.push({ path: MAPS_PATH, html: renderMapsPage(maps, lastmod, assets), indexable: true, lastmod, level: null });
+  pages.push({ path: RANKING_ROOT, html: renderRankingIndex(ctx.indicators, lastmod, assets, ctx.library, maps.length > 0), indexable: true, lastmod, level: null });
   return pages;
 }
 

@@ -6,6 +6,7 @@ import { rankUnits, type RankedUnit } from '../ranking/ranking';
 import type { Unit } from '../units/types';
 import { placeIn, plNumber, shortIndicatorName, showValue } from './sentences';
 import { indicatorSlug, slugify, type SlugUnit, type UnitPaths } from './slug';
+import type { GminyGate } from './sitemap';
 import type { MapValue } from './ranking-map';
 import { rankingTitle } from './ranking-title';
 import { rankingDescriptions } from './ranking-description';
@@ -48,8 +49,8 @@ export interface RankingContext {
   headings: ReadonlyMap<string, string>;
   indicators: readonly PageIndicator[];
   explanations: readonly RankingExplanation[];
-  /** D7: rankingi gmin trafiają do Google razem ze stronami gmin. */
-  indexGminy: boolean;
+  /** D7: rankingi gmin trafiają do Google razem ze stronami gmin; przy progu D10 tylko ogólnopolskie. */
+  indexGminy: GminyGate;
   /** Zmienne z biblioteki z plikiem wartości (W41-S11); brak = tylko wskaźniki główne. */
   library?: readonly LibraryRanking[];
   /** Bezrobocie co miesiąc (monthly-page.ts): poziom → adres strony, linkowanej z rankingu rocznego. */
@@ -211,7 +212,7 @@ export function buildRankingPage(spec: RankingSpec, values: IndicatorValues, ctx
       { teryt: '', name: h1, path: spec.path },
     ],
     related,
-    indexable: ranked.length > 0 && (spec.level !== 'gmi' || ctx.indexGminy),
+    indexable: ranked.length > 0 && (spec.level !== 'gmi' || ctx.indexGminy === true || (ctx.indexGminy !== false && !voiv)),
     lastmod: values.fetchedAt,
   };
 }

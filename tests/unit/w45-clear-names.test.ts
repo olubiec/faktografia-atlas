@@ -34,6 +34,15 @@ describe('W45 zrozumiałe nazwy wskaźników', () => {
     expect(buildRegistry([], file).all.find((i) => i.id === 'b1612083')?.name).toBe('Mieszkania z łazienką');
   });
 
+  it('słownik jest przygotowywany raz na cały spis, nie przy każdym wskaźniku (telefon nie może stanąć)', () => {
+    let reads = 0;
+    const counted = { ids: {}, replace: [], get topics() { reads++; return [['Zasoby', 'Mieszkania: {n}', 'Mieszkania']]; } };
+    const variables = Array.from({ length: 500 }, (_, i) => ({ id: String(i), n: `cecha ${i}`, u: 'szt.', c: 'Zasoby', lv: [], y: [] }));
+    const out = withClearNames({ variables } as unknown as Parameters<typeof withClearNames>[0], counted)!;
+    expect(out.variables[7]!.t).toBe('Mieszkania: cecha 7');
+    expect(reads).toBe(1);
+  });
+
   it('bez słownika (błąd sieci) spis zostaje bez zmian', () => {
     const file = { variables: [v('1', 'ludność')] };
     expect(withClearNames(file, null)).toBe(file);

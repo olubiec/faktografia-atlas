@@ -118,11 +118,11 @@ async function main() {
     const doneDates = db.parseDoneDates(bodies, date);
     const hot = await hotPages(vite, urls, date);
     const states = args['dry-run'] ? new Map() : await googleStates(vite, urls);
-    const { indexNote } = await vite.ssrLoadModule('/src/core/seo/index-state.ts');
+    const { indexNote, gminyNote } = await vite.ssrLoadModule('/src/core/seo/index-state.ts');
     const batch = db.pickDailyBatch({ urls, done, date, hot: hot?.hot ?? [], doneDates, lastmod, states });
     const today = new Set(hot ? batch.map((u) => hot.hp.indicatorOfUrl(u, hot.indicators)).filter(Boolean) : []);
     const hotNote = hot ? hot.hp.hotNote(hot.topics, hot.indicators, today) : '';
-    const note = [indexNote(states, urls, done), hotNote].filter(Boolean).join('\n\n');
+    const note = [indexNote(states, urls, done), gminyNote(states, urls), hotNote].filter(Boolean).join('\n\n');
 
     const out = args['out-dir'];
     await mkdir(out, { recursive: true });
