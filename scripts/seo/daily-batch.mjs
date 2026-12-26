@@ -31,17 +31,19 @@ async function issueBodies(label) {
 
 // Zadanie w CI ma 15 min; po 8 min lista powstaje z tego, co udało się sprawdzić.
 const INSPECT_BUDGET_MS = 8 * 60_000;
+// Jedno pytanie trwa ok. 6 s: przy 5 naraz w 8 min mieściło się 380 adresów, przy 20 mieści się ok. 1500 (limit Google: 600 na minutę, 2000 na dobę).
+const INSPECT_CONCURRENCY = 20;
 
 /** Stan wszystkich adresów z mapy w Google (D20). Brak sekretu lub błąd → pusta mapa: lista jak dawniej. */
-async function googleStates(vite, urls) {
-  const { indexStates } = await vite.ssrLoadModule('/src/core/seo/index-state.ts');
+async function googleStates(vite, urls, date) {
+  const { indexStates, inspectionOrder } = await vite.ssrLoadModule('/src/core/seo/index-state.ts');
   const account = optionalAccount();
   if (!account || urls.length === 0) {
     warn('stan w Google nieznany (brak sekretu GSC_SERVICE_ACCOUNT albo mapy strony); lista bez sprawdzenia indeksu.');
     return new Map();
   }
   try {
-    return indexStates(await inspectAll(await accessToken(account), urls, { budgetMs: INSPECT_BUDGET_MS }));
+    return indexStates(await inspectAll(await accessToken(account), inspectionOrder(urls, date), { budgetMs: INSPECT_BUDGET_MS, concurrency: INSPECT_CONCURRENCY }));
   } catch (err) {
     warn(`stan w Google nieznany (${err.message}); lista bez sprawdzenia indeksu.`);
     return new Map();
@@ -117,12 +119,12 @@ async function main() {
     const done = bodies.flatMap((b) => db.parseCheckedUrls(b));
     const doneDates = db.parseDoneDates(bodies, date);
     const hot = await hotPages(vite, urls, date);
-    const states = args['dry-run'] ? new Map() : await googleStates(vite, urls);
-    const { indexNote, gminyNote } = await vite.ssrLoadModule('/src/core/seo/index-state.ts');
+    const states = args['dry-run'] ? new Map() : await googleStates(vite, urls, date);
+    const { indexNote, gminyNote, withoutGminy } = await vite.ssrLoadModule('/src/core/seo/index-state.ts');
     const batch = db.pickDailyBatch({ urls, done, date, hot: hot?.hot ?? [], doneDates, lastmod, states });
     const today = new Set(hot ? batch.map((u) => hot.hp.indicatorOfUrl(u, hot.indicators)).filter(Boolean) : []);
     const hotNote = hot ? hot.hp.hotNote(hot.topics, hot.indicators, today) : '';
-    const note = [indexNote(states, urls, done), gminyNote(states, urls), hotNote].filter(Boolean).join('\n\n');
+    const note = [indexNote(states, withoutGminy(urls), done), gminyNote(states, urls), hotNote].filter(Boolean).join('\n\n');
 
     const out = args['out-dir'];
     await mkdir(out, { recursive: true });

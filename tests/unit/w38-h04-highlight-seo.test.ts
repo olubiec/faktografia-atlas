@@ -25,6 +25,7 @@ const unit = (teryt: string) => units.find((u) => u.teryt === teryt)!;
 const index = buildMainIndex([shard]);
 const hlCtx = (extra: Partial<HighlightsContext> = {}): HighlightsContext => ({ shard, names, index, ...extra });
 const page = (teryt: string, extra: Partial<HighlightsContext> = {}) => buildUnitPage(unit(teryt), profile, { ...base, highlights: hlCtx(extra) });
+const pageWithoutPopulation = (teryt: string, extra: Partial<HighlightsContext> = {}) => buildUnitPage(unit(teryt), { ...profile, units: { ...profile.units, [teryt]: profile.units[teryt]!.filter((i) => i.indicatorId !== 'population') } }, { ...base, highlights: hlCtx(extra) });
 const ASSETS = { css: ['/assets/index.css'] };
 const render = (teryt: string, p = page(teryt)) => renderUnitPage({ ...p, level: unit(teryt).level, centroid: null }, ASSETS);
 
@@ -40,12 +41,13 @@ describe('W38-H04 tytuł i opis z faktu głównego', () => {
   });
 
   it('Wieliczka: tytuł z faktu głównego ≤ 65 znaków; bez krótkiej formy i za długi – fallback pageTitle', () => {
-    const p = page('1219053');
+    // D26: strona gminy zaczyna tytuł od ludności, więc tytuł z faktu (zapas) sprawdzamy na profilu bez ludności.
+    const p = pageWithoutPopulation('1219053');
     expect(p.title).toBe('Gmina Wieliczka: zwiedzający muzea – 11. miejsce w Polsce');
     expect(p.title.length).toBeLessThanOrEqual(65);
     // Fakt M bez krótkiej formy i z długą nazwą tematu → żaden kandydat nie mieści się w 65 znakach.
     const long: HighlightsShard = { ...shard, ind: shard.ind.map((x) => (x[0] === 'b1243' ? ['bx', 'Bardzo długa i techniczna nazwa zmiennej z katalogu GUS bez krótkiej formy', x[2], x[3], x[4], x[5]] : x)) };
-    const lp = page('1219053', { shard: long });
+    const lp = pageWithoutPopulation('1219053', { shard: long });
     // Od W40-S03: zamiast ogólnego pageTitle bierzemy tytuł z innego faktu miejsca (placeTitle).
     expect(lp.title).not.toContain('Bardzo długa');
     expect(lp.title.startsWith('Gmina Wieliczka')).toBe(true);

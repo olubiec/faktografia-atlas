@@ -18,7 +18,7 @@ const num = (v: string) => Number(v.replace(/[^\d,−-]/g, '').replace(',', '.')
 
 describe('W41-S11 config/seo.json – lista libraryRankings', () => {
   it('pierwszy wpis b60572 (dalsze: w45-package3): zmienna 60572, poziomy woj i pow (minLevel pow), temat i lider do tytułu', () => {
-    expect(seo.indexGminy).toBe(false);
+    expect(seo.indexGminy).toEqual({ minPopulation: 10_000, minHighlights: 6 }); // D26: pierwsza partia gmin
     const entry = seo.libraryRankings[0]!;
     expect(entry).toMatchObject({ id: 'b60572', bdlVarId: 60572, unit: 'm²', minLevel: 'pow', topic: 'Powierzchnia mieszkania', leader: 'Największe mieszkania' });
     expect(entry.seeAlso).toEqual(['dwelling-area-per-person']);

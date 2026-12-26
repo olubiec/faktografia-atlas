@@ -55,8 +55,8 @@ describe('W40-S03 tytuł: ludność, województwo, GUS i rok', () => {
     expect(basicsTitle(unit('1219'), 'Powiat wielicki', { value: 146697, year: 2025 }, 'małopolskie', new Set(seen))).toBeNull();
   });
 
-  it('gmina zostaje przy tytule z faktu (H04); bez ludności w profilu – też tytuł z faktu', () => {
-    expect(build('1219053').title).toBe('Gmina Wieliczka: zwiedzający muzea – 11. miejsce w Polsce');
+  it('gmina też od ludności (D26); bez ludności w profilu – tytuł z faktu', () => {
+    expect(build('1219053').title).toBe('Gmina Wieliczka – 70 tys. mieszkańców, powiat wielicki (GUS 2025)');
     expect((profile.units['1217'] ?? []).some((i) => i.indicatorId === 'population')).toBe(false);
     expect(build('1217').title.startsWith('Powiat tatrzański: ')).toBe(true);
   });

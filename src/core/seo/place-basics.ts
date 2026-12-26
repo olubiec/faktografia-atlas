@@ -36,17 +36,40 @@ const capitalOf = (woj: string) => {
   return c.length > 1 ? `stolice ${c.join(' i ')}` : c.length ? `stolica ${c[0]}` : '';
 };
 
+/** Ludność gminy do tytułu: poniżej 10 tys. z jednym miejscem po przecinku („8,7 tys.”), bo „9 tys.” zaokrąglałoby za mocno. */
+const gminaPopulation = (v: number) => (v < 9950 ? `${plNumber(Math.round(v / 100) / 10, v % 1000 >= 50 && v % 1000 < 950 ? 1 : 0)} tys.` : roundedPopulation(v));
+
+/**
+ * Warianty tytułu gminy (D26). Gmina miejska to samo miasto, więc sama nazwa („Ciechanów”), tak jak ludzie szukają.
+ * Wiejska i miejsko-wiejska zostają „Gminą …”: liczba dotyczy całej gminy, a nie miasta.
+ */
+function gminaTitles(unit: SlugUnit, heading: string, population: number, gus: string, county: string): string[] {
+  const n = gminaPopulation(population);
+  const kind = unitKind(unit.teryt, unit.level);
+  // Dopisek „(pow. x)” z nagłówka jest zbędny, bo powiat stoi dalej w tytule.
+  const name = kind === 'gmina miejska' ? unit.name : heading.replace(/ \(pow\. [^)]*\)$/, '');
+  const where = county ? [`powiat ${county}`, `pow. ${county}`] : [];
+  return [
+    ...['mieszkańców', 'mieszk.'].flatMap((word) => where.map((w) => `${name} – ${n} ${word}, ${w} ${gus}`)),
+    // Długa nazwa: powiat odróżnia gminy o tej samej nazwie, więc prędzej odpada rok (jest w opisie).
+    ...where.map((w) => `${name} – ${n} mieszkańców, ${w}`),
+    `${heading} – ${n} mieszkańców ${gus}`,
+    `${heading} – ${n} mieszk. ${gus}`,
+  ];
+}
+
 /**
  * Tytuł ≤ 65 znaków „<Nazwa> – <N> tys. mieszkańców, woj. <x> (GUS <rok>)”; województwo z liczbą mieszkańców i stolicą.
- * Gminy: null (tytuł z faktu, H04). null także, gdy każdy wariant jest za długi albo już użyty.
+ * Gmina ma powiat zamiast województwa (D26). null, gdy każdy wariant jest za długi albo już użyty (wtedy tytuł z faktu, H04).
  */
-export function basicsTitle(unit: SlugUnit, heading: string, pop: Population, voivodeship: string, used?: ReadonlySet<string>): string | null {
-  if (unit.level === 'gmi') return null;
+export function basicsTitle(unit: SlugUnit, heading: string, pop: Population, voivodeship: string, used?: ReadonlySet<string>, county = ''): string | null {
   const n = roundedPopulation(pop.value);
   const gus = `(GUS ${pop.year})`;
   const capital = capitalOf(unit.teryt.slice(0, 2));
   const options =
-    unit.level === 'woj'
+    unit.level === 'gmi'
+      ? gminaTitles(unit, heading, pop.value, gus, county)
+      : unit.level === 'woj'
       ? [
           ...(capital ? [`${heading} – ${n} mieszkańców, ${capital} ${gus}`, `${heading} – ${n} mieszk., ${capital} ${gus}`, `Woj. ${bare(unit.name)} – ${n} mieszk., ${capital} ${gus}`] : []),
           `${heading} – ${n} mieszkańców ${gus}`,
@@ -92,7 +115,8 @@ export function basicsDescription(heading: string, pop: Population, where: strin
  */
 export function placeBasics(unit: SlugUnit, heading: string, pop: Population, units: readonly SlugUnit[], used?: Set<string>, plain: readonly string[] = []) {
   const voiv = units.find((u) => u.teryt === unit.teryt.slice(0, 2))?.name ?? '';
-  const title = basicsTitle(unit, heading, pop, voiv, used);
+  const county = unit.level === 'gmi' ? bare(units.find((u) => u.teryt === unit.teryt.slice(0, 4))?.name ?? '') : '';
+  const title = basicsTitle(unit, heading, pop, voiv, used, county);
   if (title) used?.add(title);
   const where = whereSentence(unit, units);
   return { title, description: (cards: readonly HighlightCardModel[]) => basicsDescription(heading, pop, where, cards, plain) };

@@ -22,7 +22,7 @@ const pathOf = (url: string): string => {
 export function priorityOf(url: string): number | null {
   const p = pathOf(url);
   if (p === '') return null;
-  // rankingi i zestawienia gmin są noindex razem ze stronami gmin (D7)
+  // stron, rankingów i zestawień gmin nie zgłaszamy ręcznie: jest ich za dużo, Google bierze je z mapy strony (D26)
   if (/gmin/.test(p)) return null;
   if (p === '/' || p === '/mapa' || p === '/miejsca') return 0;
   if (p.startsWith('/wojewodztwo/')) return 1;
