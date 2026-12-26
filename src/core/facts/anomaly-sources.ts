@@ -10,6 +10,8 @@ import { valenceOf, type Valence } from './valence';
 export interface AnomalySource {
   id: string;
   name: string;
+  /** Nazwa dla czytelnika (config/indicator-names.json, §C10); `name` zostaje do wyboru i usuwania powtórzeń. */
+  label?: string;
   unit: string;
   /** Temat (ostatni człon ścieżki z GUS) – do tego, żeby karty gminy nie powtarzały jednego tematu. */
   topic: string;

@@ -14,17 +14,25 @@ export interface SitemapPage {
   indexable: boolean;
   /** Data danych (ISO); w mapie strony sam dzień. */
   lastmod: string;
+  /** Ludność i liczba wyróżników gminy (próg D10). */
+  population?: number | null;
+  highlights?: number;
 }
 
 /** Przełączniki z config/seo.json. */
 export interface SeoConfig {
-  /** D7: gminy trafiają do Google dopiero po obserwacji powiatów. */
-  indexGminy: boolean;
+  /** D7, D10: gminy trafiają do Google dopiero po obserwacji powiatów; próg wpuszcza je partiami. */
+  indexGminy: GminyGate;
 }
 
-/** Czy strona ma być w Google: dość świeżych danych, a gmina tylko przy włączonym `indexGminy`. */
-export function isIndexed(page: Pick<SitemapPage, 'level' | 'indexable'>, config: SeoConfig): boolean {
-  return page.indexable && (page.level !== 'gmi' || config.indexGminy);
+/** false = żadna gmina, true = wszystkie, próg = partia: tylko gminy większe i z dość wyróżnikami (D10). */
+export type GminyGate = boolean | { minPopulation: number; minHighlights: number };
+
+/** Czy strona ma być w Google: dość świeżych danych, a gmina tylko przy włączonym `indexGminy` albo powyżej progu. */
+export function isIndexed(page: Pick<SitemapPage, 'level' | 'indexable' | 'population' | 'highlights'>, config: SeoConfig): boolean {
+  const gate = config.indexGminy;
+  if (page.level !== 'gmi' || typeof gate === 'boolean') return page.indexable && (page.level !== 'gmi' || gate === true);
+  return page.indexable && (page.population ?? 0) > gate.minPopulation && (page.highlights ?? 0) >= gate.minHighlights;
 }
 
 const xmlText = (s: string) =>

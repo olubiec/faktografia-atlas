@@ -1,5 +1,6 @@
 // Dobór 4–8 wyróżników (docs/CIEKAWOSTKI.md §C5): deterministycznie, z różnorodnością, deduplikacją wskaźników
 // skorelowanych, regułą uczciwości (mocna i słabsza strona) i korektą powszechności faktu głównego.
+import { endsOf } from './scale';
 import type { Level } from '../facts/types';
 import { candidatesFrom, type Candidate } from './candidates';
 import { COMBO, ComboIndex, comboKey, pickCombos, type ComboCandidate } from './combos';
@@ -118,8 +119,11 @@ export function buildHighlights(inp: HighlightsInput): HighlightsBuild {
   const { list, levels } = prepareAll(inp);
   const meta = new Map<string, SourceMeta>();
   const dist = new Map<string, Partial<Record<Level, DistTuple>>>();
+  const scale: NonNullable<HighlightsBuild['scale']> = new Map();
+  const names = new Map(inp.units.map((u) => [u.teryt, u.name]));
   for (const p of list) {
     meta.set(p.meta.id, p.meta);
+    (scale.get(p.meta.id) ?? scale.set(p.meta.id, {}).get(p.meta.id)!)[p.level] = { sorted: p.sorted, ends: endsOf(p.at, p.sorted, (t) => names.get(t) ?? t) };
     (dist.get(p.meta.id) ?? dist.set(p.meta.id, {}).get(p.meta.id) as Partial<Record<Level, DistTuple>>)[p.level] = p.dist;
   }
   const byUnit = new Map<string, Highlight[]>();
@@ -184,5 +188,5 @@ export function buildHighlights(inp: HighlightsInput): HighlightsBuild {
     for (const [t, hs] of result) byUnit.set(t, ordered([...hs, ...(picks.get(t) ?? [])]));
     for (const [t, j] of picks) combos.set(t, j);
   }
-  return { byUnit, combos, meta, dist };
+  return { byUnit, combos, meta, dist, scale };
 }

@@ -2,28 +2,22 @@
 // Obrazek karty (S12) jak w aplikacji (src/view/highlights/HighlightContext.tsx): słupki M/Z/S, skala K/R/T/J
 // (J: miejsce na skali pierwszego wskaźnika pary).
 import type { Level } from '../facts/types';
-import type { HighlightsShard } from '../highlights/codec';
+import { scaleView, shortText, type ScaleEnd, type ScaleView } from '../highlights/scale';
 import { levelWords, num, valueText } from '../highlights/sentences';
-import type { DistTuple, Highlight } from '../highlights/types';
+import type { DistTuple, EndsTuple, Highlight } from '../highlights/types';
 import type { HighlightsSection } from './highlight-page';
 import { escapeAttr as attr, escapeHtml as text } from './html';
 
 export type HighlightVisual =
   /** width w % (null = bez pasków, gdy jest wartość ujemna). */
   | { kind: 'bars'; label: string; rows: { label: string; text: string; width: number | null; me: boolean }[] }
-  /** left w % – środek kropki na skali „najmniej – najwięcej”. */
-  | { kind: 'scale'; label: string; caption: string; left: number };
+  /** Pasek „wyżej niż X% gmin” (core/highlights/scale.ts). */
+  | ({ kind: 'scale'; unit: string } & ScaleView);
 
 const TYPICAL: Record<Level, string> = { gmi: 'typowa gmina', pow: 'typowy powiat', woj: 'typowe województwo' };
 const NEIGHBOUR: Record<Level, string> = { gmi: 'sąsiednia gmina', pow: 'sąsiedni powiat', woj: 'sąsiednie województwo' };
 const short = (v: number, unit: string) => (unit.length <= 3 ? valueText(v, unit) : num(v));
 const round1 = (x: number) => Math.round(x * 10) / 10;
-
-/** Rozkład kraju wskaźnika karty z pliku województwa (do skali K/R/T). */
-export function distOf(shard: HighlightsShard, h: Highlight): DistTuple | null {
-  const i = h.indicatorId === null ? -1 : shard.ind.findIndex((x) => x[0] === h.indicatorId);
-  return i < 0 ? null : (shard.dist[h.level]?.[String(i)] ?? null);
-}
 
 function barsOf(rows: { label: string; value: number; me?: boolean }[], unit: string, label: string): HighlightVisual {
   const max = Math.max(...rows.map((r) => r.value));
@@ -35,20 +29,8 @@ function barsOf(rows: { label: string; value: number; me?: boolean }[], unit: st
   };
 }
 
-/** Pozycja 0–1 na skali: z miejsca w rankingu (K), inaczej z rozkładu kraju. */
-function position(h: Highlight, dist: DistTuple | null): number | null {
-  const c = h.compare;
-  if (c.kind === 'K' && c.total > 1) {
-    const fromEnd = (c.rank - 1) / (c.total - 1);
-    return c.dir === 1 ? 1 - fromEnd : fromEnd;
-  }
-  if (dist && dist[2] > dist[1]) return Math.min(1, Math.max(0, (h.value - dist[1]) / (dist[2] - dist[1])));
-  if (c.kind === 'R' || c.kind === 'J') return c.dir === 1 ? 1 : 0;
-  return c.kind === 'T' ? 0.5 : null;
-}
-
 /** Wiersze słupków albo pozycja kropki karty (czysta logika, bez HTML); null dla W/P. */
-export function highlightVisual(h: Highlight, unit: string, name: string, dist: DistTuple | null): HighlightVisual | null {
+export function highlightVisual(h: Highlight, unit: string, name: string, ctx: { dist: DistTuple | null; ends: EndsTuple | null } | null): HighlightVisual | null {
   const c = h.compare;
   const w = levelWords(h.level);
   const me = { label: name, value: h.value, me: true };
@@ -57,11 +39,8 @@ export function highlightVisual(h: Highlight, unit: string, name: string, dist: 
     case 'R':
     case 'J':
     case 'T': {
-      const x = position(h, dist);
-      if (x === null) return null;
-      const label = `${name}: ${valueText(h.value, unit)}${dist ? `; mediana ${w.genPl} w Polsce: ${valueText(dist[0], unit)}` : ''}`;
-      // Kropka cała w polu także na samym brzegu (1. albo ostatnie miejsce).
-      return { kind: 'scale', label, caption: `${name} wśród wszystkich ${w.genPl} w Polsce`, left: round1(1.5 + x * 97) };
+      const x = scaleView(h, unit, name, ctx?.dist, ctx?.ends);
+      return x && { kind: 'scale', unit, ...x };
     }
     case 'M':
       return barsOf([me, { label: TYPICAL[h.level], value: c.median }], unit, `${name}: ${valueText(h.value, unit)}; mediana ${w.genPl} w Polsce: ${valueText(c.median, unit)}`);
@@ -82,9 +61,11 @@ function visualHtml(v: HighlightVisual | null): string {
   if (!v) return '';
   const open = `<div role="img" aria-label="${attr(v.label)}" class="mt-3 flex flex-col gap-2">`;
   if (v.kind === 'scale') {
-    return `${open}<p class="text-xs text-olowek" aria-hidden="true">${text(v.caption)}</p><div class="relative h-4 w-full" aria-hidden="true">
-<div class="absolute inset-x-0 top-1/2 h-px -translate-y-1/2 bg-linia"></div><div class="absolute top-1/2 size-3 -translate-x-1/2 -translate-y-1/2 bg-tusz" style="left:${v.left}%"></div></div>
-<p class="flex justify-between gap-3 text-xs text-olowek" aria-hidden="true"><span>najmniej</span><span>najwięcej</span></p></div>`;
+    const end = (e: ScaleEnd, align: string) =>
+      `<span class="flex min-w-0 flex-1 flex-col ${align}"><span>${text(e.title)}</span>${e.text === null ? '' : `<span class="font-semibold tabular-nums text-tusz">${text(shortText(e.text, v.unit))}</span>`}${e.place ? `<span class="max-w-full break-words">${text(e.place)}</span>` : ''}</span>`;
+    return `${open}<p class="text-sm font-semibold text-tusz" aria-hidden="true">${text(v.headline)}</p><div class="relative py-1" aria-hidden="true">
+<div class="h-2 w-full bg-kalka"><div class="h-2 bg-tusz" style="width:${Math.max(1, v.at)}%"></div></div><span class="absolute inset-y-0 left-1/2 w-0.5 -translate-x-1/2 bg-olowek"></span></div>
+<div class="flex justify-between gap-3 text-xs text-olowek" aria-hidden="true">${end(v.low, 'items-start')}${v.typical ? end(v.typical, 'items-center text-center') : ''}${end(v.high, 'items-end text-right')}</div></div>`;
   }
   const rows = v.rows.map(
     (r) => `<div class="flex flex-col gap-1" aria-hidden="true"><p class="flex min-w-0 items-baseline justify-between gap-3 text-sm ${r.me ? 'font-semibold text-tusz' : 'text-olowek'}">

@@ -1,12 +1,12 @@
 // Gorące tematy na liście dnia i w IndexNow (W40-S05, docs/SEO.md D18, docs/SEO.md §9.1).
-// Cztery sygnały: premiera GUS (7 dni wstecz), zapowiedź GUS (21 dni naprzód), coroczny szczyt (28 dni naprzód)
+// Pięć sygnałów: nowe dane na stronie (7 dni wstecz), publikacja GUS o temacie (7 dni wstecz), zapowiedź GUS (21 dni naprzód), coroczny szczyt (28 dni naprzód)
 // i temat rosnący w Search Console (trendBoost). Czyste funkcje, bez sieci; adresy bierzemy tylko z mapy strony.
 import { upcomingPeaks, type CalendarPeak } from '../facts/calendar';
 import type { PublicCalendar, PublicPlanned } from '../facts/calendar-public';
 import { hotAllowed } from './daily-batch';
 import { rankingPath } from './ranking-page';
 
-export type HotKind = 'premiera' | 'zapowiedz' | 'szczyt' | 'trend';
+export type HotKind = 'premiera' | 'publikacja' | 'zapowiedz' | 'szczyt' | 'trend';
 export interface HotReason {
   kind: HotKind;
   /** Dzień `RRRR-MM-DD` (premiera, zapowiedź, szczyt); trend bez daty. */
@@ -37,7 +37,7 @@ export interface HotInput {
 export const PREMIERE_DAYS = 7;
 export const PLANNED_DAYS = 21;
 export const PEAK_DAYS = 28;
-const POINTS: Record<HotKind, number> = { premiera: 3, zapowiedz: 2, szczyt: 1, trend: 1 };
+const POINTS: Record<HotKind, number> = { premiera: 3, publikacja: 2, zapowiedz: 2, szczyt: 1, trend: 1 };
 const DAY = 86_400_000;
 
 const isoDay = (d: Date) => d.toISOString().slice(0, 10);
@@ -61,13 +61,17 @@ export function hotTopics({ now, calendar, peaks, trendBoost, indicators, matchP
     const ago = -daysFrom(today, d.date);
     if (ago >= 0 && ago <= PREMIERE_DAYS) add(d.id, 'premiera', d.date);
   }
+  for (const p of calendar?.published ?? []) {
+    const ago = -daysFrom(today, p.date);
+    if (ago >= 0 && ago <= PREMIERE_DAYS) add(p.id, 'publikacja', p.date);
+  }
   for (const p of calendar?.planned ?? []) {
     const ahead = daysFrom(today, p.date);
     if (ahead < 0 || ahead > PLANNED_DAYS || !matchPlanned) continue;
     for (const id of matchPlanned(p)) add(id, 'zapowiedz', p.date);
   }
   for (const peak of upcomingPeaks({ calendarPeaks: peaks }, now, 0, PEAK_DAYS)) {
-    for (const i of indicators) if (i.group === peak.group) add(i.id, 'szczyt', peak.on);
+    for (const i of indicators) if (peak.indicators ? peak.indicators.includes(i.id) : i.group === peak.group) add(i.id, 'szczyt', peak.on);
   }
   for (const [group, boost] of Object.entries(trendBoost)) {
     if (!(boost > 1)) continue;
@@ -90,6 +94,7 @@ const rankingPrefix = (ind: Pick<HotIndicator, 'name'>) => `${rankingPath(ind, '
 /** Wskaźnik, do którego należy adres (ranking albo strona „Nowe dane”), albo null. */
 export function indicatorOfUrl(url: string, indicators: readonly HotIndicator[]): string | null {
   const p = pathOf(url);
+  if (p.startsWith('/bezrobocie/')) return indicators.some((i) => i.id === 'unemployment-rate') ? 'unemployment-rate' : null;
   for (const i of indicators) {
     if (p.startsWith(rankingPrefix(i)) || new RegExp(`^/nowe-dane/${i.id}-\\d{4}$`).test(p)) return i.id;
   }
@@ -112,6 +117,7 @@ export function hotUrls(topics: readonly HotTopic[], urls: readonly string[], in
 const dm = (date?: string) => (date ? `${date.slice(8, 10)}.${date.slice(5, 7)}` : '');
 const LABEL: Record<HotKind, (date?: string) => string> = {
   premiera: (d) => `dane GUS ${dm(d)}`,
+  publikacja: (d) => `publikacja GUS ${dm(d)}`,
   zapowiedz: (d) => `zapowiedź GUS ${dm(d)}`,
   szczyt: (d) => `szczyt ${dm(d)}`,
   trend: () => 'rośnie w wyszukiwarce',

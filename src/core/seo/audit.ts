@@ -57,7 +57,7 @@ export interface AuditOptions {
 }
 
 /** Strony z nagłówka i stopki każdej strony statycznej (page-chrome.ts): istnieją w aplikacji lub w generatorze, więc nie są martwymi linkami. */
-export const CHROME_PATHS = ['/', '/mapa', '/miejsca', '/zestawienia', '/o-projekcie', '/zrodla', '/prywatnosc'] as const;
+export const CHROME_PATHS = ['/', '/mapa', '/miejsca', '/ranking', '/zestawienia', '/o-projekcie', '/zrodla', '/prywatnosc'] as const;
 
 export const TITLE_MAX = 65;
 export const DESCRIPTION_MIN = 70;
@@ -102,7 +102,7 @@ const metaTag = (html: string, name: string) =>
 export function readPage(path: string, html: string, templates?: readonly string[], highlights?: PageHighlights): AuditPage {
   const title = html.match(/<title>([\s\S]*?)<\/title>/i)?.[1];
   const canonicalTag = html.match(/<link\s[^>]*rel="canonical"[^>]*>/i)?.[0];
-  const links = [...html.matchAll(/<a\s[^>]*href="([^"]*)"/gi)]
+  const links = [...html.matchAll(/<a\s(?![^>]*\sdownload=)[^>]*href="([^"]*)"/gi)] // bez plików do pobrania (D25)
     .map((m) => internalPath(decodeEntities(m[1] ?? '')))
     .filter((p): p is string => p !== null);
   const bad = html.match(/.{0,40}\b(undefined|NaN)\b.{0,40}/);

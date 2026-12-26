@@ -4,8 +4,7 @@ import { useEffect, useMemo, useState } from 'react';
 import { Button } from '@/components/ui/button';
 import { loadHighlightsShard } from '@/core/data/load-highlights';
 import { highlightCards, type HighlightCard as Card } from '@/core/highlights/cards';
-import { indicatorOf, type HighlightsShard } from '@/core/highlights/codec';
-import type { DistTuple } from '@/core/highlights/types';
+import { contextOf, indicatorOf, type HighlightsShard } from '@/core/highlights/codec';
 import { HighlightCard } from './HighlightCard';
 
 /** Na wąskim polu (telefon, arkusz profilu) tyle kart, reszta pod „Pokaż wszystkie”. */
@@ -48,14 +47,6 @@ function placeAccusative(teryt: string, name: string): string {
   return teryt.endsWith('1') ? `miasto ${bare}` : `gminę ${bare}`;
 }
 
-/** Rozkład kraju dla karty (pasek K/R/M/T). */
-function distOf(shard: HighlightsShard, card: Card): DistTuple | null {
-  const id = card.highlight.indicatorId;
-  if (id === null) return null;
-  const i = shard.ind.findIndex((x) => x[0] === id);
-  return shard.dist[card.highlight.level]?.[String(i)] ?? null;
-}
-
 /** Najnowszy rok kart – do podtytułu. */
 const latestYear = (cards: readonly Card[]): number | null =>
   cards.reduce<number | null>((y, c) => (y === null || c.highlight.year > y ? c.highlight.year : y), null);
@@ -81,7 +72,7 @@ export function HighlightsList({ teryt, name, cards, shard, expanded, onExpand, 
               card={c}
               name={name}
               unit={ind?.[2] ?? ''}
-              dist={distOf(shard, c)}
+              {...contextOf(shard, c.highlight)}
               main={i === 0}
               korekta={korekta && i === 0}
               folded={folding && i >= FOLDED_COUNT}

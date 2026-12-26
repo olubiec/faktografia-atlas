@@ -141,8 +141,10 @@ function legend(values: readonly MapValue[], breaks: number[], fills: string[], 
   return `<g font-size="${small}" fill="${colors.olowek}">${unitLabel}${items.join('')}${nd}<text x="8" y="${footY}">Źródło: GUS, Bank Danych Lokalnych · faktografia.eu</text></g>`;
 }
 
-/** Dokument SVG mapy rankingu. */
-export function rankingMapSvg(input: RankingMapInput): string {
+type Box = { x: number; y: number; width: number; height: number };
+
+/** Kolorowe kształty jednostek w podanym prostokącie; te same klasy i kolory w mapie strony i w obrazku do udostępnień. */
+export function coloredShapes(input: Pick<RankingMapInput, 'features' | 'values'>, box: Box) {
   const byTeryt = new Map(input.values.map((v) => [v.teryt, v.value]));
   const numbers = input.values.map((v) => v.value);
   const breaks = legendBreaks(numbers, CLASSES);
@@ -157,13 +159,18 @@ export function rankingMapSvg(input: RankingMapInput): string {
     const c = classify(byTeryt.get(teryt), breaks);
     return c === 'no-data' ? 'noData' : (Math.min(c, CLASSES - 1) as 0 | 1 | 2 | 3 | 4);
   };
-  const { shapes } = mapShapes([...input.features], { box: { x: 0, y: TITLE_H, width: MAP_WIDTH, height: MAP_AREA }, padding: 8, classOf });
+  const { shapes } = mapShapes([...input.features], { box, padding: 8, classOf });
   const paths = shapes
     .map((s) => ({ ...s, d: compactPath(s.d) }))
     .filter((s) => s.d)
     .map((s) => `<path d="${s.d}" fill="${s.fill === 'noData' ? noData : fills[s.fill]}"/>`)
     .join('');
-  const anyNoData = shapes.some((s) => s.fill === 'noData');
+  return { paths: `<g stroke="${colors.arkusz}" stroke-width="0.6" stroke-linejoin="round">${paths}</g>`, breaks, fills, anyNoData: shapes.some((s) => s.fill === 'noData') };
+}
+
+/** Dokument SVG mapy rankingu. */
+export function rankingMapSvg(input: RankingMapInput): string {
+  const { paths, breaks, fills, anyNoData } = coloredShapes(input, { x: 0, y: TITLE_H, width: MAP_WIDTH, height: MAP_AREA });
   return (
     `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${MAP_WIDTH} ${MAP_HEIGHT}" width="${MAP_WIDTH}" height="${MAP_HEIGHT}" ` +
     `font-family="${attr(font.sans)}" role="img" aria-label="${attr(rankingMapAlt(input))}">` +
@@ -172,7 +179,7 @@ export function rankingMapSvg(input: RankingMapInput): string {
     `<g font-size="${font.scale.sm}" font-weight="${font.weights.heading}" fill="${colors.tusz}">` +
     titleLines(input.title).map((l, i) => `<text x="8" y="${24 + i * 24}">${text(l)}</text>`).join('') +
     '</g>' +
-    `<g stroke="${colors.arkusz}" stroke-width="0.6" stroke-linejoin="round">${paths}</g>` +
+    paths +
     `${legend(input.values, breaks, fills, input.unit, anyNoData)}</svg>\n`
   );
 }

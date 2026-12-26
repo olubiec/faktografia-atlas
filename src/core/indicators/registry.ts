@@ -15,6 +15,10 @@ export type AvailableVariable = {
   c?: string;
   lv: UnitLevel[];
   y: number[];
+  /** Zrozumiała nazwa ze słownika (load-available.ts); brak = nazwa z automatu. */
+  t?: string;
+  /** true = nazwa niezrozumiała: wskaźnik zostaje w wyszukiwarce i menu, ale nie wchodzi do „Zestawień” na stronie startowej. */
+  x?: boolean;
 };
 
 export type AvailableFile = {
@@ -70,7 +74,7 @@ function toIndicator(v: AvailableVariable, duplicatesMain: boolean): Indicator {
   return {
     id: libraryIndicatorId(v.id),
     bdlVarId: Number(v.id),
-    name: standaloneName(v.n, v.c),
+    name: v.t ?? standaloneName(v.n, v.c),
     unit: effectiveUnit(v.n, v.u),
     description: `${path}${note}`.trim(),
     group: path.split(' > ')[0] ?? '',

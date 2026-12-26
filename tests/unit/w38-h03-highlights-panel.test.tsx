@@ -6,7 +6,9 @@ import { highlightCards } from '../../src/core/highlights/cards';
 import type { HighlightsShard } from '../../src/core/highlights/codec';
 import { highlightNumber } from '../../src/core/highlights/sentences';
 import { findViolations } from '../../src/core/facts/tone-guard';
+import indicatorNames from '../../config/indicator-names.json';
 import { highlightsUrl, loadHighlightsShard, resetHighlightsCache, withShortNames } from '../../src/core/data/load-highlights';
+import { withCardNames } from '../../src/core/highlights/names';
 import { HighlightCard } from '../../src/view/highlights/HighlightCard';
 import { HighlightsList, HighlightsPanel } from '../../src/view/highlights/HighlightsPanel';
 
@@ -145,10 +147,10 @@ describe('W38-H03 pobieranie pliku wyróżników', () => {
     await expect(loadHighlightsShard('04', broken as unknown as typeof fetch)).resolves.toBeNull();
   });
 
-  it('krótkie nazwy z config/highlights.json zastępują techniczne nazwy GUS', () => {
-    const short = withShortNames(shard);
+  it('nazwy z config/indicator-names.json zastępują techniczne nazwy GUS', () => {
+    const short = withCardNames(shard, indicatorNames);
     const t = text(render('1217', 'powiat tatrzański', short));
-    expect(t).toContain('Pracujący w przemyśle (sekcje B–E)');
+    expect(t).toContain('Pracujący w przemyśle (% pracujących)');
     expect(t).not.toContain('Odsetek pracujących w sekcjach B-E');
     // Kopia: plik wejściowy bez zmian.
     expect(shard.ind.some((x) => x[1] === 'Odsetek pracujących w sekcjach B-E')).toBe(true);

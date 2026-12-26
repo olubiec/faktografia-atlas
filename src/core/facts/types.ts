@@ -137,7 +137,7 @@ export interface FactsConfig {
   calendar: Record<string, string | string[]>;
   calendarBoost: number;
   /** Coroczne szczyty zainteresowania (W26-F05, calendar.ts): „MM-DD”, grupa, opis. */
-  calendarPeaks?: { date: string; group: string; label: string }[];
+  calendarPeaks?: { date: string; group: string; label: string; indicators?: string[] }[];
   /** Strony „Nowe dane GUS” (W26-F05, news.ts): pozycje w tabelach i próg zmiany granic rok do roku. */
   news?: { rows: number; boundaryJump: number };
   trendBoost: Record<string, number>;

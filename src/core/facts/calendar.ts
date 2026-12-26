@@ -10,6 +10,8 @@ export interface CalendarPeak {
   /** Grupa wskaźników (jak w config/indicators.json). */
   group: string;
   label: string;
+  /** Dokładne wskaźniki tematu; brak = cała grupa. */
+  indicators?: readonly string[];
 }
 
 export type CalendarConfig = Pick<FactsConfig, 'calendar' | 'calendarBoost'> & { calendarPeaks?: readonly CalendarPeak[] };

@@ -4,7 +4,7 @@ import { Community, Compass, Fingerprint, GraphUp, Group, Leaderboard, Medal, Ru
 import { Link } from 'react-router';
 import { Button } from '@/components/ui/button';
 import type { HighlightCard as Card } from '@/core/highlights/cards';
-import type { DistTuple, HighlightType } from '@/core/highlights/types';
+import type { DistTuple, EndsTuple, HighlightType } from '@/core/highlights/types';
 import { Icon } from '@/view/ui/Icon';
 import { HighlightContext } from './HighlightContext';
 
@@ -32,6 +32,8 @@ export interface HighlightCardProps {
   name: string;
   unit: string;
   dist?: DistTuple | null;
+  /** Końce skali kraju (najniższa i najwyższa wartość z nazwą miejsca). */
+  ends?: EndsTuple | null;
   /** Fakt główny: pełna szerokość i większa liczba. */
   main?: boolean;
   /** Jedyne zakreślenie `korekta` ekranu (strona startowa; w profilu nigdy). */
@@ -51,7 +53,7 @@ export interface HighlightCardProps {
   slot?: 'highlight-card' | 'role-card';
 }
 
-export function HighlightCard({ card, name, unit, dist, main = false, korekta = false, folded = false, onShowOnMap, mapHref, onWarm, slot = 'highlight-card', rankingLink, mapLabel = 'Pokaż na mapie' }: HighlightCardProps) {
+export function HighlightCard({ card, name, unit, dist, ends, main = false, korekta = false, folded = false, onShowOnMap, mapHref, onWarm, slot = 'highlight-card', rankingLink, mapLabel = 'Pokaż na mapie' }: HighlightCardProps) {
   const h = card.highlight;
   const id = h.indicatorId;
   const frame = korekta ? 'border-2 border-korekta' : 'border border-linia';
@@ -82,7 +84,7 @@ export function HighlightCard({ card, name, unit, dist, main = false, korekta = 
       <p className="m-0 min-w-0 break-words text-sm leading-snug text-tusz" data-slot="highlight-sentence">{card.sentence}</p>
       {/* Mini-wykres w stałej skali: na szerokiej karcie głównej nie rośnie razem z kartą. */}
       <div className="w-full max-w-sm py-1">
-        <HighlightContext highlight={h} unit={unit} name={name} dist={dist} />
+        <HighlightContext highlight={h} unit={unit} name={name} dist={dist} ends={ends} />
       </div>
       <p className="m-0 min-w-0 break-words text-xs text-olowek" data-slot="highlight-source">{card.source}</p>
       {id !== null && onShowOnMap && (

@@ -7,7 +7,7 @@ import previous from '../fixtures/seo/gsc-f06-previous.json';
 import s12current from '../fixtures/seo/gsc-searchanalytics-current.json';
 import { createContext } from '../../src/core/facts/context';
 import type { FactsConfig, FactsInput } from '../../src/core/facts/types';
-import {
+import { boostFor,
   expandTrendBoost,
   queryTopic,
   replaceTrendBoost,
@@ -52,10 +52,12 @@ describe('F06 mnożnik tematu (trendBoost)', () => {
     expect(boost['Mieszkania']).toBe(1.4);
   });
 
-  it('temat < 100 wyświetleń – 1,0 (mimo wzrostu +200%)', () => {
-    const env = trends.find((t) => t.topic === 'Środowisko');
-    expect(env).toMatchObject({ current: 60, previous: 20, boost: 1 });
-    expect(boost['Środowisko']).toBeUndefined();
+  it('mały temat: od 40 wyświetleń i +15 liczy się (D22), poniżej 1,0', () => {
+    // Próg 100 był za wysoki: cały serwis ma ok. 1500 wyświetleń tygodniowo, więc żaden temat go nie przekraczał.
+    expect(trends.find((t) => t.topic === 'Środowisko')).toMatchObject({ current: 60, previous: 20, boost: 1.5 });
+    expect(boostFor(39, 10)).toBe(1);
+    expect(boostFor(41, 38)).toBe(1);
+    expect(boostFor(60, 45)).toBe(1.33);
   });
 
   it('mnożnik najwyżej 1,5; spadek i brak poprzedniego tygodnia → 1,0', () => {
@@ -70,7 +72,7 @@ describe('F06 mnożnik tematu (trendBoost)', () => {
   it('zapis do config/facts.json zmienia tylko pole trendBoost', () => {
     const next = replaceTrendBoost(factsText, boost);
     const parsed = JSON.parse(next) as FactsConfig;
-    expect(parsed.trendBoost).toEqual({ Mieszkania: 1.4, Praca: 1.5, Transport: 1.25 });
+    expect(parsed.trendBoost).toEqual({ Mieszkania: 1.4, Praca: 1.5, Transport: 1.25, Środowisko: 1.5 });
     const before = factsText.split('\n');
     const after = next.split('\n');
     expect(after).toHaveLength(before.length);

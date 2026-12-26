@@ -85,6 +85,7 @@ try {
     units,
     generatedAt,
     config,
+    names: await readJson(path.join(root, 'config/indicator-names.json')),
     isNiche: (id, raw, v) => factsFromValues(raw, { unit: v.u, name: v.n }).niche,
   });
   const libBuild = buildLibraryFacts(factsInput, libFresh);

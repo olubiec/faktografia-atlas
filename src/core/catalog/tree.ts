@@ -18,6 +18,8 @@ export type CatalogEntry = {
   group: string;
   /** Temat (podgrupa GUS) – nagłówek nad wierszami w grupie; pusty dla wbudowanych. */
   topic: string;
+  /** Nazwa z GUS, gdy pokazujemy własną – wyszukiwarka znajduje wskaźnik po obu. */
+  gus?: string;
   unit: string;
   levels: UnitLevel[];
   builtin: boolean;
@@ -131,8 +133,8 @@ export function buildCatalogTree(main: Indicator[], available: AvailableFile | n
     const group = titleCase(rawGroup);
     place.set(Number(v.id), { group, topic: titleCase(rawTopic) });
     put(draft, section, group, {
-      id: `b${v.id}`, name: standaloneName(v.n, v.c), section, group, topic: titleCase(rawTopic),
-      unit: effectiveUnit(v.n, v.u), levels: v.lv, builtin: false,
+      id: `b${v.id}`, name: v.t ?? standaloneName(v.n, v.c), section, group, topic: titleCase(rawTopic),
+      unit: effectiveUnit(v.n, v.u), levels: v.lv, builtin: false, ...(v.t ? { gus: standaloneName(v.n, v.c) } : {}),
     });
   }
   // Wbudowane na końcu, bo ich dział (np. „Turystyka”) może jeszcze nie istnieć w bibliotece.

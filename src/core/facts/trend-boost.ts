@@ -26,8 +26,11 @@ export interface TopicTrend {
   boost: number;
 }
 
-/** Minimum wyświetleń tematu w tygodniu, żeby mnożnik był różny od 1. */
-export const MIN_TOPIC_IMPRESSIONS = 100;
+/** Minimum wyświetleń tematu w tygodniu, żeby mnożnik był różny od 1. Do grudnia 2026 było 100, a cały serwis miał wtedy
+ *  ok. 1500 tygodniowo, więc żaden temat nie przekraczał progu (docs/SEO.md D22). */
+export const MIN_TOPIC_IMPRESSIONS = 40;
+/** Wzrost musi być też widoczny w liczbach, a nie tylko w procentach (np. z 38 na 41 to przypadek). */
+export const MIN_TOPIC_GAIN = 15;
 /** Mnożnik = 1 + min(0,5, wzrost). */
 export const MAX_BOOST = 0.5;
 
@@ -76,9 +79,9 @@ function impressionsByTopic(rows: QueryRows, dict: TopicKeywords): Map<string, n
   return out;
 }
 
-/** Mnożnik tematu: 1 + min(0,5, wzrost), tylko przy ≥ 100 wyświetleń i danych z poprzedniego tygodnia. */
+/** Mnożnik tematu: 1 + min(0,5, wzrost), tylko przy ≥ 40 wyświetleń, przyroście ≥ 15 i danych z poprzedniego tygodnia. */
 export function boostFor(current: number, previous: number): number {
-  if (current < MIN_TOPIC_IMPRESSIONS || previous <= 0) return 1;
+  if (current < MIN_TOPIC_IMPRESSIONS || previous <= 0 || current - previous < MIN_TOPIC_GAIN) return 1;
   return round2(1 + Math.min(MAX_BOOST, Math.max(0, current / previous - 1)));
 }
 

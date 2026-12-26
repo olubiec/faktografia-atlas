@@ -10,7 +10,123 @@
       "minLevel": "pow",
       "topic": "Powierzchnia mieszkania",
       "leader": "Największe mieszkania",
-      "seeAlso": ["dwelling-area-per-person"]
+      "seeAlso": [
+        "dwelling-area-per-person"
+      ]
+    },
+    {
+      "id": "b149128",
+      "bdlVarId": 149128,
+      "name": "Dochody gmin z PIT na mieszkańca (zł)",
+      "unit": "zł",
+      "higherIsBetter": null,
+      "minLevel": "pow",
+      "topic": "Wpływy z PIT na mieszkańca",
+      "leader": "Najwięcej z PIT na mieszkańca",
+      "seeAlso": [
+        "income-per-capita",
+        "avg-wage"
+      ],
+      "explain": "Ile złotych z podatku dochodowego od osób fizycznych (PIT) trafiło w ciągu roku do budżetów gmin i miast na prawach powiatu, w przeliczeniu na jednego mieszkańca.",
+      "howToRead": "To nie jest podatek płacony przez jedną osobę, tylko udział gminy w PIT. Od 1 stycznia 2025 r. udział liczy się według nowej ustawy (Dz.U. 2024 poz. 1572), dlatego kwot z 2025 r. i późniejszych nie porównujemy z wcześniejszymi latami.",
+      "seriesFrom": 2025
+    },
+    {
+      "id": "b458603",
+      "bdlVarId": 458603,
+      "name": "Zmiana liczby ludności na 1000 mieszkańców",
+      "unit": "na 1000",
+      "higherIsBetter": null,
+      "minLevel": "pow",
+      "topic": "Zmiana liczby mieszkańców",
+      "leader": "Najwyższa zmiana liczby mieszkańców",
+      "seeAlso": [
+        "population",
+        "migration-balance",
+        "natural-increase"
+      ],
+      "explain": "O ile osób w ciągu roku zmieniła się liczba mieszkańców, w przeliczeniu na 1000 mieszkańców.",
+      "howToRead": "Wartość ujemna oznacza, że mieszkańców ubyło. Na zmianę składają się urodzenia i zgony oraz przeprowadzki."
+    },
+    {
+      "id": "b450540",
+      "bdlVarId": 450540,
+      "name": "Urodzenia żywe na 1000 ludności",
+      "unit": "na 1000",
+      "higherIsBetter": null,
+      "minLevel": "pow",
+      "topic": "Urodzenia na 1000 mieszkańców",
+      "leader": "Najwięcej urodzeń",
+      "seeAlso": [
+        "natural-increase",
+        "share-65plus"
+      ],
+      "explain": "Ile dzieci urodziło się w ciągu roku w przeliczeniu na 1000 mieszkańców.",
+      "howToRead": "Wynik zależy też od wieku mieszkańców: gdzie jest więcej młodych dorosłych, tam zwykle rodzi się więcej dzieci."
+    },
+    {
+      "id": "b60583",
+      "bdlVarId": 60583,
+      "name": "Ludność na aptekę ogólnodostępną",
+      "unit": "osoba",
+      "higherIsBetter": null,
+      "minLevel": "pow",
+      "topic": "Liczba osób na aptekę",
+      "leader": "Najwięcej osób na jedną aptekę",
+      "seeAlso": [
+        "population",
+        "share-65plus"
+      ],
+      "explain": "Ilu mieszkańców przypada na jedną aptekę ogólnodostępną, czyli otwartą dla wszystkich.",
+      "howToRead": "Im wyższa liczba, tym więcej osób korzysta z jednej apteki. Miasto i otaczający je powiat to osobne pozycje, a mieszkańcy powiatu często kupują leki w mieście."
+    },
+    {
+      "id": "b475803",
+      "bdlVarId": 475803,
+      "name": "Odpady komunalne wytworzone przez jednego mieszkańca",
+      "unit": "kg na osobę",
+      "higherIsBetter": null,
+      "minLevel": "pow",
+      "topic": "Odpady na mieszkańca",
+      "leader": "Najwięcej odpadów na mieszkańca",
+      "seeAlso": [
+        "sewerage-share",
+        "forest-cover"
+      ],
+      "explain": "Ile kilogramów odpadów komunalnych w ciągu roku przypada na jednego mieszkańca.",
+      "howToRead": "W miejscowościach turystycznych wynik podnoszą odpady gości, bo dzieli się je tylko przez liczbę mieszkańców."
+    },
+    {
+      "id": "b288082",
+      "bdlVarId": 288082,
+      "name": "Drogi dla rowerów na 10 tys. ludności",
+      "unit": "km na 10 tys. osób",
+      "higherIsBetter": null,
+      "minLevel": "pow",
+      "topic": "Drogi rowerowe",
+      "leader": "Najwięcej dróg dla rowerów",
+      "seeAlso": [
+        "cars-per-1000",
+        "density"
+      ],
+      "explain": "Ile kilometrów dróg dla rowerów przypada na 10 tysięcy mieszkańców.",
+      "howToRead": "Powiaty z małą liczbą mieszkańców łatwiej osiągają wysoki wynik, nawet gdy samych dróg jest niewiele."
+    },
+    {
+      "id": "b410641",
+      "bdlVarId": 410641,
+      "name": "Odsetek dzieci objętych opieką w żłobkach (%)",
+      "unit": "%",
+      "higherIsBetter": null,
+      "minLevel": "pow",
+      "topic": "Dzieci w żłobkach",
+      "leader": "Największy odsetek dzieci w żłobkach",
+      "seeAlso": [
+        "preschool-3-6",
+        "natural-increase"
+      ],
+      "explain": "Jaka część dzieci w wieku żłobkowym jest objęta opieką w żłobkach.",
+      "howToRead": "Miejsce liczy się tam, gdzie działa żłobek, więc wynik miasta mogą podnosić dzieci dowożone z okolicy."
     }
   ]
 }

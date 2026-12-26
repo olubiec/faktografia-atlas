@@ -11,17 +11,19 @@ const NAV_LINK = 'inline-flex min-h-[44px] items-center text-sm text-tusz underl
 const nav = (label: string, items: readonly (readonly [string, string])[], cls: string) =>
   `<nav aria-label="${attr(label)}"><ul class="${cls}">${items.map(([href, name]) => `<li><a href="${attr(href)}" class="${NAV_LINK}">${text(name)}</a></li>`).join('')}</ul></nav>`;
 
-/** Nagłówek jak w aplikacji: logo, menu główne (Start, Mapa, Miejsca, Zestawienia) ; szukajka i przełącznik motywu wymagają aplikacji, więc ich tu nie ma (motyw wybrany w aplikacji obowiązuje, patrz theme-init.js). */
+/** Nagłówek jak w aplikacji: logo, menu główne (Mapa, Miejsca, Rankingi, Zestawienia; na start prowadzi logo, a na telefonie mieszczą się trzy linki – Zestawienia są też w stopce); szukajka i przełącznik motywu wymagają aplikacji, więc ich tu nie ma (motyw wybrany w aplikacji obowiązuje, patrz theme-init.js). */
 export const HEADER = `<header class="relative z-20 flex h-14 md:h-18 shrink-0 items-center justify-between gap-2 border-b border-linia bg-kalka px-4 text-tusz md:px-8">${LOGO_LINK}<div class="flex items-center gap-3 md:gap-6">${nav(
   'Menu główne',
-  [['/', 'Start'], ['/mapa', 'Mapa'], ['/miejsca', 'Miejsca'], ['/zestawienia', 'Zestawienia']],
-  'flex items-center gap-x-3 md:gap-x-6',
+  [['/mapa', 'Mapa'], ['/miejsca', 'Miejsca'], ['/ranking', 'Rankingi'], ['/zestawienia', 'Zestawienia']],
+  'flex items-center gap-x-3 md:gap-x-6 max-sm:[&_li:last-child]:hidden',
 )}</div></header>`;
 
-/** Linki stopki jak w aplikacji (SiteFooter). */
+/** Linki stopki: jak w aplikacji (SiteFooter) i dodatkowo dwa spisy stron statycznych. */
 const FOOTER_LINKS: readonly (readonly [string, string])[] = [
   ['/mapa', 'Mapa'],
   ['/miejsca', 'Miejsca'],
+  ['/ranking', 'Rankingi'],
+  ['/zestawienia', 'Zestawienia'],
   ['/o-projekcie', 'O projekcie'],
   ['/zrodla', 'Skąd są dane'],
   ['/prywatnosc', 'Prywatność i zgoda'],

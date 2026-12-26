@@ -7,6 +7,8 @@ export async function loadAnomalySources({ vite, readLibraryFile, units, populat
   const { isPopular } = await vite.ssrLoadModule('/src/core/catalog/curation.ts');
   const { valuesByTeryt } = await vite.ssrLoadModule('/src/core/library/load-library.ts');
   const { sourceKind, describeSource, perThousand, normalizeUnit, dedupeKey, PER_CAPITA_UNIT } = await vite.ssrLoadModule('/src/core/facts/anomaly-sources.ts');
+  const { clearName, hasClearName, cardName } = await vite.ssrLoadModule('/src/core/catalog/clear-name.ts');
+  const { default: names } = await vite.ssrLoadModule('/config/indicator-names.json');
   const available = readLibraryFile('available.json');
   if (!available?.variables) return [];
   const sources = [];
@@ -14,7 +16,8 @@ export async function loadAnomalySources({ vite, readLibraryFile, units, populat
   for (const v of available.variables) {
     if (!levels.some((l) => v.lv?.includes(l)) || (popularOnly && !isPopular(v))) continue;
     const kind = sourceKind(v);
-    if (!kind) continue;
+    // Wskaźnik bez zrozumiałej nazwy czeka na wpis w config/indicator-names.json (§C10), nie trafia do kart miejsc.
+    if (!kind || !hasClearName(v, names)) continue;
     const info = describeSource(v);
     const norm = normalizeUnit(info.unit);
     const key = `${dedupeKey(info.name)}|${kind === 'count' ? PER_CAPITA_UNIT : norm.unit}`;
@@ -36,8 +39,9 @@ export async function loadAnomalySources({ vite, readLibraryFile, units, populat
       }
     }
     seen.add(key);
+    const unit = kind === 'count' ? PER_CAPITA_UNIT : norm.unit;
     sources.push({
-      id: `b${v.id}`, name: info.name, unit: kind === 'count' ? PER_CAPITA_UNIT : norm.unit, topic: info.topic,
+      id: `b${v.id}`, name: info.name, label: cardName(clearName(v, names), unit), unit, topic: info.topic,
       years: merged.years, values, derived: kind === 'count' || norm.changed, path: v.c ?? '', bdlVarId: Number(v.id),
     });
   }

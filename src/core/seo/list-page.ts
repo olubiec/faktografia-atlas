@@ -5,6 +5,8 @@ import type { IndicatorValues } from '../profile/profile';
 import type { FactUnit } from '../facts/types';
 import { LEVELS, rankingPath } from './ranking-page';
 import { pageCount, pageNav, pagePath, type PageNav } from './list-paging';
+import { finderFile } from './place-finder';
+import { voivodeshipLeaders, type Leader } from './list-extras';
 import { changeSince, plNumber, shortIndicatorName, showValue } from './sentences';
 import type { UnitPaths } from './slug';
 import { DISCOVER_INDEX, DISCOVER_INDEX_NAME, fitText, listPath, showChange, topicPath, type TopicIndicator } from './topics';
@@ -65,6 +67,10 @@ export interface ListPage {
   prev: string | null;
   next: string | null;
   nav: PageNav;
+  /** Tylko strona 1 (D24): objaśnienie, liderzy województw i plik wyszukiwarki (zestawienia wartości). */
+  about: RankingExplanation | null;
+  leaders: Leader[];
+  finder: string | null;
   /** Adres strony 1 (wstęp i objaśnienia są tylko tam). */
   firstPath: string;
   /** Pełny wynik wszystkich stron (do testów i raportu). */
@@ -203,6 +209,9 @@ function pageModel(def: ListDef, ctx: DiscoverContext, result: ListResult, n: nu
     next: n < pages ? pagePath(firstPath, n + 1) : null,
     nav: pageNav(firstPath, n, pages),
     firstPath,
+    about: n === 1 ? (ctx.explanations.find((e) => e.indicatorId === ind.id) ?? null) : null,
+    leaders: n === 1 ? voivodeshipLeaders(result, ctx, (e) => (e.change === null ? showValue(e.value, ind.unit) : showChange(e.change, ind.unit, relative))) : [],
+    finder: n === 1 && def.kind === 'value' && total > 0 ? finderFile(rankingPath(ind, def.level)) : null,
     result,
   };
 }

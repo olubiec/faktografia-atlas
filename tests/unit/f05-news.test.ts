@@ -105,7 +105,7 @@ describe('@F05 model strony „Nowe dane GUS”', () => {
     expect(errors).toEqual([]);
   });
 
-  it('brak zatwierdzonych pozycji → brak stron (strona powstaje dopiero po scaleniu PR robota)', () => {
+  it('brak zatwierdzonych pozycji → brak stron (strona powstaje dopiero po scaleniu danych)', () => {
     expect(buildNewsSite([], ctx, ASSETS).pages).toEqual([]);
   });
 
@@ -154,12 +154,20 @@ describe('@F05 kalendarz tematów', () => {
   });
 });
 
-describe('@F05 robot: PR „Nowe dane” bez auto-scalania', () => {
-  it('workflow tworzy osobną gałąź robot/nowe-dane-<id>-<rok> i PR do main, nigdy nie scala sam', () => {
-    const yml = readFileSync('.github/workflows/fetch-data.yml', 'utf8');
-    expect(yml).toContain('NB="robot/nowe-dane-$ID-$YEAR"');
-    expect(yml).toContain('build-news.mjs detect --base origin/main');
-    expect(yml).toMatch(/pulls" -f title="Nowe dane GUS/);
+describe('@F05 robot: strony „Nowe dane” razem z danymi (D22)', () => {
+  const yml = readFileSync('.github/workflows/fetch-data.yml', 'utf8');
+
+  it('pozycje trafiają do commitu z danymi: po kontroli liczb, przed zapisem; żadnych osobnych gałęzi', () => {
+    const at = (text: string) => yml.indexOf(text);
+    expect(at('nightly-checks.mjs control')).toBeGreaterThan(0);
+    expect(at('build-news.mjs publish --base origin/main')).toBeGreaterThan(at('nightly-checks.mjs control'));
+    expect(at('git add public/data/news.json')).toBeGreaterThan(at('build-news.mjs publish'));
+    expect(at('git commit -m "data:')).toBeGreaterThan(at('git add public/data/news.json'));
+    expect(yml).not.toContain('robot/nowe-dane-$ID');
+  });
+
+  it('fetch-data.yml sam niczego nie scala – robi to „Merge data” po zielonym CI', () => {
     expect(yml).not.toMatch(/auto-merge|enable_pr_auto_merge|pulls\/\$N\/merge|gh pr merge/);
+    expect(readFileSync('.github/workflows/merge-data.yml', 'utf8')).toContain('if [ "$CONCL" != "success" ]');
   });
 });

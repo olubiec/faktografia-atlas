@@ -2,18 +2,22 @@
 // „logiczne, ładne, minimalistyczne, bardzo proste”). Dwa wzory zamiast czterech wykresów:
 // 1) słupki z podpisem i liczbą w każdym wierszu – porównanie dwóch wartości (M: miejsce i typowe miejsce,
 //    Z: rok początkowy i ostatni, S: miejsce i najbliższy sąsiad); bez osi i legendy, bo każdy wiersz mówi, co to jest;
-// 2) skala „najmniej – najwięcej” z kropką miejsca (K/R/T) – gdzie miejsce leży wśród wszystkich jednostek poziomu.
+// 2) pasek „wyżej niż X% gmin” (K/R/T/J, core/highlights/scale.ts): wypełnienie = miejsce w stawce, kreska = typowa jednostka,
+//    na końcach miejsca z najniższą i najwyższą wartością w kraju.
 // Tekst w zwykłym HTML (zawija się, nie nachodzi na siebie), kolory z tokenów, bez animacji.
 import { levelWords, num, valueText } from '@/core/highlights/sentences';
-import type { DistTuple, Highlight } from '@/core/highlights/types';
+import { scaleView, shortText, type ScaleEnd } from '@/core/highlights/scale';
+import type { DistTuple, EndsTuple, Highlight } from '@/core/highlights/types';
 import type { Level } from '@/core/facts/types';
 
 export interface HighlightContextProps {
   highlight: Highlight;
   unit: string;
   name: string;
-  /** Rozkład kraju z pliku (`dist`) – mediana i zakres do skali K/R/T. */
+  /** Rozkład kraju z pliku (`dist`) – mediana do skali K/R/T/J. */
   dist?: DistTuple | null;
+  /** Miejsca z najniższą i najwyższą wartością w kraju. */
+  ends?: EndsTuple | null;
 }
 
 const TYPICAL: Record<Level, string> = { gmi: 'typowa gmina', pow: 'typowy powiat', woj: 'typowe województwo' };
@@ -25,7 +29,6 @@ const NEIGHBOUR: Record<Level, { max: string; min: string }> = {
 
 /** Liczba w wierszu: krótka jednostka (%, zł) zostaje, długą („na 1000 mieszkańców”) podaje już duża liczba karty. */
 const short = (v: number, unit: string) => (unit.length <= 3 ? valueText(v, unit) : num(v));
-const clamp01 = (x: number) => Math.min(1, Math.max(0, x));
 
 interface Row {
   label: string;
@@ -65,53 +68,46 @@ function Bars({ rows, unit, kind, label }: BarsProps) {
   );
 }
 
-/** Pozycja 0–1 miejsca na skali „najmniej → najwięcej”: z miejsca w rankingu (K), inaczej z rozkładu kraju. */
-function scalePosition(h: Highlight, dist: DistTuple | null | undefined): number | null {
-  const c = h.compare;
-  if (c.kind === 'K' && c.total > 1) {
-    const fromEnd = (c.rank - 1) / (c.total - 1);
-    return c.dir === 1 ? 1 - fromEnd : fromEnd;
-  }
-  if (dist) {
-    const [, lo, hi] = dist;
-    if (hi > lo) return clamp01((h.value - lo) / (hi - lo));
-  }
-  if (c.kind === 'R' || c.kind === 'J') return c.dir === 1 ? 1 : 0;
-  if (c.kind === 'T') return 0.5;
-  return null;
+function End({ end, unit, align }: { end: ScaleEnd; unit: string; align: string }) {
+  return (
+    <span className={`flex min-w-0 flex-1 flex-col ${align}`}>
+      <span>{end.title}</span>
+      {end.text !== null && <span className="font-semibold tabular-nums text-tusz">{shortText(end.text, unit)}</span>}
+      {end.place && <span className="max-w-full break-words">{end.place}</span>}
+    </span>
+  );
 }
 
-function Scale({ h, name, unit, dist }: { h: Highlight; name: string; unit: string; dist?: DistTuple | null }) {
-  const x = scalePosition(h, dist);
-  if (x === null) return null;
-  const words = levelWords(h.level);
-  const median = dist ? dist[0] : null;
-  const label = `${name}: ${valueText(h.value, unit)}${median !== null ? `; mediana ${words.genPl} w Polsce: ${valueText(median, unit)}` : ''}`;
-  // Kropka cała w polu także na samym brzegu (1. albo ostatnie miejsce).
-  const pct = `${(1.5 + x * 97).toFixed(1)}%`;
+/** Pasek „wyżej niż X%”: wypełniony do miejsca w stawce, kreska typowej jednostki w połowie, pod spodem końce skali. */
+function Scale({ h, name, unit, dist, ends }: { h: Highlight; name: string; unit: string; dist?: DistTuple | null; ends?: EndsTuple | null }) {
+  const x = scaleView(h, unit, name, dist, ends);
+  if (!x) return null;
   return (
-    <div role="img" aria-label={label} className="flex flex-col gap-1" data-slot="highlight-context" data-kind="dist">
-      <p className="m-0 text-xs text-olowek" aria-hidden="true">{`${name} wśród wszystkich ${words.genPl} w Polsce`}</p>
-      <div className="relative h-4 w-full" aria-hidden="true">
-        <div className="absolute inset-x-0 top-1/2 h-px -translate-y-1/2 bg-linia" />
-        <div className="absolute top-1/2 size-3 -translate-x-1/2 -translate-y-1/2 bg-tusz" style={{ left: pct }} />
+    <div role="img" aria-label={x.label} className="flex flex-col gap-2" data-slot="highlight-context" data-kind="dist">
+      <p className="m-0 text-sm font-semibold text-tusz" aria-hidden="true">{x.headline}</p>
+      <div className="relative py-1" aria-hidden="true">
+        <div className="h-2 w-full bg-kalka">
+          <div className="h-2 bg-tusz" data-slot="scale-fill" style={{ width: `${Math.max(1, x.at)}%` }} />
+        </div>
+        <span className="absolute inset-y-0 left-1/2 w-0.5 -translate-x-1/2 bg-olowek" />
       </div>
-      <p className="m-0 flex justify-between gap-3 text-xs text-olowek" aria-hidden="true">
-        <span>najmniej</span>
-        <span>najwięcej</span>
-      </p>
+      <div className="flex justify-between gap-3 text-xs text-olowek" aria-hidden="true">
+        <End end={x.low} unit={unit} align="items-start" />
+        {x.typical && <End end={x.typical} unit={unit} align="items-center text-center" />}
+        <End end={x.high} unit={unit} align="items-end text-right" />
+      </div>
     </div>
   );
 }
 
-export function HighlightContext({ highlight: h, unit, name, dist }: HighlightContextProps) {
+export function HighlightContext({ highlight: h, unit, name, dist, ends }: HighlightContextProps) {
   const c = h.compare;
   switch (c.kind) {
     case 'K':
     case 'R':
     case 'J':
     case 'T':
-      return <Scale h={h} name={name} unit={unit} dist={dist} />;
+      return <Scale h={h} name={name} unit={unit} dist={dist} ends={ends} />;
     case 'M': {
       const words = levelWords(h.level);
       const label = `${name}: ${valueText(h.value, unit)}; mediana ${words.genPl} w Polsce: ${valueText(c.median, unit)}`;

@@ -43,16 +43,7 @@ export interface LevelIndex {
 
 const round = (n: number) => Number(n.toPrecision(4));
 
-function distOf(sorted: readonly number[], median: number, bins: number): DistTuple {
-  const lo = quantile(sorted, 0.01);
-  const hi = quantile(sorted, 0.99);
-  const b = new Array<number>(bins).fill(0);
-  for (const v of sorted) {
-    const k = hi > lo ? Math.floor(((Math.min(Math.max(v, lo), hi) - lo) / (hi - lo)) * bins) : 0;
-    b[Math.min(k, bins - 1)]++;
-  }
-  return [round(median), round(lo), round(hi), b];
-}
+const distOf = (sorted: readonly number[], median: number): DistTuple => [round(median), round(quantile(sorted, 0.01)), round(quantile(sorted, 0.99))];
 
 function prepareOne(src: HighlightSource, meta: SourceMeta, level: Level, lx: LevelIndex, inp: HighlightsInput): Prepared | null {
   const { config } = inp;
@@ -95,7 +86,7 @@ function prepareOne(src: HighlightSource, meta: SourceMeta, level: Level, lx: Le
   }
   const changeSorted = [...change.values()].map((c) => c[1]).sort((x, y) => x - y);
   return {
-    src, meta, level, yi, year: src.years[yi], at, sorted, median, dist: distOf(sorted, median, config.bins), nonNegative,
+    src, meta, level, yi, year: src.years[yi], at, sorted, median, dist: distOf(sorted, median), nonNegative,
     pct, change, changeSorted, changeAbsolute, fromYear: fi >= 0 ? fromYear : null, byWoj,
   };
 }
