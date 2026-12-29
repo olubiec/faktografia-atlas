@@ -1,6 +1,6 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-28). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-29). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
@@ -256,5 +256,5 @@ _i 8801 więcej_
 | 4 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
 | 5 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
 | 6 | premiera GUS | Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 36,2 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052) |
-| 7 | premiera GUS | Mieszkania oddane do użytku na 1000 ludności: 0,1 na 1000 w 2025 r. – najniższa wartość… | 0,1 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwellings-per-1000&y=2025&u=3002011) |
-| 8 | premiera GUS | Przeciętna pow. użytkowa mieszkania na osobę: 97,1 m² w 2025 r. – najwyższa wartość z 2… | 97,1 m² | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=dwelling-area-per-person&y=2025&u=3207013) |
+| 7 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479… | 211,3 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021) |
+| 8 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479… | 20,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102) |
