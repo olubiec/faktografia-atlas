@@ -6,7 +6,15 @@ _Odświeża robot (2026-12-29). Treść jest podmieniana automatycznie; nie edyt
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| — | | |
+| 2026-12-29 | [Liczba osób, które przystąpiły/zdały egzamin maturalny](/obszary-tematyczne/edukacja/edukacja/liczba-osob-ktore-przystapilyzdaly-egzamin-maturalny,15,1.html) | pobierzemy: 51 zmiennych biblioteki |
+| 2026-12-29 | [Średnie wyniki egzaminu maturalnego](/obszary-tematyczne/edukacja/edukacja/srednie-wyniki-egzaminu-maturalnego,17,1.html) | pobierzemy: 42 zmienne biblioteki |
+| 2026-12-29 | [Średnie wyniki uczniów na egzaminie ósmoklasisty](/obszary-tematyczne/edukacja/edukacja/srednie-wyniki-uczniow-na-egzaminie-osmoklasisty,18,1.html) | pobierzemy: 1 wskaźnik główny, 92 zmienne biblioteki |
+| 2026-12-29 | [Koniunktura gospodarcza (2000-2026) - grudzień 2026](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-grudzien-2026,4,116.html) | pobierzemy: 137 zmiennych biblioteki |
+| 2026-12-29 | [Zeszyt metodologiczny. Rachunek satelitarny sportu](/obszary-tematyczne/kultura-turystyka-sport/zeszyty-metodologiczne/zeszyt-metodologiczny-rachunek-satelitarny-sportu,5,1.html) | pobierzemy: 328 zmiennych biblioteki |
+| 2026-12-29 | [Zeszyt metodologiczny. Rachunek satelitarny turystyki](/obszary-tematyczne/kultura-turystyka-sport/zeszyty-metodologiczne/zeszyt-metodologiczny-rachunek-satelitarny-turystyki,4,1.html) | pobierzemy: 2 wskaźniki główne, 382 zmienne biblioteki |
+| 2026-12-29 | [Działalność badawcza i rozwojowa w Polsce w 2025 r.](/obszary-tematyczne/nauka-i-technika-spoleczenstwo-informacyjne/nauka-i-technika/dzialalnosc-badawcza-i-rozwojowa-w-polsce-w-2025-r-,15,10.html) | pobierzemy: 42 zmienne biblioteki |
+| 2026-12-29 | [Wykorzystanie zaawansowanych technologii w przemyśle w 2025 r.](/obszary-tematyczne/nauka-i-technika-spoleczenstwo-informacyjne/nauka-i-technika/wykorzystanie-zaawansowanych-technologii-w-przemysle-w-2025-r-,25,1.html) | pobierzemy: 117 zmiennych biblioteki |
+| 2026-12-29 | [Rocznik Statystyczny Rzeczypospolitej Polskiej 2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-rzeczypospolitej-polskiej-2026,2,26.html) | pobierzemy: 485 zmiennych biblioteki |
 
 ## Czeka na BDL
 
@@ -113,7 +121,7 @@ _Odświeża robot (2026-12-29). Treść jest podmieniana automatycznie; nie edyt
 | od 2026-12-15 | maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw ([Wskaźniki cen towarów i usług konsumpcyjnych w listopadzie 2026 r.](/obszary-tematyczne/ceny-handel/wskazniki-cen/wskazniki-cen-towarow-i-uslug-konsumpcyjnych-w-listopadzie-2026-r-,2,181.html)) |
 | od 2026-12-15 | maksymalna cena wskaźnikowa za 1 m3 dostarczanej wody dla przedsiębiorstw ([Ekonomiczne aspekty ochrony środowiska 2026](/obszary-tematyczne/srodowisko-energia/srodowisko/ekonomiczne-aspekty-ochrony-srodowiska-2026,14,8.html)) |
 
-_i 1624 więcej_
+_i 2084 więcej_
 
 ## Pobrane
 
@@ -125,108 +133,108 @@ _i 1624 więcej_
 
 | Data | Zmienna | Powód |
 | --- | --- | --- |
-| 2026-12-23 | ogółem | brak danych na poziomie gmin |
-| 2026-12-23 | w gospodarstwach indywidualnych | brak danych na poziomie gmin |
-| 2026-12-23 | w gospodarstwach indywidualnych | brak danych na poziomie gmin |
-| 2026-12-23 | ciągniki rolnicze kołowe | brak danych na poziomie gmin |
-| 2026-12-23 | moc zainstalowana – ogółem | brak danych na poziomie gmin |
-| 2026-12-23 | moc zainstalowana – elektrownie zawodowe | brak danych na poziomie gmin |
-| 2026-12-23 | moc zainstalowana – elektrownie zawodowe cieplne | brak danych na poziomie gmin |
-| 2026-12-23 | moc zainstalowana – elektrownie zawodowe cieplne na węglu kamiennym | brak danych na poziomie gmin |
-| 2026-12-23 | moc zainstalowana – elektrownie zawodowe cieplne na węglu brunatnym | brak danych na poziomie gmin |
-| 2026-12-23 | moc zainstalowana – elektrownie zawodowe wodne i niekonwencjonalne | brak danych na poziomie gmin |
-| 2026-12-23 | moc zainstalowana – inne elektrownie powyżej 0,5 MW | brak danych na poziomie gmin |
-| 2026-12-23 | moc osiągalna – ogółem | brak danych na poziomie gmin |
-| 2026-12-23 | moc osiągalna – elektrownie zawodowe | brak danych na poziomie gmin |
-| 2026-12-23 | moc osiągalna – elektrownie zawodowe cieplne | brak danych na poziomie gmin |
-| 2026-12-23 | moc osiągalna – elektrownie zawodowe cieplne na węglu kamiennym | brak danych na poziomie gmin |
-| 2026-12-23 | moc osiągalna – elektrownie zawodowe cieplne na węglu brunatnym | brak danych na poziomie gmin |
-| 2026-12-23 | moc osiągalna – elektrownie zawodowe wodne i niekonwencjonalne | brak danych na poziomie gmin |
-| 2026-12-23 | moc osiągalna – inne elektrownie powyżej 0,5 MW | brak danych na poziomie gmin |
-| 2026-12-23 | tężec | brak danych na poziomie gmin |
-| 2026-12-23 | krztusiec | brak danych na poziomie gmin |
-| 2026-12-23 | odra | brak danych na poziomie gmin |
-| 2026-12-23 | wirusowe zapalenie wątroby | brak danych na poziomie gmin |
-| 2026-12-23 | wirusowe zapalenie wątroby typu B | brak danych na poziomie gmin |
-| 2026-12-23 | różyczka | brak danych na poziomie gmin |
-| 2026-12-23 | AIDS | brak danych na poziomie gmin |
-| 2026-12-23 | salmonellozy | brak danych na poziomie gmin |
-| 2026-12-23 | czerwonka bakteryjna | brak danych na poziomie gmin |
-| 2026-12-23 | inne bakteryjne zatrucia pokarmowe | brak danych na poziomie gmin |
-| 2026-12-23 | biegunki u dzieci do lat 2 | brak danych na poziomie gmin |
-| 2026-12-23 | szkarlatyna (płonica) | brak danych na poziomie gmin |
-| 2026-12-23 | zapalenie opon rdzeniowo - mózgowych | brak danych na poziomie gmin |
-| 2026-12-23 | zapalenie mózgu | brak danych na poziomie gmin |
-| 2026-12-23 | zapalenie przyusznic nagminne (świnka) | brak danych na poziomie gmin |
-| 2026-12-23 | toksoplazmoza | brak danych na poziomie gmin |
-| 2026-12-23 | tasiemczyce | brak danych na poziomie gmin |
-| 2026-12-23 | włośnica | brak danych na poziomie gmin |
-| 2026-12-23 | świerzb | brak danych na poziomie gmin |
-| 2026-12-23 | grypa | brak danych na poziomie gmin |
-| 2026-12-23 | zatrucia związkami chemicznymi | brak danych na poziomie gmin |
-| 2026-12-23 | podejrzenia narażenia ludzi na wściekliznę | brak danych na poziomie gmin |
-| 2026-12-23 | ogółem | brak danych na poziomie gmin |
-| 2026-12-23 | towary i usługi konsumpcyjne | brak danych na poziomie gmin |
-| 2026-12-23 | żywność i napoje bezalkoholowe | brak danych na poziomie gmin |
-| 2026-12-23 | napoje alkoholowe i wyroby tytoniowe | brak danych na poziomie gmin |
-| 2026-12-23 | napoje alkoholowe i wyroby tytoniowe | brak danych na poziomie gmin |
-| 2026-12-23 | odzież i obuwie | brak danych na poziomie gmin |
-| 2026-12-23 | użytkowanie mieszkania lub domu i nośniki energii | brak danych na poziomie gmin |
-| 2026-12-23 | użytkowanie mieszkania lub domu i nośniki energii | brak danych na poziomie gmin |
-| 2026-12-23 | wyposażenie mieszkania i prowadzenie gospodarstwa domowego | brak danych na poziomie gmin |
-| 2026-12-23 | zdrowie | brak danych na poziomie gmin |
-| 2026-12-23 | transport | brak danych na poziomie gmin |
-| 2026-12-23 | łączność | brak danych na poziomie gmin |
-| 2026-12-23 | rekreacja i kultura | brak danych na poziomie gmin |
-| 2026-12-23 | edukacja | brak danych na poziomie gmin |
-| 2026-12-23 | restauracje i hotele | brak danych na poziomie gmin |
-| 2026-12-23 | pozostałe wydatki na towary i usługi | brak danych na poziomie gmin |
-| 2026-12-23 | ogółem | brak danych na poziomie gmin |
-| 2026-12-23 | elektrownie wodne | brak danych na poziomie gmin |
-| 2026-12-23 | elektrownie cieplne konwencjonalne - zawodowe | brak danych na poziomie gmin |
-| 2026-12-23 | elektrownie cieplne konwencjonalne - przemysłowe | brak danych na poziomie gmin |
-| 2026-12-23 | elektrownie cieplne konwencjonalne - przemysłowe | brak danych na poziomie gmin |
-| 2026-12-23 | elektrownie cieplne konwencjonalne - przemysłowe | brak danych na poziomie gmin |
-| 2026-12-23 | pojazdy samochodowe, ciągniki rolnicze, motorowery ogółem | brak danych na poziomie gmin |
-| 2026-12-23 | ciągniki rolnicze | brak danych na poziomie gmin |
-| 2026-12-23 | w gospodarstwach indywidualnych – tys. litrów | brak danych na poziomie gmin |
-| 2026-12-23 | w gospodarstwach indywidualnych – tys. litrów | brak danych na poziomie gmin |
-| 2026-12-23 | ogółem – tys. litrów | brak danych na poziomie gmin |
-| 2026-12-23 | pogłowie świń (trzody chlewnej) | brak danych na poziomie gmin |
-| 2026-12-23 | pogłowie bydła | brak danych na poziomie gmin |
-| 2026-12-23 | produkcja żywca rzeźnego w przeliczeniu na mięso | brak danych na poziomie gmin |
-| 2026-12-23 | produkcja mleka | brak danych na poziomie gmin |
-| 2026-12-23 | domy pracy twórczej | brak danych na poziomie gmin |
-| 2026-12-23 | pensjonaty | brak danych na poziomie gmin |
-| 2026-12-23 | schroniska | brak danych na poziomie gmin |
-| 2026-12-23 | schroniska młodzieżowe | brak danych na poziomie gmin |
-| 2026-12-23 | zespoły domków turystycznych | brak danych na poziomie gmin |
-| 2026-12-23 | ośrodki kolonijne | brak danych na poziomie gmin |
-| 2026-12-23 | ośrodki do wypoczynku sobotnio-niedzielnego i świątecznego | brak danych na poziomie gmin |
-| 2026-12-23 | pola biwakowe | brak danych na poziomie gmin |
-| 2026-12-23 | motele | brak danych na poziomie gmin |
-| 2026-12-23 | ośrodki szkoleniowo-wypoczynkowe | brak danych na poziomie gmin |
-| 2026-12-23 | domy wycieczkowe | brak danych na poziomie gmin |
-| 2026-12-23 | pozostałe obiekty niesklasyfikowane | brak danych na poziomie gmin |
-| 2026-12-23 | zakłady uzdrowiskowe | brak danych na poziomie gmin |
-| 2026-12-23 | kempingi | brak danych na poziomie gmin |
-| 2026-12-23 | hotele | brak danych na poziomie gmin |
-| 2026-12-23 | ogółem | brak danych na poziomie gmin |
-| 2026-12-23 | ośrodki wczasowe | brak danych na poziomie gmin |
-| 2026-12-23 | pozostałe obiekty razem | brak danych na poziomie gmin |
-| 2026-12-23 | obiekty hotelowe razem | brak danych na poziomie gmin |
-| 2026-12-23 | kwatery agroturystyczne | brak danych na poziomie gmin |
-| 2026-12-23 | ogółem | brak danych na poziomie gmin |
-| 2026-12-23 | ogółem | brak danych na poziomie gmin |
-| 2026-12-23 | ogółem | brak danych na poziomie gmin |
-| 2026-12-23 | turyści korzystający z noclegów na 1000 ludności – ogółem | brak danych na poziomie gmin |
-| 2026-12-23 | udzielone noclegi na 1000 ludności – ogółem | brak danych na poziomie gmin |
-| 2026-12-23 | turyści korzystający z noclegów na 1000 ludności – hotele, motele, pensjonaty, inne obiekty hotelowe | brak danych na poziomie gmin |
-| 2026-12-23 | miejsca noclegowe na 1000 ludności – ogółem | brak danych na poziomie gmin |
-| 2026-12-23 | miejsca noclegowe na 1000 ludności – hotele, motele, pensjonaty, inne obiekty hotelowe | brak danych na poziomie gmin |
-| 2026-12-23 | udzielone noclegi na 1000 ludności – hotele, motele, pensjonaty, inne obiekty hotelowe | brak danych na poziomie gmin |
+| 2026-12-29 | w gospodarstwach indywidualnych | brak danych na poziomie gmin |
+| 2026-12-29 | w gospodarstwach indywidualnych | brak danych na poziomie gmin |
+| 2026-12-29 | tężec | brak danych na poziomie gmin |
+| 2026-12-29 | krztusiec | brak danych na poziomie gmin |
+| 2026-12-29 | odra | brak danych na poziomie gmin |
+| 2026-12-29 | wirusowe zapalenie wątroby | brak danych na poziomie gmin |
+| 2026-12-29 | wirusowe zapalenie wątroby typu B | brak danych na poziomie gmin |
+| 2026-12-29 | różyczka | brak danych na poziomie gmin |
+| 2026-12-29 | AIDS | brak danych na poziomie gmin |
+| 2026-12-29 | salmonellozy | brak danych na poziomie gmin |
+| 2026-12-29 | czerwonka bakteryjna | brak danych na poziomie gmin |
+| 2026-12-29 | inne bakteryjne zatrucia pokarmowe | brak danych na poziomie gmin |
+| 2026-12-29 | biegunki u dzieci do lat 2 | brak danych na poziomie gmin |
+| 2026-12-29 | szkarlatyna (płonica) | brak danych na poziomie gmin |
+| 2026-12-29 | zapalenie opon rdzeniowo - mózgowych | brak danych na poziomie gmin |
+| 2026-12-29 | zapalenie mózgu | brak danych na poziomie gmin |
+| 2026-12-29 | zapalenie przyusznic nagminne (świnka) | brak danych na poziomie gmin |
+| 2026-12-29 | toksoplazmoza | brak danych na poziomie gmin |
+| 2026-12-29 | tasiemczyce | brak danych na poziomie gmin |
+| 2026-12-29 | włośnica | brak danych na poziomie gmin |
+| 2026-12-29 | świerzb | brak danych na poziomie gmin |
+| 2026-12-29 | grypa | brak danych na poziomie gmin |
+| 2026-12-29 | zatrucia związkami chemicznymi | brak danych na poziomie gmin |
+| 2026-12-29 | zatrucia związkami chemicznymi | brak danych na poziomie gmin |
+| 2026-12-29 | podejrzenia narażenia ludzi na wściekliznę | brak danych na poziomie gmin |
+| 2026-12-29 | ogółem | brak danych na poziomie gmin |
+| 2026-12-29 | pracujących | brak danych na poziomie gmin |
+| 2026-12-29 | pracujących | brak danych na poziomie gmin |
+| 2026-12-29 | pozostających na utrzymaniu | brak danych na poziomie gmin |
+| 2026-12-29 | ogółem | brak danych na poziomie gmin |
+| 2026-12-29 | towary i usługi konsumpcyjne | brak danych na poziomie gmin |
+| 2026-12-29 | towary i usługi konsumpcyjne | brak danych na poziomie gmin |
+| 2026-12-29 | towary i usługi konsumpcyjne | brak danych na poziomie gmin |
+| 2026-12-29 | żywność i napoje bezalkoholowe | brak danych na poziomie gmin |
+| 2026-12-29 | napoje alkoholowe i wyroby tytoniowe | brak danych na poziomie gmin |
+| 2026-12-29 | odzież i obuwie | brak danych na poziomie gmin |
+| 2026-12-29 | użytkowanie mieszkania lub domu i nośniki energii | brak danych na poziomie gmin |
+| 2026-12-29 | wyposażenie mieszkania i prowadzenie gospodarstwa domowego | brak danych na poziomie gmin |
+| 2026-12-29 | zdrowie | brak danych na poziomie gmin |
+| 2026-12-29 | transport | brak danych na poziomie gmin |
+| 2026-12-29 | transport | brak danych na poziomie gmin |
+| 2026-12-29 | łączność | brak danych na poziomie gmin |
+| 2026-12-29 | rekreacja i kultura | brak danych na poziomie gmin |
+| 2026-12-29 | edukacja | brak danych na poziomie gmin |
+| 2026-12-29 | restauracje i hotele | brak danych na poziomie gmin |
+| 2026-12-29 | pozostałe wydatki na towary i usługi | brak danych na poziomie gmin |
+| 2026-12-29 | pozostałe wydatki na towary i usługi | brak danych na poziomie gmin |
+| 2026-12-29 | pozostałe wydatki na towary i usługi | brak danych na poziomie gmin |
+| 2026-12-29 | ogółem | brak danych na poziomie gmin |
+| 2026-12-29 | elektrownie wodne | brak danych na poziomie gmin |
+| 2026-12-29 | elektrownie cieplne konwencjonalne - zawodowe | brak danych na poziomie gmin |
+| 2026-12-29 | elektrownie cieplne konwencjonalne - przemysłowe | brak danych na poziomie gmin |
+| 2026-12-29 | w gospodarstwach indywidualnych – tys. litrów | brak danych na poziomie gmin |
+| 2026-12-29 | w gospodarstwach indywidualnych – tys. litrów | brak danych na poziomie gmin |
+| 2026-12-29 | reprodukcja brutto | brak danych na poziomie gmin |
+| 2026-12-29 | reprodukcja brutto | brak danych na poziomie gmin |
+| 2026-12-29 | dzietność | brak danych na poziomie gmin |
+| 2026-12-29 | dzietność | brak danych na poziomie gmin |
+| 2026-12-29 | domy pracy twórczej | brak danych na poziomie gmin |
+| 2026-12-29 | pensjonaty | brak danych na poziomie gmin |
+| 2026-12-29 | schroniska | brak danych na poziomie gmin |
+| 2026-12-29 | schroniska młodzieżowe | brak danych na poziomie gmin |
+| 2026-12-29 | zespoły domków turystycznych | brak danych na poziomie gmin |
+| 2026-12-29 | ośrodki kolonijne | brak danych na poziomie gmin |
+| 2026-12-29 | ośrodki do wypoczynku sobotnio-niedzielnego i świątecznego | brak danych na poziomie gmin |
+| 2026-12-29 | pola biwakowe | brak danych na poziomie gmin |
+| 2026-12-29 | motele | brak danych na poziomie gmin |
+| 2026-12-29 | ośrodki szkoleniowo-wypoczynkowe | brak danych na poziomie gmin |
+| 2026-12-29 | domy wycieczkowe | brak danych na poziomie gmin |
+| 2026-12-29 | pozostałe obiekty niesklasyfikowane | brak danych na poziomie gmin |
+| 2026-12-29 | pozostałe obiekty niesklasyfikowane | brak danych na poziomie gmin |
+| 2026-12-29 | zakłady uzdrowiskowe | brak danych na poziomie gmin |
+| 2026-12-29 | kempingi | brak danych na poziomie gmin |
+| 2026-12-29 | hotele | brak danych na poziomie gmin |
+| 2026-12-29 | ogółem | brak danych na poziomie gmin |
+| 2026-12-29 | ośrodki wczasowe | brak danych na poziomie gmin |
+| 2026-12-29 | pozostałe obiekty razem | brak danych na poziomie gmin |
+| 2026-12-29 | obiekty hotelowe razem | brak danych na poziomie gmin |
+| 2026-12-29 | kwatery agroturystyczne | brak danych na poziomie gmin |
+| 2026-12-29 | turyści korzystający z noclegów na 1000 ludności – ogółem | brak danych na poziomie gmin |
+| 2026-12-29 | udzielone noclegi na 1000 ludności – ogółem | brak danych na poziomie gmin |
+| 2026-12-29 | turyści korzystający z noclegów na 1000 ludności – hotele, motele, pensjonaty, inne obiekty hotelowe | brak danych na poziomie gmin |
+| 2026-12-29 | miejsca noclegowe na 1000 ludności – ogółem | brak danych na poziomie gmin |
+| 2026-12-29 | miejsca noclegowe na 1000 ludności – hotele, motele, pensjonaty, inne obiekty hotelowe | brak danych na poziomie gmin |
+| 2026-12-29 | udzielone noclegi na 1000 ludności – hotele, motele, pensjonaty, inne obiekty hotelowe | brak danych na poziomie gmin |
+| 2026-12-29 | zatrudnieni na 1000 osób aktywnych zawodowo | brak danych na poziomie gmin |
+| 2026-12-29 | na 1 zatrudnionego w B + R | brak danych na poziomie gmin |
+| 2026-12-29 | ogółem (mln zł) | brak danych na poziomie gmin |
+| 2026-12-29 | relacja do PKB (ceny bieżące) | brak danych na poziomie gmin |
+| 2026-12-29 | na 1 mieszkańca | brak danych na poziomie gmin |
+| 2026-12-29 | zespoły ratownictwa medycznego i zespoły wyjazdowe - razem | brak danych na poziomie gmin |
+| 2026-12-29 | centra powiadamiania ratunkowego | brak danych na poziomie gmin |
+| 2026-12-29 | ogółem | brak danych na poziomie gmin |
+| 2026-12-29 | nakłady w sektorze prywatnym | brak danych na poziomie gmin |
+| 2026-12-29 | drogi o twardej nawierzchni – na 10 tys. ludności | brak danych na poziomie gmin |
+| 2026-12-29 | drogi miejskie o twardej nawierzchni – na 10 tys. ludności | brak danych na poziomie gmin |
+| 2026-12-29 | sprzedaż na 1 mieszkańca (PKD2004) | brak danych na poziomie gmin |
+| 2026-12-29 | sprzedaż na 1 mieszkańca (PKD2004) | brak danych na poziomie gmin |
+| 2026-12-29 | sprzedaż na 1 mieszkańca (PKD2004) | brak danych na poziomie gmin |
+| 2026-12-29 | sprzedaż na 1 mieszkańca (PKD2004) | brak danych na poziomie gmin |
 
-_i 8801 więcej_
+_i 10017 więcej_
 
 ## Wdrożone (na stronie)
 
@@ -250,11 +258,11 @@ _i 8801 więcej_
 
 | # | Rodzaj | Zdanie | Liczba | Źródło i mapa |
 | --- | --- | --- | --- | --- |
-| 1 | premiera GUS | Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów… | 14 874 zł | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211) |
+| 1 | premiera GUS | Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479… | 211,3 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021) |
 | 2 | premiera GUS | Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2… | 9 518,0 na 10 tys. | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011) |
-| 3 | premiera GUS | Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa… | 81 629,8 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=tourist-nights-per-1000&y=2025&u=3208) |
-| 4 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
-| 5 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
-| 6 | premiera GUS | Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 36,2 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052) |
-| 7 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479… | 211,3 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021) |
+| 3 | premiera GUS | Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa… | 16,6 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022) |
+| 4 | premiera GUS | Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów… | 14 874 zł | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211) |
+| 5 | premiera GUS | Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa… | 81 629,8 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=tourist-nights-per-1000&y=2025&u=3208) |
+| 6 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
+| 7 | premiera GUS | Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 36,2 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052) |
 | 8 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479… | 20,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102) |
