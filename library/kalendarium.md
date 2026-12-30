@@ -1,20 +1,12 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-29). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-30). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| 2026-12-29 | [Liczba osób, które przystąpiły/zdały egzamin maturalny](/obszary-tematyczne/edukacja/edukacja/liczba-osob-ktore-przystapilyzdaly-egzamin-maturalny,15,1.html) | pobierzemy: 51 zmiennych biblioteki |
-| 2026-12-29 | [Średnie wyniki egzaminu maturalnego](/obszary-tematyczne/edukacja/edukacja/srednie-wyniki-egzaminu-maturalnego,17,1.html) | pobierzemy: 42 zmienne biblioteki |
-| 2026-12-29 | [Średnie wyniki uczniów na egzaminie ósmoklasisty](/obszary-tematyczne/edukacja/edukacja/srednie-wyniki-uczniow-na-egzaminie-osmoklasisty,18,1.html) | pobierzemy: 1 wskaźnik główny, 92 zmienne biblioteki |
-| 2026-12-29 | [Koniunktura gospodarcza (2000-2026) - grudzień 2026](/obszary-tematyczne/koniunktura/koniunktura/koniunktura-gospodarcza-2000-2026-grudzien-2026,4,116.html) | pobierzemy: 137 zmiennych biblioteki |
-| 2026-12-29 | [Zeszyt metodologiczny. Rachunek satelitarny sportu](/obszary-tematyczne/kultura-turystyka-sport/zeszyty-metodologiczne/zeszyt-metodologiczny-rachunek-satelitarny-sportu,5,1.html) | pobierzemy: 328 zmiennych biblioteki |
-| 2026-12-29 | [Zeszyt metodologiczny. Rachunek satelitarny turystyki](/obszary-tematyczne/kultura-turystyka-sport/zeszyty-metodologiczne/zeszyt-metodologiczny-rachunek-satelitarny-turystyki,4,1.html) | pobierzemy: 2 wskaźniki główne, 382 zmienne biblioteki |
-| 2026-12-29 | [Działalność badawcza i rozwojowa w Polsce w 2025 r.](/obszary-tematyczne/nauka-i-technika-spoleczenstwo-informacyjne/nauka-i-technika/dzialalnosc-badawcza-i-rozwojowa-w-polsce-w-2025-r-,15,10.html) | pobierzemy: 42 zmienne biblioteki |
-| 2026-12-29 | [Wykorzystanie zaawansowanych technologii w przemyśle w 2025 r.](/obszary-tematyczne/nauka-i-technika-spoleczenstwo-informacyjne/nauka-i-technika/wykorzystanie-zaawansowanych-technologii-w-przemysle-w-2025-r-,25,1.html) | pobierzemy: 117 zmiennych biblioteki |
-| 2026-12-29 | [Rocznik Statystyczny Rzeczypospolitej Polskiej 2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-rzeczypospolitej-polskiej-2026,2,26.html) | pobierzemy: 485 zmiennych biblioteki |
+| — | | |
 
 ## Czeka na BDL
 
@@ -264,5 +256,5 @@ _i 10017 więcej_
 | 4 | premiera GUS | Przeciętne wynagrodzenie brutto: 14 874 zł w 2025 r. – najwyższa wartość z 380 powiatów… | 14 874 zł | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=avg-wage&y=2025&u=0211) |
 | 5 | premiera GUS | Noclegi udzielone turystom na 1000 ludności: 81 629,8 na 1000 w 2025 r. – najwyższa… | 81 629,8 na 1000 | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=tourist-nights-per-1000&y=2025&u=3208) |
 | 6 | premiera GUS | Stopa bezrobocia rejestrowanego: 22,1 % w 2025 r. – najwyższa wartość z 380 powiatów w… | 22,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=unemployment-rate&y=2025&u=1430) |
-| 7 | premiera GUS | Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. | 36,2 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052) |
-| 8 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479… | 20,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102) |
+| 7 | skrajność | Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479… | 20,1 % | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102) |
+| 8 | skrajność | Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) –… | 19 213 zł | [GUS, BDL, 2025](https://faktografia.eu/mapa?i=income-per-capita&y=2025&u=0407042) |

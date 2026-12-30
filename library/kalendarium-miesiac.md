@@ -1,6 +1,6 @@
 # Kalendarium: miesiąc po miesiącu
 
-_Odświeża robot (2026-12-29). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
+_Odświeża robot (2026-12-30). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
 
 ✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media · 🤖 nasze działania (zrobione / tygodniowe) · ⚠️ coś się nie wykonało
 
@@ -21,9 +21,9 @@ _Odświeża robot (2026-12-29). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |   | [**1**](#2026-12-01)<br> | [**2**](#2026-12-02)<br> | [**3**](#2026-12-03)<br> | [**4**](#2026-12-04)<br> | 5 | 6 |
 | [**7**](#2026-12-07)<br>🤖 | [**8**](#2026-12-08)<br> | 9 | [**10**](#2026-12-10)<br> | [**11**](#2026-12-11)<br> | 12 | 13 |
-| [**14**](#2026-12-14)<br>🤖 | [**15**](#2026-12-15)<br>⏳⚠️ | [**16**](#2026-12-16)<br>⏳⚠️ | [**17**](#2026-12-17)<br>⚠️ | [**18**](#2026-12-18)<br>⚠️ | [**19**](#2026-12-19)<br>⚠️ | [**20**](#2026-12-20)<br>⚠️ |
-| [**21**](#2026-12-21)<br>⏳⚠️ | [**22**](#2026-12-22)<br>⏳📣🤖 | [**23**](#2026-12-23)<br>⏳📣🤖 | [**24**](#2026-12-24)<br>🤖 | [**25**](#2026-12-25)<br>🤖 | [**26**](#2026-12-26)<br>🤖 | [**27**](#2026-12-27)<br>🤖 |
-| [**28**](#2026-12-28)<br>🤖 | [**29**](#2026-12-29)<br>⏳📅📣🤖 | 30 | 31 |   |   |   |
+| [**14**](#2026-12-14)<br>🤖 | [**15**](#2026-12-15)<br>⏳ | [**16**](#2026-12-16)<br>⏳⚠️ | [**17**](#2026-12-17)<br>⚠️ | [**18**](#2026-12-18)<br>⚠️ | [**19**](#2026-12-19)<br>⚠️ | [**20**](#2026-12-20)<br>⚠️ |
+| [**21**](#2026-12-21)<br>⏳⚠️ | [**22**](#2026-12-22)<br>⏳🤖 | [**23**](#2026-12-23)<br>⏳📣🤖 | [**24**](#2026-12-24)<br>🤖 | [**25**](#2026-12-25)<br>🤖 | [**26**](#2026-12-26)<br>🤖 | [**27**](#2026-12-27)<br>🤖 |
+| [**28**](#2026-12-28)<br>🤖 | [**29**](#2026-12-29)<br>⏳📣🤖 | [**30**](#2026-12-30)<br>📣🤖 | 31 |   |   |   |
 
 ### styczeń 2027
 
@@ -172,6 +172,25 @@ _poniedziałek_
 **🤖 Nasze zaplanowane działania (tygodniowe):**
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
+
+### 2026-12-30
+
+_środa_
+
+**🤖 Nasze działania tego dnia:**
+
+- 🕐 jeszcze nie było przebiegu:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+  - 02:10 · Pobranie danych GUS do mapy
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+
+**📣 Pomysły na media w dniu premiery:**
+
+- Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479 gmin w Polsce. — **20,1 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102)) · GUS, BDL, 2025
+- Dochody budżetu gminy na mieszkańca: +140,7% od 2024 r. (19 213 zł w 2025 r.) – największy wzrost z 1 731 gmin w Polsce. — **19 213 zł** ([mapa](https://faktografia.eu/mapa?i=income-per-capita&y=2025&u=0407042)) · GUS, BDL, 2025
 
 ### 2026-12-29
 
@@ -342,7 +361,7 @@ _wtorek_
 
 **GUS publikuje:** [Średnie wyniki uczniów na egzaminie ósmoklasisty](https://stat.gov.pl/obszary-tematyczne/edukacja/edukacja/srednie-wyniki-uczniow-na-egzaminie-osmoklasisty,18,1.html)
 
-<details><summary>⏳ 29 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 29 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ absolwenci (2026-12-29)
 - ⏳ absolwenci liceów ogólnokształcących w ogólnej liczbie absolwentów szkół ponadgimnazjalnych (2026-12-29)
@@ -373,7 +392,6 @@ _wtorek_
 - ⏳ uczniowie (2026-12-29)
 - ⏳ wyjeżdżający do szkół podstawowych (2026-12-29)
 - ⏳ wyjeżdżający do szkół ponadpodstawowych (2026-12-29)
-- 📅 Wychowanie przedszkolne, dzieci 3–6 lat (%)
 
 </details>
 
@@ -466,7 +484,7 @@ _wtorek_
 
 **GUS publikuje:** [Zeszyt metodologiczny. Rachunek satelitarny turystyki](https://stat.gov.pl/obszary-tematyczne/kultura-turystyka-sport/zeszyty-metodologiczne/zeszyt-metodologiczny-rachunek-satelitarny-turystyki,4,1.html)
 
-<details><summary>⏳ 67 czeka na BDL · 📅 2 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 67 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ 0 - 9 (2026-12-29)
 - ⏳ 10 - 49 (2026-12-29)
@@ -508,7 +526,7 @@ _wtorek_
 - ⏳ podmioty gospodarki narodowej o liczbie pracujących powyżej 49 osób na 10 tys. mieszkańców (2026-12-29)
 - ⏳ podmioty MŚP (0-249 pracujących) na 10 tys. mieszkańców (2026-12-29)
 - ⏳ podmioty na 1000 mieszkańców w wieku produkcyjnym (2026-12-29)
-- … i 29 kolejnych
+- … i 27 kolejnych
 
 </details>
 
@@ -524,9 +542,9 @@ _wtorek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52419661525)
-- ✅ Merge data · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52415667917)
-- ✅ Odświeżenie tego kalendarza · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52471800509)
+- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 3 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52419661525)
+- ✅ Merge data · 3 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52415667917)
+- ✅ Odświeżenie tego kalendarza · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52471800509)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52480077131)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52583898640)
 - ✅ SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52523219880)
@@ -536,7 +554,6 @@ _wtorek_
 - Wychowanie przedszkolne, dzieci 3–6 lat: 211,3 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **211,3 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=1405021)) · GUS, BDL, 2025
 - Podmioty REGON na 10 tys. ludności: 9 518,0 na 10 tys. w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **9 518,0 na 10 tys.** ([mapa](https://faktografia.eu/mapa?i=regon-per-10k&y=2025&u=0206011)) · GUS, BDL, 2025
 - Udział bezrobotnych w ludności w wieku produkcyjnym: 16,6 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **16,6 %** ([mapa](https://faktografia.eu/mapa?i=unemployed-share-working-age&y=2025&u=1821022)) · GUS, BDL, 2025
-- Wychowanie przedszkolne, dzieci 3–6 lat: 20,1 % w 2025 r. – najniższa wartość z 2 479 gmin w Polsce. — **20,1 %** ([mapa](https://faktografia.eu/mapa?i=preschool-3-6&y=2025&u=2013102)) · GUS, BDL, 2025
 
 ### 2026-12-28
 
@@ -1151,10 +1168,6 @@ _wtorek_
 - ✅ SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696) · 6 przebiegów · status · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51026340622)
 - ⚠️ Testy (CI) · 8 przebiegów (✅ 1, ❌ 7) · push, ręcznie · poza planem · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/51021856777)
 
-**📣 Pomysły na media w dniu premiery:**
-
-- Udział ludności 65+: 36,2 % w 2025 r. – najwyższa wartość z 2 479 gmin w Polsce. — **36,2 %** ([mapa](https://faktografia.eu/mapa?i=share-65plus&y=2025&u=2005052)) · GUS, BDL, 2025
-
 ### 2026-12-21
 
 _poniedziałek_
@@ -1610,7 +1623,7 @@ _poniedziałek_
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
 - ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50880780213)
-- ⚠️ Odświeżenie tego kalendarza · 32 przebiegi (✅ 29, ❌ 3) · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50879080472)
+- ⚠️ Odświeżenie tego kalendarza · 29 przebiegów (✅ 26, ❌ 3) · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50879080472)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50885998393)
 
 ### 2026-12-20
@@ -1854,13 +1867,6 @@ _środa_
   - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-- ↪ przeniesione z 2026-12-15 (tam się nie wykonały):
-  - Odświeżenie tego kalendarza
-  - Pobranie danych GUS do mapy
-  - Merge data
-  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
-  - Biblioteka zmiennych BDL: kolejne pobrania
-  - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-15
 
@@ -1979,16 +1985,6 @@ _wtorek_
 - ⏳ wydatki na świadczenia z funduszu alimentacyjnego (średniomiesięczne) (2026-12-15)
 
 </details>
-
-**🤖 Nasze działania tego dnia:**
-
-- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
-  - 02:10 · Pobranie danych GUS do mapy
-  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
-  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-14
 
