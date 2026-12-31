@@ -1,6 +1,6 @@
 # Kalendarium: miesiąc po miesiącu
 
-_Odświeża robot (2026-12-30). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
+_Odświeża robot (2026-12-31). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
 
 ✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media · 🤖 nasze działania (zrobione / tygodniowe) · ⚠️ coś się nie wykonało
 
@@ -21,9 +21,9 @@ _Odświeża robot (2026-12-30). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |   | [**1**](#2026-12-01)<br> | [**2**](#2026-12-02)<br> | [**3**](#2026-12-03)<br> | [**4**](#2026-12-04)<br> | 5 | 6 |
 | [**7**](#2026-12-07)<br>🤖 | [**8**](#2026-12-08)<br> | 9 | [**10**](#2026-12-10)<br> | [**11**](#2026-12-11)<br> | 12 | 13 |
-| [**14**](#2026-12-14)<br>🤖 | [**15**](#2026-12-15)<br> | [**16**](#2026-12-16)<br>⏳⚠️ | [**17**](#2026-12-17)<br>⚠️ | [**18**](#2026-12-18)<br>⚠️ | [**19**](#2026-12-19)<br>⚠️ | [**20**](#2026-12-20)<br>⚠️ |
+| [**14**](#2026-12-14)<br>🤖 | [**15**](#2026-12-15)<br> | [**16**](#2026-12-16)<br>⏳ | [**17**](#2026-12-17)<br>⚠️ | [**18**](#2026-12-18)<br>⚠️ | [**19**](#2026-12-19)<br>⚠️ | [**20**](#2026-12-20)<br>⚠️ |
 | [**21**](#2026-12-21)<br>⏳⚠️ | [**22**](#2026-12-22)<br>⏳🤖 | [**23**](#2026-12-23)<br>⏳🤖 | [**24**](#2026-12-24)<br>🤖 | [**25**](#2026-12-25)<br>🤖 | [**26**](#2026-12-26)<br>🤖 | [**27**](#2026-12-27)<br>🤖 |
-| [**28**](#2026-12-28)<br>🤖 | [**29**](#2026-12-29)<br>⏳📣🤖 | [**30**](#2026-12-30)<br>⏳📅📣🤖 | 31 |   |   |   |
+| [**28**](#2026-12-28)<br>🤖 | [**29**](#2026-12-29)<br>⏳📣🤖 | [**30**](#2026-12-30)<br>⏳📣🤖 | [**31**](#2026-12-31)<br>🤖 |   |   |   |
 
 ### styczeń 2027
 
@@ -173,6 +173,20 @@ _poniedziałek_
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
 
+### 2026-12-31
+
+_czwartek_
+
+**🤖 Nasze działania tego dnia:**
+
+- 🕐 jeszcze nie było przebiegu:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+  - 02:10 · Pobranie danych GUS do mapy
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+
 ### 2026-12-30
 
 _środa_
@@ -269,7 +283,7 @@ _środa_
 
 **GUS publikuje:** [Zeszyt metodologiczny. Migracje Ludności](https://stat.gov.pl/obszary-tematyczne/ludnosc/migracje-zagraniczne-ludnosci/zeszyt-metodologiczny-migracje-ludnosci,15,2.html)
 
-<details><summary>⏳ 47 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 47 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ alarmy fałszywe na 1000 ludności (2026-12-30)
 - ⏳ biblioteki publiczne na 10 tys. ludności (2026-12-30)
@@ -311,7 +325,7 @@ _środa_
 - ⏳ saldo migracji zagranicznych na 1000 ludności – ogółem (2026-12-30)
 - ⏳ siłownie zewnętrzne na 10 tys. ludności (2026-12-30)
 - ⏳ skateparki na 10 tys. ludności (2026-12-30)
-- … i 8 kolejnych
+- … i 7 kolejnych
 
 </details>
 
@@ -327,9 +341,9 @@ _środa_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52747637600)
-- ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52725364898)
-- ✅ Odświeżenie tego kalendarza · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52697062113)
+- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52747637600)
+- ✅ Merge data · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52725364898)
+- ✅ Odświeżenie tego kalendarza · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52697062113)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52706534741)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52808459589)
 - ✅ SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52745152365)
@@ -1297,6 +1311,7 @@ _wtorek_
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ↪ przeniesione z 2026-12-21 (tam się nie wykonały):
   - Pobranie danych GUS do mapy
+  - Merge data
   - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - Biblioteka zmiennych BDL: kolejne pobrania
   - Raport tygodniowy SEO (Search Console)
@@ -1749,10 +1764,10 @@ _poniedziałek_
 
 - ✅ zrobione:
   - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
-  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 - ❌ nie wykonano (limit, błąd albo brak uruchomienia):
   - 02:10 · Pobranie danych GUS do mapy
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
   - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 06:17 · Raport tygodniowy SEO (Search Console)
@@ -1766,9 +1781,8 @@ _poniedziałek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50880780213)
-- ⚠️ Odświeżenie tego kalendarza · 21 przebiegów (✅ 19, ❌ 2) · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50886906597)
-- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50885998393)
+- ⚠️ Odświeżenie tego kalendarza · 18 przebiegów (✅ 16, ❌ 2) · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50886906597)
+- ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50888567136)
 
 ### 2026-12-20
 
@@ -1846,13 +1860,6 @@ _czwartek_
   - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
   - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
   - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-- ↪ przeniesione z 2026-12-16 (tam się nie wykonały):
-  - Odświeżenie tego kalendarza
-  - Pobranie danych GUS do mapy
-  - Merge data
-  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
-  - Biblioteka zmiennych BDL: kolejne pobrania
-  - Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-16
 
@@ -2001,16 +2008,6 @@ _środa_
 - … i 38 kolejnych
 
 </details>
-
-**🤖 Nasze działania tego dnia:**
-
-- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
-  - 02:10 · Pobranie danych GUS do mapy
-  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
-  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
 
 ### 2026-12-15
 

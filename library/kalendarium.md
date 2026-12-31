@@ -1,15 +1,12 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-30). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2026-12-31). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| 2026-12-30 | [Zeszyt metodologiczny. Migracje Ludności](/obszary-tematyczne/ludnosc/migracje-zagraniczne-ludnosci/zeszyt-metodologiczny-migracje-ludnosci,15,2.html) | pobierzemy: 1 wskaźnik główny, 107 zmiennych biblioteki |
-| 2026-12-30 | [Wstępne szacunki produktu krajowego brutto w przekroju regionów w 2025 r.](/obszary-tematyczne/rachunki-narodowe/rachunki-regionalne/wstepne-szacunki-produktu-krajowego-brutto-w-przekroju-regionow-w-2025-r-,8,9.html) | pobierzemy: 61 zmiennych biblioteki |
-| 2026-12-30 | [Rocznik Statystyczny Województw 2026](/obszary-tematyczne/roczniki-statystyczne/roczniki-statystyczne/rocznik-statystyczny-wojewodztw-2026,4,21.html) | pobierzemy: 88 zmiennych biblioteki |
-| 2026-12-30 | [Dochody i warunki życia ludności Polski - raport z badania EU-SILC 2025](/obszary-tematyczne/warunki-zycia/dochody-wydatki-i-warunki-zycia-ludnosci/dochody-i-warunki-zycia-ludnosci-polski-raport-z-badania-eu-silc-2025,6,19.html) | pobierzemy: 207 zmiennych biblioteki |
+| — | | |
 
 ## Czeka na BDL
 
@@ -229,7 +226,7 @@ _i 2056 więcej_
 | 2026-12-30 | wskaźnik zagrożenia ubóstwem | brak danych na poziomie gmin |
 | 2026-12-30 | wskaźnik zagrożenia ubóstwem | brak danych na poziomie gmin |
 
-_i 10508 więcej_
+_i 9414 więcej_
 
 ## Wdrożone (na stronie)
 
