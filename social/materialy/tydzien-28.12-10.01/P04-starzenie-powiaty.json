@@ -4,6 +4,7 @@
   "seria": "Lata lecą",
   "publikacja": "pt 1.01, 17:30",
   "motyw": "noc",
+  "swiatla": true,
   "rok": 2025,
   "teza": [
     "Polska 2003–2025:",
@@ -51,7 +52,7 @@
       "zakresl": null,
       "liczba": {
         "teryt": "2005",
-        "podpis": "jasne: co piąty mieszkaniec ma 65+"
+        "podpis": "pomarańczowe: co piąty mieszkaniec ma 65+"
       },
       "lektor": "Teraz patrz, co się dzieje rok po roku."
     },
