@@ -1,13 +1,12 @@
 # Kalendarium danych
 
-_Odświeża robot (2026-12-31). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2027-01-01). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
 | Data | Publikacja GUS | Co pobierzemy |
 | --- | --- | --- |
-| 2026-12-31 | [Szybki szacunek wskaźnika cen towarów i usług konsumpcyjnych w grudniu 2026 r.](/obszary-tematyczne/ceny-handel/wskazniki-cen/szybki-szacunek-wskaznika-cen-towarow-i-uslug-konsumpcyjnych-w-grudniu-2026-r-,21,48.html) | pobierzemy: 45 zmiennych biblioteki |
-| 2026-12-31 | [Pracujący w gospodarce narodowej w Polsce w lipcu 2026 r.](/obszary-tematyczne/rynek-pracy/pracujacy-zatrudnieni-wynagrodzenia-koszty-pracy/pracujacy-w-gospodarce-narodowej-w-polsce-w-lipcu-2026-r-,27,44.html) | pobierzemy: 1 wskaźnik główny, 49 zmiennych biblioteki |
+| — | | |
 
 ## Czeka na BDL
 
@@ -227,7 +226,7 @@ _i 1743 więcej_
 | 2026-12-30 | wirusowe zapalenie wątroby typu A | brak danych na poziomie gmin |
 | 2026-12-30 | wirusowe zapalenie wątroby typu C | brak danych na poziomie gmin |
 
-_i 9821 więcej_
+_i 9316 więcej_
 
 ## Wdrożone (na stronie)
 

@@ -1,6 +1,6 @@
 # Kalendarium: miesiąc po miesiącu
 
-_Odświeża robot (2026-12-31). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
+_Odświeża robot (2027-01-01). Nie edytuj ręcznie. Kliknij numer dnia, a przeskoczysz do jego opisu niżej._
 
 ✅ pobrane · ⏳ GUS opublikował, czekamy na BDL · 📅 zaplanowane · 📣 pomysł na media · 🤖 nasze działania (zrobione / tygodniowe) · ⚠️ coś się nie wykonało
 
@@ -20,16 +20,16 @@ _Odświeża robot (2026-12-31). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
 |   | [**1**](#2026-12-01)<br> | [**2**](#2026-12-02)<br> | [**3**](#2026-12-03)<br> | [**4**](#2026-12-04)<br> | 5 | 6 |
-| [**7**](#2026-12-07)<br>🤖 | [**8**](#2026-12-08)<br> | 9 | [**10**](#2026-12-10)<br> | [**11**](#2026-12-11)<br> | 12 | 13 |
-| [**14**](#2026-12-14)<br>🤖 | [**15**](#2026-12-15)<br> | [**16**](#2026-12-16)<br> | [**17**](#2026-12-17)<br>⚠️ | [**18**](#2026-12-18)<br>⚠️ | [**19**](#2026-12-19)<br>⚠️ | [**20**](#2026-12-20)<br>⚠️ |
+| [**7**](#2026-12-07)<br> | [**8**](#2026-12-08)<br> | 9 | [**10**](#2026-12-10)<br> | [**11**](#2026-12-11)<br> | 12 | 13 |
+| [**14**](#2026-12-14)<br> | [**15**](#2026-12-15)<br> | [**16**](#2026-12-16)<br> | 17 | [**18**](#2026-12-18)<br>⚠️ | [**19**](#2026-12-19)<br>⚠️ | [**20**](#2026-12-20)<br>⚠️ |
 | [**21**](#2026-12-21)<br>⏳⚠️ | [**22**](#2026-12-22)<br>⏳🤖 | [**23**](#2026-12-23)<br>⏳🤖 | [**24**](#2026-12-24)<br>🤖 | [**25**](#2026-12-25)<br>🤖 | [**26**](#2026-12-26)<br>🤖 | [**27**](#2026-12-27)<br>🤖 |
-| [**28**](#2026-12-28)<br>🤖 | [**29**](#2026-12-29)<br>⏳📣🤖 | [**30**](#2026-12-30)<br>⏳📣🤖 | [**31**](#2026-12-31)<br>⏳📅📣🤖 |   |   |   |
+| [**28**](#2026-12-28)<br>🤖 | [**29**](#2026-12-29)<br>⏳📣🤖 | [**30**](#2026-12-30)<br>⏳📣🤖 | [**31**](#2026-12-31)<br>⏳📣🤖 |   |   |   |
 
 ### styczeń 2027
 
 | Pn | Wt | Śr | Cz | Pt | So | Nd |
 | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
-|   |   |   |   | 1 | 2 | 3 |
+|   |   |   |   | [**1**](#2027-01-01)<br>🤖 | 2 | 3 |
 | [**4**](#2027-01-04)<br>🤖 | 5 | 6 | 7 | 8 | 9 | 10 |
 | [**11**](#2027-01-11)<br>🤖 | 12 | 13 | 14 | 15 | 16 | 17 |
 | [**18**](#2027-01-18)<br>🤖 | 19 | 20 | 21 | 22 | 23 | 24 |
@@ -54,6 +54,16 @@ _Odświeża robot (2026-12-31). Nie edytuj ręcznie. Kliknij numer dnia, a przes
 | [**22**](#2027-03-22)<br>🤖 | 23 | 24 | 25 | 26 | 27 | 28 |
 | [**29**](#2027-03-29)<br>🤖 | 30 | 31 |   |   |   |   |
 
+### kwiecień 2027
+
+| Pn | Wt | Śr | Cz | Pt | So | Nd |
+| :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+|   |   |   | 1 | 2 | 3 | 4 |
+| [**5**](#2027-04-05)<br>🤖 | 6 | 7 | 8 | 9 | 10 | 11 |
+| [**12**](#2027-04-12)<br>🤖 | 13 | 14 | 15 | 16 | 17 | 18 |
+| [**19**](#2027-04-19)<br>🤖 | 20 | 21 | 22 | 23 | 24 | 25 |
+| [**26**](#2027-04-26)<br>🤖 | 27 | 28 | 29 | 30 |   |   |
+
 ## Codziennie robot robi (niezależnie od GUS)
 
 - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
@@ -68,6 +78,38 @@ _Dni z ⚠️ w siatce: coś się nie wykonało (np. limit). Takie działanie je
 _Działania nie-codzienne (np. tygodniowe raporty SEO) są dopisane do swoich dni (🤖 w siatce). Plan powstaje sam z plików robotów w .github/workflows._
 
 ## Dni
+
+### 2027-04-26
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 07:17 · Raport tygodniowy SEO (Search Console)
+
+### 2027-04-19
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 07:17 · Raport tygodniowy SEO (Search Console)
+
+### 2027-04-12
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 07:17 · Raport tygodniowy SEO (Search Console)
+
+### 2027-04-05
+
+_poniedziałek_
+
+**🤖 Nasze zaplanowane działania (tygodniowe):**
+
+- 07:17 · Raport tygodniowy SEO (Search Console)
 
 ### 2027-03-29
 
@@ -173,13 +215,27 @@ _poniedziałek_
 
 - 06:17 · Raport tygodniowy SEO (Search Console)
 
+### 2027-01-01
+
+_piątek_
+
+**🤖 Nasze działania tego dnia:**
+
+- 🕐 jeszcze nie było przebiegu:
+  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
+  - 02:10 · Pobranie danych GUS do mapy
+  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
+  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
+  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
+  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
+
 ### 2026-12-31
 
 _czwartek_
 
 **GUS publikuje:** [Pracujący w gospodarce narodowej w Polsce w lipcu 2026 r.](https://stat.gov.pl/obszary-tematyczne/rynek-pracy/pracujacy-zatrudnieni-wynagrodzenia-koszty-pracy/pracujacy-w-gospodarce-narodowej-w-polsce-w-lipcu-2026-r-,27,44.html)
 
-<details><summary>⏳ 42 czeka na BDL · 📅 1 zaplanowane (kliknij, żeby rozwinąć)</summary>
+<details><summary>⏳ 42 czeka na BDL (kliknij, żeby rozwinąć)</summary>
 
 - ⏳ 0 - 9 (2026-12-31)
 - ⏳ 10 - 49 (2026-12-31)
@@ -221,7 +277,7 @@ _czwartek_
 - ⏳ udział nowo zarejestrowanych podmiotów sektora przetwórstwa rolno-spożywczego w ogólnej liczbie nowo zarejestrowanych podmiotów ogółem (2026-12-31)
 - ⏳ udział osób fizycznych prowadzących działalność gospodarczą w liczbie podmiotów gospodarki narodowej ogółem (2026-12-31)
 - ⏳ udział osób fizycznych prowadzących działalność gospodarczą w ogólnej liczbie osób w wieku produkcyjnym (2026-12-31)
-- … i 3 kolejnych
+- … i 2 kolejnych
 
 </details>
 
@@ -276,9 +332,9 @@ _czwartek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52966484570)
-- ✅ Merge data · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52943049581)
-- ✅ Odświeżenie tego kalendarza · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52917690951)
+- ✅ Biblioteka zmiennych BDL: kolejne pobrania · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52966484570)
+- ✅ Merge data · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52943049581)
+- ✅ Odświeżenie tego kalendarza · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52917690951)
 - ✅ Pobranie danych GUS do mapy · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52927045075)
 - ✅ Premiery GUS z dnia: sprawdzenie i pobranie · 2 przebiegi · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/53014696197)
 - ✅ SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696) · 1 przebieg · harmonogram · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/52964516635)
@@ -1881,7 +1937,7 @@ _poniedziałek_
 
 **🧾 Wykonano (wszystkie przebiegi z tego dnia):**
 
-- ⚠️ Odświeżenie tego kalendarza · 11 przebiegów (✅ 10, ❌ 1) · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50888870813)
+- ✅ Odświeżenie tego kalendarza · 7 przebiegów · po innym robocie · [przebieg](https://github.com/olubiec/faktografia-atlas/actions/runs/50889376780)
 
 ### 2026-12-20
 
@@ -1928,27 +1984,6 @@ _sobota_
 ### 2026-12-18
 
 _piątek_
-
-**🤖 Nasze działania tego dnia:**
-
-- ❌ nie wykonano (limit, błąd albo brak uruchomienia):
-  - 01:20 i 07:20 i 13:20 i 19:20 · Odświeżenie tego kalendarza
-  - 02:10 · Pobranie danych GUS do mapy
-  - 03:45 i 05:45 i 07:45 i 10:45 i 16:45 · Merge data
-  - 05:17 · SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
-  - 05:40 i 17:40 · Biblioteka zmiennych BDL: kolejne pobrania
-  - 11:40 i 12:10 · Premiery GUS z dnia: sprawdzenie i pobranie
-- ↪ przeniesione z 2026-12-17 (tam się nie wykonały):
-  - Odświeżenie tego kalendarza
-  - Pobranie danych GUS do mapy
-  - Merge data
-  - SEO co dzień: IndexNow, kontrola produkcji, mapa do Google, lista dnia (#696)
-  - Biblioteka zmiennych BDL: kolejne pobrania
-  - Premiery GUS z dnia: sprawdzenie i pobranie
-
-### 2026-12-17
-
-_czwartek_
 
 **🤖 Nasze działania tego dnia:**
 
@@ -2027,10 +2062,6 @@ _poniedziałek_
 
 
 </details>
-
-**🤖 Nasze zaplanowane działania (tygodniowe):**
-
-- 06:17 · Raport tygodniowy SEO (Search Console)
 
 ### 2026-12-11
 
@@ -2138,10 +2169,6 @@ _poniedziałek_
 
 
 </details>
-
-**🤖 Nasze zaplanowane działania (tygodniowe):**
-
-- 06:17 · Raport tygodniowy SEO (Search Console)
 
 ### 2026-12-04
 
