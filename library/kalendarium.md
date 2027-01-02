@@ -1,6 +1,6 @@
 # Kalendarium danych
 
-_Odświeża robot (2027-01-01). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
+_Odświeża robot (2027-01-02). Treść jest podmieniana automatycznie; nie edytuj ręcznie._
 
 ## Zaplanowane (14 dni)
 
@@ -226,7 +226,7 @@ _i 1743 więcej_
 | 2026-12-30 | wirusowe zapalenie wątroby typu A | brak danych na poziomie gmin |
 | 2026-12-30 | wirusowe zapalenie wątroby typu C | brak danych na poziomie gmin |
 
-_i 9316 więcej_
+_i 9165 więcej_
 
 ## Wdrożone (na stronie)
 
